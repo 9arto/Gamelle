@@ -303,7 +303,7 @@ L'application n'utilise **aucune clé API** : Open Food Facts (nutrition), Open-
 
 ## 9. Tests automatisés (`tests/`)
 
-Lancer : `npm test`. Les tests chargent le vrai code de `app.js` et `recipes.js` (sans les modifier).
+Lancer : `npm test` (Chromium) et `npm run test:webkit` (les 17 tests de navigateur avec **WebKit, le moteur de Safari** : plus proche de l'iPhone, sans remplacer un vrai test sur téléphone). Les tests chargent le vrai code de `app.js` et `recipes.js` (sans les modifier).
 
 | Fichier | Contrôle |
 |---|---|
@@ -313,13 +313,13 @@ Lancer : `npm test`. Les tests chargent le vrai code de `app.js` et `recipes.js`
 | `tests/coherence.test.js` | **titres ↔ ingrédients**, **quantités plausibles**, étapes ↔ ingrédients et minuteurs (lots récents), `CATALOGUE.md` à jour. |
 | `tests/logic.test.js` (suite) | météo (humeur, biais du tirage sans exclusion, client Open-Meteo simulé, **aucune clé**), notifications (texte, sujet secret). |
 | `tests/nutrition.test.js` | chaque article a une valeur ; cohérence kcal/macros ; calories par portion plausibles pour les 302 recettes ; exemple vérifié à la main ; allergènes ; client Open Food Facts (réseau simulé : fiche produit, valeur typique, erreurs). |
-| `tests/e2e.test.js` | **navigateur réel** (Playwright, ignoré s'il n'est pas installé : `npm i -D playwright`) : données d'un utilisateur existant conservées (plan, favoris, case cochée, article courant, portions, ancien identifiant redirigé), « Composer mes 7 repas » avec filtres, placard, niveau d'épices, budget, filtre de style, avis, aucune erreur console. |
+| `tests/e2e.test.js` | **navigateur réel** (Playwright, ignoré s'il n'est pas installé : `npm i --no-save playwright@1.55.1` puis `npx playwright install chromium webkit`) : données d'un utilisateur existant conservées (plan, favoris, case cochée, article courant, portions, ancien identifiant redirigé), « Composer mes 7 repas » avec filtres, placard, niveau d'épices, budget, filtre de style, avis, aucune erreur console. |
 
 | `tests/receipt.test.js` | **vrai ticket Grand Frais** (`tests/fixtures/ticket-grand-frais.txt`, numéros personnels remplacés : 43 lignes, total 110,25 €, remises, tare, sous-totaux par rayon, prix au kilo, libellés tronqués) ; lecture de tickets (total, date, lignes, poids, quantité × prix, confusions OCR, lignes parasites), rapprochement avec les articles, carnet de prix, prix appris, totaux par rayon. |
 | `tests/e2e.test.js` (suite) | **lecture d'un vrai code-barres EAN-13** (image générée, ZXing), clé de contrôle, quantité Open Food Facts → stock, ajout au placard ; **OCR réel d'une photo de ticket** (Tesseract) → relecture → enregistrement → prix réels et statistiques. La caméra en direct n'est pas testable sans appareil. |
 | `tests/css-classes.test.js` | **toute classe utilitaire** (type Tailwind) utilisée dans `index.html`, `app.js`, `groceries.js`, `sync.js`, `ticket.js`, `extras.js` existe dans `tailwind.css` ou `styles.css` (le CSS est pré-compilé : une classe absente casse la mise en page sans erreur). |
 
-État au 25/11/2026 : **106 tests passent, 0 échec**.
+État au 02/12/2026 : **113 tests passent, 0 échec** ; les 17 tests de navigateur passent aussi sous WebKit.
 
 ---
 

@@ -29,9 +29,10 @@ Ordre de chargement (`index.html`) : `theme.js`, `recipes.js`, `receipt.js`, `lo
 ```bash
 cd "~/Documents/CLAUDE/Gamelle et panier/Gamelle"
 npm test                                   # 113 tests (Node ≥ 20) ; e2e ignorés sans Playwright
-npm i --no-save playwright && PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=mac14 npx playwright install chromium
+npm run test:webkit                        # les 17 tests de navigateur avec WebKit (moteur de Safari)
+npm i --no-save playwright@1.55.1 && npx playwright install chromium webkit
 python3 -m http.server 8080                # http://localhost:8080
 ```
-- macOS 13 n'est plus supporté officiellement par Playwright : forcer `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=mac14` à l'installation des navigateurs.
+- macOS 13 : **garder Playwright 1.55.1**, dernière version avec un WebKit pour macOS 13 (WebKit 26 figé). Les versions ≥ 1.58 n'ont plus de WebKit mac13 et le WebKit « mac14 » plante (symboles macOS 14 absents).
 - La commande `timeout` n'existe pas sur ce Mac. `node_modules/` et `.omc/` sont exclus via `.git/info/exclude`.
 - `gh` est installé dans `~/.local/bin`, connecté au compte 9arto.
