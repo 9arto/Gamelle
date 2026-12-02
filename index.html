@@ -450,13 +450,13 @@
     <div class="bg-white w-full max-w-lg h-[92vh] sm:h-auto sm:max-h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col shadow-2xl overflow-hidden animate-slide-up">
       
       <!-- En-tête avec image -->
-      <div class="relative h-44 w-full flex-shrink-0 bg-slate-900">
-        <img id="detail-recipe-image" src="" alt="" data-fallback="icon-512.png" class="w-full h-full object-cover opacity-85">
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/30"></div>
-        <button id="btn-detail-fav" class="absolute top-4 right-14 w-8 h-8 rounded-full bg-white/20 text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95 transition-transform" title="Favori">
+      <div class="detail-head relative h-44 w-full flex-shrink-0">
+        <img id="detail-recipe-image" src="" alt="" data-fallback="icon-512.png" class="w-full h-full object-cover">
+        <div class="detail-head-shade absolute inset-0"></div>
+        <button id="btn-detail-fav" class="head-btn absolute top-4 right-14 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95 transition-transform" title="Favori">
           <span id="detail-fav-icon" class="flex items-center justify-center"></span>
         </button>
-        <button id="btn-close-detail" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/20 text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95">
+        <button id="btn-close-detail" class="head-btn absolute top-4 right-4 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95">
           ✕
         </button>
         <div class="absolute bottom-3 left-4 right-4 text-white">
@@ -479,7 +479,6 @@
             <span id="detail-recipe-cost" class="card-chip"></span>
           </div>
           <div class="flex items-center gap-1.5">
-            <span class="text-xs text-slate-500 font-medium">Pour</span>
             <div class="flex items-center bg-white rounded-xl border border-slate-200 shadow-xs p-0.5">
               <button id="btn-detail-portion-minus" aria-label="Une part de moins" class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs hover:bg-slate-200 active:scale-90 transition-all" title="Moins de portions">-</button>
               <span id="detail-recipe-portions" class="px-2 text-xs font-bold text-brand-700 min-w-[5.5rem] text-center">4 portions</span>

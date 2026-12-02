@@ -13,6 +13,7 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
 
 - **Minuteurs nommés d'après l'action** (« Cuisson du riz »), noms stockés dans le catalogue (`timerLabel`) plutôt que devinés à l'usage : fiabilité — 02/12/2026 (v75).
+- **Photos détourées (v78)** : fond transparent dans les listes (option B, préférée au blanc/noir qui faisait un carré noir en sombre) ; en-têtes fiche + mode cuisine sur fond blanc (clair) / noir (sombre), photo zoomée conservée (l'assiette entière a été refusée) — 02/12/2026.
 - **Mode cuisine : en-tête photo (option A)** préférée à un en-tête clair ou compact ; compteur d'étapes dans « Précédent » ; plus de bouton « Écran allumé » (maintien automatique) — 02/12/2026 (v76).
 
 ## Technique

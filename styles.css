@@ -403,7 +403,7 @@ body.scroll-locked { overflow: hidden; }
 @keyframes dlg-in { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
 
 /* Photos : fondu doux au chargement */
-.img-soft { background-color: var(--seg-bg); }
+.img-soft { background-color: transparent; } /* photos détourées : l'assiette repose sur la carte (v78) */
 
 /* Fenêtres du bas : glissement */
 #recipe-detail-modal > div, #select-meal-modal > div, #saved-menus-modal > div, #custom-recipe-modal > div, #cooking-modal > div {
@@ -616,14 +616,22 @@ html:where(.dark) .app-banner.activity { background:#064e3b; color:#a7f3d0; bord
 .timer-alarm-ok:focus, .timer-alarm-plus:focus { outline: none; }
 .timer-alarm-ok:focus-visible, .timer-alarm-plus:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
-/* Mode cuisine : en-tête avec la photo du plat (repli sombre sans photo) */
+/* Fiche recette : en-tête photo sur fond blanc (clair) / noir (sombre), dégradé bas pour le titre (v78) */
+.detail-head { background-color: #fff; }
+html:where(.dark) .detail-head { background-color: #000; }
+.detail-head-shade { background: linear-gradient(to top, rgba(2,6,23,.85), rgba(2,6,23,.25) 45%, transparent 70%); }
+.head-btn { background: rgba(15,23,42,.5); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+
+/* Mode cuisine : en-tête avec la photo du plat (fond blanc/noir ; repli sombre sans photo) */
 .cook-head {
   min-height: 160px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: flex-end;
-  background-color: #0f172a; background-position: center; background-size: cover;
+  background-color: #fff; background-position: center; background-size: cover;
 }
+html:where(.dark) .cook-head { background-color: #000; }
+.cook-head.no-photo { background-color: #0f172a; }
 .cook-head::before {
   content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to top, rgba(15,23,42,.92), rgba(15,23,42,.55) 55%, rgba(15,23,42,.1));
+  background: linear-gradient(to top, rgba(2,6,23,.9), rgba(2,6,23,.35) 50%, transparent 75%);
 }
 .cook-head > * { position: relative; }
 .cook-head > .cook-close { position: absolute; background: rgba(15,23,42,.55); }

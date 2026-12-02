@@ -2,6 +2,11 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v78 : photos détourées
+- Listes Recettes et Planning : plus de carré gris derrière les photos, l'assiette repose directement sur la carte (clair et sombre).
+- Fiche recette et mode cuisine : la photo (toujours zoomée) est posée sur un fond **blanc en clair, noir en sombre** au lieu de bleu nuit ; dégradé seulement en bas pour le titre ; boutons ♡ et ✕ gris foncé pour rester visibles. Mode cuisine : fond bleu nuit conservé si la photo ne charge pas.
+- Fiche recette : le mot « Pour » devant le choix des portions est retiré (il touchait le prix par portion).
+
 ## 02/12/2026 — v77 : photos chez nous, mises à jour plus légères
 - **Les 392 photos du catalogue sont hébergées avec l'appli** (`img/recettes/`, WebP 550 px + vignette 304 px, fond transparent conservé) au lieu d'être chargées chez Jow : elles ne disparaîtront plus si Jow change ses adresses. Aucune différence visible.
 - **Mises à jour plus rapides** : le catalogue (`recipes.js`, 1,3 Mo) et les photos ont leur propre cache ; ils ne sont plus retéléchargés à chaque version, seulement quand les recettes changent (empreinte `CATALOG_VERSION` vérifiée par un test).

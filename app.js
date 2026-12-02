@@ -1931,7 +1931,7 @@ function renderPlanning() {
         </div>
         
         <div class="flex items-center gap-3.5 cursor-pointer btn-open-detail py-0.5" data-id="${esc(recipe.id)}">
-          <img src="${esc(thumbImg(recipe.image))}" alt="" loading="lazy" decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover shadow-sm flex-shrink-0">
+          <img src="${esc(thumbImg(recipe.image))}" alt="" loading="lazy" decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover flex-shrink-0">
           <div class="flex-1 min-w-0">
             <h3 class="font-bold text-sm text-slate-900 leading-snug">${esc(recipe.title)}</h3>
             <div class="flex items-center gap-2 mt-2 text-[11px] text-slate-600 font-medium flex-wrap">
@@ -2341,7 +2341,7 @@ function recipeCardHTML(recipe, idx = 99) {
   return `
     <div class="ios-card p-3.5 flex gap-3 hover:border-brand-300 transition-all cursor-pointer btn-open-detail" data-id="${esc(recipe.id)}" role="button" tabindex="0">
       <div class="relative flex-shrink-0">
-        <img src="${esc(thumbImg(recipe.image))}" alt="" ${idx < 3 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover shadow-sm">
+        <img src="${esc(thumbImg(recipe.image))}" alt="" ${idx < 3 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover">
         ${recipe.isBudget ? `<span class="card-cheap-badge">Pas cher</span>` : ''}
       </div>
       <div class="flex-1 min-w-0 flex flex-col justify-between">
