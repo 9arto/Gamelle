@@ -20,7 +20,12 @@ function startCookingMode(recipeId) {
   document.getElementById('cooking-recipe-title').textContent = recipe.title;
   // En-tête : photo du plat en fond (repli sombre si pas de photo ou hors connexion)
   const head = document.getElementById('cooking-head');
-  if (head) head.style.backgroundImage = (/^(https:|data:image\/)/.test(recipe.image || '') || LOCAL_PHOTO.test(recipe.image || '')) ? `url(${JSON.stringify(recipe.image)})` : '';
+  const hasPhoto = /^(https:|data:image\/)/.test(recipe.image || '') || LOCAL_PHOTO.test(recipe.image || '');
+  if (head) {
+    head.style.backgroundImage = hasPhoto ? `url(${JSON.stringify(recipe.image)})` : '';
+    head.classList.toggle('no-photo', !hasPhoto);
+    if (hasPhoto) { const probe = new Image(); probe.onerror = () => head.classList.add('no-photo'); probe.src = recipe.image; }
+  }
   document.getElementById('cooking-recipe-tag').textContent = recipe.tag;
   document.getElementById('cooking-recipe-time').textContent = `⏱️ ${recipe.timeMinutes} min`;
   document.getElementById('cooking-recipe-portions').textContent = `🥘 ${state.portions} portions`;

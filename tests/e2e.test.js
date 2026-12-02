@@ -801,6 +801,7 @@ test('mode cuisine : photo du plat en en-tête, « Étape N/T » dans le bouton 
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
     const info = await page.evaluate(() => { startCookingMode('poulet-mafe-riz'); return { img: state.cookingRecipe.image, n: state.cookingRecipe.steps.length }; });
     assert.ok((await page.$eval('#cooking-head', (e) => e.style.backgroundImage)).includes(info.img), 'photo du plat en fond');
+    await page.waitForSelector('#cooking-head.no-photo');
     assert.equal(await page.$eval('#cooking-head', (e) => getComputedStyle(e).backgroundColor), 'rgb(15, 23, 42)', 'repli sombre si la photo ne charge pas');
     assert.equal((await page.textContent('#btn-cooking-prev')).replace(/\s+/g, ' ').trim(), `← Précédent Étape 1/${info.n}`);
     assert.ok(await page.$eval('#btn-cooking-prev', (b) => b.disabled));
@@ -810,6 +811,7 @@ test('mode cuisine : photo du plat en en-tête, « Étape N/T » dans le bouton 
     // Recette sans photo : pas d'image, fond sombre
     await page.evaluate(() => { const r = { ...state.recipes[0], id: 'sans-photo', image: '' }; state.recipes.push(r); startCookingMode('sans-photo'); });
     assert.equal(await page.$eval('#cooking-head', (e) => e.style.backgroundImage), '');
+    assert.ok(await page.$eval('#cooking-head', (e) => e.classList.contains('no-photo')), 'fond sombre sans photo');
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
