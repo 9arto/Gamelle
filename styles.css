@@ -615,3 +615,22 @@ html:where(.dark) .app-banner.activity { background:#064e3b; color:#a7f3d0; bord
 .timer-alarm-ok:active, .timer-alarm-plus:active { transform: scale(.96); }
 .timer-alarm-ok:focus, .timer-alarm-plus:focus { outline: none; }
 .timer-alarm-ok:focus-visible, .timer-alarm-plus:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Mode cuisine : en-tête avec la photo du plat (repli sombre sans photo) */
+.cook-head {
+  min-height: 160px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: flex-end;
+  background-color: #0f172a; background-position: center; background-size: cover;
+}
+.cook-head::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to top, rgba(15,23,42,.92), rgba(15,23,42,.55) 55%, rgba(15,23,42,.1));
+}
+.cook-head > * { position: relative; }
+.cook-head > .cook-close { position: absolute; background: rgba(15,23,42,.55); }
+.cook-tag { color: #a7f3d0; }
+.cook-meta { color: #e2e8f0; }
+/* Bouton Précédent : « ← Précédent » + « Étape 3/5 » */
+.cook-prev { padding-top: 8px; padding-bottom: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+.cook-prev-label { line-height: 1.1; }
+.cook-prev-step { font-size: 11px; font-weight: 600; color: #64748b; line-height: 1.1; }
+html:where(.dark) .cook-prev-step { color: #94a3b8; }

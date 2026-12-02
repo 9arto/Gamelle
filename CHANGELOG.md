@@ -2,6 +2,11 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v76 : mode cuisine plus aéré
+- **En-tête avec la photo du plat** (dégradé sombre, titre en blanc) à la place de la bande noire ; fond sombre si la photo n'est pas disponible.
+- **« Étape 3/5 » dans le bouton Précédent** ; la barre du haut (compteur + « Écran allumé ») est supprimée.
+- L'écran reste allumé automatiquement pendant le mode cuisine, et l'est de nouveau au retour dans l'app (iPhone le rend quand on change d'appli).
+
 ## 02/12/2026 — v75 : minuteurs nommés, tests Safari, sécurité
 - **Minuteurs nommés** : « Cuisson du riz », « Mijotage du curry », « Lasagnes au four »… au lieu d'« Étape 2 », sur l'écran d'alarme (l'étape reste indiquée au-dessus) et dans le bandeau des minuteurs. Les 1 027 étapes minutées du catalogue ont un nom (champ `timerLabel`) ; pour les recettes maison, le nom est deviné (« Cuisson au four », « Mijotage »…), sinon « Étape N ».
 - Sécurité : le nom d'un minuteur est échappé dans le bandeau ; lecture des tickets PDF durcie (`isEvalSupported: false`, faille CVE-2024-4367 de pdf.js, déjà bloquée par la CSP).
