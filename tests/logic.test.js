@@ -401,3 +401,13 @@ test('activité de l\'autre téléphone : texte affiché dans l\'app', () => {
   assert.match(L.activityText({ staples: ['a', 'b', 'c', 'd', 'e', 'f', 'g'] }), /a, b, c, d, e \+2/);
   assert.equal(L.activityText({ name: 'X' }), null);
 });
+
+test('nom d\'un minuteur : catalogue, sinon deviné depuis l\'étape (recettes maison), sinon « Étape N »', () => {
+  assert.equal(L.timerLabelFor({ timerLabel: 'Cuisson du riz', instruction: 'x' }, 0), 'Cuisson du riz');
+  assert.equal(L.timerLabelFor({ instruction: 'Enfournez 25 min à 200 °C.' }, 1), 'Cuisson au four');
+  assert.equal(L.timerLabelFor({ instruction: 'Laissez mijoter 20 minutes.' }, 1), 'Mijotage');
+  assert.equal(L.timerLabelFor({ instruction: 'Faites cuire les pâtes 10 min.' }, 1), 'Cuisson des pâtes');
+  assert.equal(L.timerLabelFor({ instruction: 'Faites cuire les lentilles 20 min.' }, 1), 'Cuisson des lentilles');
+  assert.equal(L.timerLabelFor({ instruction: 'Mélangez bien.' }, 2), 'Étape 3');
+  assert.equal(L.timerLabelFor(null, 4), 'Étape 5');
+});

@@ -270,7 +270,8 @@ function sanitizeCustomRecipe(r) {
     return {
       instruction,
       ingredients: sanitizeStringList(s.ingredients, 30, 100),
-      timerMinutes: Number.isFinite(t) && t > 0 ? Math.min(600, Math.round(t)) : null
+      timerMinutes: Number.isFinite(t) && t > 0 ? Math.min(600, Math.round(t)) : null,
+      ...(typeof s.timerLabel === 'string' && s.timerLabel.trim() ? { timerLabel: cleanStr(s.timerLabel, 30) } : {})
     };
   }).filter(Boolean);
   return {
@@ -2809,7 +2810,7 @@ function initStepTimer(stepIndex, durationMinutes) {
   if (!state.activeTimers[stepIndex]) {
     state.activeTimers[stepIndex] = {
       stepIndex: stepIndex,
-      label: `Étape ${stepIndex + 1}`,
+      label: GL.timerLabelFor(state.cookingRecipe?.steps[stepIndex], stepIndex),
       totalSeconds: durationMinutes * 60,
       remainingSeconds: durationMinutes * 60,
       running: false,
@@ -2925,7 +2926,7 @@ function timerAlarmEl() {
   el.setAttribute('aria-labelledby', 'timer-alarm-title');
   el.innerHTML = `
     <div class="timer-alarm-icon" aria-hidden="true">⏰</div>
-    <div class="timer-alarm-kicker">Minuteur terminé</div>
+    <div id="timer-alarm-kicker" class="timer-alarm-kicker">Minuteur terminé</div>
     <div id="timer-alarm-title" class="timer-alarm-title"></div>
     <div class="timer-alarm-over">Dépassé de <b id="timer-alarm-over">00:00</b></div>
     <button type="button" id="btn-timer-alarm-ok" class="timer-alarm-ok">C'est noté</button>
@@ -2948,6 +2949,9 @@ function renderTimerAlarm() {
   const list = timerAlarm.timers;
   if (!list.length) return;
   el.querySelector('#timer-alarm-title').textContent = list.map(t => t.label).join(' · ');
+  el.querySelector('#timer-alarm-kicker').textContent = list.length > 1
+    ? `${list.length} minuteurs terminés`
+    : `Minuteur terminé · étape ${list[0].stepIndex + 1}`;
   const first = Math.min(...list.map(t => t.finishedAt || Date.now()));
   el.querySelector('#timer-alarm-over').textContent = formatCookingTime(Math.max(0, Math.floor((Date.now() - first) / 1000)));
 }
@@ -3038,7 +3042,7 @@ function updateCookingTimerUI() {
               ${formatCookingTime(t.remainingSeconds)}
             </span>
             <span class="text-xs font-semibold truncate text-white">
-              ${t.label} ${t.running ? '' : '(en pause)'}
+              ${esc(t.label)} ${t.running ? '' : '(en pause)'}
             </span>
           </div>
           <div class="flex items-center gap-1.5 flex-shrink-0">
