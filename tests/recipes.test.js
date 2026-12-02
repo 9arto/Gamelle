@@ -130,7 +130,7 @@ const imageId = (r) => (String(r.image).split('/').pop() || '').replace(/\.[a-z]
 
 // ---------------------------------------------------------------------------
 test('fichiers : app.js, recipes.js et sw.js se chargent sans erreur de syntaxe', () => {
-  for (const f of ['app.js', 'groceries.js', 'sync.js', 'ticket.js', 'receipt.js', 'theme.js', 'recipes.js', 'sw.js']) {
+  for (const f of ['app.js', 'cooking.js', 'groceries.js', 'sync.js', 'ticket.js', 'receipt.js', 'theme.js', 'recipes.js', 'sw.js']) {
     assert.doesNotThrow(() => new vm.Script(fs.readFileSync(path.join(ROOT, f), 'utf8'), { filename: f }), f);
   }
 });
@@ -155,7 +155,7 @@ test('catalogue : structure complète de chaque recette', () => {
     if (!r.type) p('type manquant');
     if (typeof r.isBudget !== 'boolean') p('isBudget invalide');
     if (r.basePortions !== 4) p(`basePortions = ${r.basePortions} (attendu 4)`);
-    if (!/^https?:\/\//.test(r.image || '')) p('image absente');
+    if (!/^img\/recettes\/[a-z0-9-]+\.webp$/.test(r.image || '')) p('image absente');
     if (!Array.isArray(r.ingredients) || r.ingredients.length < 3) p('moins de 3 ingrédients');
     for (const i of r.ingredients || []) {
       if (!i.name || typeof i.name !== 'string') p('ingrédient sans nom');
@@ -206,7 +206,7 @@ test('nouvelles recettes : types reconnus par « Générer un menu », durées e
     const r = byId[id];
     assert.ok(TYPES_AUTO_MENU.includes(r.type), `${id} : type « ${r.type} » ignoré par le menu automatique`);
     assert.ok(r.timeMinutes >= 5 && r.timeMinutes <= 75, `${id} : durée ${r.timeMinutes}`);
-    assert.ok(/^https:\/\/static\.jow\.fr\//.test(r.image), `${id} : photo`);
+    assert.equal(r.image, `img/recettes/${id}.webp`, `${id} : photo`);
     const grams = r.ingredients.filter((i) => i.unit === 'g').reduce((s, i) => s + i.quantity, 0);
     assert.ok(grams <= 4500, `${id} : ${grams} g d'ingrédients, trop pour 4 portions`);
     for (const i of r.ingredients) {
@@ -401,10 +401,42 @@ test('lots 2 et 3 : aucun poisson ni fruit de mer (pas de « terre et mer »)', 
   }
 });
 
-test('photos : toutes les recettes du catalogue utilisent une photo Jow (aucune photo de banque d\'images), toutes distinctes', () => {
-  const bad = RECIPES.filter((r) => !/^https:\/\/static\.jow\.fr\/550x550\/recipes\/[A-Za-z0-9_-]+\.png$/.test(r.image));
+test('photos : hébergées avec l\'appli (img/recettes/<id>.webp + vignette mini/), présentes, légères et toutes différentes', () => {
+  const crypto = require('crypto');
+  const bad = RECIPES.filter((r) => r.image !== `img/recettes/${r.id}.webp`);
   assert.equal(JSON.stringify(bad.map((r) => r.id)), '[]');
-  assert.equal(new Set(RECIPES.map((r) => r.image)).size, RECIPES.length);
+  const missing = [], heavy = [], seen = new Map(), dup = [];
+  for (const r of RECIPES) {
+    for (const f of [r.image, r.image.replace('img/recettes/', 'img/recettes/mini/')]) {
+      const file = path.join(ROOT, f);
+      if (!fs.existsSync(file)) { missing.push(f); continue; }
+      const buf = fs.readFileSync(file);
+      if (buf.length > 90000 || buf.toString('ascii', 8, 12) !== 'WEBP') heavy.push(`${f} (${buf.length} o)`);
+      if (!f.includes('/mini/')) {
+        const h = crypto.createHash('sha1').update(buf).digest('hex');
+        if (seen.has(h)) dup.push(`${r.id} = ${seen.get(h)}`); else seen.set(h, r.id);
+      }
+    }
+  }
+  assert.deepEqual(missing, [], 'photos manquantes');
+  assert.deepEqual(heavy, [], 'photos trop lourdes ou pas en WebP');
+  // Jow publie la même photo sous deux adresses pour ces 5 paires de recettes proches (constaté en v77) : toléré.
+  const KNOWN_SAME_PHOTO = [
+    'poulet-sauce-moutarde-a-l-ancienne = poulet-cremeux-champignons-moutarde',
+    'parmentier-canard-patates-douces = parmentier-confit-canard-puree-mousseline',
+    'risotto-coquillettes-jambon-comte = risotto-coquillettes-champignons-jambon',
+    'poulet-citron-confit-olives-couscous = tajine-poulet-olives-citron-confit',
+    'porc-au-caramel-ambre-gingembre-riz = saute-porc-caramel-poivrons',
+  ];
+  assert.deepEqual(dup.filter((d) => !KNOWN_SAME_PHOTO.includes(d)), [], 'photos identiques');
+});
+
+test('photos : aucune photo orpheline dans img/recettes/ (fichier sans recette)', () => {
+  const ids = new Set(RECIPES.map((r) => r.id));
+  for (const dir of ['img/recettes', 'img/recettes/mini']) {
+    const orphans = fs.readdirSync(path.join(ROOT, dir)).filter((f) => f.endsWith('.webp') && !ids.has(f.slice(0, -5)));
+    assert.deepEqual(orphans, [], dir);
+  }
 });
 
 test('minuteurs : chaque étape minutée a un nom court et parlant (affiché sur l\'alarme)', () => {

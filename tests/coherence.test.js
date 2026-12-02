@@ -99,3 +99,14 @@ test('CATALOGUE.md est à jour avec recipes.js (sinon : npm run docs)', () => {
   assert.ok(fs.existsSync(file), 'CATALOGUE.md manquant : npm run docs');
   assert.equal(fs.readFileSync(file, 'utf8'), build(), 'CATALOGUE.md n\'est plus à jour : npm run docs');
 });
+
+test('sw.js : CATALOG_VERSION = empreinte de recipes.js (sinon les téléphones gardent l\'ancien catalogue)', () => {
+  const crypto = require('crypto');
+  const root = path.join(__dirname, '..');
+  const expected = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, 'recipes.js'))).digest('hex').slice(0, 10);
+  const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
+  const m = sw.match(/const CATALOG_VERSION = '([0-9a-f]+)';/);
+  assert.ok(m, 'CATALOG_VERSION absente de sw.js');
+  assert.equal(m[1], expected, `recipes.js a changé : mettre const CATALOG_VERSION = '${expected}'; dans sw.js`);
+  assert.ok(!/'\.\/recipes\.js'/.test(sw.match(/const ASSETS = \[[\s\S]*?\];/)[0]), 'recipes.js ne doit pas être dans ASSETS (cache séparé)');
+});

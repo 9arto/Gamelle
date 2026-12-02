@@ -2,6 +2,12 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v77 : photos chez nous, mises à jour plus légères
+- **Les 392 photos du catalogue sont hébergées avec l'appli** (`img/recettes/`, WebP 550 px + vignette 304 px, fond transparent conservé) au lieu d'être chargées chez Jow : elles ne disparaîtront plus si Jow change ses adresses. Aucune différence visible.
+- **Mises à jour plus rapides** : le catalogue (`recipes.js`, 1,3 Mo) et les photos ont leur propre cache ; ils ne sont plus retéléchargés à chaque version, seulement quand les recettes changent (empreinte `CATALOG_VERSION` vérifiée par un test).
+- Code : le mode cuisine, les minuteurs et l'alarme sont sortis de `app.js` dans `cooking.js`. Aucun changement de fonctionnement.
+- Constaté : chez Jow, 5 paires de recettes proches partagent exactement la même photo (liste dans `tests/recipes.test.js`).
+
 ## 02/12/2026 — v76 : mode cuisine plus aéré
 - **En-tête avec la photo du plat** (dégradé sombre, titre en blanc) à la place de la bande noire ; fond sombre si la photo n'est pas disponible.
 - **« Étape 3/5 » dans le bouton Précédent** ; la barre du haut (compteur + « Écran allumé ») est supprimée.

@@ -16,14 +16,18 @@ La dette est concentrée dans **l'interface (`app.js`)** et dans **deux dépenda
 
 ## Points classés
 
-### 1. Photos hébergées chez Jow (`static.jow.fr`) — risque **élevé**, effort moyen
+### 1. ✅ FAIT en v77 — Photos hébergées chez Jow (`static.jow.fr`) — risque **élevé**, effort moyen
+Réalisé : 392 photos en WebP dans `img/recettes/` (17,7 Mo + 6,1 Mo de vignettes), fond transparent conservé.
+
 Les 392 photos sont chargées directement depuis le site de Jow. Si Jow change ses adresses ou bloque les accès extérieurs,
 **toutes les photos disparaissent** (seules les 250 dernières vues restent en cache sur le téléphone).
 → Option : copier les photos dans le dépôt en petite taille (≈ 30-40 Ko chacune en WebP ≈ 12-16 Mo). Inconvénient : dépôt plus lourd ;
 question de droits d'image à garder en tête (usage privé à deux, mais dépôt public sur GitHub).
 **Décision à prendre par l'utilisateur.**
 
-### 2. Chaque mise à jour retélécharge tout, catalogue compris — gain **moyen**, effort faible
+### 2. ✅ FAIT en v77 — Chaque mise à jour retélécharge tout, catalogue compris — gain **moyen**, effort faible
+Réalisé : cache `gamelle-catalog-<empreinte de recipes.js>` + cache `gamelle-photos-v1` ; empreinte imposée par un test.
+
 Le service worker met `recipes.js` (172 Ko compressés) dans le même cache que le code : chaque nouvelle version, même pour une
 virgule, le retélécharge. → Cache séparé pour le catalogue, avec sa propre version, changée seulement quand les recettes changent.
 Gain : mises à jour plus rapides en 4G. Risque faible (testable).
@@ -32,7 +36,10 @@ Gain : mises à jour plus rapides en 4G. Risque faible (testable).
 Si `VERSION` (sw.js) n'est pas augmentée, les téléphones gardent l'ancienne appli. Aujourd'hui, seule la discipline l'évite.
 → Test automatique : la version en tête du `CHANGELOG.md` doit être égale à `VERSION`. (Proposé, non fait.)
 
-### 4. `app.js` monolithique — gain **moyen** à long terme, effort élevé, risque moyen
+### 4. ⏳ EN COURS — `app.js` monolithique — gain **moyen** à long terme, effort élevé, risque moyen
+v77 : mode cuisine + minuteurs + alarme sortis dans `cooking.js` (≈ 480 lignes). Reste, au fil des modifications : `catalog.js` (recettes, filtres, fiche),
+`planning.js`, `settings.js`, et surtout `setupEventListeners` (≈ 430 lignes) à répartir dans chaque module.
+
 Une fonction de 463 lignes branche tous les boutons ; le mode cuisine, les minuteurs, le catalogue et les réglages cohabitent.
 Conséquence : chaque modification oblige à relire beaucoup de code, et les bugs d'interface ne sont attrapés que par les tests e2e.
 → Découper **progressivement**, une zone à la fois quand on y touche (ex. `cooking.js` pour le mode cuisine + minuteurs,
