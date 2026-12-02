@@ -6,14 +6,20 @@
   API GitHub via `gh api` (REST) ; la fusion demande le SHA complet (40 caractères) de la tête de branche.
 - Demander avant tout changement important autre que les plats ; changement visuel → maquettes avant/après (Playwright), attendre le choix.
 - Fichiers dont la modification impose `VERSION` (sw.js) + CHANGELOG + APPLICATION + tests : `app.js`, `groceries.js`, `sync.js`, `ticket.js`,
-  `extras.js`, `receipt.js`, `logic.js`, `nutrition.js`, `recipes.js`, `index.html`, CSS. `npm run docs` si le catalogue change.
+  `extras.js`, `receipt.js`, `logic.js`, `nutrition.js`, `cooking.js`, `recipes.js`, `index.html`, CSS, `img/`. `npm run docs` si le catalogue change.
+
+## Appareils et périmètre (réponse de l'utilisateur, 02/12/2026)
+- Téléphones du foyer : **iPhone 15 et iPhone 17** (iOS récent, Safari/WebKit). Pas besoin de viser d'anciens iPhone.
+- **VoiceOver n'est pas utilisé** : hors périmètre (pas de travail ni de test dédié). L'accessibilité utile = lisibilité et taille des boutons.
 
 ## Architecture (scripts classiques, portée globale partagée)
-Ordre de chargement (`index.html`) : `theme.js`, `recipes.js`, `receipt.js`, `logic.js`, `nutrition.js`, `groceries.js`, `sync.js`, `ticket.js`, `extras.js`, `app.js`.
-- `app.js` : état (`state`), interface, mode cuisine, minuteurs et alarme. `logic.js` : logique pure testée (saisons, `pickMenu`, météo, chiffrement, budget…).
+Ordre de chargement (`index.html`) : `theme.js`, `recipes.js`, `receipt.js`, `logic.js`, `nutrition.js`, `groceries.js`, `sync.js`, `ticket.js`, `extras.js`, `cooking.js`, `app.js`.
+- `app.js` : état (`state`), interface. `cooking.js` : mode cuisine, minuteurs, alarme (utilise `state`, `esc`… d'`app.js` à l'exécution). `logic.js` : logique pure testée (saisons, `pickMenu`, météo, chiffrement, budget…).
 - `receipt.js` : lecture de ticket. `groceries.js` : moteur de la liste de courses. `sync.js` : synchro foyer, sauvegarde/restauration.
 - `ticket.js` : OCR/PDF/scanner. `extras.js` : coût des repas, pack hebdo, restes, équilibre, accueil. `nutrition.js` : calories, allergènes, Open Food Facts.
-- `vendor/` : bibliothèques chargées à la demande. `sw.js` : caches `gamelle-app-vNN`, `gamelle-images-v1`, `gamelle-vendor-v1`.
+- `vendor/` : bibliothèques chargées à la demande. `sw.js` : caches `gamelle-app-vNN`, `gamelle-catalog-<empreinte>`, `gamelle-photos-v1`, `gamelle-images-v1`, `gamelle-vendor-v1`.
+- Photos du catalogue : `img/recettes/<id>.webp` (+ `mini/`), jamais renommer une photo existante pour la changer : nouveau nom.
+- Si `recipes.js` change : `npm test` indique la nouvelle `CATALOG_VERSION` à recopier dans `sw.js`.
 - Données : `recipes.js` (`window.DEFAULT_RECIPES`, `RECIPE_ALIASES`, `GRAND_FRAIS_RAYONS`) ; clés `localStorage` : `APPLICATION.md` §6.
 
 ## Pièges connus

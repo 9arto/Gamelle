@@ -30,12 +30,12 @@ Principes de conception (à ne pas casser) :
 | Élément | Détail |
 |---|---|
 | Hébergement | GitHub Pages (dépôt `9arto/Gamelle`, branche `main`, racine). `.nojekyll` présent. |
-| Fichiers | `index.html` (structure + fenêtres), `app.js` (interface et état), `groceries.js` (moteur de la liste de courses : unités, normalisation, agrégation, formats d'achat), `sync.js` (synchro foyer, chiffrement, messages de contrôle), `theme.js` (thème clair/sombre, chargé en tête pour respecter la CSP), `receipt.js` (lecture du texte d'un ticket : total, lignes, rapprochement, carnet de prix — logique pure testée), `ticket.js` (fenêtre « Ticket de caisse », OCR, PDF, lecture des codes-barres), `extras.js` (coût des repas, pack hebdomadaire, restes à consommer, équilibre de la semaine, retour sonore, accueil en 3 étapes), `vendor/` (bibliothèques embarquées : codes-barres, OCR, lecture de PDF — voir `vendor/README.md`), `logic.js` (logique pure testée : saisons, styles, génération du menu, placard, budget, chiffrement), `nutrition.js` (calories/macros/allergènes + client Open Food Facts), `recipes.js` (catalogue + rayons + anciens identifiants), `CATALOGUE.md` (liste complète générée), `CHANGELOG.md` (historique), `tools/gen-catalogue.js`, `styles.css` + `tailwind.css` (CSS pré-compilé, pas de CDN), `sw.js` (service worker), `manifest.json`, icônes. |
+| Fichiers | `index.html` (structure + fenêtres), `app.js` (interface et état), `groceries.js` (moteur de la liste de courses : unités, normalisation, agrégation, formats d'achat), `sync.js` (synchro foyer, chiffrement, messages de contrôle), `theme.js` (thème clair/sombre, chargé en tête pour respecter la CSP), `receipt.js` (lecture du texte d'un ticket : total, lignes, rapprochement, carnet de prix — logique pure testée), `ticket.js` (fenêtre « Ticket de caisse », OCR, PDF, lecture des codes-barres), `cooking.js` (mode cuisine pas à pas, minuteurs, alarme de fin, écran maintenu allumé), `img/recettes/` (photos du catalogue : `<id>.webp` 550 px pour la fiche et le mode cuisine, `mini/<id>.webp` 304 px pour les listes, `SOURCES.tsv` = adresse Jow d'origine), `extras.js` (coût des repas, pack hebdomadaire, restes à consommer, équilibre de la semaine, retour sonore, accueil en 3 étapes), `vendor/` (bibliothèques embarquées : codes-barres, OCR, lecture de PDF — voir `vendor/README.md`), `logic.js` (logique pure testée : saisons, styles, génération du menu, placard, budget, chiffrement), `nutrition.js` (calories/macros/allergènes + client Open Food Facts), `recipes.js` (catalogue + rayons + anciens identifiants), `CATALOGUE.md` (liste complète générée), `CHANGELOG.md` (historique), `tools/gen-catalogue.js`, `styles.css` + `tailwind.css` (CSS pré-compilé, pas de CDN), `sw.js` (service worker), `manifest.json`, icônes. |
 | Données recettes | `window.DEFAULT_RECIPES` (392 recettes) et `window.RECIPE_ALIASES` (anciens identifiants → recette conservée) et `window.GRAND_FRAIS_RAYONS` (6 rayons) dans `recipes.js`. |
 | Stockage | `localStorage` (voir §6). Tout est validé/nettoyé à la lecture (`sanitize*`). |
 | Synchro foyer | Service public **ntfy.sh** (un « topic » par code foyer). Voir §6. |
-| Hors-ligne | `sw.js` : fichiers de l'app en cache (mise à jour discrète), pages réseau d'abord, photos mémorisées (250 max). |
-| Mise à jour | Changer `VERSION` dans `sw.js` (actuellement `v73`) à **chaque** modification de `app.js`, `recipes.js`, `index.html` ou des CSS, sinon les téléphones gardent l'ancienne version. Une carte « Mise à jour » (Réglages) permet de vérifier/installer. |
+| Hors-ligne | `sw.js` : fichiers de l'app en cache (mise à jour discrète), pages réseau d'abord ; catalogue `recipes.js` dans un cache à part (`gamelle-catalog-<empreinte>`) ; photos du catalogue mémorisées au fil des consultations (`gamelle-photos-v1`) ; photos externes des recettes maison (250 max). |
+| Mise à jour | Changer `VERSION` dans `sw.js` (actuellement `v77`) à **chaque** modification de `app.js`, `recipes.js`, `index.html` ou des CSS, sinon les téléphones gardent l'ancienne version. Une carte « Mise à jour » (Réglages) permet de vérifier/installer. |
 | Tests | `npm test` (ou `node --test tests/`). Node ≥ 20, aucune dépendance. Voir §9. |
 
 Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Réglages** (id interne `tab-partager`). Le dernier onglet ouvert est mémorisé.
@@ -158,7 +158,7 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
   "type": "volaille",                  // volaille | poisson | vege | viande
   "isBudget": true,                     // badge « Pas cher » + filtre
   "basePortions": 4,
-  "image": "https://static.jow.fr/550x550/recipes/….png",
+  "image": "img/recettes/<id>.webp",
   "ingredients": [ { "name": "Riz basmati", "quantity": 280, "unit": "g", "rayon": "epicerie" } ],
   "steps": [ { "instruction": "…", "ingredients": ["280 g de riz basmati"], "timerMinutes": 12, "timerLabel": "Cuisson du riz" } ]  // timerLabel obligatoire si timerMinutes (≤ 26 caractères, testé)
 }
@@ -233,7 +233,8 @@ Pour les **lots récents** (1 à 3) : en plus, chaque ingrédient est **cité da
 3. Utiliser des noms d'ingrédients clairs ; si un produit est nouveau ou ambigu, vérifier le résultat dans la liste de courses (§7.5).
 4. Calculer `seasons` / `styles` / `gamelle` avec `GamelleLogic.classifyRecipe` ; ajouter les `id` dans un nouveau `LOTn_IDS` de `tests/recipes.test.js` (et dans `NEW_JOW_IDS`) ; `npm run docs` pour régénérer `CATALOGUE.md` ; `npm test`.
 5. Si l'instantané des ingrédients change : relire le diff, puis `UPDATE_SNAPSHOT=1 node --test tests/`.
-6. **Incrémenter `VERSION` dans `sw.js`**.
+6. Photo : PNG 550×550 à fond transparent → `img/recettes/<id>.webp` (550 px, qualité 0,8) et `img/recettes/mini/<id>.webp` (304 px, 0,75), conversion via le canvas de Chromium (Playwright) ; ajouter la ligne dans `SOURCES.tsv`. Le test « photos » vérifie présence, format, poids (< 90 Ko) et doublons.
+7. **Incrémenter `VERSION` dans `sw.js`** et recopier la nouvelle `CATALOG_VERSION` indiquée par `npm test`.
 
 ---
 
@@ -297,6 +298,8 @@ L'application n'utilise **aucune clé API** : Open Food Facts (nutrition), Open-
 
 ## 8. Hors-ligne et mises à jour
 - Premier chargement en ligne obligatoire ; ensuite l'app fonctionne sans réseau (sauf photos non encore vues, synchro foyer, QR code).
+- Caches (`sw.js`) : `gamelle-app-vNN` (code, renouvelé à chaque version) ; `gamelle-catalog-<CATALOG_VERSION>` (`recipes.js`, renouvelé **seulement** si son empreinte change : 10 premiers caractères du SHA-256 du fichier, imposés par `tests/coherence.test.js` qui donne la bonne valeur) ; `gamelle-photos-v1` (photos `img/recettes/`, noms fixes, gardées d'une version à l'autre) ; `gamelle-images-v1` (photos externes) ; `gamelle-vendor-v1`.
+- **Si une photo du catalogue est remplacée**, lui donner un **nouveau nom de fichier** (sinon les téléphones gardent l'ancienne).
 - Après une mise en ligne, l'appareil récupère la nouvelle version en arrière-plan ; une pastille propose de l'installer. **Penser à incrémenter `VERSION` dans `sw.js`.**
 
 ---

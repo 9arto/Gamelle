@@ -30,7 +30,7 @@ fiche recette, mode cuisine, alarme du minuteur), en clair et en sombre. Outils 
 3. **Structurel** : cartes de recettes (carte = lien vers la fiche, bouton « Au menu » à côté et non dedans). À faire lors d'une refonte de `renderCatalog`.
 
 ## À vérifier sur l'iPhone (impossible ici)
-- VoiceOver : ordre de lecture du Planning et des Courses, annonce des cases cochées, annonce de l'alarme (`role="alertdialog"`).
+- *(VoiceOver : hors périmètre, non utilisé par le foyer — 02/12/2026.)*
 - Réglages iOS › Accessibilité › Taille du texte au maximum : aucun texte coupé.
 
 ## Refaire l'audit

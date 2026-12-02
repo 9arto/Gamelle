@@ -9,7 +9,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/6vgNJwuEpkujkw.png",
+    "image": "img/recettes/curry-butternut-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -128,7 +128,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/n2JkHAzIVotTGg.png",
+    "image": "img/recettes/saumon-brocolis-teriyaki.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -240,7 +240,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/d8uoJg5PtH7yqA.png",
+    "image": "img/recettes/gnocchis-epinards-champignons-ricotta.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -348,7 +348,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0fkroCbH25xu0w.png",
+    "image": "img/recettes/poulet-fajitas-bol-quinoa.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -473,7 +473,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Z02sFS5LN5fxBw.png",
+    "image": "img/recettes/dhal-lentilles-corail-coco.webp",
     "ingredients": [
       {
         "name": "Lentilles corail",
@@ -597,7 +597,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/z0WQIgHyoVWjMA.png",
+    "image": "img/recettes/one-pot-saumon-poireaux.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -712,7 +712,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uiLZAl8L86tNKQ.png",
+    "image": "img/recettes/boeuf-saute-oignons-poivrons.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -836,7 +836,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Abvt2tVJhsqPcg.png",
+    "image": "img/recettes/shakshuka-poivrons-feta-oeufs.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -963,7 +963,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xJKLvXwXujfQ0w.png",
+    "image": "img/recettes/patate-douce-poulet-tahini.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -1092,7 +1092,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/jLW5E5jcWrsNYQ.png",
+    "image": "img/recettes/cabillaud-croute-herbes-butternut.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -1210,7 +1210,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uCc8pRhLOV7XyQ.png",
+    "image": "img/recettes/wok-nouilles-poulet-legumes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -1324,7 +1324,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QEYxZMnYoJklvw.png",
+    "image": "img/recettes/chili-sin-carne-patate-douce.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -1449,7 +1449,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/U50ON4PNydFnsA.png",
+    "image": "img/recettes/risotto-coquillettes-champignons-jambon.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -1564,7 +1564,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/djsvjsviyf3WxQ.png",
+    "image": "img/recettes/dinde-moutarde-ecrase-carottes.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -1677,7 +1677,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/E0DfeN8s2pH17w.png",
+    "image": "img/recettes/curry-vert-poulet-legumes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -1793,7 +1793,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3BPL0ebnWi2dGQ.png",
+    "image": "img/recettes/soupe-repas-thai-crevettes.webp",
     "ingredients": [
       {
         "name": "Crevettes cuites décortiquées",
@@ -1927,7 +1927,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2gjBbsq6Dk0NQA.png",
+    "image": "img/recettes/tortilla-espagnole-pommes-terre-salade.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -2025,7 +2025,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dHL5QLInw08wXA.png",
+    "image": "img/recettes/pates-thon-tomate-olives.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2124,7 +2124,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cboYNH6HSQbGKA.png",
+    "image": "img/recettes/frittata-poireaux-champignons-chevre.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -2229,7 +2229,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/NFTA40508hTyKw.png",
+    "image": "img/recettes/lieu-noir-poireaux-fondants-citron.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc",
@@ -2320,7 +2320,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7S1p17ZCeIeyqQ.png",
+    "image": "img/recettes/hachis-parmentier-patate-douce.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -2419,7 +2419,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2M9UR00rF4njDA.png",
+    "image": "img/recettes/curry-oeufs-durs-tomates-coco.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -2534,7 +2534,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hgH4y6Peixct9g.png",
+    "image": "img/recettes/pates-poulet-champignons-creme-ail.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2639,7 +2639,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/5RvGruoVoQFhsA.png",
+    "image": "img/recettes/poelee-dinde-courgettes-parmesan.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -2732,7 +2732,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hwd0M1GM0fkgjA.png",
+    "image": "img/recettes/bowl-falafels-carottes-houmous.webp",
     "ingredients": [
       {
         "name": "Falafels prêts à dorer",
@@ -2839,7 +2839,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/q4wEEF6zSCC0tA.png",
+    "image": "img/recettes/saumon-pates-epinards-citron.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2931,7 +2931,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/HvnUf07GJ289mA.png",
+    "image": "img/recettes/curry-lentilles-corail-potimarron.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -3036,7 +3036,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/v0zqTSVuaB1FTg.png",
+    "image": "img/recettes/escalopes-dinde-milanaise-haricots.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -3147,7 +3147,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qfThiyHA61HpSQ.png",
+    "image": "img/recettes/wok-crevettes-brocolis-aigre-doux.webp",
     "ingredients": [
       {
         "name": "Crevettes cuites décortiquées",
@@ -3258,7 +3258,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/tPOGWvl65k.png",
+    "image": "img/recettes/papillote-saumon-legumes-croquants.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -3359,7 +3359,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0NpvOLWRE1JMyA.png",
+    "image": "img/recettes/gratin-chou-fleur-pommes-terre-comte.webp",
     "ingredients": [
       {
         "name": "Chou-fleur frais",
@@ -3461,7 +3461,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UXjpOZ7o1Ik3ng.png",
+    "image": "img/recettes/boulettes-boeuf-sauce-tomate-spaghetti.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -3574,7 +3574,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/90EHnNted3HK1A.png",
+    "image": "img/recettes/wok-dinde-poivrons-cajou.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -3682,7 +3682,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QtWYOqgjvy.png",
+    "image": "img/recettes/chakchouka-verte-epinards-courgettes-feta.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -3795,7 +3795,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/b3jI4bNqu0SGkw.png",
+    "image": "img/recettes/curry-colin-coco-petits-pois.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc",
@@ -3900,7 +3900,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/F9JX0kBFynW0ZA.png",
+    "image": "img/recettes/penne-poulet-citron-romarin.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -4000,7 +4000,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/u3Bo0Bb4Fp45Kw.png",
+    "image": "img/recettes/saute-porc-caramel-poivrons.webp",
     "ingredients": [
       {
         "name": "Filet de porc",
@@ -4105,7 +4105,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/R5KPUdQPrD.png",
+    "image": "img/recettes/risotto-poireaux-chevre-noix.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -4209,7 +4209,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Yn8Ru0N7wG6nIw.png",
+    "image": "img/recettes/bowl-cajun-poulet-haricots-avocat.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -4316,7 +4316,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/kQ7Gv2az64GhFA.png",
+    "image": "img/recettes/quiche-sans-pate-poireaux-jambon.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -4422,7 +4422,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/1BUqK8Ft80VKPQ.png",
+    "image": "img/recettes/soupe-repas-butternut-carottes-croutons.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -4527,7 +4527,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eAmS77DXV8U79g.png",
+    "image": "img/recettes/nouilles-soba-saumon-brocolis-teriyaki.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -4634,7 +4634,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MHqaVeCqrXr6mw.png",
+    "image": "img/recettes/gnocchis-cremeux-lardons-champignons.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -4743,7 +4743,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/SnuQhlGqDYM0yQ.png",
+    "image": "img/recettes/pates-poireaux-lardons-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -4851,7 +4851,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/iYt5LapQNrCuxQ.png",
+    "image": "img/recettes/poelee-campagnarde-pommes-de-terre-lardons.webp",
     "ingredients": [
       {
         "name": "Pommes de terre fraîches",
@@ -4960,7 +4960,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/GNulDBHcgEZDIg.png",
+    "image": "img/recettes/poulet-cremeux-champignons-moutarde.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5068,7 +5068,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/w5uYlyjrp0DNvw.png",
+    "image": "img/recettes/poulet-curry-coco-poivrons.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5184,7 +5184,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/VkhjRdW0jKfadg.png",
+    "image": "img/recettes/emince-porc-caramel-carottes-riz.webp",
     "ingredients": [
       {
         "name": "Filet de porc",
@@ -5295,7 +5295,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/o0kACXjkr2lBBQ.png",
+    "image": "img/recettes/risotto-cremeux-lardons-petits-pois-parmesan.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -5405,7 +5405,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3ZXBekXRhiSqqg.png",
+    "image": "img/recettes/poulet-roti-express-patates-douces-courgettes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5514,7 +5514,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Kn91t0cE2Z397w.png",
+    "image": "img/recettes/saucisses-toulouse-lentilles-vertes-carottes.webp",
     "ingredients": [
       {
         "name": "Saucisses de Toulouse ou fumées",
@@ -5617,7 +5617,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/FuebuByFK0aFxg.png",
+    "image": "img/recettes/poulet-facon-cesar-croustillant.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5723,7 +5723,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/zCYcRoRqyihV0Q.png",
+    "image": "img/recettes/saute-boeuf-oignons-caramelises-puree.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -5836,7 +5836,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XohONptLQtWCzw.png",
+    "image": "img/recettes/blanquette-veau-traditionnelle-riz-pilaf.webp",
     "ingredients": [
       {
         "name": "Veau (blanquette)",
@@ -5967,7 +5967,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Foc0JXcPQjVppg.png",
+    "image": "img/recettes/boeuf-bourguignon-traditionnel-champignons.webp",
     "ingredients": [
       {
         "name": "Bœuf à mijoter (paleron ou gîte)",
@@ -6098,7 +6098,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/e3SoLhh7hb92qw.png",
+    "image": "img/recettes/dos-cabillaud-papillote-legumes-hiver.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -6199,7 +6199,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3Z770u7ia0E0SQ.png",
+    "image": "img/recettes/tajine-poulet-olives-citron-confit.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -6344,7 +6344,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/akoxg00wZVBizA.png",
+    "image": "img/recettes/gratin-pates-jambon-bechamel.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -6442,7 +6442,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/G0EL0c5mBtd2hA.png",
+    "image": "img/recettes/hachis-parmentier-boeuf-carottes.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -6567,7 +6567,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/j0kN8m8EQG4Z6A.png",
+    "image": "img/recettes/poulet-moutarde-four-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -6658,7 +6658,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cfIigQhKhiGAgQ.png",
+    "image": "img/recettes/veloute-potimarron-lardons-croutes.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -6775,7 +6775,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TRdED9Zht2VwBw.png",
+    "image": "img/recettes/lasagnes-bolognaise-maison-bechamel.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -6938,7 +6938,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/59Wa3XciH6gLzg.png",
+    "image": "img/recettes/risotto-champignons-sauvages-noisettes.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -7074,7 +7074,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/PEgzru06lWRNWw.png",
+    "image": "img/recettes/saumon-feuillete-croustillant-poireaux-aneth.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -7199,7 +7199,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TVTyokiNb6iZ9A.png",
+    "image": "img/recettes/poulet-creme-champignons-sauvages-echalotes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -7333,7 +7333,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gzlkvZdg3XGkEw.png",
+    "image": "img/recettes/tajine-agneau-abricots-amandes-semoule.webp",
     "ingredients": [
       {
         "name": "Sauté d'agneau en morceaux",
@@ -7491,7 +7491,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0BxcSy95nRbHzQ.png",
+    "image": "img/recettes/parmentier-confit-canard-puree-mousseline.webp",
     "ingredients": [
       {
         "name": "Cuisses de canard confites",
@@ -7615,7 +7615,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Usuk4WwIWwIvag.png",
+    "image": "img/recettes/rougail-saucisse-reunionnais.webp",
     "ingredients": [
       {
         "name": "Saucisses de Toulouse ou fumées",
@@ -7739,7 +7739,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/401I3EAsi5KSCg.png",
+    "image": "img/recettes/one-pan-gnocchis-saucisses-butternut.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -7856,7 +7856,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/blahTncFvzijUA.png",
+    "image": "img/recettes/aubergines-parmigiana-mozzarella.webp",
     "ingredients": [
       {
         "name": "Aubergines fraîches",
@@ -7970,7 +7970,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/As2RT0tnh9LrGg.png",
+    "image": "img/recettes/quiche-oignons-chevre-miel.webp",
     "ingredients": [
       {
         "name": "Pâte à tarte (feuilletée ou brisée)",
@@ -8088,7 +8088,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eTD0nNqyIUD70g.png",
+    "image": "img/recettes/parmentier-courgettes-boeuf-hache.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -8207,7 +8207,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/O6o8fUU1mPyxaw.png",
+    "image": "img/recettes/tex-mex-fajitas-poulet-poivrons.webp",
     "ingredients": [
       {
         "name": "Kit fajitas",
@@ -8310,7 +8310,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XUVXF2zxvJaXRA.png",
+    "image": "img/recettes/dahl-lentilles-corail-oeufs-mollets.webp",
     "ingredients": [
       {
         "name": "Lentilles corail",
@@ -8432,7 +8432,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/5D06odtmYABLKw.png",
+    "image": "img/recettes/nouilles-sautees-legumes-oeufs.webp",
     "ingredients": [
       {
         "name": "Nouilles asiatiques",
@@ -8542,7 +8542,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/pVLyQKcnGbUdwA.png",
+    "image": "img/recettes/one-pan-cuisses-poulet-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -8649,7 +8649,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3OyoX08YR0gJ2w.png",
+    "image": "img/recettes/cabillaud-beurre-blanc-haricots-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -8747,7 +8747,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Q0bdGcBGaq0jIQ.png",
+    "image": "img/recettes/riz-cantonais-poulet-petits-pois.webp",
     "ingredients": [
       {
         "name": "Riz blanc (basmati ou jasmin)",
@@ -8856,7 +8856,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/rTDjmbkEJYOUww.png",
+    "image": "img/recettes/galette-complete-bretonne.webp",
     "ingredients": [
       {
         "name": "Galettes de sarrasin (blé noir)",
@@ -8953,7 +8953,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UD8vtS5s085tpg.png",
+    "image": "img/recettes/pates-carbonara-traditionnelles.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -9035,7 +9035,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wzueuYkxZNvcRQ.png",
+    "image": "img/recettes/spaghetti-ail-persil-crevettes.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -9134,7 +9134,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/foG0LeSLah.png",
+    "image": "img/recettes/wok-boeuf-legumes-croquants.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -9256,7 +9256,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/nBW01ftuYtDRow.png",
+    "image": "img/recettes/flammekueche-alsacienne-traditionnelle.webp",
     "ingredients": [
       {
         "name": "Pâte à tarte (feuilletée ou brisée)",
@@ -9363,7 +9363,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/IcBcrJUne6.png",
+    "image": "img/recettes/poulet-tikka-masala-express-riz.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -9479,7 +9479,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XRCY6aA9xQTCNA.png",
+    "image": "img/recettes/gnocchis-epinards-creme-gorgonzola.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -9567,7 +9567,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/NkP8LppTL8vnIw.png",
+    "image": "img/recettes/tomates-farcies-traditionnelles-riz.webp",
     "ingredients": [
       {
         "name": "Tomates fraîches",
@@ -9700,7 +9700,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/fUZ0nCvxV1rZMQ.png",
+    "image": "img/recettes/yakitori-boeuf-fromage-riz.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -9798,7 +9798,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/JPFrUK3vqtYVkw.png",
+    "image": "img/recettes/cabillaud-croute-chorizo-pommes-vapeur.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc frais",
@@ -9897,7 +9897,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un grand classique réconfortant : fleurettes de chou-fleur fondantes nappées d'une onctueuse béchamel maison à la muscade et gratinées à l'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/9RlLYjSSf5leUg.png",
+    "image": "img/recettes/gratin-chou-fleur-bechamel-emmental.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -9997,7 +9997,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Encore un curry dont on ne se lassera jamais ! À base de patates douces, oignon rouge, lentilles corail, lait de coco, concentré de tomates, bouillon cube de légumes.",
-    "image": "https://static.jow.fr/550x550/recipes/nuKZs5MNqpiokw.png",
+    "image": "img/recettes/curry-lentilles-patates-douces-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10102,7 +10102,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un burger maison bistronomique avec steak haché pur bœuf juteux, comté affiné fondu, compotée d'oignons caramélisés et frites dorées au four.",
-    "image": "https://static.jow.fr/550x550/recipes/SMpBDC2YJK7inA.png",
+    "image": "img/recettes/burger-parisien-boeuf-comte-frites.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10203,7 +10203,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un bouillon asiatique réconfortant et parfumé : aiguillettes de poulet doré, champignons sautés, nouilles udon fondantes et un œuf mollet au jaune coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/Wk8w4MGaoW.png",
+    "image": "img/recettes/bouillon-ramen-poulet-nouilles-udon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10311,7 +10311,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gamelle parfaite sans cuisson : galettes de blé moelleuses garnies de fromage frais à la ciboulette, saumon fumé de qualité et pousses d'épinards croquantes.",
-    "image": "https://static.jow.fr/550x550/recipes/FX00dtD2DtmjvA.png",
+    "image": "img/recettes/wraps-saumon-fume-fromage-frais-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10406,7 +10406,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "La blanquette adorée en version 25 minutes : tendres émincés de poulet, carottes fondantes et champignons dorés dans une sauce veloutée crémée.",
-    "image": "https://static.jow.fr/550x550/recipes/1GtKWPc0vXl0nQ.png",
+    "image": "img/recettes/blanquette-poulet-express-champignons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10524,7 +10524,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le grand classique indémodable : pâte brisée dorée pur beurre garnie de lardons fumés dorés et d'un appareil onctueux aux œufs frais et crème épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/5kjqMkPMJrHoww.png",
+    "image": "img/recettes/quiche-lorraine-traditionnelle-lardons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10621,7 +10621,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat star de street food thaïlandaise : nouilles de riz sautées au wok avec des lanières de poulet, sauce soja parfumée, cacahuètes croquantes et filet de citron vert.",
-    "image": "https://static.jow.fr/550x550/recipes/76DlTDazQ563iA.png",
+    "image": "img/recettes/pad-thai-poulet-cacahuetes-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10729,7 +10729,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal express crousti-fondant : tortillas pliées en demi-lune dorées à la poêle, farcies de bœuf savoureux mijoté à la tomate et de fromage très filant.",
-    "image": "https://static.jow.fr/550x550/recipes/972sk6yvTEb3MQ.png",
+    "image": "img/recettes/quesadillas-dorees-boeuf-fromage.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10831,7 +10831,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette d'une simplicité et d'une gourmandise folles : crevettes croustillantes laquées au miel doux, soja et graines de sésame torréfiées sur riz jasmin.",
-    "image": "https://static.jow.fr/550x550/recipes/kjZKZR3JoL.png",
+    "image": "img/recettes/crevettes-miel-sesame-riz-jasmin.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10946,7 +10946,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bowl hawaïen par excellence pour la boîte du midi : cubes de saumon frais mariné au soja et citron vert, avocat crémeux, riz tiède et sésame torréfié.",
-    "image": "https://static.jow.fr/550x550/recipes/EF0ufI0RpiGNIQ.png",
+    "image": "img/recettes/poke-bowl-saumon-avocat-sesame.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11047,7 +11047,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Le grand classique réconfortant du terroir : de fines tranches de pommes de terre fondantes cuites lentement dans le lait entier parfumé à l'ail et à la muscade, nappées de crème dorée au four.",
-    "image": "https://static.jow.fr/550x550/recipes/1Fe62ji0gw49zg.png",
+    "image": "img/recettes/gratin-dauphinois-traditionnel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11149,7 +11149,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'iconique recette italo-américaine aux 180 000 likes : de généreuses tagliatelles enrobées d'une sauce crémeuse liée au parmesan râpé, surmontées d'émincés de blanc de poulet dorés à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/edqIvzR7riiiLg.png",
+    "image": "img/recettes/pates-alfredo-au-poulet-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11246,7 +11246,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": false,
     "description": "Un plat complet réconfortant qui se bonifie en boîte à lunch : couches de pâtes à lasagnes garnies d'épinards fondants, de morceaux de saumon et d'une béchamel onctueuse gratinée au parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/0zq7FkZzSuSDoA.png",
+    "image": "img/recettes/lasagnes-saumon-et-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11365,7 +11365,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plaisir régressif suprême fait maison : escalopes de poulet garnies de jambon blanc et d'emmental coulant, panées dorées à la poêle et servies avec une vraie purée maison onctueuse.",
-    "image": "https://static.jow.fr/550x550/recipes/VJVUnJUZ7vKUkA.png",
+    "image": "img/recettes/cordon-bleu-croustillant-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11485,7 +11485,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'indémodable salade de bistrot : de croustillants toasts de pain de campagne surmontés de fromage de chèvre fondant rôti au four avec un filet de miel doré, herbes de Provence et pignons.",
-    "image": "https://static.jow.fr/550x550/recipes/qo9RG78XFKvMkw.png",
+    "image": "img/recettes/salade-de-chevre-chaud-et-miel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11594,7 +11594,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un plat mexicain chaleureux 100% végétal et plein d'énergie : haricots rouges fondants, grains de maïs doux et concassé de tomates mijotés aux épices chili, servis avec du riz basmati parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/0klC9WzWroH0ng.png",
+    "image": "img/recettes/chili-sin-carne-mexicain.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11712,7 +11712,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "La douceur absolue de l'automne : courge butternut fondante cuite avec oignon et ail, mixée avec du lait de coco soyeux et surmontée de noisettes concassées croquantes. Un délice réchauffant.",
-    "image": "https://static.jow.fr/550x550/recipes/iFW0wVxnak.png",
+    "image": "img/recettes/soupe-veloutee-butternut-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11821,7 +11821,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Une déclinaison ultra gourmande du bistrot parisien : de moelleuses tranches de pain de mie garnies d'une fondue de poireaux à la crème, emmental râpé et parmesan, gratinées à point au four.",
-    "image": "https://static.jow.fr/550x550/recipes/MTiz4SZIpuE83A.png",
+    "image": "img/recettes/croque-monsieur-fondant-poireaux.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11937,7 +11937,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un curry thaï parfumé et réconfortant : bœuf haché frais mijoté avec des dés de carottes et pommes de terre dans un bouillon épicé lié au lait de coco, sauce soja et zeste de citron vert.",
-    "image": "https://static.jow.fr/550x550/recipes/YDWMBNxwtYmhPw.png",
+    "image": "img/recettes/curry-de-boeuf-thai-au-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12068,7 +12068,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un curry végétarien ultra réconfortant et onctueux : fleurettes de chou-fleur et lentilles corail mijotées au lait de coco, concentré de tomate et curry doux, servis sur un lit de riz basmati.",
-    "image": "https://static.jow.fr/550x550/recipes/vZQOYeQfVs8hBw.png",
+    "image": "img/recettes/curry-chou-fleur-lentilles-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12177,7 +12177,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "S'il ne fallait garder qu'une seule soupe, ce serait bien celle là ! À base de oignons jaunes, emmental français râpé ou en tranches, pain de mie complet ou artisanal, beurre, farine de blé ou fécule, bouillon.",
-    "image": "https://static.jow.fr/550x550/recipes/v0dBOqot71YEjg.png",
+    "image": "img/recettes/soupe-a-l-oignon-gratinee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12285,7 +12285,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un dîner express prêt en 15 minutes chrono : gnocchis dorés à la poêle avec du beurre, enrobés d'une sauce bolognaise savoureuse au bœuf haché, échalote et coulis de tomate, saupoudrés de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/qUZvfuoSfLY0GA.png",
+    "image": "img/recettes/gnocchis-bolognaise-express.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12384,7 +12384,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'incroyable recette balinaise aux 80 000 likes : morceaux de filets de poulet dorés à la poêle, nappés d'une sauce veloutée au beurre de cacahuète, lait de coco et sauce soja salée.",
-    "image": "https://static.jow.fr/550x550/recipes/gaX2hfXTsRiMvw.png",
+    "image": "img/recettes/poulet-satay-sauce-cacahuete.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12501,7 +12501,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une idée originale et gourmande pour le dîner : courgettes poêlées au pesto verde et rondelles de chèvre fondant, recouvertes d'une pâte à crumble dorée au parmesan et beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/HYN8z1w4ro40rQ.png",
+    "image": "img/recettes/crumble-courgettes-chevre-pesto.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12603,7 +12603,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le gratin familial simple et ultra efficace : penne ou coquillettes mélangées à du thon émietté dans un coulis de tomate parfumé à l'origan et à la crème, gratinées à point à l'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/c0ZS6tfTUFdZRQ.png",
+    "image": "img/recettes/gratin-de-pates-au-thon-coulis.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12698,7 +12698,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une cuisson saine et pleine de saveurs au four : pavés de saumon frais badigeonnés d'huile d'olive à l'ail et au persil, rôtis et servis avec de tendres haricots verts vapeur.",
-    "image": "https://static.jow.fr/550x550/recipes/612y0AiPw19Eow.png",
+    "image": "img/recettes/saumon-roti-four-ail-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12798,7 +12798,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'omelette épaisse à l'italienne cuite à la poêle puis dorée au four : œufs battus avec un trait de crème, champignons dorés, lardons fumés croustillants et fromage fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/ahQpvq9HxBlCCA.png",
+    "image": "img/recettes/frittata-champignons-poitrine-fumee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12903,7 +12903,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin tex-mex croustillant et ultra convivial : tortillas toastées à la poêle garnies de poulet émincé aux épices, dés de poivrons fondants et double dose de fromage filant.",
-    "image": "https://static.jow.fr/550x550/recipes/HRMpY80DY0J1dQ.png",
+    "image": "img/recettes/quesadillas-poulet-dore-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12999,7 +12999,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Fraîcheur et croquant absolus pour la boîte du midi : galettes de riz roulées serrées avec crevettes roses, vermicelles, carottes râpées, concombre croquant et sauce cacahuète.",
-    "image": "https://static.jow.fr/550x550/recipes/rX7VMOpcgI9szw.png",
+    "image": "img/recettes/rouleaux-de-printemps-crevettes-fraiches.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13108,7 +13108,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Tout cuit dans une seule poêle : bœuf haché revenu avec oignons, lanières de poivrons, haricots noirs et épices mexicaines, nappé de cheddar coulant et dégusté avec tortillas croustillantes.",
-    "image": "https://static.jow.fr/550x550/recipes/8R8XZIyRvg0QSw.png",
+    "image": "img/recettes/one-pan-tacos-boeuf-poivrons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13209,7 +13209,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "L'alternative fraîche et saine au burger traditionnel : pavés de saumon grillés minute, guacamole d'avocat crémeux au citron et sauce ciboulette dans un pain burger toasté, avec frites maison.",
-    "image": "https://static.jow.fr/550x550/recipes/tklxVdNia8gTCw.png",
+    "image": "img/recettes/burger-avocat-saumon-frais.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13311,7 +13311,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La recette culte aux 196 000 likes : émincé de filets de poulet doré à la poêle avec champignons de Paris et oignons, nappé d'une sauce veloutée à la moutarde à l'ancienne et crème fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/UKARZIWdBxCHRg.png",
+    "image": "img/recettes/poulet-sauce-moutarde-a-l-ancienne.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13419,7 +13419,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette star aux 150 000 likes : de délicieux pancakes salés moelleux à cœur et dorés à la poêle, à base de courgettes râpées, parmesan AOP, œufs et ciboulette fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/Godsgrfs9dimIA.png",
+    "image": "img/recettes/pancakes-de-courgettes-au-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13525,7 +13525,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le fameux Kung Pao chicken asiatique : dés de poulet marinés à la sauce soja, sautés au wok à feu vif avec poivrons croquants, oignons et généreuse poignée de noix de cajou dorées.",
-    "image": "https://static.jow.fr/550x550/recipes/T6K9B0nqNkVsGQ.png",
+    "image": "img/recettes/poulet-imperial-poivrons-cajou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13640,7 +13640,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une assiette équilibrée et savoureuse aux 120 000 likes : émincé de poulet doré caramélisé au miel toutes fleurs et sauce soja, accompagné de haricots verts frais croquants revenus à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/tdd1337mDRrP7Q.png",
+    "image": "img/recettes/poulet-laque-miel-haricots-verts.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13742,7 +13742,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La fraîcheur italienne à son apogée : de généreuses spaghetti nappées d'une sauce veloutée au zeste de citron jaune, parmesan et crème, garnies d'émincé de poulet et pousses d'épinards.",
-    "image": "https://static.jow.fr/550x550/recipes/mKuAgQ2ePp.png",
+    "image": "img/recettes/spaghetti-cremeuses-poulet-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13842,7 +13842,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite mexicaine aux 33 000 likes : tortillas garnies d'émincé de poulet doré aux épices mexicaines, poivrons verts fondants, sucrine fraîche et cheddar fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/RjzF1UO00zcLow.png",
+    "image": "img/recettes/tacos-verde-au-poulet.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13963,7 +13963,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense classique toscan réconfortant : blancs de poulet rissolés dans une sauce crémée au parmesan, parfumée à l'ail, tomates séchées et jeunes pousses d'épinards fondantes.",
-    "image": "https://static.jow.fr/550x550/recipes/TKucLFAWSd.png",
+    "image": "img/recettes/poulet-a-la-toscane-ail-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14071,7 +14071,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat complet rapide et plein de saveurs : émincé de poulet doré sauté à la poêle avec courgettes, carottes et oignons émincés, enrobé d'une sauce parfumée au curry doux.",
-    "image": "https://static.jow.fr/550x550/recipes/ZAlpZA0XGL.png",
+    "image": "img/recettes/poulet-poelee-legumes-curry.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14174,7 +14174,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort absolu de la cuisine familiale : émincés de poulet dorés à la poêle et nappés d'une sauce crémée, accompagnés d'une vraie purée de pommes de terre maison fondante au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/eKLbtxemdDzGhg.png",
+    "image": "img/recettes/puree-maison-poulet-a-la-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14276,7 +14276,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Saveurs orientales et légèreté : morceaux d'escalopes de dinde marinés au cumin et paprika, dorés à la poêle et servis avec un riz chaud et une sauce fraîche au yaourt et ail.",
-    "image": "https://static.jow.fr/550x550/recipes/4wPhTKUlA0TleQ.png",
+    "image": "img/recettes/saute-dinde-libanaise-yaourt.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14375,7 +14375,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Toutes les couleurs et parfums de l'Inde : morceaux de poulet enrobés d'épices tandoori et yaourt, rôtis à la poêle pour une viande ultra tendre et juteuse, accompagnés de riz basmati.",
-    "image": "https://static.jow.fr/550x550/recipes/oHU0vIlHv0o11Q.png",
+    "image": "img/recettes/poulet-tandoori-riz-parfume.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14475,7 +14475,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croquant et l'énergie du wok : émincé de poulet sauté minute avec gingembre râpé, oignons nouveaux et sauce soja, parsemé de noix de cajou croustillantes et servi sur riz tiède.",
-    "image": "https://static.jow.fr/550x550/recipes/aKU3Shh7GYNsjg.png",
+    "image": "img/recettes/poulet-saute-gingembre-noix-cajou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14584,7 +14584,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Le remède d'hiver le plus réconfortant : larges rubans de pappardelle baignant dans un bouillon de volaille chaud et parfumé aux carottes, garni d'effiloché de poulet tendre et persil frais.",
-    "image": "https://static.jow.fr/550x550/recipes/UlvBvG00Rm1ddw.png",
+    "image": "img/recettes/bouillon-pappardelle-poulet-fondant.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14686,7 +14686,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une cuisson saine et pleine d'onctuosité : aiguillettes de poulet dorées à la poêle, nappées d'une sauce soyeuse au yaourt grec, ail, jus de citron et ciboulette, servies sur riz chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/AIc9w5XtJ2.png",
+    "image": "img/recettes/saute-poulet-sauce-yaourt-grec.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14788,7 +14788,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une explosion de textures croquantes et de saveurs douces : poulet doré minute avec brocoli, carottes et pousses de soja dans une sauce crémeuse au beurre de cacahuète et soja.",
-    "image": "https://static.jow.fr/550x550/recipes/HTJwEKY9Mw.png",
+    "image": "img/recettes/wok-poulet-cacahuete-legumes-croquants.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14891,7 +14891,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Aussi belle que gourmande : rubans de courgettes et carottes enroulés en spirale sur un fond de pâte feuilletée croustillante, parsemés de rondelles de fromage de chèvre fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/dec4xIoHl0QtZg.png",
+    "image": "img/recettes/tarte-spirale-legumes-chevre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14998,7 +14998,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Les fameuses brochettes de l'izakaya japonais : boulettes allongées de poulet haché parfumées aux oignons et gingembre, dorées à la poêle et laquées à la sauce soja sucrée.",
-    "image": "https://static.jow.fr/550x550/recipes/7cw35syzPbeh3g.png",
+    "image": "img/recettes/brochettes-poulet-tsukune-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15098,7 +15098,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Simple, ultra rapide et réconfortant : dés de poulet marinés à l'huile d'olive et au paprika doux, servis sur une semoule parfumée au persil plat frais et amandes effilées.",
-    "image": "https://static.jow.fr/550x550/recipes/OFeSMX9tK29chQ.png",
+    "image": "img/recettes/poulet-dore-semoule-persillee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15202,7 +15202,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette culte aux 150 000 likes : de généreuses escalopes de poulet panées dorées et croustillantes au parmesan, servies avec des spaghetti nappées de coulis de tomate et basilic.",
-    "image": "https://static.jow.fr/550x550/recipes/R4QCAjrWGsWrYA.png",
+    "image": "img/recettes/poulet-pane-a-la-milanaise.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15365,7 +15365,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense succès aux 152 000 likes : nouilles de blé sautées au wok à feu vif avec du poulet doré, des fleurettes de brocoli croquantes et une sauce soja ailée.",
-    "image": "https://static.jow.fr/550x550/recipes/ir1C0VePcacuYQ.png",
+    "image": "img/recettes/nouilles-sautees-poulet-brocoli.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15511,7 +15511,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée conviviale aux 104 000 likes : des dés de pommes de terre dorées rissolées avec de tendres morceaux de poulet et du chorizo fondant parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/gpdz2MBLfxb0jA.png",
+    "image": "img/recettes/poelee-pommes-de-terre-poulet-chorizo.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15634,7 +15634,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette express aux 55 000 likes : penne al dente enrobées d'une crème onctueuse au poulet doré, parfumée aux olives noires de Méditerranée et origan.",
-    "image": "https://static.jow.fr/550x550/recipes/noyqoWoyDSQQNg.png",
+    "image": "img/recettes/pates-cremeuses-poulet-olives.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15745,7 +15745,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un bol complet aux 78 000 likes : riz parfumé chaud, aiguillettes de poulet sautées, concombre croquant frais et une irrésistible sauce cacahuète au soja.",
-    "image": "https://static.jow.fr/550x550/recipes/3wb9RIqLCOUIfg.png",
+    "image": "img/recettes/bowl-poulet-sauce-cacahuete-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15861,7 +15861,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La star japonaise aux 94 000 likes : blanc de poulet caramélisé dans une sauce teriyaki maison brillante, parsemé de graines de sésame sur un bol de riz fumant.",
-    "image": "https://static.jow.fr/550x550/recipes/OtP47dljmcQezA.png",
+    "image": "img/recettes/bowl-poulet-teriyaki-sesame-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16007,7 +16007,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un curry doux aux 90 000 likes : émincé de poulet cuit dans une sauce veloutée au lait de coco, curry doux et tomates cerises qui éclatent sous la dent.",
-    "image": "https://static.jow.fr/550x550/recipes/2YeglMxKyT9mGw.png",
+    "image": "img/recettes/poulet-coco-curry-tomates-cerises.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16135,7 +16135,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat familial réconfortant aux 35 000 likes : filets de poulet dorés au beurre, nappés d'une crème onctueuse aux épinards frais fondants et riz blanc.",
-    "image": "https://static.jow.fr/550x550/recipes/TXdHb0f0eD4s9g.png",
+    "image": "img/recettes/poulet-epinards-creme-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16219,7 +16219,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite croustillante aux 84 000 likes : bouchées de poulet panées au parmesan râpé doré au four, accompagnées de fleurettes de brocoli rissolées à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/W0YPZEsdu300eQ.png",
+    "image": "img/recettes/poulet-croustillant-parmesan-brocoli.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16373,7 +16373,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand classique des pâtes aux 108 000 likes : tagliatelles fraîches enrobées d'une crème généreuse de champignons de Paris poêlés et aiguillettes de poulet.",
-    "image": "https://static.jow.fr/550x550/recipes/YLpmHhnpTY909Q.png",
+    "image": "img/recettes/tagliatelle-poulet-champignons-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16486,7 +16486,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée saine et gourmande aux 37 000 likes : émincé de poulet doré à la poêle avec champignons émincés et brocolis fondants, relevés d'une touche d'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/NDGnOsz7gCc2Sg.png",
+    "image": "img/recettes/poelee-poulet-brocolis-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16594,7 +16594,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une recette festive aux 30 000 likes : aiguillettes de canard saisies et glacées au jus d'orange doux, servies sur un écrasé onctueux de patates douces au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/YEmsz006qtaPOg.png",
+    "image": "img/recettes/canard-orange-ecrase-patate-douce.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16720,7 +16720,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une salade-repas complète aux 58 000 likes : lit de pousses de salade fraîche, poulet encore tiède, tranches d'avocat crémeux et petits lardons dorés croustillants.",
-    "image": "https://static.jow.fr/550x550/recipes/zftcPB6iKdgAAw.png",
+    "image": "img/recettes/salade-poulet-avocat-lard-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16850,7 +16850,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas du soir réconfortant aux 85 000 likes : tortillas de blé moelleuses garnies de poulet grillé, champignons poêlés et dés de comté fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/JmZBSeQdjuExGA.png",
+    "image": "img/recettes/tacos-champignons-poulet-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16992,7 +16992,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat mijoté au four aux 45 000 likes : cuisses de poulet à la peau bien croustillante, cuites sur un lit de courgettes, poivrons et tomates confits au thym.",
-    "image": "https://static.jow.fr/550x550/recipes/Shs5KKnJS7KM3w.png",
+    "image": "img/recettes/cuisse-poulet-legumes-rotis-herbes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17096,7 +17096,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un réconfort d'automne-hiver aux 10 000 likes : dés de dinde dorés sautés aux marrons entiers et servis avec une purée de pommes de terre maison bien beurrée.",
-    "image": "https://static.jow.fr/550x550/recipes/PL1eqvoKoNXkbA.png",
+    "image": "img/recettes/dinde-aux-marrons-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17200,7 +17200,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un incontournable asiatique aux 80 000 likes : morceaux de poulet caramélisés à la sauce soja douce, enrobés de graines de sésame torréfiées et accompagnés de riz.",
-    "image": "https://static.jow.fr/550x550/recipes/kLKTCSiP0QKcJw.png",
+    "image": "img/recettes/poulet-au-sesame-dore-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17301,7 +17301,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La star street food aux 60 000 likes : wrap de blé garni de poulet croustillant, tranches de bacon grillées et cheddar fondu, toasté à la poêle pour un croustillant parfait.",
-    "image": "https://static.jow.fr/550x550/recipes/sLrJdDc00izkvA.png",
+    "image": "img/recettes/croustiwrap-poulet-croustillant-bacon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17409,7 +17409,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite gourmande aux 55 000 likes : galettes naan garnies de fromage fondant et cuites à la poêle, servies avec un savoureux émincé de poulet au curry crémeux.",
-    "image": "https://static.jow.fr/550x550/recipes/DuZmoJraWMMmIA.png",
+    "image": "img/recettes/cheese-naan-express-poulet-curry.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17548,7 +17548,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Un plat bistrot express aux 30 000 likes : aiguillettes de canard dorées minute, accompagnées de ravioles du Dauphiné pochées dans une crème de champignons persillée.",
-    "image": "https://static.jow.fr/550x550/recipes/pURRB1NfvQaxhQ.png",
+    "image": "img/recettes/canard-dore-ravioles-forestieres.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17650,7 +17650,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Comme vous avez pu le deviner, ce poulet est venu tout droit du pays basque ! À base de tomates fraîches ou concassées, poivrons, poulet, vin blanc, oignons jaunes, bouquet garni.",
-    "image": "https://static.jow.fr/550x550/recipes/5uv0HdXp6BMqiQ.png",
+    "image": "img/recettes/poulet-basquaise-poivrons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17781,7 +17781,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal des petits et grands aux 28 000 likes : escalopes de volaille panées croustillantes garnies de jambon et fromage fondant, servies avec des spaghetti aux tomates cerises.",
-    "image": "https://static.jow.fr/550x550/recipes/n0Kuc5ROMuDRuw.png",
+    "image": "img/recettes/cordon-bleu-spaghetti-tomates-cerises.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17902,7 +17902,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Un grand classique du Sud-Ouest : canard effiloché savoureux cuit avec échalotes et persil, surmonté d'un écrasé onctueux de patates douces gratiné au four.",
-    "image": "https://static.jow.fr/550x550/recipes/0CGnWW2yVabnFg.png",
+    "image": "img/recettes/parmentier-canard-patates-douces.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18002,7 +18002,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une version light et green du canard à l'orange tout en légèreté. À base de magrets ou aiguillettes de canard, orange, miel, salade.",
-    "image": "https://static.jow.fr/550x550/recipes/T9uwTXc2LVfL0g.png",
+    "image": "img/recettes/magret-canard-orange-glace.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18112,7 +18112,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Le bistrot par excellence aux 29 000 likes : magret de canard à la peau quadrillée croustillante et chair rosée, servi avec une véritable purée maison bien beurrée.",
-    "image": "https://static.jow.fr/550x550/recipes/AR8nxXey1T.png",
+    "image": "img/recettes/magret-canard-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18235,7 +18235,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le repas du dimanche par excellence : le poulet rôti, en version relevée à la harissa À base de poulet, poivrons, oignons jaunes, harissa.",
-    "image": "https://static.jow.fr/550x550/recipes/mJl62tFYI01ynw.png",
+    "image": "img/recettes/poulet-roti-harissa-epices.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18317,7 +18317,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food de Sichuan aux 22 000 likes : poulet effiloché tendre nappé d'une sauce veloutée sésame-soja-cacahuète sur un lit de concombre croquant.",
-    "image": "https://static.jow.fr/550x550/recipes/mmVFatIb0WskSQ.png",
+    "image": "img/recettes/poulet-bang-bang-asiatique.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18446,7 +18446,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des brochettes savoureuses aux 17 000 likes : cubes de poulet marinés alternés de morceaux de poivrons grillés, servis avec une semoule fine persillée.",
-    "image": "https://static.jow.fr/550x550/recipes/IW0D9W6McDqHGA.png",
+    "image": "img/recettes/brochette-poulet-poivrons-semoule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18553,7 +18553,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Je te veux coco-coriandre, je te veux coco ! À base de filets de poulet, pics à brochette, riz blanc ou basmati, coriandre, ail, crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/4fxk4Rh50RXRUg.png",
+    "image": "img/recettes/brochettes-poulet-coco-coriandre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18663,7 +18663,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un équilibre parfait aux 26 000 likes : aiguillettes de dinde dorées au thym, carottes émincées rôties au four et sauce fraîche au yaourt grec et ciboulette.",
-    "image": "https://static.jow.fr/550x550/recipes/bgea4w0jA52a0A.png",
+    "image": "img/recettes/bouchees-dinde-carottes-roties-yaourt.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18812,7 +18812,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand bol réchauffant aux 30 000 likes : bouillon de volaille épicé, émincé de poulet, nouilles de blé et légumes croquants relevés au piment doux.",
-    "image": "https://static.jow.fr/550x550/recipes/kOlJ7qy6oJjT7g.png",
+    "image": "img/recettes/soupe-poulet-pimentee-nouilles.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18943,7 +18943,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Tout cuit dans un seul plat aux 10 000 likes : hauts de cuisses de poulet dorés avec des morceaux de pommes de terre, rondelles de citron confites et romarin.",
-    "image": "https://static.jow.fr/550x550/recipes/9Myh1OA7lz4I6w.png",
+    "image": "img/recettes/one-pot-poulet-pommes-de-terre-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19063,7 +19063,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense succès aux 63 000 likes : nouilles japonaises dans un bouillon crémeux au soja et beurre de cacahuète, garnies de poulet doré et ciboule.",
-    "image": "https://static.jow.fr/550x550/recipes/kyeLsD076Bnvhw.png",
+    "image": "img/recettes/ramen-poulet-cacahuetes-bouillon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19190,7 +19190,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La soupe-repas complète aux 57 000 likes : lentilles vertes cuisinées avec carottes, oignons et dés de poulet doré dans un bouillon aromatique.",
-    "image": "https://static.jow.fr/550x550/recipes/jz4XcLrfXd.png",
+    "image": "img/recettes/soupe-lentilles-poulet-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19339,7 +19339,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat du dimanche soir aux 32 000 likes : poulet fermier rôti avec un mélange gourmand de pommes de terre grenailles et patates douces caramélisées.",
-    "image": "https://static.jow.fr/550x550/recipes/Tk8wfeLJo3.png",
+    "image": "img/recettes/poulet-roti-duo-patates-four.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19445,7 +19445,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La pépite fondante aux 78 000 likes : tranches de pain de mie garnies d'escalope de dinde dorée au curry, comté AOP et concombre croquant, toastées au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/TQ1tlD6Z1iEkdA.png",
+    "image": "img/recettes/grilled-cheese-dinde-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19571,7 +19571,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique indémodable aux 67 000 likes : steak haché pur bœuf saisi à la poêle, haricots verts persillés sautés au beurre et purée de pommes de terre.",
-    "image": "https://static.jow.fr/550x550/recipes/106avgDOR1J8aA.png",
+    "image": "img/recettes/boeuf-haricots-verts-puree-beurre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19680,7 +19680,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La recette bistrot aux 32 000 likes : pièce de bœuf saisie à point, nappée d'une sauce veloutée au roquefort AOP fondu dans la crème fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/AIoUBxe2Mw.png",
+    "image": "img/recettes/boeuf-sauce-roquefort-frites-four.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19751,7 +19751,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le ramen street food aux 89 000 likes : lamelles de bœuf marinées au soja et gingembre, bouillon fumant parfumé, nouilles et légumes sautés.",
-    "image": "https://static.jow.fr/550x550/recipes/GnYx7QZdtPk0Pw.png",
+    "image": "img/recettes/ramen-boeuf-nouilles-bouillon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19835,7 +19835,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin mexicain aux 143 000 likes : tortillas roulées et farcies de bœuf mijoté aux épices et haricots rouges, nappées de sauce tomate et cheddar gratiné.",
-    "image": "https://static.jow.fr/550x550/recipes/kTHX7vgHs5oNug.png",
+    "image": "img/recettes/enchiladas-boeuf-cheddar-gratine.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19948,7 +19948,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food aux 94 000 likes : généreuses tortillas garnies de bœuf haché, riz parfumé, haricots rouges et cheddar fondant, roulées bien serrées.",
-    "image": "https://static.jow.fr/550x550/recipes/RGnMOZBlhPi8lw.png",
+    "image": "img/recettes/burrito-boeuf-cheddar-fondant.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20057,7 +20057,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une assiette gourmande aux 9 000 likes : fine escalope de veau dorée au beurre blanc, accompagnée de plaques de lasagnes aux petits pois doux et crème.",
-    "image": "https://static.jow.fr/550x550/recipes/W7HnsGktLl.png",
+    "image": "img/recettes/escalope-veau-lasagnes-petits-pois.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20155,7 +20155,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort des Alpes : petits crozets de sarrasin cuits al dente, mélangés à des dés de jambon et champignons, gratinés sous un camembert coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/hcY6E0dF8wTlQg.png",
+    "image": "img/recettes/croziflette-camembert-jambon-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20270,7 +20270,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'omelette italienne cuite au four aux 77 000 likes : œufs battus, rondelles de courgettes poêlées, lanières de jambon et mozzarella fondante dorée.",
-    "image": "https://static.jow.fr/550x550/recipes/FlYD4P0kaCdlNg.png",
+    "image": "img/recettes/frittata-courgette-jambon-mozza.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20372,7 +20372,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un tajine en version express & végé ! À base de semoule de couscous moyenne, émincé végétal, citron jaune, olives vertes, oignons jaunes, cumin.",
-    "image": "https://static.jow.fr/550x550/recipes/eH6bpioHDNCMaQ.png",
+    "image": "img/recettes/tajine-vege-legumes-semoule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20479,7 +20479,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une escapade thaïlandaise aux 46 000 likes : crevettes roses décortiquées sautées dans une sauce parfumée au lait de coco, pâte de curry doux et poivrons.",
-    "image": "https://static.jow.fr/550x550/recipes/Sug62chFqFf2Tw.png",
+    "image": "img/recettes/curry-crevettes-lait-coco-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20602,7 +20602,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des nouilles épaisses ultra réconfortantes aux 20 000 likes : udon sautées avec crevettes, carottes et brocolis dans une sauce soja légèrement caramélisée.",
-    "image": "https://static.jow.fr/550x550/recipes/8eKOkHjk0Hl00A.png",
+    "image": "img/recettes/nouilles-udon-crevettes-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20714,7 +20714,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une assiette de fête aux 60 000 likes : riz arborio cuit au bouillon avec une fondue de poireaux fondante, parmesan AOP et noix de Saint-Jacques snackées.",
-    "image": "https://static.jow.fr/550x550/recipes/T8IsrhBD5B.png",
+    "image": "img/recettes/risotto-saint-jacques-poireaux-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20859,7 +20859,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La tarte salée préférée aux 95 000 likes : pâte brisée dorée garnie de poireaux fondants à la crème et de dés de feta grecque fondants au four.",
-    "image": "https://static.jow.fr/550x550/recipes/O7Xm9c1MA1shpA.png",
+    "image": "img/recettes/quiche-poireaux-feta-doree.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20978,7 +20978,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le burger bistrot par excellence aux 26 000 likes : pain burger doré, steak pur bœuf fondant garni de bleu émietté chaud, confit d'oignons et frites de patates douces.",
-    "image": "https://static.jow.fr/550x550/recipes/L0hA5XSyE4mC7w.png",
+    "image": "img/recettes/cheeseburger-bleu-frites-patates-douces.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21111,7 +21111,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette prête en 15 min aux 43 000 likes : gnocchi dorés avec tomates cerises rôties qui éclatent en jus, mozzarella fondue et basilic frais.",
-    "image": "https://static.jow.fr/550x550/recipes/83DqXt70id.png",
+    "image": "img/recettes/gnocchi-poeles-tomates-cerises-basilic.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21201,7 +21201,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le record absolu aux 193 000 likes : gnocchi à base de pâte à choux moelleuse, disposés dans un plat avec béchamel au fromage et gratinés à four chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/ggYaS6RDPP0x8g.png",
+    "image": "img/recettes/gnocchi-parisienne-bechamel-gratine.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21310,7 +21310,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Avez-vous déjà imaginé mettre de la grenade dans une aubergine ? Et bien, faites-nous confiance, c'est un délice ! À base de aubergines, feta aop, grenade, mélange céréales, ail, menthe.",
-    "image": "https://static.jow.fr/550x550/recipes/HgsPcAgOxf.png",
+    "image": "img/recettes/aubergines-gratinees-tomate-mozzarella.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21459,7 +21459,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Quand le curry déclare sa flamme à l’aubergine et la rend fondante et délicieusement épicée. À base de aubergines, lentilles, tomates fraîches ou concassées, lait de coco, oignons jaunes, curry.",
-    "image": "https://static.jow.fr/550x550/recipes/HqLvSCl2NQ.png",
+    "image": "img/recettes/curry-aubergines-lait-coco-pois-chiches.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21595,7 +21595,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La simplicité a du bon quand il s'agit de lentilles et de poivrons. À base de curry, lentilles, lait de coco, poivrons, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/UI8FlKq359Zbig.png",
+    "image": "img/recettes/curry-lentilles-poivrons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21681,7 +21681,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le velouté des soirs d'automne aux 27 000 likes : champignons de Paris sués au beurre, mixés finement avec crème fraîche et parmesan AOP.",
-    "image": "https://static.jow.fr/550x550/recipes/Ecvqxzaj7B.png",
+    "image": "img/recettes/veloute-champignons-parmesan-croutons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21780,7 +21780,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Plus besoin d'aller au bistrot pour savourer un bon croque-monsieur ! À base de pain de mie complet ou blanc, jambon blanc supérieur, fromage râpé, crème fraîche épaisse, parmesan râpé, beurre doux.",
-    "image": "https://static.jow.fr/550x550/recipes/R7I529gwWaQcqA.png",
+    "image": "img/recettes/croque-monsieur-four-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21900,7 +21900,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des boulettes parfumées aux 24 000 likes : émincé de poulet haché et assaisonné à la citronnelle et gingembre, doré à la poêle dans une sauce douce au lait de coco.",
-    "image": "https://static.jow.fr/550x550/recipes/oJoFM8XF0jaLqg.png",
+    "image": "img/recettes/boulettes-poulet-thai-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22037,7 +22037,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La grande recette italienne aux 43 000 likes : fines escalopes de poulet dorées minute au beurre, déglacées au jus de citron et câpres avec tagliatelles fraîches.",
-    "image": "https://static.jow.fr/550x550/recipes/tluHRvhfqhBTHg.png",
+    "image": "img/recettes/poulet-piccata-citron-capres.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22159,7 +22159,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un bon plat du dimanche comme on les aime ! À base de poulet, clémentine, oignons jaunes, haricots blancs nature, moutarde à l'ancienne, jus d'orange.",
-    "image": "https://static.jow.fr/550x550/recipes/qB7yShDGPL0COg.png",
+    "image": "img/recettes/poulet-clementine-moutarde-miel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22270,7 +22270,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croustillant japonais aux 37 000 likes : morceaux de poulet enrobés de chapelure panko dorée, servis avec un bol de riz blanc et une mayo relevée au wasabi.",
-    "image": "https://static.jow.fr/550x550/recipes/h3u39KvwgWozXA.png",
+    "image": "img/recettes/poulet-pane-mayo-wasabi-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22398,7 +22398,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un sommet de réconfort aux 75 000 likes : riz arborio cuit au bouillon de volaille, lié au comté affiné et garni de rondelles de saucisse fumée dorées à cœur.",
-    "image": "https://static.jow.fr/550x550/recipes/ZMgDx4H5VWl7fg.png",
+    "image": "img/recettes/risotto-comte-saucisse-ancienne.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22531,7 +22531,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'incontournable d'enfance aux 86 000 likes : blancs de poireaux tendres enroulés dans des tranches de jambon blanc, nappés de béchamel et gratinés au four.",
-    "image": "https://static.jow.fr/550x550/recipes/siqo0g5GjMSimA.png",
+    "image": "img/recettes/poireaux-gratines-jambon-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22620,7 +22620,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La version royale du croque aux 109 000 likes : pain doré garni de jambon et béchamel, surmonté d'un œuf au plat frais dont le jaune coule à la découpe.",
-    "image": "https://static.jow.fr/550x550/recipes/TazGA1Oi8cGmaQ.png",
+    "image": "img/recettes/croque-madame-four-oeuf-coule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22764,7 +22764,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La trattoria italienne : chair à saucisse rissolée aux graines de fenouil aromatiques et ail, enrobant des rigatoni al dente avec copeaux de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/62EP746MBr.png",
+    "image": "img/recettes/pates-saucisses-fenouil-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22869,7 +22869,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Envie de grand large et de pâtes chaleureuses ? La Sicile vous invite à tester une de ses recettes les plus simples & les plus douces. À base de pâtes italiennes, câpres, tomates fraîches ou concassées, thon, origan, échalote.",
-    "image": "https://static.jow.fr/550x550/recipes/rJhZyBgf1i.png",
+    "image": "img/recettes/pates-a-la-sicilienne-aubergines.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22990,7 +22990,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des pâtes avec une sauce maison onctueuse à l'avocat À base de pâtes italiennes, avocat, basilic, amandes, parmesan râpé, herbes de provence.",
-    "image": "https://static.jow.fr/550x550/recipes/pCZ5XWjEGp.png",
+    "image": "img/recettes/pates-cremeuses-avocat-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23097,7 +23097,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le péché mignon d'hiver aux 72 000 likes : pâte brisée repliée sur une généreuse compotée d'oignons fondants et des tranches de fromage à raclette coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/Q90himz5NpFKtw.png",
+    "image": "img/recettes/tarte-rustique-oignons-raclette.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23234,7 +23234,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le wrap fraîcheur star aux 46 000 likes : fines lanières de courgettes crues marinées, fromage de chèvre frais onctueux, noisettes concassées torréfiées et filet de miel.",
-    "image": "https://static.jow.fr/550x550/recipes/x3pkI8VKjEV67g.png",
+    "image": "img/recettes/wraps-courgettes-chevre-noisettes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23341,7 +23341,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une tarte fraîche et colorée aux 18 000 likes : pâte croustillante garnie d'un appareil crémeux aux petits pois doux, dés de feta AOP et feuilles de menthe fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/ezx3ZgMopfWovw.png",
+    "image": "img/recettes/tarte-petits-pois-feta-menthe.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23453,7 +23453,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'élégance italienne aux 21 000 likes : lit de ricotta crémeuse au parmesan sur pâte brisée, surmonté de fines lamelles de courgettes rôties à l'huile d'olive.",
-    "image": "https://static.jow.fr/550x550/recipes/DdVpnMkCAzzeFw.png",
+    "image": "img/recettes/tarte-rustique-courgettes-ricotta.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23620,7 +23620,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un mariage gourmand aux 23 000 likes : rondelles d'aubergines poêlées posées sur un fond de ricotta fraîche, parsemées de cerneaux de noix torréfiés.",
-    "image": "https://static.jow.fr/550x550/recipes/1bONrnbb8L.png",
+    "image": "img/recettes/tarte-aubergines-ricotta-noix.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23726,7 +23726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique d'été aux 68 000 likes : pâte dorée badigeonnée de moutarde forte, recouverte de tranches de tomates juteuses, herbes de Provence et filet d'huile d'olive.",
-    "image": "https://static.jow.fr/550x550/recipes/MJRWBMg0gvqvNw.png",
+    "image": "img/recettes/tarte-fine-tomates-moutarde-herbes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23816,7 +23816,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort automnal aux 39 000 likes : fines rondelles de patates douces alternées de châtaignes émiettées, cuites dans une crème infusée à l'ail et muscade.",
-    "image": "https://static.jow.fr/550x550/recipes/QZYSQ8PerP.png",
+    "image": "img/recettes/gratin-patates-douces-chataignes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23908,7 +23908,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat de quenelles gratinées à souhait & prêt en un clin d’œil ! À base de quenelle nature, fromage râpé, salade verte, beurre doux, farine de blé, lait.",
-    "image": "https://static.jow.fr/550x550/recipes/4diueUhke0SWqQ.png",
+    "image": "img/recettes/quenelles-gratinees-salade-verte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24010,7 +24010,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Du caractère dans l'assiette aux 68 000 likes : gnocchi crousti-fondants poêlés dans une sauce tomate relevée au piment doux, ail et feuilles de basilic frais.",
-    "image": "https://static.jow.fr/550x550/recipes/pRwZUYa8ns.png",
+    "image": "img/recettes/gnocchi-piquants-all-arrabbiata.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24095,7 +24095,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas express aux 20 000 likes : gnocchi dorés au beurre avec lamelles de champignons frais sautés, parsemés de feta grecque chaude et persil.",
-    "image": "https://static.jow.fr/550x550/recipes/Z4brn0OOdFb9SQ.png",
+    "image": "img/recettes/gnocchi-champignons-feta-poeles.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24202,7 +24202,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "La grillade italienne aux 18 000 likes : pavé de bœuf saisi saignant puis tranché finement, disposé sur des courgettes dorées à l'ail avec copeaux de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/5JHNOu97YwRS4g.png",
+    "image": "img/recettes/tagliata-boeuf-courgettes-poelees.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24299,7 +24299,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un petit délice épicé à manger avec des tortilla, des nachos ou du riz. A vous de voir ce qui vous fait envie ! À base de bœuf émincé pour wok ou mijoté, mélange épices mexicaines, oignons jaunes, tomates fraîches ou concassées, haricots rouges, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/NyKOdT0pdUPFmw.png",
+    "image": "img/recettes/boeuf-mijjote-mexicaine-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24414,7 +24414,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La salade-repas idéale en boîte déjeuner aux 69 000 likes : penne al dente, lanières de jambon cru affiné, petits pois croquants et vinaigrette légère au citron.",
-    "image": "https://static.jow.fr/550x550/recipes/140tfaBK7AhBvg.png",
+    "image": "img/recettes/salade-pates-jambon-cru-petits-pois.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24501,7 +24501,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "On dirait le suuuud... La courgette est magique, elle s’adapte à tout, même aux salades. Un plat léger et vitaminé parfait pour le soir. À base de courgettes, sauce pesto, tomates fraîches ou concassées, salade verte, olives noires, jambon blanc supérieur.",
-    "image": "https://static.jow.fr/550x550/recipes/3wVEONZ6lL.png",
+    "image": "img/recettes/salade-courgettes-poelees-jambon-cru.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24583,7 +24583,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Terre et mer gourmand aux 16 000 likes : riz crémeux imprégné des sucs du chorizo doré et de crevettes roses décortiquées sautées à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/Tv6NA5tiOWPpjg.png",
+    "image": "img/recettes/risotto-crevettes-chorizo-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24706,7 +24706,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La régression gourmande aux 114 000 likes : coquillettes cuites comme un risotto dans un bouillon chaud, liées à la crème fraîche, dés de jambon et comté râpé.",
-    "image": "https://static.jow.fr/550x550/recipes/a0032ZrW0h8pzg.png",
+    "image": "img/recettes/risotto-coquillettes-jambon-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24841,7 +24841,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La douceur italienne aux 96 000 likes : riz rond carnaroli mijoté au bouillon avec de petits dés de courgettes confites, monté au beurre et parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/XNsY0OATcpe9uQ.png",
+    "image": "img/recettes/risotto-cremeux-courgettes-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24990,7 +24990,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "En ce qui concerne le pesto, il n'y en a pas que pour les pâtes ! Le risotto aussi le vaut bien ! À base de riz rond pour risotto ou basmati, basilic, parmesan râpé, noix de cajou, échalote, vin blanc.",
-    "image": "https://static.jow.fr/550x550/recipes/CpC0Rec0dzt1fw.png",
+    "image": "img/recettes/risotto-express-pesto-burrata.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25099,7 +25099,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une revisite iodée aux 122 000 likes : crevettes roses cuites dans une sauce blanche onctueuse au citron et champignons de Paris, servies sur un lit de riz.",
-    "image": "https://static.jow.fr/550x550/recipes/64hFX400z7dksg.png",
+    "image": "img/recettes/blanquette-express-crevettes-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25218,7 +25218,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bol asiatique aux 26 000 likes : nouilles de blé fumantes dans un bouillon aromatique aux épices, crevettes dorées et pousses de légumes croquants.",
-    "image": "https://static.jow.fr/550x550/recipes/oahmWOYkZCmu0Q.png",
+    "image": "img/recettes/ramen-crevettes-bouillon-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25304,7 +25304,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food de Bangkok aux 90 000 likes : nouilles de riz sautées au tamarin avec crevettes roses, œuf brouillé, germes de soja et cacahuètes pilées.",
-    "image": "https://static.jow.fr/550x550/recipes/OqYMAdMnVIxUag.png",
+    "image": "img/recettes/pad-thai-crevettes-cacahuetes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25443,7 +25443,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas froid parfait pour la gamelle aux 40 000 likes : riz blanc, crevettes marinées au jus de citron vert, cubes d'avocat tendre et ciboulette.",
-    "image": "https://static.jow.fr/550x550/recipes/0sGqdPhUZaTXJw.png",
+    "image": "img/recettes/salade-riz-crevettes-avocat-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25538,7 +25538,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'évasion thaïlandaise aux 55 000 likes : bouillon velouté au lait de coco infusé à la citronnelle et gingembre, garni de crevettes fondantes et coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/wgaR1WWVEk.png",
+    "image": "img/recettes/bouillon-coco-crevettes-gingembre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25669,7 +25669,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une recette d'exception aux 14 000 likes : noix de Saint-Jacques délicatement pochées dans une sauce crémée au curry jaune doux et lait de coco.",
-    "image": "https://static.jow.fr/550x550/recipes/Q4uiW7o4yEa4RA.png",
+    "image": "img/recettes/curry-doux-saint-jacques-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25770,7 +25770,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Poisson & curry, une alliance merveilleuse qui frétille dans la bouche ! À base de filets de cabillaud ou poisson blanc, lait de coco, tomates fraîches ou concassées, sauce curry korma, riz rond pour risotto ou basmati, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/Hzcdn7GQ5s.png",
+    "image": "img/recettes/curry-poisson-blanc-legumes-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25870,7 +25870,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand bol de nouilles aux 23 000 likes : bouillon épicé au curry doux et lait de coco, garni de nouilles de blé et fleurettes de légumes croquants.",
-    "image": "https://static.jow.fr/550x550/recipes/CDg8LvBrVMvxKA.png",
+    "image": "img/recettes/soupe-nouilles-curry-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26004,7 +26004,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'arôme du basilic thaï aux 23 000 likes : ramen dans un bouillon de curry vert parfumé et piquant doux, lait de coco et légumes verts du marché.",
-    "image": "https://static.jow.fr/550x550/recipes/jEMeo283lhl0Lw.png",
+    "image": "img/recettes/green-curry-ramen-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26089,7 +26089,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal indien aux 69 000 likes : lentilles corail mijotées avec tomates concassées, gingembre frais râpé et lait de coco onctueux servi avec du riz.",
-    "image": "https://static.jow.fr/550x550/recipes/szXDJpisSkDECg.png",
+    "image": "img/recettes/dahl-lentilles-gingembre-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26188,7 +26188,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un classique végétal aux 131 000 likes : carottes, courgettes et poivrons mijotés dans une sauce onctueuse au lait de coco et curry parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/P6sbPngiCIvgxQ.png",
+    "image": "img/recettes/legumes-fondants-coco-curry-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26329,7 +26329,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le mariage ibérique adoré aux 165 000 likes : morceaux de poulet et chorizo relevé revenus ensemble, liés d'une sauce crémée au paprika et parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/yw89SNt0Pt1W5A.png",
+    "image": "img/recettes/pates-poulet-chorizo-creme-paprika.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26470,7 +26470,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Dégustez ce savoureux gratin pour un repas complet ! À base de gnocchis à poêler, filets de poulet frais, tomates concassées en boîte ou fraîches, courgettes fraîches, oignons jaunes, crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/T45Aueu7n5Upag.png",
+    "image": "img/recettes/gratin-gnocchi-poulet-pesto-rosso-mozza.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26606,7 +26606,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gamelle fraîcheur star aux 60 000 likes : penne fraîches, aiguillettes de poulet rôti, avocat fondant et sauce onctueuse au fromage ail et fines herbes.",
-    "image": "https://static.jow.fr/550x550/recipes/zg6AhnIonFPWVQ.png",
+    "image": "img/recettes/salade-pates-boursin-avocat-poulet.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26701,7 +26701,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le goût du terroir aux 48 000 likes : gnocchis crousti-moelleux poêlés avec lamelles de poulet, champignons de Paris frais et petits chèvres cabécous fondants.",
-    "image": "https://static.jow.fr/550x550/recipes/zsPm9sulle0Jyw.png",
+    "image": "img/recettes/poelee-gnocchi-poulet-champignons-cabecou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26806,7 +26806,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'équilibre gourmand aux 32 000 likes : aiguillettes de poulet nappées d'une sauce douce au miel et moutarde à l'ancienne, accompagnées de brocolis vapeur.",
-    "image": "https://static.jow.fr/550x550/recipes/r6piDE45muMa0g.png",
+    "image": "img/recettes/poulet-miel-moutarde-brocolis-pates.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26921,7 +26921,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat familial du dimanche soir aux 30 000 likes : macaronis fondants et dés de poulet nappés de béchamel crémée, gratinés sous une belle croûte d'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/T1A8W0gBQmNe0w.png",
+    "image": "img/recettes/gratin-pates-poulet-emmental-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27007,7 +27007,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le burger maison aux 20 000 likes : filet de poulet pané extra-croustillant, cheddar fondu, sauce deluxe onctueuse et pommes potatoes rôties au paprika.",
-    "image": "https://static.jow.fr/550x550/recipes/HVw8hZcdJi9Dkw.png",
+    "image": "img/recettes/burger-poulet-croustillant-deluxe-potatoes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27181,7 +27181,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un pain brioché doré aux 18 000 likes garni d'un steak de poulet fondant, salade croquante, oignons rouges et sauce sucrée-salée au miel et moutarde.",
-    "image": "https://static.jow.fr/550x550/recipes/saonoHNYSMqiJw.png",
+    "image": "img/recettes/cheeseburger-poulet-cheddar-miel-moutarde.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27272,7 +27272,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Bouchées de volaille enfilées en brochettes, saisies et laquées au teriyaki, accompagnées d'un riz sauté minute aux petits légumes.",
-    "image": "https://static.jow.fr/550x550/recipes/03v0iMwwzbnY3Q.png",
+    "image": "img/recettes/brochettes-poulet-teriyaki-riz-saute.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27421,7 +27421,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Parfums méditerranéens aux 12 000 likes : morceaux de poulet dorés puis mijotés avec rondelles de citron, olives vertes et bouillon parfumé sur semoule fine.",
-    "image": "https://static.jow.fr/550x550/recipes/tF0Z3Kqo0kgB1g.png",
+    "image": "img/recettes/poulet-citron-confit-olives-couscous.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27548,7 +27548,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'exotisme sucré-salé aux 9 000 likes : émincé de poulet et dés d'ananas dorés, mijotés dans un bain de lait de coco au curry doux et coriandre fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/I6hYgHOK4Rc0eQ.png",
+    "image": "img/recettes/curry-doux-poulet-ananas-coco-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27685,7 +27685,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gourmandise absolue : couches de pâtes fraîches, émincé de poulet, courgettes revenues à l'ail et tranches de reblochon coulant au four.",
-    "image": "https://static.jow.fr/550x550/recipes/3zOK64GN8mFAOg.png",
+    "image": "img/recettes/lasagnes-poulet-courgettes-reblochon-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27801,7 +27801,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin mexicain aux 60 000 likes : tortillas de blé roulées garnies de poulet rôti et champignons, nappées de coulis de tomate épicé et gratinées au cheddar.",
-    "image": "https://static.jow.fr/550x550/recipes/QVaSoj6h70tfog.png",
+    "image": "img/recettes/enchiladas-gratinees-poulet-champignons-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27937,7 +27937,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une alliance fondante : blancs de poireaux tombés au beurre, dés de poulet dorés et cuillères de pesto genovese liant des pennes al dente.",
-    "image": "https://static.jow.fr/550x550/recipes/9Q101Lv96BTJ4A.png",
+    "image": "img/recettes/pennes-poulet-poireaux-pesto-verde.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28064,7 +28064,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée express aux 18 000 likes : gnocchis dorés au beurre, morceaux de poulet croustillants et jeunes pousses d'épinards fondantes dans une sauce parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/LxavMJ3NmtLUIw.png",
+    "image": "img/recettes/gnocchis-poulet-epinards-creme-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28182,7 +28182,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le grand classique tex-mex aux 110 000 likes : bœuf haché revenu aux oignons et cumin, mijoté longuement dans une sauce tomate riche avec haricots rouges et maïs doux.",
-    "image": "https://static.jow.fr/550x550/recipes/d0ZGvEFc2Qwx2w.png",
+    "image": "img/recettes/chili-con-carne-traditionnel-haricots-rouges.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28319,7 +28319,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'ambiance conviviale aux 83 000 likes : lamelles de bœuf saisies vivement avec oignons et poivrons aux épices fajitas, à rouler dans des tortillas chaudes.",
-    "image": "https://static.jow.fr/550x550/recipes/kj0y0LdAaJJmYw.png",
+    "image": "img/recettes/fajitas-tex-mex-boeuf-poivrons-guacamole.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28422,7 +28422,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La version express du soir aux 75 000 likes : bœuf haché assaisonné à la mexicaine, garni dans des galettes moelleuses avec dés de tomates fraîches et fromage fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/EGKfHWv98SOvcQ.png",
+    "image": "img/recettes/fajitas-express-boeuf-hache-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28513,7 +28513,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bon bœuf bourguignon de mamie enfin sur votre table ! À base de morceaux de bœuf à braiser ou mijoter, carottes fraîches, oignons jaunes, ail, vin rouge, lardons fumés pur porc.",
-    "image": "https://static.jow.fr/550x550/recipes/W5SLqOWDew393w.png",
+    "image": "img/recettes/boeuf-bourguignon-mijjote-carottes-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28634,7 +28634,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La douceur asiatique aux 90 000 likes : dés d'échine de porc confits dans un caramel maison relevé de sauce soja, ail et gingembre, servis sur un riz jasmin chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/qYXxwBjq6q3iZA.png",
+    "image": "img/recettes/porc-au-caramel-ambre-gingembre-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28726,7 +28726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat sain et rapide aux 59 000 likes : viande de porc émiettée et saisie avec dés de courgettes croquantes, aillée et déglacée à la sauce soja.",
-    "image": "https://static.jow.fr/550x550/recipes/MNbhH0i8O0qXvQ.png",
+    "image": "img/recettes/poelee-porc-hache-courgettes-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28825,7 +28825,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pasta d'exception aux 18 000 likes : cuisses de canard confit effilochées et mijotées dans une réduction de tomates et herbes aromatiques enrobant des rigatoni.",
-    "image": "https://static.jow.fr/550x550/recipes/DDRcGvguFNr3rQ.png",
+    "image": "img/recettes/rigatoni-ragout-canard-confit-tomate.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28939,7 +28939,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le délice du Sud-Ouest aux 40 000 likes : lit de canard confit effiloché avec échalotes caramélisées, surmonté d'une écrasée de pommes de terre muscadée bien dorée.",
-    "image": "https://static.jow.fr/550x550/recipes/egoSb1AZFSivnQ.png",
+    "image": "img/recettes/hachis-parmentier-canard-confit-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29094,7 +29094,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le retour en enfance aux 19 000 likes : escalope croustillante panée renfermant du jambon blanc et du fromage coulant, servie avec un riz poêlé gourmand.",
-    "image": "https://static.jow.fr/550x550/recipes/yj0d2JJgaw02Aw.png",
+    "image": "img/recettes/cordon-bleu-dore-maison-riz-saute.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29225,7 +29225,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La noblesse savoyarde aux 64 000 likes : pâtes enrobées d'une crème généreuse de Beaufort AOP affiné et de fines lamelles de jambon blanc supérieur.",
-    "image": "https://static.jow.fr/550x550/recipes/nz9urVhYzY2hng.png",
+    "image": "img/recettes/coquillettes-beaufort-fondu-jambon-blanc.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29314,7 +29314,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique des soirs de semaine aux 63 000 likes : lardons fumés rissolés et déglacés, mijotés avec petits pois doux et crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/jkk2G8R1Rt.png",
+    "image": "img/recettes/penne-petits-pois-lardons-fumes-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29407,7 +29407,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le roi de la montagne aux 118 000 likes : pommes de terre fondantes et oignons rissolés aux lardons, coiffés d'un demi-reblochon fermier gratiné au four.",
-    "image": "https://static.jow.fr/550x550/recipes/jA0tuxtH2OjT7A.png",
+    "image": "img/recettes/tartiflette-savoyarde-express-lardons-reblochon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29524,7 +29524,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le brunch parfait aux 19 000 likes : pain bagel toasté aux graines de sésame, garni d'œufs brouillés onctueux, tranches de bacon croustillant et cheddar fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/wXkhHUEIXJFRUQ.png",
+    "image": "img/recettes/bagel-oeufs-brouilles-bacon-grille-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29610,7 +29610,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le chef-d'œuvre végétal aux 95 000 likes : étages de pâtes à lasagnes, poêlée de champignons et courgettes à l'ail, mozzarella veloutée et coulis de tomate gratiné.",
-    "image": "https://static.jow.fr/550x550/recipes/J0OOIxfN7eNuYw.png",
+    "image": "img/recettes/lasagnes-vegetariennes-courgettes-champignons-ricotta.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29726,7 +29726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croustillant express aux 36 000 likes : tortillas dorées à la poêle, garnies d'avocat écrasé au citron vert, tomates concassées et fromage coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/hTCfbZNsbNEF7g.png",
+    "image": "img/recettes/quesadillas-avocat-cheddar-fondu-coriandre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29848,7 +29848,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UUaisOVEiuy06g.png",
+    "image": "img/recettes/poulet-mafe-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -29961,7 +29961,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MqgJoX1tbxyB3A.png",
+    "image": "img/recettes/tagliatelles-crevettes-chorizo-petits-pois.webp",
     "ingredients": [
       {
         "name": "Pâtes (tagliatelles)",
@@ -30055,7 +30055,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YtSBA2C7kF.png",
+    "image": "img/recettes/riz-facon-grand-mere-poulet-champignons.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -30178,7 +30178,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/As2Vh2tVbqfOUQ.png",
+    "image": "img/recettes/quiche-chevre-epinards.webp",
     "ingredients": [
       {
         "name": "Pâte brisée",
@@ -30283,7 +30283,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2E4WjN0BYr5uqA.png",
+    "image": "img/recettes/poulet-ail-fines-herbes-lard-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -30382,7 +30382,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eet9Hh6duFazUQ.png",
+    "image": "img/recettes/paella-express-chorizo-petits-pois.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -30475,7 +30475,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hvsCX6b6cHUE0A.png",
+    "image": "img/recettes/poelee-patates-douces-feta-oeuf-au-plat.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -30582,7 +30582,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/IRqcP1bAAHlHdQ.png",
+    "image": "img/recettes/lasagnes-express-ratatouille-mozzarella.webp",
     "ingredients": [
       {
         "name": "Plaques de lasagne",
@@ -30670,7 +30670,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Tqt5ucmpP0VDew.png",
+    "image": "img/recettes/ravioli-toscane-tomates-sechees-epinards.webp",
     "ingredients": [
       {
         "name": "Ravioli frais ricotta-épinards",
@@ -30777,7 +30777,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hAw94YPOF4SoTw.png",
+    "image": "img/recettes/pates-chorizo-ricotta-sauce-tomate.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -30889,7 +30889,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/n9u8tOQKvz1YNw.png",
+    "image": "img/recettes/huevos-rotos-pommes-de-terre-chorizo.webp",
     "ingredients": [
       {
         "name": "Pommes de terre primeur",
@@ -31006,7 +31006,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/euxIV0fwR0dGHA.png",
+    "image": "img/recettes/gratin-gnocchi-brocolis-ricotta.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -31130,7 +31130,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/c8kKhoyPn2.png",
+    "image": "img/recettes/lasagnes-boscaiola-lardons-champignons.webp",
     "ingredients": [
       {
         "name": "Lardons fumés",
@@ -31238,7 +31238,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/94Q0Gac02UDlEQ.png",
+    "image": "img/recettes/ravioli-creme-champignons.webp",
     "ingredients": [
       {
         "name": "Ravioli frais aux champignons",
@@ -31348,7 +31348,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/W3XGc0FzO4TdtA.png",
+    "image": "img/recettes/rosti-pommes-de-terre-salade.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -31466,7 +31466,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xWD6sotDlR90Pg.png",
+    "image": "img/recettes/salade-pates-grecque-feta-olives.webp",
     "ingredients": [
       {
         "name": "Pâtes (fusilli)",
@@ -31579,7 +31579,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eoHnid9u7vJ58Q.png",
+    "image": "img/recettes/filet-mignon-moutarde-miel-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -31679,7 +31679,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/8Xpz3mUDBln9Vg.png",
+    "image": "img/recettes/riz-saute-tomate-curcuma-yaourt.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -31804,7 +31804,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7a5UKfndSKeGhQ.png",
+    "image": "img/recettes/patates-douces-chevre-rotis-thym-miel.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -31899,7 +31899,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3qfJCI0wjf1X4w.png",
+    "image": "img/recettes/gratin-ravioles-courgettes-comte.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -32016,7 +32016,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/USGKMX2Vwb7Yug.png",
+    "image": "img/recettes/quiche-thon-tomate-moutarde.webp",
     "ingredients": [
       {
         "name": "Moutarde",
@@ -32120,7 +32120,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/e2lzsszkN5nLZw.png",
+    "image": "img/recettes/salade-pommes-de-terre-saumon-fume-creme-herbes.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -32215,7 +32215,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dPTldvQ0g4B0jA.png",
+    "image": "img/recettes/bricks-courgette-curry-feta-yaourt-ail.webp",
     "ingredients": [
       {
         "name": "Feuilles de brick",
@@ -32361,7 +32361,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0V8f0HHXw8mY4w.png",
+    "image": "img/recettes/brochettes-dinde-paprika-haricots-semoule.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -32494,7 +32494,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3TmxlOmjfKzYNA.png",
+    "image": "img/recettes/pates-brocoli-anchois-parmesan.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -32611,7 +32611,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/msUQwBmyKo0xYA.png",
+    "image": "img/recettes/pates-brie-courgette-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes (pipe rigate)",
@@ -32721,7 +32721,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YcFlQtcudhkJtg.png",
+    "image": "img/recettes/gratin-poireaux-reblochon.webp",
     "ingredients": [
       {
         "name": "Reblochon",
@@ -32814,7 +32814,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wDtLu899cJiwYw.png",
+    "image": "img/recettes/spaghetti-bolognese-express.webp",
     "ingredients": [
       {
         "name": "Oignons jaunes",
@@ -32948,7 +32948,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/In89rwWbLVDvwg.png",
+    "image": "img/recettes/curry-haricots-rouges-coco-riz.webp",
     "ingredients": [
       {
         "name": "Haricots rouges (bocal)",
@@ -33071,7 +33071,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Eou88KCuY9DK5A.png",
+    "image": "img/recettes/endives-au-jambon-bechamel.webp",
     "ingredients": [
       {
         "name": "Endives",
@@ -33172,7 +33172,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/utjs32az2C2eFg.png",
+    "image": "img/recettes/cabillaud-puree-carottes-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -33260,7 +33260,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/us0GiFWHJOLlHg.png",
+    "image": "img/recettes/pates-thon-citron-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (linguine)",
@@ -33353,7 +33353,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QTzN0XpO8vH7tA.png",
+    "image": "img/recettes/nouilles-riz-champignons-sesame.webp",
     "ingredients": [
       {
         "name": "Nouilles de riz",
@@ -33447,7 +33447,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2KMpStdIzqYu3A.png",
+    "image": "img/recettes/tarte-fine-pommes-de-terre-morbier.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -33558,7 +33558,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/9k973J9nABCVjg.png",
+    "image": "img/recettes/couscous-merguez-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -33680,7 +33680,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/13LltiMay8XMxw.png",
+    "image": "img/recettes/cote-porc-miel-curry-puree-patate-douce.webp",
     "ingredients": [
       {
         "name": "Côtes de porc",
@@ -33797,7 +33797,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/00k5hkPMHoNHaA.png",
+    "image": "img/recettes/poelee-pommes-de-terre-saucisse-fumee.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -33912,7 +33912,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/liPrvs8Gwqhe0w.png",
+    "image": "img/recettes/rigatoni-tomates-cerises-prosciutto-burrata.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -34007,7 +34007,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/P3YY077tJ0LLcw.png",
+    "image": "img/recettes/quiche-ratatouille-mozzarella.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -34126,7 +34126,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/HB0HvjzuIRZrow.png",
+    "image": "img/recettes/feuilletes-epinards-feta-salade.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -34226,7 +34226,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/E7leR9PqtHfIXQ.png",
+    "image": "img/recettes/quiche-brocoli-fromage-frais-lardons.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -34352,7 +34352,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/GrPcDOZ6fyRm0Q.png",
+    "image": "img/recettes/quiche-chorizo-courgette.webp",
     "ingredients": [
       {
         "name": "Pâte brisée",
@@ -34461,7 +34461,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/clJsumdInEYj3w.png",
+    "image": "img/recettes/boeuf-thai-riz-soja-gingembre.webp",
     "ingredients": [
       {
         "name": "Bavette de bœuf",
@@ -34570,7 +34570,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eAe6J2gC5xOwgA.png",
+    "image": "img/recettes/poelee-gnocchi-petits-pois-chevre-citron.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -34673,7 +34673,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eXN3ohQcuT.png",
+    "image": "img/recettes/fusillotti-roquefort-noix.webp",
     "ingredients": [
       {
         "name": "Pâtes (fusillotti)",
@@ -34746,7 +34746,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/avuI3nxBYBaluA.png",
+    "image": "img/recettes/bo-bun-nems-vermicelles.webp",
     "ingredients": [
       {
         "name": "Nems au porc",
@@ -34868,7 +34868,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/k0WnVDqjPMqTwA.png",
+    "image": "img/recettes/bricks-poireaux-champignons-feta.webp",
     "ingredients": [
       {
         "name": "Feuilles de brick",
@@ -34983,7 +34983,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3JbRsCB7N9.png",
+    "image": "img/recettes/bavette-echalotes-puree-maison.webp",
     "ingredients": [
       {
         "name": "Bavette de bœuf",
@@ -35110,7 +35110,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/jPqNOdxnQEW7TQ.png",
+    "image": "img/recettes/tian-legumes-mozzarella.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -35234,7 +35234,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gXimPrJzSY.png",
+    "image": "img/recettes/one-pot-ble-patates-douces-epinards-chevre.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -35344,7 +35344,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7fCFiU4vRvJnBw.png",
+    "image": "img/recettes/butternut-roti-chevre-creme-thym.webp",
     "ingredients": [
       {
         "name": "Courge butternut",
@@ -35444,7 +35444,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4VA0SIAypLvwpw.png",
+    "image": "img/recettes/curry-dinde-coco-riz-brocoli.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -35558,7 +35558,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/RqVpD0bkY0r5Hg.png",
+    "image": "img/recettes/gratin-courgettes-feta-jambon.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -35643,7 +35643,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZkYIc0VFtEN0og.png",
+    "image": "img/recettes/pates-cremeuses-courge-parmesan.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -35763,7 +35763,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QIcYaqUCEfeDgQ.png",
+    "image": "img/recettes/spaghetti-bolognaise-vege-lentilles.webp",
     "ingredients": [
       {
         "name": "Pâtes (spaghetti)",
@@ -35877,7 +35877,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/DeHJooUxnBqIug.png",
+    "image": "img/recettes/risotto-quinoa-carottes-parmesan.webp",
     "ingredients": [
       {
         "name": "Quinoa",
@@ -35995,7 +35995,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/y17wIW4Hyz8Afw.png",
+    "image": "img/recettes/one-pot-riz-legumes-poulet.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -36112,7 +36112,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gsZ0eUImSHoHlA.png",
+    "image": "img/recettes/one-pan-poulet-riz-tomate.webp",
     "ingredients": [
       {
         "name": "Pilons de poulet",
@@ -36208,7 +36208,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xmvN3AUgF5fz5Q.png",
+    "image": "img/recettes/faux-filet-sauce-echalote-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Faux-filet de bœuf",
@@ -36320,7 +36320,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/SPODbxXreBzIlg.png",
+    "image": "img/recettes/legumes-soleil-feta-rotis.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -36421,7 +36421,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/mz12CXOh8UAHyA.png",
+    "image": "img/recettes/tagliatelles-jambon-champignons-creme.webp",
     "ingredients": [
       {
         "name": "Allumettes de jambon",
@@ -36533,7 +36533,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Bmp0uavGRwKXcQ.png",
+    "image": "img/recettes/one-pan-saucisses-riz-tomate.webp",
     "ingredients": [
       {
         "name": "Saucisses fumées",
@@ -36638,7 +36638,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0opNyRV9lGV70g.png",
+    "image": "img/recettes/souffle-au-fromage.webp",
     "ingredients": [
       {
         "name": "Beurre doux",
@@ -36746,7 +36746,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cj8FTFlhs9B0eQ.png",
+    "image": "img/recettes/croquettes-brocolis-feta-salade.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -36847,7 +36847,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TbBu3Csbmd8O8g.png",
+    "image": "img/recettes/pates-chevre-champignons-epinards.webp",
     "ingredients": [
       {
         "name": "Pâtes (farfalle)",
@@ -36962,7 +36962,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UDa0955jBHkZvw.png",
+    "image": "img/recettes/tarte-potimarron-chevre.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -37103,7 +37103,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xjNriYLLbaBarw.png",
+    "image": "img/recettes/one-pot-curry-pommes-de-terre-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -37239,7 +37239,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/czKymNNCKfJCTw.png",
+    "image": "img/recettes/legumes-sautes-gingembre-cajou.webp",
     "ingredients": [
       {
         "name": "Gousses d'ail",
@@ -37340,7 +37340,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TsRg5KNMuFYiZQ.png",
+    "image": "img/recettes/patates-douces-rotis-roquefort-noix.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -37442,7 +37442,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/AvQbzJ800ahqEQ.png",
+    "image": "img/recettes/risotto-potimarron.webp",
     "ingredients": [
       {
         "name": "Riz à risotto",
@@ -37578,7 +37578,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/p8Bb4hsFUhY47w.png",
+    "image": "img/recettes/enchiladas-poulet-courgettes-mozzarella.webp",
     "ingredients": [
       {
         "name": "Tortillas de blé",
@@ -37705,7 +37705,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/F894ytjrnz03pA.png",
+    "image": "img/recettes/risotto-tomate-parmesan.webp",
     "ingredients": [
       {
         "name": "Riz à risotto",
@@ -37818,7 +37818,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UY50NUDl5X.png",
+    "image": "img/recettes/carottes-rotis-miel-cereales-feta.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -37914,7 +37914,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0cxCV4rqVO70fw.png",
+    "image": "img/recettes/poulet-cidre-puree-potimarron.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -38030,7 +38030,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZcqPTCM4bnaV0g.png",
+    "image": "img/recettes/poulet-croustillant-parmesan-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -38132,7 +38132,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ibxkKhKza0S2Ng.png",
+    "image": "img/recettes/feta-rotie-gnocchi-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Feta",
@@ -38220,7 +38220,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4za2MYFtQ4.png",
+    "image": "img/recettes/pappardelle-cremeuses-prosciutto-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (pappardelle)",
@@ -38314,7 +38314,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/p0kGMg006ZgoBQ.png",
+    "image": "img/recettes/nouilles-sautees-courgettes-tomates-oeufs.webp",
     "ingredients": [
       {
         "name": "Nouilles chinoises aux œufs",
@@ -38417,7 +38417,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/nBqvsU05Cl4QFQ.png",
+    "image": "img/recettes/poulet-orange-soja-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -38515,7 +38515,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MYuxXs3QUL0bkg.png",
+    "image": "img/recettes/poulet-grec-cereales-yaourt.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -38640,7 +38640,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/rnOEBCQFecXkQw.png",
+    "image": "img/recettes/poulet-poireaux-carottes-thym.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet",
@@ -38741,7 +38741,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/aW0sOygl7teUmQ.png",
+    "image": "img/recettes/poulet-italienne-tomates-sechees-olives.webp",
     "ingredients": [
       {
         "name": "Pilons de poulet",
@@ -38849,7 +38849,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/OIH9mgrmyxpe1g.png",
+    "image": "img/recettes/tagliatelles-dinde-tomates-cerises-fromage-ail.webp",
     "ingredients": [
       {
         "name": "Pâtes (tagliatelles)",
@@ -38961,7 +38961,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/CvsiHu0OJsndMg.png",
+    "image": "img/recettes/dinde-creme-champignons-puree.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -39075,7 +39075,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/oWTF3Ky0xL5QVg.png",
+    "image": "img/recettes/dinde-courgettes-curry-coco-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -39194,7 +39194,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Mc0HOP0Hypj91A.png",
+    "image": "img/recettes/boulettes-poulet-creme-coquillettes.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -39307,7 +39307,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Hqm5GPYRgWjBXg.png",
+    "image": "img/recettes/gnocchi-alfredo-poulet.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -39423,7 +39423,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/6GGqDQz32oMdJQ.png",
+    "image": "img/recettes/nouilles-sautees-boeuf-brocolis.webp",
     "ingredients": [
       {
         "name": "Nouilles chinoises aux œufs",
@@ -39542,7 +39542,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wczhbK0GOCaRkg.png",
+    "image": "img/recettes/boeuf-creme-persillee-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Steaks de bœuf",
@@ -39689,7 +39689,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/onihtb5h6Pdp5g.png",
+    "image": "img/recettes/saute-boeuf-olives-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Bœuf à sauter",
@@ -39807,7 +39807,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/x0ZwQ1iv18t00w.png",
+    "image": "img/recettes/aiguillettes-boeuf-legumes-poeles-riz.webp",
     "ingredients": [
       {
         "name": "Aiguillettes de bœuf",
@@ -39936,7 +39936,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cI1ZCEsHMgcA3g.png",
+    "image": "img/recettes/moussaka-aubergines-boeuf.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -40106,7 +40106,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/d1eFS0cS1a7NOA.png",
+    "image": "img/recettes/classic-cheeseburger.webp",
     "ingredients": [
       {
         "name": "Moutarde jaune",
@@ -40262,7 +40262,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qFSHE540700HHw.png",
+    "image": "img/recettes/haricots-verts-sauce-tomate-viande-hachee.webp",
     "ingredients": [
       {
         "name": "Haricots verts en conserve",
@@ -40338,7 +40338,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/yhXSXYXcw0WbBw.png",
+    "image": "img/recettes/steak-beurre-ail-pommes-de-terre-courgettes.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -40457,7 +40457,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZAtCpj0NbyFpZA.png",
+    "image": "img/recettes/polpette-italienne-polenta.webp",
     "ingredients": [
       {
         "name": "Polenta",
@@ -40602,7 +40602,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eZFfhGHZ3vf3NA.png",
+    "image": "img/recettes/chou-braise-saucisse-lardons.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -40728,7 +40728,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/RdE0YNGdsD9Ebw.png",
+    "image": "img/recettes/poelee-choux-bruxelles-lardons.webp",
     "ingredients": [
       {
         "name": "Choux de Bruxelles",
@@ -40822,7 +40822,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hRRRU0mvCy0YdQ.png",
+    "image": "img/recettes/pappardelle-ragout-chair-saucisse.webp",
     "ingredients": [
       {
         "name": "Pâtes (pappardelle)",
@@ -40926,7 +40926,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/VuTsrYqK0507kA.png",
+    "image": "img/recettes/one-pan-filet-mignon-balsamique-legumes.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -41037,7 +41037,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eupLS4RnyD0osg.png",
+    "image": "img/recettes/saute-porc-ananas-curry-riz.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -41180,7 +41180,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/tcu4eRwndWu4Ng.png",
+    "image": "img/recettes/aubergines-braisees-porc-gingembre-riz.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -41338,7 +41338,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qAVMTUNXAoyTSQ.png",
+    "image": "img/recettes/gratin-pates-lard-cabecou.webp",
     "ingredients": [
       {
         "name": "Pâtes (macaroni)",
@@ -41433,7 +41433,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3T0J73tIyxSZVA.png",
+    "image": "img/recettes/saucisses-oignons-puree-moutarde.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -41568,7 +41568,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/EocS007AsXmb6w.png",
+    "image": "img/recettes/pates-brocolis-facon-carbonara.webp",
     "ingredients": [
       {
         "name": "Pâtes (spaghetti)",
@@ -41664,7 +41664,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/WNNR0mv49jeY9Q.png",
+    "image": "img/recettes/gnocchiflette-lardons-reblochon.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -41770,7 +41770,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/oqZh8wjMprJgHA.png",
+    "image": "img/recettes/pates-vodka-tomate-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes (pipe rigate)",
@@ -41876,7 +41876,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UeljbwrzfENkKg.png",
+    "image": "img/recettes/tikka-masala-chou-fleur-riz.webp",
     "ingredients": [
       {
         "name": "Chou-fleur",
@@ -41950,7 +41950,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/8berDQBcifrKjg.png",
+    "image": "img/recettes/bourguignon-vege-champignons-polenta.webp",
     "ingredients": [
       {
         "name": "Polenta",
@@ -42078,7 +42078,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4WZ0OfLAydIekQ.png",
+    "image": "img/recettes/pates-norma-aubergines-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -42191,7 +42191,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/vTfd9AS9cmQTlg.png",
+    "image": "img/recettes/lasagnes-poireaux-ricotta.webp",
     "ingredients": [
       {
         "name": "Plaques de lasagne",
@@ -42287,7 +42287,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/g3G0Po360J3b8g.png",
+    "image": "img/recettes/curry-courgettes-petits-pois-nouilles-riz.webp",
     "ingredients": [
       {
         "name": "Nouilles de riz",
@@ -42385,7 +42385,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xcoyO0CgTfS15g.png",
+    "image": "img/recettes/golden-pot-chou-fleur-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Chou-fleur",
@@ -42523,7 +42523,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eUikCWoIhC0v1Q.png",
+    "image": "img/recettes/gratin-butternut-bleu-noisettes.webp",
     "ingredients": [
       {
         "name": "Fromage bleu crémeux",
@@ -42613,7 +42613,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dRURdMuUPQ.png",
+    "image": "img/recettes/potimarron-roti-fourme-ambert.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -42686,7 +42686,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gdiS2tEVU3MY5g.png",
+    "image": "img/recettes/one-pan-gnocchi-poivrons-tomate.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -42773,7 +42773,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/S9yJgV21W76Ffg.png",
+    "image": "img/recettes/conchiglioni-farcis-ricotta-epinards.webp",
     "ingredients": [
       {
         "name": "Pâtes (conchiglioni)",
@@ -42885,7 +42885,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XVLIKO00aYqFBg.png",
+    "image": "img/recettes/aubergines-roties-burrata-pignons.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -42984,7 +42984,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xlm2zojqlGaIbA.png",
+    "image": "img/recettes/polenta-legumes-grilles-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Tomates cerises",
@@ -43095,7 +43095,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uAgWOfJWjamFjg.png",
+    "image": "img/recettes/curry-boulettes-vege-epinards-riz.webp",
     "ingredients": [
       {
         "name": "Boulettes végétales",
@@ -43191,7 +43191,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YbNKHyAEZHCHgw.png",
+    "image": "img/recettes/poelee-pois-chiches-epinards-oeuf-feta.webp",
     "ingredients": [
       {
         "name": "Épinards surgelés",
@@ -43283,7 +43283,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/aaPZx6Cqa71rEg.png",
+    "image": "img/recettes/haricots-verts-gratines-comte.webp",
     "ingredients": [
       {
         "name": "Haricots verts en conserve",
@@ -43363,7 +43363,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qHBa4rctkj0sSA.png",
+    "image": "img/recettes/riz-saute-pimente-oeuf-au-plat.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -43476,7 +43476,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qiH0IRayEd.png",
+    "image": "img/recettes/orecchiette-ricotta-courgettes-pignons.webp",
     "ingredients": [
       {
         "name": "Pâtes (orecchiette)",
@@ -43588,7 +43588,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/OhOqRlGZVgVtbQ.png",
+    "image": "img/recettes/camembert-roti-potatoes.webp",
     "ingredients": [
       {
         "name": "Camembert",
@@ -43680,7 +43680,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2Ywkv96zoZCt1A.png",
+    "image": "img/recettes/gnocchi-poeles-choux-bruxelles-parmesan.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -43776,7 +43776,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MFPGCEp5NpeNwA.png",
+    "image": "img/recettes/feuilletes-saucisse-moutarde.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -43861,7 +43861,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qigd0sLW4PXOjg.png",
+    "image": "img/recettes/pates-pesto-petits-pois-burrata.webp",
     "ingredients": [
       {
         "name": "Pâtes (penne)",

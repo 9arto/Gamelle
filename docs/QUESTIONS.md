@@ -8,6 +8,7 @@
 ## Limites connues
 - Calories = estimations (Ciqual non intégré). Classement saisons/styles automatique, quelques erreurs possibles.
 - Synchro « le dernier écrit gagne » ; deux téléphones doivent avoir la même version.
+- 5 paires de recettes proches ont exactement la même photo chez Jow (ex. deux parmentiers de canard) : à remplacer si une meilleure photo est trouvée.
 - Les données de crawl Jow (`/tmp/jow`) étaient temporaires : pour ajouter des recettes, il faudra les récupérer à nouveau.
 
 ## Idées proposées, non demandées

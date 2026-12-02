@@ -22,4 +22,7 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **`tailwind.css` pré-compilé** (pas de CDN) — 25/11/2026.
 - **Playwright installé hors `package.json`** (`npm i --no-save`) pour garder « aucune dépendance » ; **version 1.55.1** pour avoir WebKit sur macOS 13 — 02/12/2026.
 - **Tests de navigateur aussi sous WebKit** (`npm run test:webkit`) : l'appli est utilisée sur iPhone/Safari — 02/12/2026.
+- **Photos du catalogue hébergées dans le dépôt** (`img/recettes/`, WebP à fond transparent, 550 + 304 px) plutôt que chargées chez Jow : l'appli ne dépend plus de Jow ; coût : dépôt +24 Mo. Droits d'image signalés (dépôt public), l'utilisateur a choisi de le faire — 02/12/2026 (v77).
+- **Cache séparé pour le catalogue**, nommé d'après l'empreinte de `recipes.js` (vérifiée par un test) plutôt qu'un numéro à changer à la main : impossible d'oublier — 02/12/2026 (v77).
+- **Découpage de `app.js` progressif**, une zone à la fois quand on y touche (scripts classiques, sans outil de compilation) ; premier morceau : `cooking.js` — 02/12/2026 (v77).
 - **Mémoire du projet** : `CLAUDE.md` court + `docs/SUIVI|DECISIONS|REGLES|QUESTIONS.md` — 02/12/2026.

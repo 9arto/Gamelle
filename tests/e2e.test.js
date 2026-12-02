@@ -27,7 +27,7 @@ async function printPdf(html, opts) {
   try { const p = await b.newPage(); await p.setContent(html); return await p.pdf(opts); } finally { await b.close(); }
 }
 const ROOT = path.join(__dirname, '..');
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp' };
 
 function serve() {
   return new Promise((resolve) => {
@@ -69,7 +69,7 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
     assert.equal(st.portions, 6);
 
     assert.equal(await page.textContent('#planning-title'), 'Mes 2 repas', 'titre évolutif');
-    assert.ok(await page.evaluate(() => [...document.querySelectorAll('#weekly-days-list img')].every((i) => /304x304|data:|pexels|unsplash/.test(i.src))), 'vignettes légères');
+    assert.ok(await page.evaluate(() => [...document.querySelectorAll('#weekly-days-list img')].every((i) => /img\/recettes\/mini\/|304x304|data:|pexels|unsplash/.test(i.src))), 'vignettes légères');
 
     // Composer les 7 repas avec filtres
     await page.click('#btn-generate-menu');
@@ -796,7 +796,7 @@ test('mode cuisine : photo du plat en en-tête, « Étape N/T » dans le bouton 
     const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    await page.route(/static\.jow\.fr/, (r) => r.abort());
+    await page.route(/img\/recettes\//, (r) => r.abort());
     await page.goto(url);
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
     const info = await page.evaluate(() => { startCookingMode('poulet-mafe-riz'); return { img: state.cookingRecipe.image, n: state.cookingRecipe.steps.length }; });
