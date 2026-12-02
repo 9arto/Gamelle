@@ -2,6 +2,11 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v74 : fin de minuteur impossible à rater
+- **Écran plein orange** à la fin d'un minuteur (« Minuteur terminé — Étape 2 », temps de dépassement) qui **sonne toutes les 2 s** (3 bips) jusqu'à « C'est noté » (arrêt du son après 3 min, l'écran reste) ; bouton « + 1 min ». S'affiche aussi si le mode cuisine a été fermé ; plusieurs minuteurs finis = un seul écran.
+- Son **débloqué au toucher de « Démarrer »** (iPhone) et joué même en mode silencieux quand Safari le permet ; avant, le bip unique était probablement muet sur iPhone.
+- Décompte calé sur l'**heure réelle** : il reste juste si on passe dans une autre appli puis revient.
+
 ## 27/11/2026 — v73 : Réglages plus sobres
 - Textes explicatifs retirés du bloc foyer (le voyant « En direct » et la dernière synchro suffisent).
 

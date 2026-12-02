@@ -2,7 +2,7 @@
 
 PWA française (menus de la semaine + liste de courses + recettes) pour un couple, hébergée sur **GitHub Pages**
 (dépôt `9arto/Gamelle`, branche `main`, racine, `.nojekyll`). Site statique : **aucun serveur, aucune dépendance npm,
-aucune clé d'API**. Version du service worker à ce jour : **v73**. 112 tests passent.
+aucune clé d'API**. Version du service worker à ce jour : **v74**. 113 tests passent.
 
 Référence détaillée : `APPLICATION.md` (fonctionnement écran par écran, règles métier, données, tests, check-lists),
 `CHANGELOG.md` (historique), `CATALOGUE.md` (généré), `CLASSEMENT_A_VERIFIER.md`, `vendor/README.md`, `docs/` (maquettes).
@@ -49,15 +49,15 @@ Ordre de chargement dans `index.html` : `theme.js`, `recipes.js`, `receipt.js`, 
   `navigator.vibrate` n'existe pas sur iOS.
 - Tests e2e (Playwright) : l'accueil en 3 étapes est neutralisé par un wrapper en tête de `tests/e2e.test.js` (clé `gamelle_onboarded`).
   Les objets issus de `vm` (tests de logique) ne se comparent pas avec `deepEqual` sans `JSON.parse(JSON.stringify(...))`.
-- Lancer les tests lourds avec un `timeout` (ex. `timeout 110 node --test tests/e2e.test.js`) pour ne pas bloquer.
+- Lancer les tests lourds avec un délai max (`timeout 110 …` sous Linux ; la commande `timeout` n'existe pas sur le Mac de l'utilisateur).
 - PR/merge : l'API GitHub se fait désormais avec `gh api` (REST) ; la fusion demande le SHA complet (40 caractères) de la tête de branche.
 
 ## Lancer en local sur un Mac
 ```bash
 git clone https://github.com/9arto/Gamelle.git && cd Gamelle
 git checkout claude/affectionate-maxwell-zgr8bj   # branche de travail (ou main une fois fusionnée)
-npm test                                          # tests sans navigateur (Node ≥ 20) : 96 tests ; e2e ignorés sans Playwright
-npm i -D playwright && npx playwright install chromium   # pour les 16 tests de navigateur (e2e)
+npm test                                          # Node ≥ 20 : 113 tests (les 17 e2e sont ignorés sans Playwright)
+npm i --no-save playwright && npx playwright install chromium   # e2e ; sur macOS 13 : PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=mac14 devant install
 python3 -m http.server 8080                       # puis ouvrir http://localhost:8080 (le service worker se désactive si besoin)
 ```
 Maquettes/captures : scripts Playwright éphémères (le dossier `docs/` garde les planches d'alternatives : hiérarchie visuelle, icônes, logos, cartes).
