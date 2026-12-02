@@ -4,6 +4,7 @@
   "description": "Gamelle & Panier — PWA statique (aucune dépendance). Tests : npm test",
   "scripts": {
     "test": "node --test tests/*.test.js",
-    "docs": "node tools/gen-catalogue.js"
+    "docs": "node tools/gen-catalogue.js",
+    "test:webkit": "GAMELLE_BROWSER=webkit node --test tests/e2e.test.js"
   }
 }

@@ -7,9 +7,9 @@
 - 02/12/2026 : reprise en local sur le Mac (clone, `gh` connecté, Playwright installé).
 - 02/12/2026 : **v74** — fin de minuteur en plein écran orange, sonnerie répétée jusqu'à « C'est noté », « + 1 min », décompte sur l'heure réelle.
 - 02/12/2026 : mémoire du projet réorganisée (`CLAUDE.md` court + `docs/`).
+- 02/12/2026 : tests de navigateur aussi sous **WebKit** (17/17 OK ; 3 corrections dans les tests eux-mêmes, aucun bug Safari trouvé dans l'appli).
 
 ## En cours (02/12/2026)
-- Tests e2e aussi sous WebKit (moteur de Safari).
 - Noms parlants des minuteurs (« Cuisson du riz » au lieu d'« Étape 2 »).
 - Audits dette technique et accessibilité (rapports dans `docs/`).
 
