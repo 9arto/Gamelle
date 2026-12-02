@@ -787,3 +787,29 @@ test('minuteur : écran plein à la fin, sonnerie répétée jusqu\'à « C\'est
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
+
+test('mode cuisine : photo du plat en en-tête, « Étape N/T » dans le bouton Précédent, plus de bouton « Écran allumé »', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.route(/static\.jow\.fr/, (r) => r.abort());
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const info = await page.evaluate(() => { startCookingMode('poulet-mafe-riz'); return { img: state.cookingRecipe.image, n: state.cookingRecipe.steps.length }; });
+    assert.ok((await page.$eval('#cooking-head', (e) => e.style.backgroundImage)).includes(info.img), 'photo du plat en fond');
+    assert.equal(await page.$eval('#cooking-head', (e) => getComputedStyle(e).backgroundColor), 'rgb(15, 23, 42)', 'repli sombre si la photo ne charge pas');
+    assert.equal((await page.textContent('#btn-cooking-prev')).replace(/\s+/g, ' ').trim(), `← Précédent Étape 1/${info.n}`);
+    assert.ok(await page.$eval('#btn-cooking-prev', (b) => b.disabled));
+    await page.click('#btn-cooking-next');
+    assert.equal(await page.textContent('#cooking-step-indicator'), `Étape 2/${info.n}`);
+    assert.equal(await page.$('#btn-wake-lock'), null);
+    // Recette sans photo : pas d'image, fond sombre
+    await page.evaluate(() => { const r = { ...state.recipes[0], id: 'sans-photo', image: '' }; state.recipes.push(r); startCookingMode('sans-photo'); });
+    assert.equal(await page.$eval('#cooking-head', (e) => e.style.backgroundImage), '');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});

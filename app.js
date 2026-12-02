@@ -2710,6 +2710,9 @@ function startCookingMode(recipeId) {
   state.cookingStepIndex = 0;
 
   document.getElementById('cooking-recipe-title').textContent = recipe.title;
+  // En-tête : photo du plat en fond (repli sombre si pas de photo ou hors connexion)
+  const head = document.getElementById('cooking-head');
+  if (head) head.style.backgroundImage = /^(https:|data:image\/)/.test(recipe.image || '') ? `url(${JSON.stringify(recipe.image)})` : '';
   document.getElementById('cooking-recipe-tag').textContent = recipe.tag;
   document.getElementById('cooking-recipe-time').textContent = `⏱️ ${recipe.timeMinutes} min`;
   document.getElementById('cooking-recipe-portions').textContent = `🥘 ${state.portions} portions`;
@@ -2727,7 +2730,7 @@ function renderCookingStep() {
   const step = recipe.steps[stepIndex];
   const totalSteps = recipe.steps.length;
 
-  document.getElementById('cooking-step-indicator').textContent = `Étape ${stepIndex + 1} sur ${totalSteps}`;
+  document.getElementById('cooking-step-indicator').textContent = `Étape ${stepIndex + 1}/${totalSteps}`;
   document.getElementById('cooking-step-text').textContent = typeof step === 'string' ? step : (step.instruction || '');
 
   // Ingrédients spécifiques à cette étape
@@ -3097,12 +3100,18 @@ async function requestWakeLock() {
   try {
     if ('wakeLock' in navigator) {
       state.wakeLock = await navigator.wakeLock.request('screen');
-      document.getElementById('wake-lock-label').textContent = 'Écran actif';
+      state.wakeLock.addEventListener?.('release', () => { state.wakeLock = null; });
     }
   } catch (err) {
     console.log('WakeLock non supporté ou refusé', err);
   }
 }
+
+// iPhone : l'écran allumé est rendu quand on quitte l'app ; on le redemande au retour si le mode cuisine est ouvert
+document.addEventListener('visibilitychange', () => {
+  const cooking = document.getElementById('cooking-modal');
+  if (document.visibilityState === 'visible' && !state.wakeLock && cooking && !cooking.classList.contains('hidden')) requestWakeLock();
+});
 
 function releaseWakeLock() {
   if (state.wakeLock) {
