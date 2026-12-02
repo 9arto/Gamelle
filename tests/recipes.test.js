@@ -406,3 +406,28 @@ test('photos : toutes les recettes du catalogue utilisent une photo Jow (aucune 
   assert.equal(JSON.stringify(bad.map((r) => r.id)), '[]');
   assert.equal(new Set(RECIPES.map((r) => r.image)).size, RECIPES.length);
 });
+
+test('minuteurs : chaque étape minutée a un nom court et parlant (affiché sur l\'alarme)', () => {
+  const n = (t) => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe');
+  const bad = [];
+  let count = 0;
+  for (const r of RECIPES) {
+    r.steps.forEach((s, i) => {
+      if (!s.timerMinutes) return;
+      count++;
+      const l = s.timerLabel;
+      const where = `${r.id} étape ${i + 1} « ${l} »`;
+      if (typeof l !== 'string' || !l.trim()) return bad.push(`${r.id} étape ${i + 1} : pas de nom`);
+      const words = l.split(/\s+/);
+      if (l.length > 26 || words.length < 2 || words.length > 5) bad.push(`${where} : longueur`);
+      if (!/^[A-ZÀ-ÝŒ]/.test(l) || /\.$/.test(l)) bad.push(`${where} : forme`);
+      if (/\d/.test(l) || /\bétape\b/i.test(l)) bad.push(`${where} : chiffre ou « étape »`);
+      // Le nom reprend un mot (racine de 5 lettres) de l'étape, des deux précédentes, du titre ou des ingrédients
+      const ctx = n([s.instruction, r.steps[i - 1]?.instruction, r.steps[i - 2]?.instruction, r.title, ...r.ingredients.map((g) => g.name)].join(' '));
+      const STOP = new Set(['des', 'les', 'aux', 'une', 'sur', 'par', 'avec', 'dans', 'pour']);
+      if (!n(l).split(/[^a-z]+/).some((w) => w.length >= 3 && !STOP.has(w) && ctx.includes(w.slice(0, 5)))) bad.push(`${where} : aucun mot de la recette`);
+    });
+  }
+  assert.ok(count > 1000, `${count} étapes minutées`);
+  assert.equal(JSON.stringify(bad.slice(0, 20)), '[]');
+});

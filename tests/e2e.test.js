@@ -761,7 +761,10 @@ test('minuteur : écran plein à la fin, sonnerie répétée jusqu\'à « C\'est
     // Appli « en pause » pendant tout le minuteur : l'heure de fin est déjà passée de 30 s
     await page.evaluate((i) => { state.activeTimers[i].endAt = Date.now() - 30000; }, step);
     await page.waitForSelector('#timer-alarm.show', { timeout: 3000 });
-    assert.match(await page.textContent('#timer-alarm-title'), new RegExp(`Étape ${step + 1}`));
+    const label = await page.evaluate((i) => state.cookingRecipe.steps[i].timerLabel, step);
+    assert.ok(label && !/^Étape/.test(label), 'nom parlant issu du catalogue');
+    assert.equal(await page.textContent('#timer-alarm-title'), label);
+    assert.equal(await page.textContent('#timer-alarm-kicker'), `Minuteur terminé · étape ${step + 1}`);
     assert.match(await page.textContent('#timer-alarm-over'), /^00:3\d$/, 'dépassement compté depuis la vraie fin');
     await page.waitForTimeout(2300);
     assert.ok(await page.evaluate(() => window.__rings) >= 2, 'la sonnerie se répète');

@@ -12,6 +12,8 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Mode courses en magasin retiré** — 25/11/2026 (v53).
 - **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
 
+- **Minuteurs nommés d'après l'action** (« Cuisson du riz »), noms stockés dans le catalogue (`timerLabel`) plutôt que devinés à l'usage : fiabilité — 02/12/2026 (v75).
+
 ## Technique
 - **Site statique sur GitHub Pages, sans serveur ni dépendance npm** : gratuit, sans maintenance — dès l'origine.
 - **Synchro du foyer via ntfy.sh, contenu chiffré AES-GCM** (topic `gamelle_foyer_<CODE>`) : pas de serveur à soi — 25/11/2026.

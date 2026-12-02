@@ -613,3 +613,5 @@ html:where(.dark) .app-banner.activity { background:#064e3b; color:#a7f3d0; bord
   background: transparent; color: #fff; font-size: 15px; font-weight: 700;
 }
 .timer-alarm-ok:active, .timer-alarm-plus:active { transform: scale(.96); }
+.timer-alarm-ok:focus, .timer-alarm-plus:focus { outline: none; }
+.timer-alarm-ok:focus-visible, .timer-alarm-plus:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }

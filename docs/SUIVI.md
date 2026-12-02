@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v73 · **Branche de travail** : v74+ (non fusionnée) · Tests : `npm test` (113, dont 17 e2e).
+**Version en ligne (`main`)** : v73 · **Branche de travail** : v75 (non fusionnée) · Tests : `npm test` (115, dont 17 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -9,9 +9,11 @@
 - 02/12/2026 : mémoire du projet réorganisée (`CLAUDE.md` court + `docs/`).
 - 02/12/2026 : tests de navigateur aussi sous **WebKit** (17/17 OK ; 3 corrections dans les tests eux-mêmes, aucun bug Safari trouvé dans l'appli).
 
-## En cours (02/12/2026)
-- Noms parlants des minuteurs (« Cuisson du riz » au lieu d'« Étape 2 »).
-- Audits dette technique et accessibilité (rapports dans `docs/`).
+- 02/12/2026 : **v75** — minuteurs nommés (1 027 noms), durcissements de sécurité, audits `docs/DETTE_TECHNIQUE.md` et `docs/ACCESSIBILITE.md`.
+
+## En attente d'une décision de l'utilisateur
+- Accessibilité : vert de la marque plus foncé (`#059669` → `#047857`) et gris plus lisibles → maquette à valider.
+- Dette : héberger les photos Jow dans le dépôt ? cache séparé pour le catalogue ? test « version CHANGELOG = VERSION » ?
 
 ## À faire / à vérifier
 - Sur un vrai iPhone après fusion : son de l'alarme (y compris bouton silencieux), caméra du scanner, ticket papier photographié.

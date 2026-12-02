@@ -112,7 +112,7 @@ async function ocrReceipt(canvas, onProgress) {
 async function openPdf(file) {
   await loadScriptOnce('vendor/pdf.min.js');
   pdfjsLib.GlobalWorkerOptions.workerSrc = new URL('vendor/pdf.worker.min.js', location.href).href;
-  return pdfjsLib.getDocument({ data: new Uint8Array(await file.arrayBuffer()) }).promise;
+  return pdfjsLib.getDocument({ data: new Uint8Array(await file.arrayBuffer()), isEvalSupported: false }).promise;
 }
 // Texte d'un PDF : lignes reconstituées d'après la position verticale des morceaux de texte
 async function pdfToText(file) {

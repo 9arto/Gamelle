@@ -2,6 +2,12 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v75 : minuteurs nommés, tests Safari, sécurité
+- **Minuteurs nommés** : « Cuisson du riz », « Mijotage du curry », « Lasagnes au four »… au lieu d'« Étape 2 », sur l'écran d'alarme (l'étape reste indiquée au-dessus) et dans le bandeau des minuteurs. Les 1 027 étapes minutées du catalogue ont un nom (champ `timerLabel`) ; pour les recettes maison, le nom est deviné (« Cuisson au four », « Mijotage »…), sinon « Étape N ».
+- Sécurité : le nom d'un minuteur est échappé dans le bandeau ; lecture des tickets PDF durcie (`isEvalSupported: false`, faille CVE-2024-4367 de pdf.js, déjà bloquée par la CSP).
+- Accessibilité : le menu de tri des recettes a un nom pour VoiceOver.
+- Tests : les 17 tests de navigateur passent aussi sous **WebKit** (moteur de Safari) : `npm run test:webkit`.
+
 ## 02/12/2026 — v74 : fin de minuteur impossible à rater
 - **Écran plein orange** à la fin d'un minuteur (« Minuteur terminé — Étape 2 », temps de dépassement) qui **sonne toutes les 2 s** (3 bips) jusqu'à « C'est noté » (arrêt du son après 3 min, l'écran reste) ; bouton « + 1 min ». S'affiche aussi si le mode cuisine a été fermé ; plusieurs minuteurs finis = un seul écran.
 - Son **débloqué au toucher de « Démarrer »** (iPhone) et joué même en mode silencieux quand Safari le permet ; avant, le bip unique était probablement muet sur iPhone.

@@ -556,6 +556,36 @@
   }
   const cryptoAvailable = () => typeof crypto !== 'undefined' && !!crypto.subtle && typeof btoa === 'function';
 
+  // Nom d'un minuteur : celui du catalogue (timerLabel), sinon deviné depuis le texte de l'étape
+  // (recettes maison), sinon « Étape N ».
+  const TIMER_GUESSES = [
+    [/\b(four|enfourn)/, 'Cuisson au four'],
+    [/\brepos|\breposer/, 'Temps de repos'],
+    [/\bmarin/, 'Marinade'],
+    [/\bmijot/, 'Mijotage'],
+    [/\b(pates|spaghetti|tagliatelle|penne|coquillette|nouilles)\b/, 'Cuisson des pâtes'],
+    [/\b(riz|risotto)\b/, 'Cuisson du riz'],
+    [/\b(pomme de terre|pommes de terre)\b/, 'Pommes de terre'],
+    [/\bsemoule\b/, 'Cuisson de la semoule'],
+    [/\bquinoa\b/, 'Cuisson du quinoa'],
+    [/\bboulgour\b/, 'Cuisson du boulgour'],
+    [/\blentilles\b/, 'Cuisson des lentilles'],
+    [/\b(reduire|reduction)/, 'Réduction'],
+    [/\b(dorer|rissoler|saisir)/, 'Coloration'],
+    [/\b(bouillir|ebullition|frem)/, 'Cuisson à feu doux']
+  ];
+  function timerLabelFor(step, index) {
+    const fallback = `Étape ${(Number(index) || 0) + 1}`;
+    if (!step) return fallback;
+    const own = typeof step.timerLabel === 'string' ? step.timerLabel.trim() : '';
+    if (own) return own.slice(0, 30);
+    const t = norm(step.instruction || '');
+    for (const [re, label] of TIMER_GUESSES) {
+      if (re.test(t)) return label;
+    }
+    return fallback;
+  }
+
   root.GamelleLogic = {
     norm, SEASONS, STYLES, classifyRecipe, classifySeasons, classifyStyles,
     recipeSeasons, recipeStyles, currentSeason,
@@ -563,6 +593,6 @@
     recipeMatchesFilters, pickMenu, RECENT_DAYS,
     SPICES, SPICES_BASIC, SPICES_FULL, BASICS, splitGroceries, suggestStaples, STAPLE_SUGGESTIONS, rankByLeftovers, estimateItemPrice, refPrice, REF_PRICES, estimateCost, estimateBudget, priceFactor, budgetStats, weekSummary, shelfDays, ingredientGroup, consumeStock, parseStockInput,
     encryptPayload, decryptPayload, cryptoAvailable,
-    weatherMood, weatherFit, fetchWeather, activityText, syncAgeText
+    weatherMood, weatherFit, fetchWeather, activityText, syncAgeText, timerLabelFor
   };
 })(typeof window !== 'undefined' ? window : globalThis);
