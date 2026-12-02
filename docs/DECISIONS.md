@@ -1,0 +1,29 @@
+# Décisions — Gamelle & Panier
+
+Chaque ligne : décision — raison — date. On n'y revient pas sans raison nouvelle.
+
+## Produit
+- **Pas de planning par jours/semaines fixes** : les courses couvrent parfois plusieurs semaines — 25/11/2026.
+- **Aucune clé d'API visible, aucun compte ni installation** pour l'utilisateur : simplicité, gratuité — 25/11/2026.
+- **Classement « gamelle » supprimé** (étiquette et filtre) : jugé inutile — 26/11/2026 au plus tard.
+- **Notifications ntfy et sons/vibrations de l'app supprimés**, remplacés par un bandeau dans l'app (« Chloé a ajouté Lait… ») : ntfy demandait d'installer une appli — 27/11/2026 (v69-v70).
+- **Recettes Jow en priorité ; toutes les photos = Jow** : qualité et homogénéité — 27/11/2026 (v71).
+- **Catalogue sans poisson ni fruits de mer pour les lots 2 et 3** : goûts du foyer — 25/11/2026.
+- **Mode courses en magasin retiré** — 25/11/2026 (v53).
+- **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
+
+- **Minuteurs nommés d'après l'action** (« Cuisson du riz »), noms stockés dans le catalogue (`timerLabel`) plutôt que devinés à l'usage : fiabilité — 02/12/2026 (v75).
+- **Photos détourées (v78)** : fond transparent dans les listes (option B, préférée au blanc/noir qui faisait un carré noir en sombre) ; en-têtes fiche + mode cuisine sur fond blanc (clair) / noir (sombre), photo zoomée conservée (l'assiette entière a été refusée) — 02/12/2026.
+- **Mode cuisine : en-tête photo (option A)** préférée à un en-tête clair ou compact ; compteur d'étapes dans « Précédent » ; plus de bouton « Écran allumé » (maintien automatique) — 02/12/2026 (v76).
+
+## Technique
+- **Site statique sur GitHub Pages, sans serveur ni dépendance npm** : gratuit, sans maintenance — dès l'origine.
+- **Synchro du foyer via ntfy.sh, contenu chiffré AES-GCM** (topic `gamelle_foyer_<CODE>`) : pas de serveur à soi — 25/11/2026.
+- **Bibliothèques embarquées dans `vendor/`** (ZXing, Tesseract FR, pdf.js), pas de CDN : hors-ligne et CSP stricte — 26/11/2026 (v62).
+- **`tailwind.css` pré-compilé** (pas de CDN) — 25/11/2026.
+- **Playwright installé hors `package.json`** (`npm i --no-save`) pour garder « aucune dépendance » ; **version 1.55.1** pour avoir WebKit sur macOS 13 — 02/12/2026.
+- **Tests de navigateur aussi sous WebKit** (`npm run test:webkit`) : l'appli est utilisée sur iPhone/Safari — 02/12/2026.
+- **Photos du catalogue hébergées dans le dépôt** (`img/recettes/`, WebP à fond transparent, 550 + 304 px) plutôt que chargées chez Jow : l'appli ne dépend plus de Jow ; coût : dépôt +24 Mo. Droits d'image signalés (dépôt public), l'utilisateur a choisi de le faire — 02/12/2026 (v77).
+- **Cache séparé pour le catalogue**, nommé d'après l'empreinte de `recipes.js` (vérifiée par un test) plutôt qu'un numéro à changer à la main : impossible d'oublier — 02/12/2026 (v77).
+- **Découpage de `app.js` progressif**, une zone à la fois quand on y touche (scripts classiques, sans outil de compilation) ; premier morceau : `cooking.js` — 02/12/2026 (v77).
+- **Mémoire du projet** : `CLAUDE.md` court + `docs/SUIVI|DECISIONS|REGLES|QUESTIONS.md` — 02/12/2026.

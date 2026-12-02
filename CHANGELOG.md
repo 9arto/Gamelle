@@ -2,6 +2,33 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 02/12/2026 — v78 : photos détourées
+- Listes Recettes et Planning : plus de carré gris derrière les photos, l'assiette repose directement sur la carte (clair et sombre).
+- Fiche recette et mode cuisine : la photo (toujours zoomée) est posée sur un fond **blanc en clair, noir en sombre** au lieu de bleu nuit ; dégradé seulement en bas pour le titre ; boutons ♡ et ✕ gris foncé pour rester visibles. Mode cuisine : fond bleu nuit conservé si la photo ne charge pas.
+- Fiche recette : le mot « Pour » devant le choix des portions est retiré (il touchait le prix par portion).
+
+## 02/12/2026 — v77 : photos chez nous, mises à jour plus légères
+- **Les 392 photos du catalogue sont hébergées avec l'appli** (`img/recettes/`, WebP 550 px + vignette 304 px, fond transparent conservé) au lieu d'être chargées chez Jow : elles ne disparaîtront plus si Jow change ses adresses. Aucune différence visible.
+- **Mises à jour plus rapides** : le catalogue (`recipes.js`, 1,3 Mo) et les photos ont leur propre cache ; ils ne sont plus retéléchargés à chaque version, seulement quand les recettes changent (empreinte `CATALOG_VERSION` vérifiée par un test).
+- Code : le mode cuisine, les minuteurs et l'alarme sont sortis de `app.js` dans `cooking.js`. Aucun changement de fonctionnement.
+- Constaté : chez Jow, 5 paires de recettes proches partagent exactement la même photo (liste dans `tests/recipes.test.js`).
+
+## 02/12/2026 — v76 : mode cuisine plus aéré
+- **En-tête avec la photo du plat** (dégradé sombre, titre en blanc) à la place de la bande noire ; fond sombre si la photo n'est pas disponible.
+- **« Étape 3/5 » dans le bouton Précédent** ; la barre du haut (compteur + « Écran allumé ») est supprimée.
+- L'écran reste allumé automatiquement pendant le mode cuisine, et l'est de nouveau au retour dans l'app (iPhone le rend quand on change d'appli).
+
+## 02/12/2026 — v75 : minuteurs nommés, tests Safari, sécurité
+- **Minuteurs nommés** : « Cuisson du riz », « Mijotage du curry », « Lasagnes au four »… au lieu d'« Étape 2 », sur l'écran d'alarme (l'étape reste indiquée au-dessus) et dans le bandeau des minuteurs. Les 1 027 étapes minutées du catalogue ont un nom (champ `timerLabel`) ; pour les recettes maison, le nom est deviné (« Cuisson au four », « Mijotage »…), sinon « Étape N ».
+- Sécurité : le nom d'un minuteur est échappé dans le bandeau ; lecture des tickets PDF durcie (`isEvalSupported: false`, faille CVE-2024-4367 de pdf.js, déjà bloquée par la CSP).
+- Accessibilité : le menu de tri des recettes a un nom pour VoiceOver.
+- Tests : les 17 tests de navigateur passent aussi sous **WebKit** (moteur de Safari) : `npm run test:webkit`.
+
+## 02/12/2026 — v74 : fin de minuteur impossible à rater
+- **Écran plein orange** à la fin d'un minuteur (« Minuteur terminé — Étape 2 », temps de dépassement) qui **sonne toutes les 2 s** (3 bips) jusqu'à « C'est noté » (arrêt du son après 3 min, l'écran reste) ; bouton « + 1 min ». S'affiche aussi si le mode cuisine a été fermé ; plusieurs minuteurs finis = un seul écran.
+- Son **débloqué au toucher de « Démarrer »** (iPhone) et joué même en mode silencieux quand Safari le permet ; avant, le bip unique était probablement muet sur iPhone.
+- Décompte calé sur l'**heure réelle** : il reste juste si on passe dans une autre appli puis revient.
+
 ## 27/11/2026 — v73 : Réglages plus sobres
 - Textes explicatifs retirés du bloc foyer (le voyant « En direct » et la dernière synchro suffisent).
 

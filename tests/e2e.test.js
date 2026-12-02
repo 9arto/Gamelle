@@ -7,6 +7,9 @@ const path = require('node:path');
 
 let chromium = null;
 try { ({ chromium } = require('playwright')); } catch (e) { /* non installé */ }
+// GAMELLE_BROWSER=webkit (npm run test:webkit) : mêmes tests avec le moteur de Safari
+const BROWSER = process.env.GAMELLE_BROWSER || 'chromium';
+if (chromium && BROWSER !== 'chromium') chromium = require('playwright')[BROWSER];
 // L'accueil en 3 étapes s'affiche au tout premier lancement : on le considère comme déjà vu dans les tests (sauf celui qui le vérifie)
 if (chromium) {
   const realLaunch = chromium.launch.bind(chromium);
@@ -17,8 +20,14 @@ if (chromium) {
     return b;
   };
 }
+
+// Seul Chromium sait imprimer un PDF : on l'utilise pour fabriquer le ticket, quel que soit le navigateur testé
+async function printPdf(html, opts) {
+  const b = await require('playwright').chromium.launch();
+  try { const p = await b.newPage(); await p.setContent(html); return await p.pdf(opts); } finally { await b.close(); }
+}
 const ROOT = path.join(__dirname, '..');
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp' };
 
 function serve() {
   return new Promise((resolve) => {
@@ -60,7 +69,7 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
     assert.equal(st.portions, 6);
 
     assert.equal(await page.textContent('#planning-title'), 'Mes 2 repas', 'titre évolutif');
-    assert.ok(await page.evaluate(() => [...document.querySelectorAll('#weekly-days-list img')].every((i) => /304x304|data:|pexels|unsplash/.test(i.src))), 'vignettes légères');
+    assert.ok(await page.evaluate(() => [...document.querySelectorAll('#weekly-days-list img')].every((i) => /img\/recettes\/mini\/|304x304|data:|pexels|unsplash/.test(i.src))), 'vignettes légères');
 
     // Composer les 7 repas avec filtres
     await page.click('#btn-generate-menu');
@@ -193,7 +202,7 @@ test('navigateur : météo invisible (localisation simulée)', { skip: !chromium
     page.on('pageerror', (e) => errors.push(e.message));
     const posts = [];
     await page.route('**/api.open-meteo.com/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ current: { weather_code: 3 }, daily: { temperature_2m_max: [4, 5, 3], precipitation_sum: [0, 0, 0] } }) }));
-    await page.route('**/ntfy.sh/**', (r) => { if (r.request().method() === 'POST' && /gamelle-alerte-/.test(r.request().url())) posts.push({ url: r.request().url(), body: r.request().postData(), title: r.request().headers().title }); r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: '{}' }); });
+    await page.route('**/ntfy.sh/**', (r) => { if (r.request().method() === 'POST' && /gamelle-alerte-/.test(r.request().url())) posts.push({ url: r.request().url(), body: r.request().postData(), title: r.request().headers().title }); const sse = r.request().method() === 'GET'; r.fulfill({ status: 200, contentType: sse ? 'text/event-stream' : 'application/json', headers: { 'access-control-allow-origin': '*' }, body: sse ? '' : '{}' }); });
     await page.addInitScript(() => { if (!localStorage.getItem('s')) { localStorage.setItem('s', '1'); localStorage.setItem('gamelle_household_code', 'FOYER-TEST-AAAA-BBBB'); localStorage.setItem('gamelle_member_name', 'Chloé'); } });
     await page.goto(url);
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
@@ -410,10 +419,7 @@ test('navigateur : ticket PDF (texte lu directement) → vrai ticket Grand Frais
     page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errors.push(m.text()); });
     // PDF fabriqué à partir du texte du vrai ticket (un navigateur sait imprimer un PDF avec du texte sélectionnable)
     const text = fs.readFileSync(path.join(ROOT, 'tests', 'fixtures', 'ticket-grand-frais.txt'), 'utf8');
-    const pdfPage = await ctx.newPage();
-    await pdfPage.setContent(`<pre style="font:12px monospace;margin:20px">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`);
-    const pdf = await pdfPage.pdf({ width: '9cm', height: '40cm', printBackground: true });
-    await pdfPage.close();
+    const pdf = await printPdf(`<pre style="font:12px monospace;margin:20px">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`, { width: '9cm', height: '40cm', printBackground: true });
     await page.goto(url);
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
     await page.evaluate(() => { switchTab('tab-courses'); openTicketModal(); });
@@ -524,10 +530,7 @@ test('navigateur : pack de la semaine, prix des produits courants (bananes…) e
 
     // 1. Ticket PDF réel → carnet de prix + placard avec dates limites
     const text = fs.readFileSync(path.join(ROOT, 'tests', 'fixtures', 'ticket-grand-frais.txt'), 'utf8');
-    const pdfPage = await ctx.newPage();
-    await pdfPage.setContent(`<pre style="font:12px monospace;margin:20px">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`);
-    const pdf = await pdfPage.pdf({ width: '9cm', height: '40cm' });
-    await pdfPage.close();
+    const pdf = await printPdf(`<pre style="font:12px monospace;margin:20px">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`, { width: '9cm', height: '40cm' });
     await page.evaluate(() => { switchTab('tab-courses'); openTicketModal(); });
     await page.setInputFiles('#ticket-file-lib', { name: 'ticket.pdf', mimeType: 'application/pdf', buffer: pdf });
     await page.waitForSelector('#ticket-total', { timeout: 60000 });
@@ -731,5 +734,84 @@ test('équilibre de la semaine : la barre se remplit et passe au vert quand le r
     assert.ok(bars[0].w > 0 && Math.abs(bars[0].w - bars[0].full) < 1, 'protéines au repère : barre pleine');
     assert.equal(bars[0].bg, 'rgb(16, 185, 129)', 'verte');
     assert.ok(bars.every((b) => b.w > 0), 'aucune barre vide');
+  } finally { await browser.close(); srv.close(); }
+});
+
+test('minuteur : écran plein à la fin, sonnerie répétée jusqu\'à « C\'est noté », + 1 min, décompte sur l\'heure réelle', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    // Compte les sonneries sans jouer de son
+    await page.evaluate(() => { window.__rings = 0; window.playTimerSound = () => { window.__rings++; }; });
+    const step = await page.evaluate(() => {
+      const r = state.recipes.find((x) => x.steps.some((s) => s.timerMinutes));
+      startCookingMode(r.id);
+      state.cookingStepIndex = r.steps.findIndex((s) => s.timerMinutes);
+      renderCookingStep();
+      return state.cookingStepIndex;
+    });
+    await page.click('#btn-timer-toggle');
+    assert.equal(await page.textContent('#btn-timer-toggle').then((t) => t.trim()), 'Pause');
+    // Appli « en pause » pendant tout le minuteur : l'heure de fin est déjà passée de 30 s
+    await page.evaluate((i) => { state.activeTimers[i].endAt = Date.now() - 30000; }, step);
+    await page.waitForSelector('#timer-alarm.show', { timeout: 3000 });
+    const label = await page.evaluate((i) => state.cookingRecipe.steps[i].timerLabel, step);
+    assert.ok(label && !/^Étape/.test(label), 'nom parlant issu du catalogue');
+    assert.equal(await page.textContent('#timer-alarm-title'), label);
+    assert.equal(await page.textContent('#timer-alarm-kicker'), `Minuteur terminé · étape ${step + 1}`);
+    assert.match(await page.textContent('#timer-alarm-over'), /^00:3\d$/, 'dépassement compté depuis la vraie fin');
+    await page.waitForTimeout(2300);
+    assert.ok(await page.evaluate(() => window.__rings) >= 2, 'la sonnerie se répète');
+    // + 1 min : relance le minuteur, l'écran disparaît
+    await page.click('#btn-timer-alarm-plus');
+    assert.equal(await page.isVisible('#timer-alarm'), false);
+    const t = await page.evaluate((i) => ({ running: state.activeTimers[i].running, left: timerRemaining(state.activeTimers[i]) }), step);
+    assert.ok(t.running && t.left > 55 && t.left <= 60, `relancé pour 1 min (${t.left} s)`);
+    // Nouvelle fin, puis « C'est noté » : plus de son, minuteur remis à sa durée
+    await page.evaluate((i) => { state.activeTimers[i].endAt = Date.now() - 1000; }, step);
+    await page.waitForSelector('#timer-alarm.show', { timeout: 3000 });
+    await page.click('#btn-timer-alarm-ok');
+    const rings = await page.evaluate(() => window.__rings);
+    await page.waitForTimeout(2300);
+    assert.equal(await page.evaluate(() => window.__rings), rings, 'la sonnerie s\'arrête');
+    assert.equal(await page.isVisible('#timer-alarm'), false);
+    const after = await page.evaluate((i) => { const x = state.activeTimers[i]; return x.remainingSeconds === x.totalSeconds && !x.running; }, step);
+    assert.ok(after, 'minuteur remis à sa durée');
+    assert.equal(await page.textContent('#btn-timer-toggle').then((s) => s.trim()), 'Démarrer');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
+
+test('mode cuisine : photo du plat en en-tête, « Étape N/T » dans le bouton Précédent, plus de bouton « Écran allumé »', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.route(/img\/recettes\//, (r) => r.abort());
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const info = await page.evaluate(() => { startCookingMode('poulet-mafe-riz'); return { img: state.cookingRecipe.image, n: state.cookingRecipe.steps.length }; });
+    assert.ok((await page.$eval('#cooking-head', (e) => e.style.backgroundImage)).includes(info.img), 'photo du plat en fond');
+    await page.waitForSelector('#cooking-head.no-photo');
+    assert.equal(await page.$eval('#cooking-head', (e) => getComputedStyle(e).backgroundColor), 'rgb(15, 23, 42)', 'repli sombre si la photo ne charge pas');
+    assert.equal((await page.textContent('#btn-cooking-prev')).replace(/\s+/g, ' ').trim(), `← Précédent Étape 1/${info.n}`);
+    assert.ok(await page.$eval('#btn-cooking-prev', (b) => b.disabled));
+    await page.click('#btn-cooking-next');
+    assert.equal(await page.textContent('#cooking-step-indicator'), `Étape 2/${info.n}`);
+    assert.equal(await page.$('#btn-wake-lock'), null);
+    // Recette sans photo : pas d'image, fond sombre
+    await page.evaluate(() => { const r = { ...state.recipes[0], id: 'sans-photo', image: '' }; state.recipes.push(r); startCookingMode('sans-photo'); });
+    assert.equal(await page.$eval('#cooking-head', (e) => e.style.backgroundImage), '');
+    assert.ok(await page.$eval('#cooking-head', (e) => e.classList.contains('no-photo')), 'fond sombre sans photo');
+    assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
