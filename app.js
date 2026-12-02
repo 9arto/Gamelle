@@ -2819,6 +2819,38 @@ function initStepTimer(stepIndex, durationMinutes) {
   return state.activeTimers[stepIndex];
 }
 
+// Temps restant calculé sur l'horloge réelle : le décompte reste juste même si
+// le téléphone a mis l'app en pause (autre appli, écran éteint).
+function timerRemaining(timer) {
+  if (!timer.running || !timer.endAt) return timer.remainingSeconds;
+  return Math.max(0, Math.ceil((timer.endAt - Date.now()) / 1000));
+}
+
+function runStepTimer(timer) {
+  timer.running = true;
+  timer.endAt = Date.now() + timer.remainingSeconds * 1000;
+  if (timer.intervalId) clearInterval(timer.intervalId);
+  timer.intervalId = setInterval(() => {
+    timer.remainingSeconds = timerRemaining(timer);
+    if (timer.remainingSeconds <= 0) finishStepTimer(timer);
+    updateCookingTimerUI();
+  }, 500);
+}
+
+function stopStepTimer(timer) {
+  if (timer.intervalId) { clearInterval(timer.intervalId); timer.intervalId = null; }
+  timer.running = false;
+  timer.endAt = null;
+}
+
+function finishStepTimer(timer) {
+  const endedAt = timer.endAt || Date.now();
+  stopStepTimer(timer);
+  timer.remainingSeconds = 0;
+  timer.finishedAt = endedAt;
+  showTimerAlarm(timer);
+}
+
 function toggleCookingTimer(targetStepIndex = null) {
   const stepIdx = targetStepIndex !== null ? targetStepIndex : state.cookingStepIndex;
   const currentStep = state.cookingRecipe?.steps[stepIdx];
@@ -2828,33 +2860,14 @@ function toggleCookingTimer(targetStepIndex = null) {
 
   if (timer.running) {
     // Pause
-    timer.running = false;
-    if (timer.intervalId) {
-      clearInterval(timer.intervalId);
-      timer.intervalId = null;
-    }
+    timer.remainingSeconds = timerRemaining(timer);
+    stopStepTimer(timer);
   } else {
-    // Démarrer ou reprendre
-    if (timer.remainingSeconds <= 0) {
-      timer.remainingSeconds = timer.totalSeconds;
-    }
-    timer.running = true;
-    timer.intervalId = setInterval(() => {
-      if (timer.remainingSeconds > 0) {
-        timer.remainingSeconds--;
-        updateCookingTimerUI();
-      } else {
-        clearInterval(timer.intervalId);
-        timer.intervalId = null;
-        timer.running = false;
-        playTimerSound();
-        if ('vibrate' in navigator) {
-          try { navigator.vibrate([400, 200, 400, 200, 800]); } catch (e) {}
-        }
-        showToast(`Minuteur terminé : ${timer.label}`, { duration: 9000 });
-        updateCookingTimerUI();
-      }
-    }, 1000);
+    // Démarrer ou reprendre (le toucher sert aussi à autoriser le son sur iPhone)
+    unlockTimerAudio();
+    if (timer.remainingSeconds <= 0) timer.remainingSeconds = timer.totalSeconds;
+    timer.finishedAt = null;
+    runStepTimer(timer);
   }
 
   updateCookingTimerUI();
@@ -2864,26 +2877,108 @@ function resetCookingTimer(targetStepIndex = null) {
   const stepIdx = targetStepIndex !== null ? targetStepIndex : state.cookingStepIndex;
   const timer = getStepTimer(stepIdx);
   if (timer) {
-    if (timer.intervalId) {
-      clearInterval(timer.intervalId);
-      timer.intervalId = null;
-    }
-    timer.running = false;
+    stopStepTimer(timer);
     timer.remainingSeconds = timer.totalSeconds;
+    timer.finishedAt = null;
   }
   updateCookingTimerUI();
 }
 
 function resetAllCookingTimers() {
   if (state.activeTimers) {
-    Object.values(state.activeTimers).forEach(t => {
-      if (t.intervalId) {
-        clearInterval(t.intervalId);
-        t.intervalId = null;
-      }
-    });
+    Object.values(state.activeTimers).forEach(t => stopStepTimer(t));
   }
   state.activeTimers = {};
+  dismissTimerAlarm();
+  updateCookingTimerUI();
+}
+
+// ==========================================
+// ALARME DE FIN DE MINUTEUR (plein écran, sonne jusqu'à « C'est noté »)
+// ==========================================
+const TIMER_RING_EVERY_MS = 2000;
+const TIMER_RING_MAX_MS = 3 * 60 * 1000; // au-delà, l'écran reste affiché mais ne sonne plus
+let timerAudioCtx = null;
+const timerAlarm = { timers: [], ringId: null, tickId: null, startedAt: 0 };
+
+function unlockTimerAudio() {
+  try {
+    // iPhone : jouer même si le bouton silencieux est activé (Safari 17+)
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
+    if (!timerAudioCtx) timerAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (timerAudioCtx.state === 'suspended') timerAudioCtx.resume();
+    // Son vide joué pendant le toucher : débloque l'audio sur iOS
+    const buf = timerAudioCtx.createBuffer(1, 1, 22050);
+    const src = timerAudioCtx.createBufferSource();
+    src.buffer = buf; src.connect(timerAudioCtx.destination); src.start(0);
+  } catch (e) { /* audio indisponible */ }
+}
+
+function timerAlarmEl() {
+  let el = document.getElementById('timer-alarm');
+  if (el) return el;
+  el = document.createElement('div');
+  el.id = 'timer-alarm';
+  el.className = 'timer-alarm';
+  el.setAttribute('role', 'alertdialog');
+  el.setAttribute('aria-modal', 'true');
+  el.setAttribute('aria-labelledby', 'timer-alarm-title');
+  el.innerHTML = `
+    <div class="timer-alarm-icon" aria-hidden="true">⏰</div>
+    <div class="timer-alarm-kicker">Minuteur terminé</div>
+    <div id="timer-alarm-title" class="timer-alarm-title"></div>
+    <div class="timer-alarm-over">Dépassé de <b id="timer-alarm-over">00:00</b></div>
+    <button type="button" id="btn-timer-alarm-ok" class="timer-alarm-ok">C'est noté</button>
+    <button type="button" id="btn-timer-alarm-plus" class="timer-alarm-plus">+ 1 min</button>`;
+  document.body.appendChild(el);
+  el.querySelector('#btn-timer-alarm-ok').addEventListener('click', () => dismissTimerAlarm());
+  el.querySelector('#btn-timer-alarm-plus').addEventListener('click', () => {
+    unlockTimerAudio();
+    const t = timerAlarm.timers[timerAlarm.timers.length - 1];
+    timerAlarm.timers = timerAlarm.timers.filter(x => x !== t);
+    if (t) { t.remainingSeconds = 60; t.finishedAt = null; runStepTimer(t); }
+    if (!timerAlarm.timers.length) dismissTimerAlarm(); else renderTimerAlarm();
+    updateCookingTimerUI();
+  });
+  return el;
+}
+
+function renderTimerAlarm() {
+  const el = timerAlarmEl();
+  const list = timerAlarm.timers;
+  if (!list.length) return;
+  el.querySelector('#timer-alarm-title').textContent = list.map(t => t.label).join(' · ');
+  const first = Math.min(...list.map(t => t.finishedAt || Date.now()));
+  el.querySelector('#timer-alarm-over').textContent = formatCookingTime(Math.max(0, Math.floor((Date.now() - first) / 1000)));
+}
+
+function showTimerAlarm(timer) {
+  if (!timerAlarm.timers.includes(timer)) timerAlarm.timers.push(timer);
+  const el = timerAlarmEl();
+  renderTimerAlarm();
+  el.classList.add('show');
+  try { el.querySelector('#btn-timer-alarm-ok').focus({ preventScroll: true }); } catch (e) {}
+  if (!timerAlarm.ringId) {
+    timerAlarm.startedAt = Date.now();
+    const ring = () => {
+      if (Date.now() - timerAlarm.startedAt > TIMER_RING_MAX_MS) { clearInterval(timerAlarm.ringId); return; }
+      playTimerSound();
+      if ('vibrate' in navigator) { try { navigator.vibrate([400, 150, 400]); } catch (e) {} }
+    };
+    ring();
+    timerAlarm.ringId = setInterval(ring, TIMER_RING_EVERY_MS);
+  }
+  if (!timerAlarm.tickId) timerAlarm.tickId = setInterval(renderTimerAlarm, 1000);
+}
+
+function dismissTimerAlarm() {
+  clearInterval(timerAlarm.ringId); timerAlarm.ringId = null;
+  clearInterval(timerAlarm.tickId); timerAlarm.tickId = null;
+  timerAlarm.timers.forEach(t => { t.remainingSeconds = t.totalSeconds; t.finishedAt = null; });
+  timerAlarm.timers = [];
+  const el = document.getElementById('timer-alarm');
+  if (el) el.classList.remove('show');
+  if ('vibrate' in navigator) { try { navigator.vibrate(0); } catch (e) {} }
   updateCookingTimerUI();
 }
 
@@ -2973,13 +3068,21 @@ function updateCookingTimerUI() {
 
 function playTimerSound() {
   try {
-    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    const osc = audioCtx.createOscillator();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(587.33, audioCtx.currentTime); // Ré
-    osc.connect(audioCtx.destination);
-    osc.start();
-    osc.stop(audioCtx.currentTime + 0.6);
+    if (!timerAudioCtx) timerAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const ctx = timerAudioCtx;
+    if (ctx.state === 'suspended') ctx.resume();
+    const t0 = ctx.currentTime + 0.02;
+    [0, 0.28, 0.56].forEach((d, i) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'square';
+      osc.frequency.setValueAtTime(i === 2 ? 1175 : 880, t0 + d); // La, La, Ré aigu
+      gain.gain.setValueAtTime(0.0001, t0 + d);
+      gain.gain.exponentialRampToValueAtTime(0.35, t0 + d + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.22);
+      osc.connect(gain); gain.connect(ctx.destination);
+      osc.start(t0 + d); osc.stop(t0 + d + 0.24);
+    });
   } catch (e) {
     console.log("Audio not allowed", e);
   }

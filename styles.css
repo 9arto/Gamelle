@@ -588,3 +588,28 @@ html:where(.dark) .app-banner.activity { background:#064e3b; color:#a7f3d0; bord
 [id$="-modal"] > .rounded-t-3xl { padding-bottom: calc(env(safe-area-inset-bottom) * .5); }
 @supports (height: 1dvh) { #recipe-detail-modal > div { height: 92dvh; } }
 .pt-4 { padding-top: 1rem; }
+
+/* Alarme de fin de minuteur (plein écran, au-dessus de tout, y compris le mode cuisine) */
+.timer-alarm {
+  position: fixed; inset: 0; z-index: 10000;
+  display: none; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  padding: max(32px, env(safe-area-inset-top)) 28px max(32px, env(safe-area-inset-bottom));
+  background: #ea580c; color: #fff; text-align: center;
+}
+.timer-alarm.show { display: flex; animation: timer-alarm-pulse 1s ease-in-out infinite alternate; }
+@keyframes timer-alarm-pulse { from { background: #ea580c; } to { background: #c2410c; } }
+@media (prefers-reduced-motion: reduce) { .timer-alarm.show { animation: none; } }
+.timer-alarm-icon { font-size: 84px; line-height: 1; }
+.timer-alarm-kicker { font-size: 15px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .9; }
+.timer-alarm-title { font-size: 30px; font-weight: 800; line-height: 1.2; }
+.timer-alarm-over { font-size: 15px; opacity: .9; }
+.timer-alarm-over b { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.timer-alarm-ok {
+  margin-top: 18px; min-width: 210px; padding: 16px 40px; border: 0; border-radius: 18px;
+  background: #fff; color: #9a3412; font-size: 20px; font-weight: 800; box-shadow: 0 6px 20px rgba(0,0,0,.18);
+}
+.timer-alarm-plus {
+  padding: 10px 22px; border-radius: 14px; border: 2px solid rgba(255,255,255,.75);
+  background: transparent; color: #fff; font-size: 15px; font-weight: 700;
+}
+.timer-alarm-ok:active, .timer-alarm-plus:active { transform: scale(.96); }

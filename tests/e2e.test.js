@@ -733,3 +733,51 @@ test('équilibre de la semaine : la barre se remplit et passe au vert quand le r
     assert.ok(bars.every((b) => b.w > 0), 'aucune barre vide');
   } finally { await browser.close(); srv.close(); }
 });
+
+test('minuteur : écran plein à la fin, sonnerie répétée jusqu\'à « C\'est noté », + 1 min, décompte sur l\'heure réelle', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    // Compte les sonneries sans jouer de son
+    await page.evaluate(() => { window.__rings = 0; window.playTimerSound = () => { window.__rings++; }; });
+    const step = await page.evaluate(() => {
+      const r = state.recipes.find((x) => x.steps.some((s) => s.timerMinutes));
+      startCookingMode(r.id);
+      state.cookingStepIndex = r.steps.findIndex((s) => s.timerMinutes);
+      renderCookingStep();
+      return state.cookingStepIndex;
+    });
+    await page.click('#btn-timer-toggle');
+    assert.equal(await page.textContent('#btn-timer-toggle').then((t) => t.trim()), 'Pause');
+    // Appli « en pause » pendant tout le minuteur : l'heure de fin est déjà passée de 30 s
+    await page.evaluate((i) => { state.activeTimers[i].endAt = Date.now() - 30000; }, step);
+    await page.waitForSelector('#timer-alarm.show', { timeout: 3000 });
+    assert.match(await page.textContent('#timer-alarm-title'), new RegExp(`Étape ${step + 1}`));
+    assert.match(await page.textContent('#timer-alarm-over'), /^00:3\d$/, 'dépassement compté depuis la vraie fin');
+    await page.waitForTimeout(2300);
+    assert.ok(await page.evaluate(() => window.__rings) >= 2, 'la sonnerie se répète');
+    // + 1 min : relance le minuteur, l'écran disparaît
+    await page.click('#btn-timer-alarm-plus');
+    assert.equal(await page.isVisible('#timer-alarm'), false);
+    const t = await page.evaluate((i) => ({ running: state.activeTimers[i].running, left: timerRemaining(state.activeTimers[i]) }), step);
+    assert.ok(t.running && t.left > 55 && t.left <= 60, `relancé pour 1 min (${t.left} s)`);
+    // Nouvelle fin, puis « C'est noté » : plus de son, minuteur remis à sa durée
+    await page.evaluate((i) => { state.activeTimers[i].endAt = Date.now() - 1000; }, step);
+    await page.waitForSelector('#timer-alarm.show', { timeout: 3000 });
+    await page.click('#btn-timer-alarm-ok');
+    const rings = await page.evaluate(() => window.__rings);
+    await page.waitForTimeout(2300);
+    assert.equal(await page.evaluate(() => window.__rings), rings, 'la sonnerie s\'arrête');
+    assert.equal(await page.isVisible('#timer-alarm'), false);
+    const after = await page.evaluate((i) => { const x = state.activeTimers[i]; return x.remainingSeconds === x.totalSeconds && !x.running; }, step);
+    assert.ok(after, 'minuteur remis à sa durée');
+    assert.equal(await page.textContent('#btn-timer-toggle').then((s) => s.trim()), 'Démarrer');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
