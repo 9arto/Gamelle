@@ -49,6 +49,11 @@
   "rayon": "fruits-legumes",
   "unit": "botte"
  },
+ "Artichauts marinés": {
+  "name": "Artichauts marinés",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
  "Aubergines": {
   "name": "Aubergines fraîches",
   "rayon": "fruits-legumes",
@@ -629,6 +634,11 @@
   "rayon": "cremerie",
   "unit": "ml"
  },
+ "Crème fraîche": {
+  "name": "Crème fraîche (épaisse ou liquide)",
+  "rayon": "cremerie",
+  "unit": "ml"
+ },
  "Crème fraîche (épaisse ou liquide)": {
   "name": "Crème fraîche (épaisse ou liquide)",
   "rayon": "cremerie",
@@ -939,6 +949,11 @@
   "rayon": "cremerie",
   "unit": "g"
  },
+ "Frites surgelées": {
+  "name": "Frites surgelées",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
  "Fromage à raclette au lait cru": {
   "name": "Fromage à raclette",
   "rayon": "cremerie",
@@ -1008,6 +1023,11 @@
   "name": "Garam masala",
   "rayon": "epicerie",
   "unit": "c. à café"
+ },
+ "Gésiers de volaille": {
+  "name": "Gésiers de volaille",
+  "rayon": "boucherie",
+  "unit": "g"
  },
  "Gingembre (frais)": {
   "name": "Gingembre frais",
@@ -1209,6 +1229,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Kiri": {
+  "name": "Kiri",
+  "rayon": "cremerie",
+  "unit": "piece"
+ },
  "Kit burrito": {
   "name": "Kit burrito",
   "rayon": "epicerie",
@@ -1246,8 +1271,8 @@
  },
  "Laitue iceberg": {
   "name": "Laitue iceberg",
-  "rayon": "cremerie",
-  "unit": "g"
+  "rayon": "fruits-legumes",
+  "unit": "poignee"
  },
  "Lard (tranches)": {
   "name": "Lard (tranches)",
@@ -1437,7 +1462,7 @@
  "Mozzarella": {
   "name": "Mozzarella (boule ou râpée)",
   "rayon": "cremerie",
-  "unit": "g"
+  "unit": "piece"
  },
  "Mozzarella (boule ou râpée)": {
   "name": "Mozzarella (boule ou râpée)",
@@ -1563,6 +1588,11 @@
   "name": "Nouilles instantanées",
   "rayon": "epicerie",
   "unit": "piece"
+ },
+ "Œuf": {
+  "name": "Œufs frais",
+  "rayon": "cremerie",
+  "unit": "oeuf"
  },
  "Œufs": {
   "name": "Œufs frais",
@@ -1701,6 +1731,11 @@
  },
  "Pains burger briochés": {
   "name": "Pains burger briochés",
+  "rayon": "epicerie",
+  "unit": "piece"
+ },
+ "Pains pita (galettes)": {
+  "name": "Pains pita (galettes)",
   "rayon": "epicerie",
   "unit": "piece"
  },
@@ -1909,10 +1944,20 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Paupiettes de dinde": {
+  "name": "Paupiettes de dinde",
+  "rayon": "boucherie",
+  "unit": "piece"
+ },
  "Pavés de saumon frais": {
   "name": "Pavés de saumon frais",
   "rayon": "poissonnerie",
   "unit": "pave"
+ },
+ "Persil": {
+  "name": "Persil plat frais",
+  "rayon": "fruits-legumes",
+  "unit": "botte"
  },
  "Persil (frais)": {
   "name": "Persil plat frais",
@@ -2002,12 +2047,12 @@
  "Piment (doux)": {
   "name": "Piment (doux)",
   "rayon": "epicerie",
-  "unit": "pincee"
+  "unit": "c. à café"
  },
  "Piment d'Espelette": {
   "name": "Piment d'Espelette",
   "rayon": "epicerie",
-  "unit": "pincee"
+  "unit": "c. à café"
  },
  "Plaques de lasagne": {
   "name": "Plaques de lasagne aux œufs",
@@ -2184,6 +2229,16 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Purée de carottes surgelée": {
+  "name": "Purée de carottes surgelée",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Purée de pommes de terre (en flocons)": {
+  "name": "Pommes de terre fraîches",
+  "rayon": "fruits-legumes",
+  "unit": "g"
+ },
  "Purée de sésame (Tahini)": {
   "name": "Purée de sésame (Tahini)",
   "rayon": "epicerie",
@@ -2247,6 +2302,16 @@
  "Ricotta fraîche italienne": {
   "name": "Ricotta fraîche",
   "rayon": "cremerie",
+  "unit": "g"
+ },
+ "Riz": {
+  "name": "Riz blanc (basmati ou jasmin)",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Riz (mélange)": {
+  "name": "Riz blanc (basmati ou jasmin)",
+  "rayon": "epicerie",
   "unit": "g"
  },
  "Riz à risotto": {
@@ -2394,6 +2459,11 @@
   "rayon": "epicerie",
   "unit": "c. à soupe"
  },
+ "Sauce pesto rouge": {
+  "name": "Pesto alla genovese (pot)",
+  "rayon": "epicerie",
+  "unit": "c. à soupe"
+ },
  "Sauce piment (Sriracha)": {
   "name": "Sauce piment (Sriracha)",
   "rayon": "epicerie",
@@ -2439,6 +2509,11 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Saucisse de Strasbourg": {
+  "name": "Saucisses de Toulouse ou fumées",
+  "rayon": "boucherie",
+  "unit": "piece"
+ },
  "Saucisses de Montbéliard": {
   "name": "Saucisses de Toulouse ou fumées",
   "rayon": "boucherie",
@@ -2458,6 +2533,11 @@
   "name": "Saucisses de Toulouse ou fumées",
   "rayon": "boucherie",
   "unit": "piece"
+ },
+ "Saumon": {
+  "name": "Pavés de saumon frais",
+  "rayon": "poissonnerie",
+  "unit": "pave"
  },
  "Saumon fumé": {
   "name": "Saumon fumé de qualité",
@@ -2483,6 +2563,11 @@
   "name": "Quinoa ou semoule complète",
   "rayon": "epicerie",
   "unit": "g"
+ },
+ "Skyr": {
+  "name": "Skyr",
+  "rayon": "cremerie",
+  "unit": "c. à soupe"
  },
  "Steaks de bœuf": {
   "name": "Bavette ou rumsteck de bœuf",
@@ -2520,6 +2605,11 @@
   "unit": "g"
  },
  "Thon (conserve)": {
+  "name": "Thon au naturel (boîte)",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Thon à l'huile": {
   "name": "Thon au naturel (boîte)",
   "rayon": "epicerie",
   "unit": "g"
@@ -2589,6 +2679,11 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Tomates multicolores": {
+  "name": "Tomates fraîches",
+  "rayon": "fruits-legumes",
+  "unit": "piece"
+ },
  "Tomates pelées": {
   "name": "Tomates concassées / Coulis",
   "rayon": "epicerie",
@@ -2597,6 +2692,16 @@
  "Tomates séchées": {
   "name": "Tomates séchées",
   "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Tomme": {
+  "name": "Tomme",
+  "rayon": "cremerie",
+  "unit": "g"
+ },
+ "Tortellini (fromage)": {
+  "name": "Tortellini (fromage)",
+  "rayon": "cremerie",
   "unit": "g"
  },
  "Tortillas de blé": {
@@ -2622,6 +2727,11 @@
  "Tranches de saumon fumé": {
   "name": "Saumon fumé de qualité",
   "rayon": "poissonnerie",
+  "unit": "g"
+ },
+ "Tzatziki": {
+  "name": "Tzatziki",
+  "rayon": "cremerie",
   "unit": "g"
  },
  "Veau (blanquette)": {

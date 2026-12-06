@@ -65,7 +65,9 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
 - **Sauvegarder / Mes menus** : enregistre le menu en cours (nom, portions, plan, articles courants), 30 menus maximum ; ouverture/suppression.
 - **Un seul bouton principal : « 7 repas »**. Le menu **« … »** contient : Créer ma recette (studio), Finir mes restes, Sauvegarder ce menu, Mes menus (voir `docs/hierarchie-avant-apres.png`).
 - Toutes les actions destructrices proposent **« Annuler »** (bandeau en bas).
-- Compteur de portions en haut à droite : **−/+**, de 1 à 12 (4 par défaut) ; tout se recalcule (courses incluses).
+- Compteur de portions en haut à droite : **−/+**, de 1 à 12 (4 par défaut) ; tout se recalcule (courses incluses) Il fixe les portions **de tous les repas** (et efface les réglages par plat).
+- **Portions par plat** : les **−/+** de la fiche d'un repas du menu ne changent **que ce plat** (ex. 6 portions du mafé pour en garder, 4 pour le reste) ; liste de courses, prix du repas, placard et mode cuisine suivent. Le réglage est gardé avec le menu, synchronisé avec le foyer et enregistré dans « Mes menus » (`gamelle_meal_portions`) ; il disparaît quand le plat quitte le menu. Sur une recette **hors menu**, les −/+ servent juste à lire les quantités et ne changent rien ailleurs.
+- **Fiche recette** : se ferme aussi en la **glissant vers le bas** (depuis la photo, ou depuis le contenu quand on est tout en haut) ; un petit glissé la remet en place.
 
 ### 3.2 Courses (« Liste de courses »)
 - Liste **simplifiée** calculée à partir des repas non « gardés » (§7) : un produit = une ligne, quantités additionnées, classés en **6 rayons** : 🥬 Fruits & Légumes, 🥩 Boucherie, 🐟 Poissonnerie, 🧀 Fromagerie & Crèmerie, 🥫 Épicerie, 🛒 Articles courants (hors recettes).
@@ -166,8 +168,8 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
 - Rayons : `fruits-legumes`, `boucherie`, `poissonnerie`, `cremerie`, `epicerie` (le rayon `courants` est réservé aux articles courants). **Le rayon final est recalculé par l'application** (voir §7) ; celui du fichier sert de secours pour un produit inconnu.
 - Unités reconnues : g, kg, ml, cl, l, c. à soupe, c. à café, pièce(s), gousse, botte/bouquet, brin, branche, tige, tête, tranche, pavé, œuf, pincée, poignée, quartier, pot, cube, boîte, paquet, cm, portion, sachet, morceau, bouteille.
 
-### 5.2 État du catalogue (25/11/2026)
-- **392 recettes** : 305 d'origine − 41 doublons fusionnés + **38** (lot 1) + **40** (lot 2) + **50** (lot 3) nouvelles « Top Jow ». Les lots 2 et 3 ne contiennent **aucun poisson ni fruit de mer** (donc pas de « terre et mer »). Liste complète, répartitions et calories : `CATALOGUE.md` (généré par `npm run docs`). (priorité donnée aux recettes Jow les plus « likées » : dans chaque groupe de doublons, la version la plus proche de la recette Jow d'origine a été gardée).
+### 5.2 État du catalogue (06/12/2026)
+- **443 recettes** : 305 d'origine − 41 doublons fusionnés + **38** (lot 1) + **40** (lot 2) + **50** (lot 3) + **51** (lot 4, v80) nouvelles « Top Jow ». Les lots 2 et 3 ne contiennent **aucun poisson ni fruit de mer** ; le lot 4 est réparti 15 volaille / 15 viande / 15 végé / 6 poisson. Liste complète, répartitions et calories : `CATALOGUE.md` (généré par `npm run docs`). (priorité donnée aux recettes Jow les plus « likées » : dans chaque groupe de doublons, la version la plus proche de la recette Jow d'origine a été gardée).
 - Répartition par saison (une recette peut compter dans 2–4 saisons) : voir le test « classement ». Chaque saison couvre au moins 25 % du catalogue.
 - Quantités des 38 nouvelles recettes recalculées pour 4 portions ; photos officielles Jow (`static.jow.fr`, 550×550).
 
@@ -241,7 +243,7 @@ Pour les **lots récents** (1 à 3) : en plus, chaque ingrédient est **cité da
 ## 6. Données, synchronisation, partage
 
 ### 6.1 Clés `localStorage` (ne jamais renommer sans migration)
-`gamelle_plan`, `gamelle_portions`, `gamelle_locked_slots`, `gamelle_checked`, `gamelle_staples`, `gamelle_favorites`, `gamelle_saved_menus`, `gamelle_custom_recipes`, `gamelle_notes`, `gamelle_gen_filters`, `gamelle_pantry`, `gamelle_pantry_needed`, `gamelle_spices`, `gamelle_stock_basics`, `gamelle_aisle_order`, `gamelle_off_cache`, `gamelle_notify`, `gamelle_member_name`, `gamelle_weather`, `gamelle_geo`, `gamelle_weather_off`, `gamelle_household_code`, `gamelle_last_sync`, `gamelle_device_id`, `gamelle_tab`, `gamelle_price_book`, `gamelle_pantry_expiry`, `gamelle_weekly_pack`, `gamelle_onboarded`, `gamelle_recent_searches`, plus le thème.
+`gamelle_plan`, `gamelle_portions`, `gamelle_locked_slots`, `gamelle_checked`, `gamelle_staples`, `gamelle_favorites`, `gamelle_saved_menus`, `gamelle_custom_recipes`, `gamelle_notes`, `gamelle_gen_filters`, `gamelle_pantry`, `gamelle_pantry_needed`, `gamelle_spices`, `gamelle_stock_basics`, `gamelle_aisle_order`, `gamelle_off_cache`, `gamelle_notify`, `gamelle_member_name`, `gamelle_weather`, `gamelle_geo`, `gamelle_weather_off`, `gamelle_household_code`, `gamelle_last_sync`, `gamelle_device_id`, `gamelle_tab`, `gamelle_price_book`, `gamelle_pantry_expiry`, `gamelle_weekly_pack`, `gamelle_onboarded`, `gamelle_recent_searches`, `gamelle_meal_portions`, plus le thème.
 
 ### 6.2 Synchronisation « foyer »
 - Chaque appareil publie son état complet (portions, plan, repas gardés, articles courants, cases cochées, recettes maison, menus enregistrés, favoris, placard, niveau d'épices, ordre des rayons, avis) sur `https://ntfy.sh/gamelle_foyer_<CODE>`, **400 ms après** chaque modification, et écoute le flux en direct (SSE) + une lecture au démarrage.

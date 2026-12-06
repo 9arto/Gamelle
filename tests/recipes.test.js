@@ -124,7 +124,9 @@ const LOT3_IDS = [
   "feuilletes-saucisse-moutarde",
   "pates-pesto-petits-pois-burrata"
 ];
-const NEW_JOW_IDS = [...LOT1_IDS, ...LOT2_IDS, ...LOT3_IDS];
+// Lot 4 (06/12/2026) : 51 recettes Jow populaires, répartition équilibrée (15 volaille, 15 viande, 15 végé, 6 poisson)
+const LOT4_IDS = ["tagliatelle-cremeuses-au-saumon-citron","saumon-puree-de-brocolis","rice-power-bowl","bouillon-de-ravioles-legumes","comfort-bowl","pizza-parma","tortellini-petits-pois-lardons","smashed-taco-feta-tomates-cerises","poelee-de-pommes-de-terre-courgettes-gesiers","poulet-aux-olives-puree-express-a-la-feta","paupiettes-de-dinde-pommes-de-terre-legumes","rosti-saumon-fume","farfalle-fondue-de-poireaux","gnocchi-au-pesto-rouge-chevre-pignons","pizza-margherita","omelette-jambon-comte","semoule-kefta-sauce-yaourt","quiche-aux-courgettes-saucisse-comte","bouillon-coco-poulet","poulet-pane-au-parmesan","pates-au-poulet-pesto","brandade-de-thon","quiche-au-comte-poireaux","risotto-de-coquillettes-poireaux-fromage-frais","chakchouka-feta-pois-chiches","galette-forestiere","gratin-de-penne-petit-pois-lard","piadina-facon-tarte","escalope-a-la-normande-express","crousti-fajitas","pates-cremeuses-au-poulet-artichauts-epinards","saumon-bbq-haricots-patates-douces-rotis","gnocchi-gratines-au-gorgonzola","galette-champignons-oeuf-miroir","riz-a-la-parisienne","galette-seguin","quiche-bacon-tomate-mozza","nouilles-de-riz-porc-saute","poulet-semoule-ratatouille","poulet-roti-miel-moutarde-pommes-de-terre-hasselback","poulet-croustillant-sauce-au-miel-epicee","tarte-fine-courgettes-thon","omelette-aux-champignons","veloute-de-courgettes-au-kiri","pizza-maison-chevre-miel","risotto-courgette-prosciutto","burger-tomme-tomates-sechees","tortellini-cremeux-a-l-italienne","bowl-poulet-teriyaki-semoule-courgette","pita-poulet-grille-tzatziki-frites","poulet-puree-de-carottes-tzatziki"];
+const NEW_JOW_IDS = [...LOT1_IDS, ...LOT2_IDS, ...LOT3_IDS, ...LOT4_IDS];
 const byId = Object.fromEntries(RECIPES.map((r) => [r.id, r]));
 const imageId = (r) => (String(r.image).split('/').pop() || '').replace(/\.[a-z]+$/i, '');
 
