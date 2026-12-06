@@ -200,7 +200,9 @@ function vegGramsPerPortion(recipe) {
 function renderWeekBalance() {
   const box = document.getElementById('week-balance');
   if (!box) return;
-  const recipes = state.plan.map(id => state.recipes.find(r => r.id === id)).filter(Boolean);
+  // Repas gardés (déjà achetés) exclus : l'équilibre porte sur les nouveaux repas seulement
+  const locked = Array.isArray(state.lockedSlots) ? state.lockedSlots : [];
+  const recipes = state.plan.filter((_, i) => !locked.includes(i)).map(id => state.recipes.find(r => r.id === id)).filter(Boolean);
   if (recipes.length < 2) { box.classList.add('hidden'); box.innerHTML = ''; return; }
   const meals = recipes.map(r => ({ kcal: nutritionOf(r).perPortion.kcal, protein: nutritionOf(r).perPortion.protein, veg: Math.round(vegGramsPerPortion(r)), type: r.type }));
   const s = GL.weekSummary(meals);
