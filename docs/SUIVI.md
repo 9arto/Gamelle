@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v80 (fusionnée le 06/12/2026, PR #18) · **Branche de travail** : à jour avec main · Tests : `npm test` (122, dont 21 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v81 (fusionnée le 06/12/2026, PR #19) · **Branche de travail** : à jour avec main · Tests : `npm test` (122, dont 21 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -14,7 +14,7 @@
 - 02/12/2026 : **v77** — photos du catalogue hébergées dans le dépôt (WebP, 24 Mo), cache séparé catalogue/photos, mode cuisine sorti dans `cooking.js`.
 - 06/12/2026 : **v79** — « 7 repas » avec des repas gardés : 7 **nouveaux** repas en plus des repas gardés (avant : complétait jusqu'à 7 au total, donc 5 nouveaux si 2 gardés). En ligne (PR #18).
 - 06/12/2026 : **v80** — portions par plat, fiche recette fermée en glissant vers le bas, **lot 4 : 51 recettes Jow** (443 au total). En ligne le 06/12/2026 (PR #18).
-- 06/12/2026 : **v81** — « Équilibre de vos N repas » calculé sur les repas non gardés seulement. Branche de travail, pas encore fusionnée.
+- 06/12/2026 : **v81** — « Équilibre de vos N repas » calculé sur les repas non gardés seulement. En ligne (PR #19).
 - 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
 
 ## En attente d'une décision de l'utilisateur
