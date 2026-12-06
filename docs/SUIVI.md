@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v78 (fusionnée le 02/12/2026, PR #17) · **Branche de travail** : à jour avec main · Tests : `npm test` (121, dont 20 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v80 (fusionnée le 06/12/2026, PR #18) · **Branche de travail** : à jour avec main · Tests : `npm test` (122, dont 21 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -12,8 +12,9 @@
 - 02/12/2026 : **v75** — minuteurs nommés (1 027 noms), durcissements de sécurité, audits `docs/DETTE_TECHNIQUE.md` et `docs/ACCESSIBILITE.md`.
 - 02/12/2026 : **v76** — mode cuisine : en-tête photo, « Étape N/T » dans Précédent, bouton « Écran allumé » supprimé.
 - 02/12/2026 : **v77** — photos du catalogue hébergées dans le dépôt (WebP, 24 Mo), cache séparé catalogue/photos, mode cuisine sorti dans `cooking.js`.
-- 06/12/2026 : **v79** — « 7 repas » avec des repas gardés : 7 **nouveaux** repas en plus des repas gardés (avant : complétait jusqu'à 7 au total, donc 5 nouveaux si 2 gardés). Branche de travail, pas encore fusionnée.
-- 06/12/2026 : **v80** — portions par plat, fiche recette fermée en glissant vers le bas, **lot 4 : 51 recettes Jow** (443 au total). Branche de travail, pas encore fusionnée.
+- 06/12/2026 : **v79** — « 7 repas » avec des repas gardés : 7 **nouveaux** repas en plus des repas gardés (avant : complétait jusqu'à 7 au total, donc 5 nouveaux si 2 gardés). En ligne (PR #18).
+- 06/12/2026 : **v80** — portions par plat, fiche recette fermée en glissant vers le bas, **lot 4 : 51 recettes Jow** (443 au total). En ligne le 06/12/2026 (PR #18).
+- 06/12/2026 : **v81** — « Équilibre de vos N repas » calculé sur les repas non gardés seulement. Branche de travail, pas encore fusionnée.
 - 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
 
 ## En attente d'une décision de l'utilisateur
@@ -21,5 +22,6 @@
 - Dette restante (voir `docs/DETTE_TECHNIQUE.md`) : test « version CHANGELOG = VERSION », revue des `innerHTML`, suite du découpage de `app.js`.
 
 ## À faire / à vérifier
+- Sur l'iPhone (v80) : fermer une fiche en la glissant vers le bas ; portions d'un seul plat (ex. 6 au lieu de 4) puis liste de courses.
 - Sur un vrai iPhone après fusion : son de l'alarme (y compris bouton silencieux), caméra du scanner, ticket papier photographié.
 - Calories officielles Ciqual (base Anses injoignable depuis l'environnement de dev ; valeurs actuelles = estimations).
