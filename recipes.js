@@ -9,7 +9,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/6vgNJwuEpkujkw.png",
+    "image": "img/recettes/curry-butternut-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -82,7 +82,8 @@ window.DEFAULT_RECIPES = [
           "1 c. à soupe d'huile",
           "2 c. à soupe de pâte de curry"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure de l'oignon"
       },
       {
         "instruction": "Ajoutez les cubes de butternut, les pois chiches égouttés et le lait de coco. Salez, poivrez, couvrez et laissez mijoter à feu moyen pendant 15 minutes jusqu'à ce que la courge soit fondante.",
@@ -90,21 +91,24 @@ window.DEFAULT_RECIPES = [
           "400g Pois chiches",
           "400ml Lait de coco"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du butternut"
       },
       {
         "instruction": "Pendant ce temps, faites cuire le riz basmati selon les instructions du paquet.",
         "ingredients": [
           "280g Riz basmati"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "En toute fin de cuisson, incorporez les pousses d'épinards dans le curry chaud pour qu'elles tombent délicatement. Servez avec le riz.",
         "ingredients": [
           "150g Pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Fonte des épinards"
       }
     ],
     "seasons": [
@@ -124,7 +128,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/n2JkHAzIVotTGg.png",
+    "image": "img/recettes/saumon-brocolis-teriyaki.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -181,14 +185,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 têtes de Brocolis"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des brocolis"
       },
       {
         "instruction": "Lancez la cuisson du riz dans une seconde casserole d'eau bouillante salée.",
         "ingredients": [
           "280g Riz jasmin"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz"
       },
       {
         "instruction": "Mélangez dans un bol la sauce soja, le miel et le jus d'un demi citron vert pour préparer la laque teriyaki.",
@@ -205,7 +211,8 @@ window.DEFAULT_RECIPES = [
           "4 Pavés de saumon",
           "Sauce préparée"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du saumon"
       },
       {
         "instruction": "Dressez les assiettes et les gamelles : riz, fleurettes de brocolis, saumon laqué. Parsemez de graines de sésame et de ciboulette ciselée.",
@@ -233,7 +240,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/d8uoJg5PtH7yqA.png",
+    "image": "img/recettes/gnocchis-epinards-champignons-ricotta.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -293,7 +300,8 @@ window.DEFAULT_RECIPES = [
           "600g Gnocchis",
           "1 c. à soupe d'huile"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Dorure des gnocchis"
       },
       {
         "instruction": "Dans la même sauteuse, faites revenir les champignons et l'ail pendant 5 min à feu vif. Salez et poivrez.",
@@ -301,14 +309,16 @@ window.DEFAULT_RECIPES = [
           "Champignons émincés",
           "Ail haché"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté des champignons"
       },
       {
         "instruction": "Ajoutez les pousses d'épinards et remuez 2 minutes pour qu'elles réduisent. Baissez le feu.",
         "ingredients": [
           "200g Pousses d'épinards"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Réduction des épinards"
       },
       {
         "instruction": "Remettez les gnocchis dorés dans la poêle, déposez de belles cuillerées de ricotta et parsemez de parmesan. Couvrez 2 min pour tiédir la ricotta puis servez.",
@@ -316,7 +326,8 @@ window.DEFAULT_RECIPES = [
           "250g Ricotta",
           "40g Parmesan"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Ricotta sous couvercle"
       }
     ],
     "seasons": [
@@ -337,7 +348,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0fkroCbH25xu0w.png",
+    "image": "img/recettes/poulet-fajitas-bol-quinoa.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -400,7 +411,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Quinoa"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du quinoa"
       },
       {
         "instruction": "Émincez les poivrons en lanières, l'oignon et détaillez les filets de poulet en bouchées régulières.",
@@ -417,7 +429,8 @@ window.DEFAULT_RECIPES = [
           "Poulet",
           "1 c. à soupe d'épices"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté du poulet"
       },
       {
         "instruction": "Dans la même poêle, faites revenir les poivrons et l'oignon avec le reste d'épices pendant 8 min pour qu'ils soient légèrement grillés et tendres.",
@@ -426,7 +439,8 @@ window.DEFAULT_RECIPES = [
           "Oignon",
           "1 c. à soupe d'épices"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des poivrons"
       },
       {
         "instruction": "Mélangez le quinoa avec les haricots rouges égouttés. Composez les assiettes et boîtes avec le quinoa, le poulet, les poivrons et des tranches d'avocat arrosées de jus de citron vert.",
@@ -459,7 +473,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Z02sFS5LN5fxBw.png",
+    "image": "img/recettes/dhal-lentilles-corail-coco.webp",
     "ingredients": [
       {
         "name": "Lentilles corail",
@@ -533,7 +547,8 @@ window.DEFAULT_RECIPES = [
           "Huile",
           "2 c. à soupe Curry"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Suée de l'oignon"
       },
       {
         "instruction": "Ajoutez les lentilles corail, les tomates concassées, le lait de coco et 200 ml d'eau. Salez bien, portez à frémissement, couvrez et laissez mijoter 15 min en remuant de temps en temps.",
@@ -543,21 +558,24 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "200ml Eau"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage lentilles corail"
       },
       {
         "instruction": "Cuisez le riz basmati en parallèle.",
         "ingredients": [
           "240g Riz basmati"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Ajoutez les pousses d'épinards dans le dhal, mélangez 1 minute jusqu'à ce qu'elles fondent. Servez bien chaud avec le riz.",
         "ingredients": [
           "150g Pousses d'épinards"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Fonte des épinards"
       }
     ],
     "seasons": [
@@ -579,7 +597,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/z0WQIgHyoVWjMA.png",
+    "image": "img/recettes/one-pot-saumon-poireaux.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -644,14 +662,16 @@ window.DEFAULT_RECIPES = [
           "Poireaux émincés",
           "20g Beurre"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Fonte des poireaux"
       },
       {
         "instruction": "Pendant ce temps, cuisez les pâtes al dente dans un grand volume d'eau salée. Gardez une petite louche d'eau de cuisson avant d'égoutter.",
         "ingredients": [
           "350g Pâtes"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Pâtes al dente"
       },
       {
         "instruction": "Ajoutez la crème liquide, le jus d'un demi-citron et un peu de zeste râpé dans la sauteuse de poireaux. Poivrez généreusement.",
@@ -659,7 +679,8 @@ window.DEFAULT_RECIPES = [
           "200ml Crème liquide",
           "Citron"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce crème et citron"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées dans la sauce, incorporez le saumon fumé découpé en lanières et le parmesan. Mélangez doucement hors du feu et parsemez d'aneth.",
@@ -669,7 +690,8 @@ window.DEFAULT_RECIPES = [
           "50g Parmesan",
           "Aneth"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes au saumon fumé"
       }
     ],
     "seasons": [
@@ -690,7 +712,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uiLZAl8L86tNKQ.png",
+    "image": "img/recettes/boeuf-saute-oignons-poivrons.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -763,14 +785,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz ou nouilles"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Chauffez une poêle ou un wok à feu très vif avec un filet d'huile. Saisissez la viande 2 à 3 minutes pour la colorer sans la surcuire. Réservez-la dans une assiette.",
         "ingredients": [
           "Lamelles de bœuf"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saisie de la viande"
       },
       {
         "instruction": "Dans la même poêle, faites revenir les oignons et le poivron 5 min à feu vif. Versez la sauce soja, le miel et l'ail haché.",
@@ -781,7 +805,8 @@ window.DEFAULT_RECIPES = [
           "Miel",
           "Ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poivron et oignons"
       },
       {
         "instruction": "Remettez le bœuf avec ses sucs dans la poêle pour 1 minute d'enrobage. Parsemez de cébette émincée et de sésame. Servez avec le riz.",
@@ -790,7 +815,8 @@ window.DEFAULT_RECIPES = [
           "Cébette",
           "Graines de sésame"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Enrobage du bœuf"
       }
     ],
     "seasons": [
@@ -810,7 +836,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Abvt2tVJhsqPcg.png",
+    "image": "img/recettes/shakshuka-poivrons-feta-oeufs.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -889,7 +915,8 @@ window.DEFAULT_RECIPES = [
           "Huile d'olive",
           "Oignon & Poivrons"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Poivrons à l'oignon"
       },
       {
         "instruction": "Ajoutez l'ail, le cumin, le paprika, puis versez la pulpe de tomates. Salez, poivrez et laissez mijoter à feu doux pendant 10 minutes pour épaissir la sauce.",
@@ -897,7 +924,8 @@ window.DEFAULT_RECIPES = [
           "800g Pulpe de tomates",
           "Épices"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage de la sauce"
       },
       {
         "instruction": "À l'aide d'une cuillère, creusez 4 à 6 petits puits dans la sauce tomate. Cassez délicatement un œuf dans chaque puits. Parsemez la feta émiettée tout autour.",
@@ -913,7 +941,8 @@ window.DEFAULT_RECIPES = [
           "Persil plat / Coriandre",
           "Pain"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du blanc"
       }
     ],
     "seasons": [
@@ -934,7 +963,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xJKLvXwXujfQ0w.png",
+    "image": "img/recettes/patate-douce-poulet-tahini.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -1005,21 +1034,24 @@ window.DEFAULT_RECIPES = [
           "Paprika",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Patates douces au four"
       },
       {
         "instruction": "Cuisez le quinoa 12 minutes à l'eau bouillante salée, puis égouttez-le.",
         "ingredients": [
           "240g Quinoa"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du quinoa"
       },
       {
         "instruction": "Coupez le poulet en morceaux et faites-le dorer 7-8 min dans une poêle chaude avec un filet d'huile jusqu'à ce qu'il soit bien doré.",
         "ingredients": [
           "600g Poulet"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Préparez la sauce : émulsionnez le tahini avec le jus d'un citron, 3 cuillères d'eau tiède, du sel et un trait d'huile d'olive pour obtenir une crème lisse.",
@@ -1060,7 +1092,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/jLW5E5jcWrsNYQ.png",
+    "image": "img/recettes/cabillaud-croute-herbes-butternut.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -1124,7 +1156,8 @@ window.DEFAULT_RECIPES = [
           "1 Butternut",
           "2 Pommes de terre"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson de la butternut"
       },
       {
         "instruction": "Dans un bol, mélangez la chapelure, le parmesan râpé, le persil haché, du sel, du poivre et 2 c. à soupe d'huile d'olive pour faire la croûte.",
@@ -1141,7 +1174,8 @@ window.DEFAULT_RECIPES = [
           "4 Dos de cabillaud",
           "Croûte d'herbes"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cabillaud en croûte"
       },
       {
         "instruction": "Égouttez les légumes et écrasez-les en purée avec le beurre, la crème fraîche et une pincée de muscade.",
@@ -1150,7 +1184,8 @@ window.DEFAULT_RECIPES = [
           "2 c. à soupe Crème",
           "Muscade"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Purée de légumes"
       },
       {
         "instruction": "Servez une belle portion de purée onctueuse surmontée d'un dos de cabillaud à la croûte croustillante.",
@@ -1175,7 +1210,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uCc8pRhLOV7XyQ.png",
+    "image": "img/recettes/wok-nouilles-poulet-legumes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -1233,7 +1268,8 @@ window.DEFAULT_RECIPES = [
           "300g Nouilles",
           "Huile de sésame"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Détaillez le poulet en fines lamelles, les carottes en julienne et coupez les fleurettes de brocolis très finement.",
@@ -1249,14 +1285,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poulet"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Sauté du poulet"
       },
       {
         "instruction": "Faites sauter les carottes et brocolis à feu vif pendant 5 min avec 2 cuillères d'eau pour les attendrir tout en gardant le croquant.",
         "ingredients": [
           "Légumes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté des carottes"
       },
       {
         "instruction": "Rassemblez dans le wok le poulet, les nouilles et les légumes. Versez la sauce soja, faites sauter 2 minutes pour bien lier l'ensemble. Parsemez de cébette et de cacahuètes.",
@@ -1265,7 +1303,8 @@ window.DEFAULT_RECIPES = [
           "Cébette",
           "Cacahuètes"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Liaison des nouilles"
       }
     ],
     "seasons": [
@@ -1285,7 +1324,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QEYxZMnYoJklvw.png",
+    "image": "img/recettes/chili-sin-carne-patate-douce.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -1359,7 +1398,8 @@ window.DEFAULT_RECIPES = [
           "Patate douce",
           "Huile"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Patate douce et oignon"
       },
       {
         "instruction": "Ajoutez l'ail, les épices (cumin, origan, paprika), puis versez les tomates concassées et 150 ml d'eau. Couvrez et laissez mijoter 12 min.",
@@ -1368,14 +1408,16 @@ window.DEFAULT_RECIPES = [
           "Épices",
           "Eau"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Pendant ce temps, lancez la cuisson du riz.",
         "ingredients": [
           "240g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz"
       },
       {
         "instruction": "Ajoutez les haricots égouttés et le maïs dans la casserole. Laissez mijoter encore 5 min. Rectifiez l'assaisonnement et servez avec de la coriandre fraîche.",
@@ -1384,7 +1426,8 @@ window.DEFAULT_RECIPES = [
           "Maïs",
           "Coriandre"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des haricots"
       }
     ],
     "seasons": [
@@ -1406,7 +1449,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/U50ON4PNydFnsA.png",
+    "image": "img/recettes/risotto-coquillettes-champignons-jambon.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -1473,7 +1516,8 @@ window.DEFAULT_RECIPES = [
           "Champignons",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des champignons"
       },
       {
         "instruction": "Dans la même sauteuse, faites suer les échalotes 2 min, puis versez les coquillettes crues pour les nacrer 1 min comme un risotto.",
@@ -1481,14 +1525,16 @@ window.DEFAULT_RECIPES = [
           "Échalotes",
           "350g Coquillettes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Suée des échalotes"
       },
       {
         "instruction": "Versez le bouillon chaud louche après louche pendant 9 à 10 min en remuant régulièrement jusqu'à ce que les pâtes soient cuites et crémeuses.",
         "ingredients": [
           "800ml Bouillon"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Pâtes au bouillon"
       },
       {
         "instruction": "Hors du feu, incorporez les champignons dorés, les dés de jambon, la crème fraîche et le parmesan. Mélangez bien et servez bien chaud.",
@@ -1497,7 +1543,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche",
           "Parmesan"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Mélange du jambon"
       }
     ],
     "seasons": [
@@ -1517,7 +1564,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/djsvjsviyf3WxQ.png",
+    "image": "img/recettes/dinde-moutarde-ecrase-carottes.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -1574,7 +1621,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "800g Carottes"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson des carottes"
       },
       {
         "instruction": "Émincez l'oignon et détaillez la dinde en lanières régulières.",
@@ -1590,7 +1638,8 @@ window.DEFAULT_RECIPES = [
           "Dinde",
           "Oignon"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure de la dinde"
       },
       {
         "instruction": "Baissez le feu, ajoutez la moutarde à l'ancienne et la crème liquide. Laissez napper 3 minutes à petits bouillons.",
@@ -1598,7 +1647,8 @@ window.DEFAULT_RECIPES = [
           "Moutarde",
           "Crème liquide"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Sauce à la moutarde"
       },
       {
         "instruction": "Égouttez les carottes et écrasez-les grossièrement à la fourchette avec le beurre, le cumin et le persil. Servez avec l'émincé de dinde nappé de sauce.",
@@ -1627,7 +1677,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/E0DfeN8s2pH17w.png",
+    "image": "img/recettes/curry-vert-poulet-legumes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -1693,7 +1743,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz jasmin"
       },
       {
         "instruction": "Dans une grande sauteuse, faites revenir la pâte de curry dans 1 c. à soupe d'huile pendant 1 min. Ajoutez le poulet et faites dorer 4 min.",
@@ -1701,7 +1752,8 @@ window.DEFAULT_RECIPES = [
           "Pâte de curry",
           "Poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Versez le lait de coco, ajoutez les courgettes et les pois gourmands. Portez à frémissement et laissez cuire 8 min pour garder les légumes croquants.",
@@ -1710,7 +1762,8 @@ window.DEFAULT_RECIPES = [
           "Courgettes",
           "Pois gourmands"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Terminez avec un filet de jus de citron vert et de la coriandre fraîche. Servez avec le riz chaud.",
@@ -1740,7 +1793,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3BPL0ebnWi2dGQ.png",
+    "image": "img/recettes/soupe-repas-thai-crevettes.webp",
     "ingredients": [
       {
         "name": "Crevettes cuites décortiquées",
@@ -1811,7 +1864,8 @@ window.DEFAULT_RECIPES = [
           "Gingembre",
           "200g Vermicelles"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Trempage des vermicelles"
       },
       {
         "instruction": "Dans une grande marmite, faites chauffer la pâte de curry et le gingembre avec 1 c. à soupe d'huile pendant 1 min. Versez le bouillon et le lait de coco.",
@@ -1821,14 +1875,16 @@ window.DEFAULT_RECIPES = [
           "600ml Bouillon",
           "400ml Lait de coco"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Base de curry"
       },
       {
         "instruction": "Ajoutez les champignons émincés dans le bouillon frémissant et laissez cuire 6 minutes.",
         "ingredients": [
           "Champignons"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Ajoutez les crevettes et les pousses d'épinards dans la soupe pour 2 minutes seulement afin de les réchauffer sans les surcuire.",
@@ -1836,7 +1892,8 @@ window.DEFAULT_RECIPES = [
           "400g Crevettes",
           "Pousses d'épinards"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crevettes et épinards"
       },
       {
         "instruction": "Répartissez les vermicelles dans les bols et boîtes de gamelle, versez la soupe brûlante par-dessus et arrosez de jus de citron vert et de coriandre fraîche.",
@@ -1870,7 +1927,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2gjBbsq6Dk0NQA.png",
+    "image": "img/recettes/tortilla-espagnole-pommes-terre-salade.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -1924,7 +1981,8 @@ window.DEFAULT_RECIPES = [
           "Huile d'olive vierge extra",
           "Pommes de terre & Oignon"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Pommes de terre fondantes"
       },
       {
         "instruction": "Dans un saladier, battez les 8 œufs en omelette avec du sel et du poivre. Incorporez les pommes de terre égouttées dans les œufs.",
@@ -1936,7 +1994,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Versez le tout dans la poêle chaude. Laissez cuire 5 min à feu doux, retournez à l'aide d'une assiette et cuisez 3 min sur l'autre face.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson dans la poêle"
       },
       {
         "instruction": "Servez tiède ou froid le lendemain, accompagné d'une belle salade de mâche assaisonnée.",
@@ -1966,7 +2025,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dHL5QLInw08wXA.png",
+    "image": "img/recettes/pates-thon-tomate-olives.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2017,7 +2076,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "360g Pâtes"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Dans une sauteuse, faites dorer l'ail haché avec 1 c. à soupe d'huile d'olive 1 minute. Versez le coulis de tomates, l'origan, du sel et du poivre. Laissez mijoter 8 minutes.",
@@ -2026,7 +2086,8 @@ window.DEFAULT_RECIPES = [
           "600g Coulis de tomates",
           "Origan"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Mijotage du coulis"
       },
       {
         "instruction": "Ajoutez le thon émietté et les olives noires dans la sauce tomate chaude. Remuez 2 minutes pour bien chauffer l'ensemble.",
@@ -2034,7 +2095,8 @@ window.DEFAULT_RECIPES = [
           "280g Thon",
           "60g Olives"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Thon et olives"
       },
       {
         "instruction": "Égouttez les pâtes, versez-les dans la sauteuse avec la sauce, mélangez bien et servez avec une touche de parmesan.",
@@ -2062,7 +2124,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cboYNH6HSQbGKA.png",
+    "image": "img/recettes/frittata-poireaux-champignons-chevre.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -2121,7 +2183,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poireaux & Champignons"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Poireaux et champignons"
       },
       {
         "instruction": "Dans un saladier, fouettez les œufs avec la crème liquide, le persil ciselé, sel et poivre. Incorporez les légumes tiédis.",
@@ -2137,7 +2200,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "150g Chèvre"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Frittata au four"
       },
       {
         "instruction": "Dégustez avec une salade verte croquante.",
@@ -2165,7 +2229,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/NFTA40508hTyKw.png",
+    "image": "img/recettes/lieu-noir-poireaux-fondants-citron.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc",
@@ -2211,7 +2275,8 @@ window.DEFAULT_RECIPES = [
           "4 Poireaux",
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz"
       },
       {
         "instruction": "Faites fondre les poireaux dans une sauteuse avec le beurre à feu doux pendant 10 min jusqu'à consistance fondante. Ajoutez la crème et le jus d'un demi citron. Salez et poivrez.",
@@ -2220,14 +2285,16 @@ window.DEFAULT_RECIPES = [
           "2 c. à soupe Crème",
           "Citron"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Fondue de poireaux"
       },
       {
         "instruction": "Dans une poêle antiadhésive avec un filet d'huile d'olive, faites dorer les filets de lieu noir 3 min de chaque côté. Salez et arrosez d'un filet de citron.",
         "ingredients": [
           "600g Lieu noir"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure du lieu noir"
       },
       {
         "instruction": "Dressez une généreuse couche de fondue de poireaux, déposez le poisson dessus et servez avec le riz.",
@@ -2253,7 +2320,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7S1p17ZCeIeyqQ.png",
+    "image": "img/recettes/hachis-parmentier-patate-douce.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -2304,7 +2371,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "800g Patates douces"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des patates douces"
       },
       {
         "instruction": "Faites revenir l'oignon et le bœuf haché dans une poêle 5 min. Ajoutez le coulis de tomates, du sel, du poivre et laissez réduire 3 min.",
@@ -2313,7 +2381,8 @@ window.DEFAULT_RECIPES = [
           "1 Oignon",
           "200g Coulis"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Revenu du bœuf haché"
       },
       {
         "instruction": "Égouttez les patates douces et écrasez-les en purée avec le beurre, le lait, sel et noix de muscade.",
@@ -2328,7 +2397,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "50g Fromage râpé"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Gratin sous le grill"
       }
     ],
     "seasons": [
@@ -2349,7 +2419,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2M9UR00rF4njDA.png",
+    "image": "img/recettes/curry-oeufs-durs-tomates-coco.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -2406,14 +2476,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "8 Œufs"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Cuisson des œufs durs"
       },
       {
         "instruction": "Cuisez le riz basmati en parallèle.",
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Faites dorer l'oignon, l'ail et le gingembre 3 min avec 1 c. à soupe d'huile. Ajoutez le curry et laissez torréfier 1 min.",
@@ -2422,7 +2494,8 @@ window.DEFAULT_RECIPES = [
           "Ail & Gingembre",
           "Épices"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Torréfaction du curry"
       },
       {
         "instruction": "Versez la pulpe de tomates et le lait de coco. Laissez mijoter 8 minutes à feu doux pour que la sauce épaississe bien.",
@@ -2430,14 +2503,16 @@ window.DEFAULT_RECIPES = [
           "400g Tomates",
           "200ml Lait de coco"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Mijotage de la sauce"
       },
       {
         "instruction": "Coupez les œufs durs en deux dans le sens de la longueur, déposez-les délicatement dans la sauce pour 2 minutes d'imprégnation et servez avec le riz.",
         "ingredients": [
           "Œufs durs"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Œufs dans la sauce"
       }
     ],
     "seasons": [
@@ -2459,7 +2534,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hgH4y6Peixct9g.png",
+    "image": "img/recettes/pates-poulet-champignons-creme-ail.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2510,14 +2585,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "350g Pâtes"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Dans une grande sauteuse, faites dorer le poulet 5 min avec un filet d'huile d'olive. Réservez.",
         "ingredients": [
           "500g Poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans la même sauteuse, faites sauter les champignons et l'ail pendant 5 min à feu vif jusqu'à belle coloration.",
@@ -2525,14 +2602,16 @@ window.DEFAULT_RECIPES = [
           "350g Champignons",
           "3 gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté des champignons"
       },
       {
         "instruction": "Remettez le poulet, versez la crème liquide, salez, poivrez et laissez mijoter 3 min.",
         "ingredients": [
           "200ml Crème"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées dans la sauteuse, mélangez avec le persil et le parmesan et servez bien chaud.",
@@ -2560,7 +2639,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/5RvGruoVoQFhsA.png",
+    "image": "img/recettes/poelee-dinde-courgettes-parmesan.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -2605,14 +2684,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "250g Semoule"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos de la semoule"
       },
       {
         "instruction": "Dans une grande poêle, saisissez les dés de dinde 5 min à feu vif avec un trait d'huile. Réservez.",
         "ingredients": [
           "550g Dinde"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Saisie de la dinde"
       },
       {
         "instruction": "Dans la même poêle, faites sauter les courgettes et l'ail avec les herbes de Provence pendant 7 min pour qu'elles restent légèrement croquantes.",
@@ -2621,14 +2702,16 @@ window.DEFAULT_RECIPES = [
           "Ail",
           "Herbes"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Sauté des courgettes"
       },
       {
         "instruction": "Remettez la dinde, saupoudrez de parmesan, mélangez 1 minute et dressez avec la semoule.",
         "ingredients": [
           "40g Parmesan"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Dinde et parmesan"
       }
     ],
     "seasons": [
@@ -2649,7 +2732,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hwd0M1GM0fkgjA.png",
+    "image": "img/recettes/bowl-falafels-carottes-houmous.webp",
     "ingredients": [
       {
         "name": "Falafels prêts à dorer",
@@ -2708,21 +2791,24 @@ window.DEFAULT_RECIPES = [
           "4 Carottes",
           "Cumin"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des carottes"
       },
       {
         "instruction": "Faites cuire le boulghour 8 min à l'eau bouillante salée.",
         "ingredients": [
           "240g Boulghour"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du boulghour"
       },
       {
         "instruction": "Faites dorer les falafels 5 min dans une petite poêle avec une goutte d'huile pour qu'ils soient bien croustillants.",
         "ingredients": [
           "16 Falafels"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des falafels"
       },
       {
         "instruction": "Dressez vos assiettes et boîtes : lit de boulghour et roquette, carottes rôties, 4 falafels par portion et une belle cuillère de houmous.",
@@ -2753,7 +2839,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/q4wEEF6zSCC0tA.png",
+    "image": "img/recettes/saumon-pates-epinards-citron.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -2798,14 +2884,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "360g Tagliatelles"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des tagliatelles"
       },
       {
         "instruction": "Dans une poêle avec un filet d'huile d'olive, saisissez les cubes de saumon 3 min. Réservez-les pour éviter de trop les cuire.",
         "ingredients": [
           "450g Saumon"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saisie du saumon"
       },
       {
         "instruction": "Dans la même poêle, versez les pousses d'épinards et remuez 2 min jusqu'à ce qu'elles tombent. Versez la crème et le jus de citron, salez et poivrez.",
@@ -2814,14 +2902,16 @@ window.DEFAULT_RECIPES = [
           "200ml Crème",
           "Citron"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Fonte des épinards"
       },
       {
         "instruction": "Incorporez les pâtes égouttées et les cubes de saumon dans la sauce. Mélangez délicatement 1 minute et parsemez d'aneth.",
         "ingredients": [
           "Aneth"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes et saumon"
       }
     ],
     "seasons": [
@@ -2841,7 +2931,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/HvnUf07GJ289mA.png",
+    "image": "img/recettes/curry-lentilles-corail-potimarron.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -2900,7 +2990,8 @@ window.DEFAULT_RECIPES = [
           "1 Oignon",
           "Pâte de curry"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Suée de l'oignon"
       },
       {
         "instruction": "Ajoutez les cubes de potimarron, les lentilles corail rincées, le lait de coco et 250 ml d'eau. Couvrez et laissez mijoter 15 min.",
@@ -2908,14 +2999,16 @@ window.DEFAULT_RECIPES = [
           "250g Lentilles",
           "400ml Lait de coco"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du potimarron"
       },
       {
         "instruction": "Faites cuire le riz basmati.",
         "ingredients": [
           "240g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Servez le curry avec le riz et saupoudrez de graines de courge croquantes.",
@@ -2943,7 +3036,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/v0zqTSVuaB1FTg.png",
+    "image": "img/recettes/escalopes-dinde-milanaise-haricots.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -3000,7 +3093,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600g Haricots verts"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Cuisson des haricots verts"
       },
       {
         "instruction": "Mélangez la chapelure et le parmesan dans une assiette creuse. Battez l'œuf dans une seconde assiette.",
@@ -3016,7 +3110,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Escalopes de dinde"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Dorure de l'escalope"
       },
       {
         "instruction": "Dans une seconde poêle, faites sauter les haricots égouttés avec l'ail haché et le persil pendant 3 min.",
@@ -3024,7 +3119,8 @@ window.DEFAULT_RECIPES = [
           "Ail",
           "Persil"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Sauté des haricots"
       },
       {
         "instruction": "Servez les escalopes croustillantes avec un quartier de citron et les haricots verts persillés.",
@@ -3051,7 +3147,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qfThiyHA61HpSQ.png",
+    "image": "img/recettes/wok-crevettes-brocolis-aigre-doux.webp",
     "ingredients": [
       {
         "name": "Crevettes cuites décortiquées",
@@ -3108,14 +3204,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Nouilles"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Faites sauter les fleurettes de brocolis dans un wok avec 2 cuillères d'eau et un filet d'huile 5 min à couvert.",
         "ingredients": [
           "2 têtes de Brocolis"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Étuvée des brocolis"
       },
       {
         "instruction": "Ajoutez l'ail, le gingembre et les crevettes dans le wok, remuez vivement 2 min.",
@@ -3123,14 +3221,16 @@ window.DEFAULT_RECIPES = [
           "400g Crevettes",
           "Ail & Gingembre"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crevettes au gingembre"
       },
       {
         "instruction": "Ajoutez les nouilles cuites, la sauce soja et le miel. Faites sauter 2 min pour caraméliser légèrement l'ensemble.",
         "ingredients": [
           "Sauce soja & Miel"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage des nouilles"
       },
       {
         "instruction": "Parsemez de graines de sésame et servez immédiatement.",
@@ -3158,7 +3258,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/tPOGWvl65k.png",
+    "image": "img/recettes/papillote-saumon-legumes-croquants.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -3225,14 +3325,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Fermez hermétiquement les papillotes et enfournez pour 15 minutes.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Papillotes au four"
       },
       {
         "instruction": "Pendant ce temps, cuisez le riz ou les pommes de terre.",
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz ou pommes"
       },
       {
         "instruction": "Ouvrez délicatement les papillotes et servez avec leur jus parfumé.",
@@ -3257,7 +3359,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0NpvOLWRE1JMyA.png",
+    "image": "img/recettes/gratin-chou-fleur-pommes-terre-comte.webp",
     "ingredients": [
       {
         "name": "Chou-fleur frais",
@@ -3314,7 +3416,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites précuire le chou-fleur et les pommes de terre 8 min dans de l'eau bouillante salée pour accélérer la cuisson.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Précuisson du chou-fleur"
       },
       {
         "instruction": "Frottez un plat à gratin avec la gousse d'ail coupée. Disposez les légumes égouttés.",
@@ -3336,7 +3439,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez 15 minutes jusqu'à ce que le dessus soit parfaitement doré et gratiné.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Dessus gratiné"
       }
     ],
     "seasons": [
@@ -3357,7 +3461,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UXjpOZ7o1Ik3ng.png",
+    "image": "img/recettes/boulettes-boeuf-sauce-tomate-spaghetti.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -3424,7 +3528,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Boulettes formées"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des boulettes"
       },
       {
         "instruction": "Ajoutez l'ail haché et la pulpe de tomates. Couvrez et laissez mijoter 12 min à feu doux pour que la sauce s'imprègne bien des sucs de viande.",
@@ -3432,14 +3537,16 @@ window.DEFAULT_RECIPES = [
           "600g Tomates",
           "2 gousses d'ail"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Mijotage de la pulpe"
       },
       {
         "instruction": "En parallèle, faites cuire les spaghettis al dente à l'eau bouillante salée.",
         "ingredients": [
           "350g Spaghettis"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Spaghettis al dente"
       },
       {
         "instruction": "Dressez les spaghettis nappés de sauce tomate et de boulettes, saupoudrez de parmesan.",
@@ -3467,7 +3574,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/90EHnNted3HK1A.png",
+    "image": "img/recettes/wok-dinde-poivrons-cajou.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde fraîches",
@@ -3518,21 +3625,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Faites griller les noix de cajou à sec dans une poêle chaude pendant 2 min jusqu'à légère coloration. Réservez.",
         "ingredients": [
           "50g Noix de cajou"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Noix de cajou grillées"
       },
       {
         "instruction": "Dans la même poêle avec un trait d'huile, saisissez les dés de dinde 4 min à feu vif. Réservez.",
         "ingredients": [
           "550g Dinde"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Saisie de la dinde"
       },
       {
         "instruction": "Faites sauter les poivrons et l'oignon 5 min à feu vif. Versez la sauce soja et le miel.",
@@ -3542,14 +3652,16 @@ window.DEFAULT_RECIPES = [
           "Sauce soja",
           "Miel"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté des poivrons"
       },
       {
         "instruction": "Remettez la dinde et les noix de cajou, mélangez 1 minute et servez avec le riz.",
         "ingredients": [
           "Noix de cajou"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Retour de la dinde"
       }
     ],
     "seasons": [
@@ -3570,7 +3682,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QtWYOqgjvy.png",
+    "image": "img/recettes/chakchouka-verte-epinards-courgettes-feta.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -3635,7 +3747,8 @@ window.DEFAULT_RECIPES = [
           "Courgettes",
           "Cumin"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Sauté des courgettes"
       },
       {
         "instruction": "Ajoutez l'ail et les pousses d'épinards en plusieurs fois. Laissez-les fondre 3 min. Salez et poivrez.",
@@ -3643,7 +3756,8 @@ window.DEFAULT_RECIPES = [
           "300g Épinards",
           "2 gousses d'ail"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Fonte des épinards"
       },
       {
         "instruction": "Creusez des petits nids dans les légumes et cassez les 6 œufs dedans. Parsemez la feta émiettée tout autour.",
@@ -3658,7 +3772,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pain"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des blancs"
       }
     ],
     "seasons": [
@@ -3680,7 +3795,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/b3jI4bNqu0SGkw.png",
+    "image": "img/recettes/curry-colin-coco-petits-pois.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc",
@@ -3731,7 +3846,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz jasmin"
       },
       {
         "instruction": "Faites suer l'oignon dans une sauteuse 2 min avec un filet d'huile. Ajoutez la pâte de curry.",
@@ -3739,7 +3855,8 @@ window.DEFAULT_RECIPES = [
           "1 Oignon",
           "Pâte de curry"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Suée de l'oignon"
       },
       {
         "instruction": "Versez le lait de coco et les petits pois. Portez à frémissement pendant 5 min.",
@@ -3747,14 +3864,16 @@ window.DEFAULT_RECIPES = [
           "400ml Lait de coco",
           "250g Petits pois"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des petits pois"
       },
       {
         "instruction": "Coupez les filets de colin en gros morceaux et plongez-les dans la sauce. Laissez pocher à feu doux pendant 5 min sans remuer trop fort pour ne pas les briser.",
         "ingredients": [
           "600g Colin"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Pochage du colin"
       },
       {
         "instruction": "Arrosez de jus de citron vert et servez avec le riz chaud.",
@@ -3781,7 +3900,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/F9JX0kBFynW0ZA.png",
+    "image": "img/recettes/penne-poulet-citron-romarin.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -3832,7 +3951,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "350g Penne"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des penne"
       },
       {
         "instruction": "Dans une grande poêle avec l'huile d'olive, saisissez les dés de poulet avec le romarin et le zeste de citron pendant 5 min.",
@@ -3841,21 +3961,24 @@ window.DEFAULT_RECIPES = [
           "Romarin",
           "Citron"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Saisie du poulet"
       },
       {
         "instruction": "Ajoutez les courgettes et poursuivez la cuisson 6 min à feu vif jusqu'à ce qu'elles soient tendres et dorées.",
         "ingredients": [
           "2 Courgettes"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Versez le jus de citron, incorporez les pâtes égouttées et le parmesan. Mélangez 1 minute et servez.",
         "ingredients": [
           "40g Parmesan"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes au parmesan"
       }
     ],
     "seasons": [
@@ -3877,7 +4000,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/u3Bo0Bb4Fp45Kw.png",
+    "image": "img/recettes/saute-porc-caramel-poivrons.webp",
     "ingredients": [
       {
         "name": "Filet de porc",
@@ -3928,14 +4051,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz"
       },
       {
         "instruction": "Dans une sauteuse chaude avec 1 c. à soupe d'huile, faites sauter les lamelles de porc 4 min à feu vif. Réservez.",
         "ingredients": [
           "550g Porc"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Saisie du porc"
       },
       {
         "instruction": "Dans la même poêle, faites revenir l'oignon et les poivrons pendant 5 min.",
@@ -3943,7 +4068,8 @@ window.DEFAULT_RECIPES = [
           "1 Oignon",
           "2 Poivrons"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté des poivrons"
       },
       {
         "instruction": "Versez le sucre roux et la sauce soja pour créer un caramel rapide. Remettez la viande et remuez vivement 2 min pour bien la laquer.",
@@ -3951,7 +4077,8 @@ window.DEFAULT_RECIPES = [
           "Sauce soja & Sucre",
           "Viande"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage de la viande"
       },
       {
         "instruction": "Parsemez de sésame et servez chaud avec le riz.",
@@ -3978,7 +4105,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/R5KPUdQPrD.png",
+    "image": "img/recettes/risotto-poireaux-chevre-noix.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -4031,21 +4158,24 @@ window.DEFAULT_RECIPES = [
           "1 Échalote",
           "20g Beurre"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Fondue de poireaux"
       },
       {
         "instruction": "Ajoutez le riz arborio et mélangez 1 minute jusqu'à ce qu'il devienne translucide.",
         "ingredients": [
           "300g Riz"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Nacrage du riz arborio"
       },
       {
         "instruction": "Versez le bouillon chaud louche après louche pendant 15 minutes en remuant régulièrement jusqu'à absorption complète.",
         "ingredients": [
           "800ml Bouillon"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Absorption du bouillon"
       },
       {
         "instruction": "Hors du feu, incorporez le chèvre frais qui va fondre et apporter une texture crémeuse. Poivrez bien.",
@@ -4079,7 +4209,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Yn8Ru0N7wG6nIw.png",
+    "image": "img/recettes/bowl-cajun-poulet-haricots-avocat.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -4130,7 +4260,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280g Riz"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Enrobez les lamelles de poulet avec les épices cajun et 1 c. à soupe d'huile d'olive.",
@@ -4145,7 +4276,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poulet mariné"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Saisie du poulet"
       },
       {
         "instruction": "Réchauffez rapidement les haricots noirs et le maïs 2 min dans la poêle.",
@@ -4153,7 +4285,8 @@ window.DEFAULT_RECIPES = [
           "Haricots noirs",
           "Maïs"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Haricots noirs et maïs"
       },
       {
         "instruction": "Dressez vos boîtes : riz, haricots, maïs, poulet cajun et lamelles d'avocat arrosées de jus de citron vert.",
@@ -4183,7 +4316,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/kQ7Gv2az64GhFA.png",
+    "image": "img/recettes/quiche-sans-pate-poireaux-jambon.webp",
     "ingredients": [
       {
         "name": "Œufs frais",
@@ -4234,7 +4367,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "3 Poireaux"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Fondue de poireaux"
       },
       {
         "instruction": "Dans un saladier, fouettez les œufs avec la farine, puis délayez progressivement avec le lait pour éviter les grumeaux. Salez, poivrez et ajoutez une pincée de muscade.",
@@ -4258,7 +4392,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "35g Emmental"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson de la quiche"
       },
       {
         "instruction": "Servez chaud le soir et froid en boîte pour la gamelle du lendemain avec une salade verte.",
@@ -4287,7 +4422,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/1BUqK8Ft80VKPQ.png",
+    "image": "img/recettes/soupe-repas-butternut-carottes-croutons.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -4346,7 +4481,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Portez à ébullition, couvrez et laissez cuire 15 minutes jusqu'à ce que les légumes soient très tendres.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson des légumes"
       },
       {
         "instruction": "Pendant ce temps, coupez le pain en dés et faites-les dorer dans une poêle avec 1 c. à soupe d'huile d'olive pour préparer les croûtons croustillants.",
@@ -4354,7 +4490,8 @@ window.DEFAULT_RECIPES = [
           "4 tranches Pain",
           "Huile d'olive"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Croûtons de pain"
       },
       {
         "instruction": "Mixez le velouté au mixeur plongeant avec la crème fraîche, sel et poivre jusqu'à consistance soyeuse.",
@@ -4390,7 +4527,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eAmS77DXV8U79g.png",
+    "image": "img/recettes/nouilles-soba-saumon-brocolis-teriyaki.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -4441,7 +4578,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 têtes Brocolis"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des brocolis"
       },
       {
         "instruction": "Faites cuire les nouilles soba 4 min à l'eau bouillante, égouttez-les et rincez-les à l'eau froide avec un trait d'huile de sésame.",
@@ -4449,14 +4587,16 @@ window.DEFAULT_RECIPES = [
           "280g Nouilles soba",
           "Huile de sésame"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles soba"
       },
       {
         "instruction": "Dans une grande poêle, saisissez les pavés de saumon 3 min de chaque côté, puis émiettez-les grossièrement en gros morceaux.",
         "ingredients": [
           "4 Pavés de saumon"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Saisie du saumon"
       },
       {
         "instruction": "Versez la sauce soja et le miel dans la poêle pour laquer le saumon, ajoutez les nouilles soba et les fleurettes de brocolis.",
@@ -4465,14 +4605,16 @@ window.DEFAULT_RECIPES = [
           "Miel",
           "Brocolis"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage du saumon"
       },
       {
         "instruction": "Faites sauter 1 minute à feu vif pour réchauffer et parsemez de graines de sésame.",
         "ingredients": [
           "Graines de sésame"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauté pour réchauffer"
       }
     ],
     "seasons": [
@@ -4492,7 +4634,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MHqaVeCqrXr6mw.png",
+    "image": "img/recettes/gnocchis-cremeux-lardons-champignons.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -4545,14 +4687,16 @@ window.DEFAULT_RECIPES = [
           "300g Champignons",
           "2 gousses d'ail"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Dans la même poêle bien chaude, versez les gnocchis et faites-les dorer à feu vif pendant 6 à 7 minutes en remuant régulièrement pour qu'ils soient croustillants à l'extérieur et moelleux à cœur.",
         "ingredients": [
           "600g Gnocchis"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Dorure des gnocchis"
       },
       {
         "instruction": "Ajoutez les champignons émincés et l'ail dans la poêle avec les gnocchis. Poursuivez la cuisson 4 minutes à feu moyen.",
@@ -4560,7 +4704,8 @@ window.DEFAULT_RECIPES = [
           "Champignons",
           "Ail"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Baissez le feu au minimum. Incorporez la crème fraîche, le parmesan et remettez les lardons croustillants. Mélangez délicatement 1 minute pour que la sauce nappe les gnocchis.",
@@ -4569,7 +4714,8 @@ window.DEFAULT_RECIPES = [
           "40g Parmesan",
           "Lardons"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauce aux lardons"
       },
       {
         "instruction": "Dressez les assiettes et vos gamelles du lendemain, parsemez de ciboulette ciselée et d'un tour de moulin à poivre.",
@@ -4597,7 +4743,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/SnuQhlGqDYM0yQ.png",
+    "image": "img/recettes/pates-poireaux-lardons-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -4656,7 +4802,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200g Lardons fumés"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Ajoutez les poireaux émincés et les échalotes dans la sauteuse avec les lardons. Couvrez et laissez fondre à feu doux pendant 10 minutes en remuant de temps en temps.",
@@ -4664,14 +4811,16 @@ window.DEFAULT_RECIPES = [
           "Poireaux",
           "Échalotes"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Fondue des poireaux"
       },
       {
         "instruction": "Pendant que les poireaux fondent, plongez les pâtes dans l'eau bouillante et faites-les cuire selon le temps indiqué (environ 9 minutes pour al dente).",
         "ingredients": [
           "350g Pâtes"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Dans la sauteuse de poireaux, ajoutez la crème fraîche, la moutarde à l'ancienne, le parmesan et une louche d'eau de cuisson des pâtes. Égouttez les pâtes, jetez-les dans la sauce et enrobez bien le tout.",
@@ -4680,7 +4829,8 @@ window.DEFAULT_RECIPES = [
           "1 c. à café Moutarde",
           "40g Parmesan"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce à la moutarde"
       }
     ],
     "seasons": [
@@ -4701,7 +4851,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/iYt5LapQNrCuxQ.png",
+    "image": "img/recettes/poelee-campagnarde-pommes-de-terre-lardons.webp",
     "ingredients": [
       {
         "name": "Pommes de terre fraîches",
@@ -4761,7 +4911,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200g Lardons fumés"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Dans la même poêle avec le beurre et les sucs des lardons, mettez les dés de pommes de terre. Faites rissoler à feu vif 5 min en remuant pour bien les dorer.",
@@ -4769,14 +4920,16 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Beurre"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Pommes de terre rissolées"
       },
       {
         "instruction": "Baissez à feu moyen, ajoutez les oignons émincés, salez légèrement, poivrez, couvrez et laissez cuire 12 à 14 minutes jusqu'à ce que les pommes de terre soient fondantes à cœur.",
         "ingredients": [
           "Oignons émincés"
         ],
-        "timerMinutes": 13
+        "timerMinutes": 13,
+        "timerLabel": "Cuisson des oignons"
       },
       {
         "instruction": "Ajoutez l'ail haché, remettez les lardons croustillants et poursuivez 2 minutes à feu vif sans couvrir pour retrouver du croustillant. Parsemez de persil frais et servez avec la salade verte.",
@@ -4785,7 +4938,8 @@ window.DEFAULT_RECIPES = [
           "Persil",
           "Salade verte"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Croustillant final"
       }
     ],
     "seasons": [
@@ -4806,7 +4960,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/GNulDBHcgEZDIg.png",
+    "image": "img/recettes/poulet-cremeux-champignons-moutarde.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -4867,7 +5021,8 @@ window.DEFAULT_RECIPES = [
           "Poulet",
           "Beurre"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Saisie du poulet"
       },
       {
         "instruction": "Dans la même sauteuse, faites revenir les échalotes et les champignons pendant 6 minutes à feu moyen jusqu'à ce qu'ils aient rendu leur eau et dorent gentiment.",
@@ -4875,14 +5030,16 @@ window.DEFAULT_RECIPES = [
           "Échalotes",
           "Champignons"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Échalotes et champignons"
       },
       {
         "instruction": "Lancez la cuisson du riz basmati dans une casserole d'eau bouillante salée.",
         "ingredients": [
           "280g Riz basmati"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Remettez le poulet dans la sauteuse avec les champignons, ajoutez la moutarde à l'ancienne et la crème fraîche. Baissez le feu, salez, poivrez et laissez mijoter doucement 4 minutes pour lier la sauce.",
@@ -4890,7 +5047,8 @@ window.DEFAULT_RECIPES = [
           "4 c. à soupe Crème",
           "2 c. à soupe Moutarde"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Mijotage de la sauce"
       }
     ],
     "seasons": [
@@ -4910,7 +5068,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/w5uYlyjrp0DNvw.png",
+    "image": "img/recettes/poulet-curry-coco-poivrons.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -4977,7 +5135,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poulet"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Faites suer l'oignon, l'ail et les poivrons pendant 5 minutes. Incorporez la pâte de curry doux et mélangez 1 minute pour libérer les arômes.",
@@ -4987,14 +5146,16 @@ window.DEFAULT_RECIPES = [
           "Ail",
           "Pâte de curry"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Suée des poivrons"
       },
       {
         "instruction": "Versez le lait de coco, remettez les morceaux de poulet, salez et laissez mijoter 10 minutes à feu moyen à petits bouillons.",
         "ingredients": [
           "400ml Lait de coco"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Cuisez le riz en parallèle. Servez le curry bien nappé sur le riz avec des feuilles de coriandre fraîche.",
@@ -5002,7 +5163,8 @@ window.DEFAULT_RECIPES = [
           "280g Riz",
           "Coriandre"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz"
       }
     ],
     "seasons": [
@@ -5022,7 +5184,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/VkhjRdW0jKfadg.png",
+    "image": "img/recettes/emince-porc-caramel-carottes-riz.webp",
     "ingredients": [
       {
         "name": "Filet de porc",
@@ -5091,14 +5253,16 @@ window.DEFAULT_RECIPES = [
           "Carottes",
           "Oignon"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Glaçage des carottes"
       },
       {
         "instruction": "Poussez les carottes sur le côté, ajoutez le porc émincé et saisissez à feu vif pendant 4 minutes jusqu'à ce qu'il soit bien doré.",
         "ingredients": [
           "Porc"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Saisie du porc"
       },
       {
         "instruction": "Versez le mélange miel-soja, laissez bouillonner 2 minutes pour caraméliser la viande et laquer les carottes. Servez chaud avec le riz cuit et parsemez de graines de sésame.",
@@ -5107,7 +5271,8 @@ window.DEFAULT_RECIPES = [
           "280g Riz",
           "Graines de sésame"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage des carottes"
       }
     ],
     "seasons": [
@@ -5130,7 +5295,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/o0kACXjkr2lBBQ.png",
+    "image": "img/recettes/risotto-cremeux-lardons-petits-pois-parmesan.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -5182,7 +5347,8 @@ window.DEFAULT_RECIPES = [
           "900ml Bouillon",
           "200g Lardons fumés"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Dans la même sauteuse avec 15g de beurre, faites suer l'oignon émincé 2 minutes. Ajoutez le riz à risotto et nacrez-le 2 minutes jusqu'à ce qu'il devienne translucide.",
@@ -5191,21 +5357,24 @@ window.DEFAULT_RECIPES = [
           "1 Oignon",
           "15g Beurre"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Nacrage du risotto"
       },
       {
         "instruction": "Versez une première louche de bouillon chaud. Remuez et laissez absorber à feu moyen. Continuez à ajouter le bouillon louche après louche pendant 15 minutes.",
         "ingredients": [
           "Bouillon chaud"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Absorption du bouillon"
       },
       {
         "instruction": "À 5 minutes de la fin, incorporez les petits pois dans le risotto pour qu'ils restent bien verts et tendres.",
         "ingredients": [
           "200g Petits pois"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Petits pois au risotto"
       },
       {
         "instruction": "Hors du feu, incorporez le reste de beurre (15g), le parmesan râpé et les lardons dorés. Couvrez 2 minutes pour obtenir la texture crémeuse parfaite.",
@@ -5214,7 +5383,8 @@ window.DEFAULT_RECIPES = [
           "15g Beurre",
           "Lardons"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Fonte du parmesan"
       }
     ],
     "seasons": [
@@ -5235,7 +5405,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3ZXBekXRhiSqqg.png",
+    "image": "img/recettes/poulet-roti-express-patates-douces-courgettes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5296,7 +5466,8 @@ window.DEFAULT_RECIPES = [
           "Poulet",
           "1 c. à café Paprika"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans la même poêle avec le reste d'huile, versez les dés de patates douces et l'oignon émincé. Faites dorer 5 minutes à feu vif.",
@@ -5304,7 +5475,8 @@ window.DEFAULT_RECIPES = [
           "Patates douces",
           "1 Oignon rouge"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Patates douces et oignon"
       },
       {
         "instruction": "Ajoutez les courgettes, le reste de paprika, 3 c. à soupe d'eau, salez, couvrez et laissez cuire 10 minutes à feu moyen jusqu'à ce que les légumes soient fondants.",
@@ -5312,14 +5484,16 @@ window.DEFAULT_RECIPES = [
           "Courgettes",
           "Paprika"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Remettez le poulet dans la poêle 2 minutes pour réchauffer. Servez dans les assiettes et boîtes gamelles, émiettez la feta par-dessus.",
         "ingredients": [
           "100g Feta"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poulet réchauffé"
       }
     ],
     "seasons": [
@@ -5340,7 +5514,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Kn91t0cE2Z397w.png",
+    "image": "img/recettes/saucisses-toulouse-lentilles-vertes-carottes.webp",
     "ingredients": [
       {
         "name": "Saucisses de Toulouse ou fumées",
@@ -5406,14 +5580,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Portez à ébullition, couvrez et laissez mijoter 22 minutes à petits bouillons. Salez seulement 5 minutes avant la fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 22
+        "timerMinutes": 22,
+        "timerLabel": "Petits bouillons"
       },
       {
         "instruction": "En parallèle, faites griller les saucisses de Toulouse dans une poêle sans matière grasse à feu moyen pendant 12 à 15 minutes en les retournant régulièrement pour qu'elles soient bien dorées.",
         "ingredients": [
           "4 Saucisses de Toulouse"
         ],
-        "timerMinutes": 14
+        "timerMinutes": 14,
+        "timerLabel": "Grillade des saucisses"
       },
       {
         "instruction": "Égouttez les lentilles s'il reste un peu d'eau, retirez le bouquet garni, ajoutez une noisette de beurre. Servez les saucisses chaudes sur les lentilles avec une pointe de moutarde.",
@@ -5441,7 +5617,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/FuebuByFK0aFxg.png",
+    "image": "img/recettes/poulet-facon-cesar-croustillant.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -5510,14 +5686,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pain en dés"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Croûtons de pain"
       },
       {
         "instruction": "Dans la même poêle, faites cuire les aiguillettes de poulet pané 4 minutes de chaque côté à feu moyen jusqu'à ce qu'elles soient bien croustillantes et dorées.",
         "ingredients": [
           "Poulet pané"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du poulet pané"
       },
       {
         "instruction": "Composez les assiettes et boîtes avec la salade, le poulet croustillant tranché, les croûtons, les copeaux de parmesan et la sauce César.",
@@ -5545,7 +5723,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/zCYcRoRqyihV0Q.png",
+    "image": "img/recettes/saute-boeuf-oignons-caramelises-puree.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -5597,7 +5775,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Gros sel"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Émincez finement les 3 oignons jaunes. Dans une grande sauteuse, faites fondre 20g de beurre avec un filet d'huile d'olive à feu moyen. Ajoutez les oignons et laissez-les suer et caraméliser doucement pendant 15 minutes en remuant souvent pour qu'ils deviennent confits et dorés.",
@@ -5606,7 +5785,8 @@ window.DEFAULT_RECIPES = [
           "Beurre",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Oignons caramélisés"
       },
       {
         "instruction": "Déglacez les oignons caramélisés avec 1 cuillère à soupe de vinaigre balsamique et la sauce soja. Laissez réduire 2 minutes pour obtenir un jus sirupeux et brillant. Réservez les oignons sur une assiette chaude.",
@@ -5614,7 +5794,8 @@ window.DEFAULT_RECIPES = [
           "Vinaigre balsamique ou cidre",
           "Sauce soja salée"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Réduction du balsamique"
       },
       {
         "instruction": "Égouttez les pommes de terre. Écrasez-les au presse-purée en incorporant le reste de beurre (20g), le lait chaud et une pincée de noix de muscade. Rectifiez l'assaisonnement sel et poivre jusqu'à obtenir une texture soyeuse et fondante.",
@@ -5630,7 +5811,8 @@ window.DEFAULT_RECIPES = [
           "Bavette ou rumsteck de bœuf",
           "Persil frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saisie du bœuf"
       }
     ],
     "seasons": [
@@ -5654,7 +5836,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XohONptLQtWCzw.png",
+    "image": "img/recettes/blanquette-veau-traditionnelle-riz-pilaf.webp",
     "ingredients": [
       {
         "name": "Veau (blanquette)",
@@ -5726,7 +5908,8 @@ window.DEFAULT_RECIPES = [
           "Poireaux",
           "Oignon jaune"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Écumage du veau"
       },
       {
         "instruction": "Ajoutez dans la cocotte le blanc de poireau, les carottes, les gousses d'ail écrasées, le bouquet garni (thym, laurier), du gros sel et du poivre en grains. Couvrez et laissez mijoter à feu doux pendant 25 minutes.",
@@ -5734,7 +5917,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Bouillon de volaille ou légumes"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Mijotage des carottes"
       },
       {
         "instruction": "Pendant ce temps, nettoyez les champignons et coupez-les en quatre. Faites-les sauter à la poêle avec 15g de beurre à feu vif pendant 6 minutes jusqu'à ce qu'ils soient joliment dorés. Réservez. Lancez la cuisson du riz pilaf dans une casserole couverte pendant 12 minutes.",
@@ -5743,7 +5927,8 @@ window.DEFAULT_RECIPES = [
           "Beurre",
           "Riz jasmin / thaï"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz pilaf"
       },
       {
         "instruction": "Préparez le roux velouté : dans une casserole, faites fondre 25g de beurre, ajoutez la farine d'un coup et fouettez 1 minute à feu moyen. Versez progressivement 400ml du bouillon de cuisson du veau tout en fouettant jusqu'à ce que la sauce épaississe en un velouté soyeux.",
@@ -5751,7 +5936,8 @@ window.DEFAULT_RECIPES = [
           "Beurre",
           "Farine de blé ou fécule de maïs"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Roux velouté"
       },
       {
         "instruction": "Liaison gourmande hors du feu : dans un bol, mélangez le jaune d'œuf, la crème fraîche épaisse et le jus d'un demi-citron. Incorporez ce mélange à la sauce chaude en fouettant vivement sans faire bouillir. Nappez le veau, les carottes et les champignons avec la sauce veloutée et parsemez de persil frais ciselé.",
@@ -5781,7 +5967,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Foc0JXcPQjVppg.png",
+    "image": "img/recettes/boeuf-bourguignon-traditionnel-champignons.webp",
     "ingredients": [
       {
         "name": "Bœuf à mijoter (paleron ou gîte)",
@@ -5852,7 +6038,8 @@ window.DEFAULT_RECIPES = [
           "Oignon jaune",
           "Carotte"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Rissolage des lardons"
       },
       {
         "instruction": "Dans la graisse des lardons chaude avec 1 cuillère d'huile, saisissez les morceaux de bœuf à feu vif par petites quantités pour obtenir une belle coloration brune sur toutes les faces (les sucs de cuisson donneront toute la profondeur de la sauce). Salez et poivrez.",
@@ -5860,7 +6047,8 @@ window.DEFAULT_RECIPES = [
           "Paleron, gîte ou sauté de bœuf",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Saisie du bœuf"
       },
       {
         "instruction": "Remettez tous les morceaux de viande dans la cocotte, ajoutez les oignons émincés et l'ail écrasé. Faites suer 3 minutes. Saupoudrez avec les 2 cuillères à soupe de farine (le singer), remuez bien pour enrober la viande et laissez torréfier 1 minute.",
@@ -5868,7 +6056,8 @@ window.DEFAULT_RECIPES = [
           "Farine de blé ou fécule de maïs",
           "Gousses d'ail"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Suée des oignons"
       },
       {
         "instruction": "Déglacez la cocotte en grattant le fond avec les 250ml de vin rouge de cuisine, puis versez le bouillon de bœuf chaud et la cuillère de concentré de tomate. Ajoutez le thym et le laurier. Portez à frémissement, couvrez hermétiquement et laissez mijoter à feu très doux pendant 30 minutes.",
@@ -5877,7 +6066,8 @@ window.DEFAULT_RECIPES = [
           "Bouillon de volaille ou légumes",
           "Concentré de tomate"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Mijotage du bœuf"
       },
       {
         "instruction": "Dans une poêle, faites dorer les champignons de Paris coupés en quartiers dans une noisette de beurre pendant 6 minutes. Incorporez les champignons et les lardons dorés dans la cocotte 5 minutes avant la fin de cuisson pour parfaire la liaison. Servez fumant avec des pommes de terre vapeur ou des tagliatelles fraîches.",
@@ -5886,7 +6076,8 @@ window.DEFAULT_RECIPES = [
           "Beurre",
           "Persil frais"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure des champignons"
       }
     ],
     "seasons": [
@@ -5907,7 +6098,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/e3SoLhh7hb92qw.png",
+    "image": "img/recettes/dos-cabillaud-papillote-legumes-hiver.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -5981,7 +6172,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz basmati"
         ],
-        "timerMinutes": 17
+        "timerMinutes": 17,
+        "timerLabel": "Papillotes au four"
       },
       {
         "instruction": "Ouvrez les papillotes avec précaution (attention à la vapeur !), servez le cabillaud avec le jus de cuisson sur le riz.",
@@ -6007,7 +6199,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3Z770u7ia0E0SQ.png",
+    "image": "img/recettes/tajine-poulet-olives-citron-confit.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -6098,7 +6290,8 @@ window.DEFAULT_RECIPES = [
           "Cuisses de poulet",
           "Huile d’olive"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure des cuisses"
       },
       {
         "instruction": "Dans la même cocotte, faites revenir les oignons et l’ail 2 min. Ajoutez les épices et mélangez 1 min.",
@@ -6109,7 +6302,8 @@ window.DEFAULT_RECIPES = [
           "Curcuma",
           "Paprika (doux ou fumé)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Suée des oignons"
       },
       {
         "instruction": "Remettez le poulet, ajoutez le bouillon, les pois chiches, les olives et le citron confit. Couvrez et mijotez 18 min à feu moyen.",
@@ -6120,14 +6314,16 @@ window.DEFAULT_RECIPES = [
           "Olives (noires ou vertes)",
           "Citron confit"
         ],
-        "timerMinutes": 18
+        "timerMinutes": 18,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Préparez la semoule : versez de l’eau bouillante (même volume que la semoule), couvrez 5 min puis égrenez à la fourchette. Servez le tajine avec la semoule.",
         "ingredients": [
           "Quinoa ou semoule complète"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos de la semoule"
       }
     ],
     "seasons": [
@@ -6148,7 +6344,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/akoxg00wZVBizA.png",
+    "image": "img/recettes/gratin-pates-jambon-bechamel.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -6199,7 +6395,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes de blé (penne, fusilli ou coquillettes)"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Préparez la béchamel : faites fondre le beurre, ajoutez la farine en une fois et mélangez 1 min. Versez le lait progressivement en fouettant. Faites épaissir à feu moyen 5 min. Assaisonnez avec muscade, sel et poivre.",
@@ -6209,7 +6406,8 @@ window.DEFAULT_RECIPES = [
           "Lait (demi-écrémé ou entier)",
           "Noix de muscade"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson de la béchamel"
       },
       {
         "instruction": "Coupez le jambon en morceaux. Mélangez les pâtes, le jambon et la béchamel dans un plat à gratin. Répartissez l’emmental râpé sur le dessus.",
@@ -6221,7 +6419,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez 15 min jusqu’à ce que le gratin soit bien doré. Servez directement dans le plat.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin au four"
       }
     ],
     "seasons": [
@@ -6243,7 +6442,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/G0EL0c5mBtd2hA.png",
+    "image": "img/recettes/hachis-parmentier-boeuf-carottes.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -6312,7 +6511,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 17
+        "timerMinutes": 17,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Hachez finement oignons, ail et carottes. Faites-les revenir dans l’huile 3 min puis ajoutez le boeuf haché. Faites dorer en émiettant la viande, 5 min.",
@@ -6323,14 +6523,16 @@ window.DEFAULT_RECIPES = [
           "Bœuf haché frais (5% MG)",
           "Huile d’olive"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Dorure du boeuf haché"
       },
       {
         "instruction": "Ajoutez le concentré de tomate, assaisonnez et mélangez bien. Laissez mijoter 3 min sur feu doux. Répartissez la viande dans un plat à gratin. Préchauffez le gril du four.",
         "ingredients": [
           "Concentré de tomate"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Mijotage du concentré"
       },
       {
         "instruction": "Écrasez les pommes de terre avec le beurre et le lait chaud pour obtenir une purée lisse. Étalez-la sur la viande et parsemez d’emmental râpé.",
@@ -6343,7 +6545,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Passez sous le gril 5 min jusqu’à belle couleur dorée. Servez bien chaud.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Gratin sous le gril"
       }
     ],
     "seasons": [
@@ -6364,7 +6567,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/j0kN8m8EQG4Z6A.png",
+    "image": "img/recettes/poulet-moutarde-four-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -6430,7 +6633,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez 25 min en arrosant à mi-cuisson avec le jus de cuisson. Le poulet doit être bien doré et les pommes de terre fondantes.",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Rôtissage du poulet"
       },
       {
         "instruction": "Laissez reposer 2 min hors du four avant de servir directement dans le plat.",
@@ -6454,7 +6658,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cfIigQhKhiGAgQ.png",
+    "image": "img/recettes/veloute-potimarron-lardons-croutes.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -6529,7 +6733,8 @@ window.DEFAULT_RECIPES = [
           "Potimarron",
           "Bouillon (légumes ou volaille)"
         ],
-        "timerMinutes": 17
+        "timerMinutes": 17,
+        "timerLabel": "Cuisson du potimarron"
       },
       {
         "instruction": "Pendant ce temps, faites griller les lardons à sec dans une poêle 3-4 min. Toastez le pain coupé en dés dans la même poêle.",
@@ -6537,7 +6742,8 @@ window.DEFAULT_RECIPES = [
           "Lardons fumés",
           "Pain de campagne (ou galettes)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Grillage des lardons"
       },
       {
         "instruction": "Mixez le velouté avec la crème et la muscade jusqu’à obtenir une texture lisse. Rectifiez l’assaisonnement.",
@@ -6569,7 +6775,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TRdED9Zht2VwBw.png",
+    "image": "img/recettes/lasagnes-bolognaise-maison-bechamel.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -6671,7 +6877,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Suée de la mirepoix"
       },
       {
         "instruction": "Ajoutez la viande de bœuf hachée en l'émiettant à la spatule. Faites dorer à feu vif pendant 5 minutes pour développer les sucs de cuisson. Ajoutez le concentré de tomate, les tomates concassées, les herbes de Provence, du sel et du poivre. Couvrez et laissez mijoter à feu doux pendant 15 minutes.",
@@ -6681,7 +6888,8 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées en boîte",
           "Herbes de Provence sèches"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage de la viande"
       },
       {
         "instruction": "Préparez la béchamel : faites fondre 40g de beurre dans une casserole à feu moyen, ajoutez 40g de farine et fouettez 1 minute pour former un roux blond. Versez le lait progressivement en fouettant sans cesse jusqu'à ce que la sauce épaississe. Assaisonnez de sel, poivre et d'une généreuse pincée de muscade râpée.",
@@ -6691,7 +6899,8 @@ window.DEFAULT_RECIPES = [
           "Lait (demi-écrémé ou entier)",
           "Noix de muscade râpée"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Roux de la béchamel"
       },
       {
         "instruction": "Préchauffez votre four à 190°C. Dans un grand plat à gratin, étalez une fine couche de béchamel au fond. Disposez une couche de plaques de lasagne, couvrez de sauce bolognaise, puis d'une louche de béchamel et d'un voile de parmesan. Répétez l'opération sur 3 à 4 étages en terminant par de la béchamel, le reste de parmesan et l'emmental râpé.",
@@ -6704,7 +6913,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez à 190°C pendant 20 minutes jusqu'à ce que la surface soit magnifiquement dorée et bouillonnante. Laissez tiédir 5 minutes hors du four avant de découper de généreuses parts : les lasagnes se tiendront parfaitement pour les dîners et les gamelles du lendemain !",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Lasagnes au four"
       }
     ],
     "seasons": [
@@ -6728,7 +6938,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/59Wa3XciH6gLzg.png",
+    "image": "img/recettes/risotto-champignons-sauvages-noisettes.webp",
     "ingredients": [
       {
         "name": "Riz à risotto (Arborio ou Carnaroli)",
@@ -6804,7 +7014,8 @@ window.DEFAULT_RECIPES = [
           "Noisettes entières ou amandes",
           "Bouillon de volaille ou légumes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Noisettes torréfiées"
       },
       {
         "instruction": "Émincez les champignons. Dans une sauteuse, faites chauffer 15g de beurre avec l'ail écrasé et faites sauter les champignons à feu vif pendant 6 minutes jusqu'à ce qu'ils soient bien dorés. Salez, poivrez, ajoutez le persil ciselé et réservez-les au chaud.",
@@ -6814,7 +7025,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Persil frais"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Sauté des champignons"
       },
       {
         "instruction": "Dans une grande sauteuse, faites suer les échalotes émincées dans 2 cuillères à soupe d'huile d'olive pendant 3 minutes sans coloration. Ajoutez le riz à risotto et faites-le 'nacrer' pendant 2 minutes en remuant sans arrêt jusqu'à ce que les grains deviennent translucides.",
@@ -6823,7 +7035,8 @@ window.DEFAULT_RECIPES = [
           "Huile d'olive vierge extra",
           "Riz pour risotto (arborio ou carnaroli)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Suée des échalotes"
       },
       {
         "instruction": "Déglacez avec les 100ml de vin blanc sec et laissez évaporer complètement. Versez ensuite le bouillon chaud louche après louche pendant 16 à 18 minutes, en remuant doucement en huit et en attendant que chaque louche soit absorbée avant d'ajouter la suivante.",
@@ -6831,7 +7044,8 @@ window.DEFAULT_RECIPES = [
           "Vin blanc sec de cuisine",
           "Bouillon de volaille ou légumes"
         ],
-        "timerMinutes": 17
+        "timerMinutes": 17,
+        "timerLabel": "Ajout du bouillon"
       },
       {
         "instruction": "La Mantecatura finale (le secret italien) : éteignez le feu, incorporez les 30g de beurre bien froid restant et le parmesan râpé. Couvrez 2 minutes pour laisser fondre, puis mélangez énergiquement pour créer une crème onctueuse et liée ('all'onda'). Servez dressé avec les champignons dorés et les noisettes croquantes par-dessus.",
@@ -6839,7 +7053,8 @@ window.DEFAULT_RECIPES = [
           "Beurre (doux ou demi-sel)",
           "Parmesan râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Mantecatura finale"
       }
     ],
     "seasons": [
@@ -6859,7 +7074,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/PEgzru06lWRNWw.png",
+    "image": "img/recettes/saumon-feuillete-croustillant-poireaux-aneth.webp",
     "ingredients": [
       {
         "name": "Pavés de saumon frais",
@@ -6930,7 +7145,8 @@ window.DEFAULT_RECIPES = [
           "Échalote",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Fondue de poireaux"
       },
       {
         "instruction": "Ajoutez la crème fraîche épaisse, le jus d'un demi-citron, du sel, du poivre et l'aneth frais ciselé. Laissez réduire à feu vif 3 minutes pour évaporer l'eau (la fondue doit être bien onctueuse et pas liquide pour garder le feuilletage croustillant). Laissez tiédir hors du feu.",
@@ -6939,7 +7155,8 @@ window.DEFAULT_RECIPES = [
           "Citron jaune",
           "Aneth frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction de la crème"
       },
       {
         "instruction": "Déroulez la pâte feuilletée sur une plaque recouverte de papier cuisson. Coupez-la en 4 rectangles réguliers. Déposez au centre de chaque rectangle une belle cuillerée de fondue de poireaux, puis déposez un pavé de saumon assaisonné de sel et de poivre.",
@@ -6959,7 +7176,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson de la pâte"
       }
     ],
     "seasons": [
@@ -6981,7 +7199,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TVTyokiNb6iZ9A.png",
+    "image": "img/recettes/poulet-creme-champignons-sauvages-echalotes.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -7057,7 +7275,8 @@ window.DEFAULT_RECIPES = [
           "Blancs de poulet ou filets de dinde",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans les sucs de cuisson de la sauteuse, faites dorer les échalotes et les champignons à feu vif pendant 6 minutes avec une pincée de sel jusqu'à coloration dorée.",
@@ -7066,14 +7285,16 @@ window.DEFAULT_RECIPES = [
           "Échalote",
           "Gousses d'ail"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Échalotes et champignons"
       },
       {
         "instruction": "Déglacez la sauteuse avec les 100ml de vin blanc sec en grattant bien le fond avec une cuillère en bois. Laissez réduire de moitié pendant 3 minutes pour concentrer les arômes.",
         "ingredients": [
           "Vin blanc sec de cuisine"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction du vin blanc"
       },
       {
         "instruction": "Ajoutez le bouillon de volaille chaud, la crème fraîche épaisse et la cuillère de moutarde à l'ancienne. Remuez pour lier la sauce, puis remettez les morceaux de poulet et leur jus dans la sauce. Couvrez et laissez mijoter à feu doux pendant 15 minutes pour que la viande soit fondante.",
@@ -7082,7 +7303,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche (épaisse ou liquide)",
           "Moutarde à l'ancienne ou de Dijon"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "En parallèle, faites cuire le riz dans une casserole avec 1.5 fois son volume d'eau bouillante salée pendant 12 minutes. Dressez le riz pilaf nappé de la généreuse sauce crémeuse aux champignons et parsemez de persil frais ciselé.",
@@ -7090,7 +7312,8 @@ window.DEFAULT_RECIPES = [
           "Riz jasmin / thaï",
           "Persil frais"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz pilaf"
       }
     ],
     "seasons": [
@@ -7110,7 +7333,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gzlkvZdg3XGkEw.png",
+    "image": "img/recettes/tajine-agneau-abricots-amandes-semoule.webp",
     "ingredients": [
       {
         "name": "Sauté d'agneau en morceaux",
@@ -7204,7 +7427,8 @@ window.DEFAULT_RECIPES = [
           "Sauté d'agneau en morceaux",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure de l'agneau"
       },
       {
         "instruction": "Dans la même cocotte, ajoutez les oignons émincés et faites-les suer 5 minutes à feu moyen. Incorporez l'ail, le gingembre, le cumin et la cannelle. Faites torréfier les épices 1 minute avec les oignons pour libérer tous leurs arômes envoûtants.",
@@ -7215,7 +7439,8 @@ window.DEFAULT_RECIPES = [
           "Cumin en poudre",
           "Cannelle en poudre"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Suée des oignons"
       },
       {
         "instruction": "Remettez les morceaux d'agneau dans la cocotte, ajoutez les rondelles de carottes et versez le bouillon chaud. Salez, poivrez, couvrez hermétiquement et laissez mijoter à feu très doux pendant 25 minutes pour attendrir la viande.",
@@ -7223,7 +7448,8 @@ window.DEFAULT_RECIPES = [
           "Carotte",
           "Bouillon de volaille ou légumes"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Mijotage de l'agneau"
       },
       {
         "instruction": "Ajoutez les abricots secs entiers et la cuillère de miel dans la cocotte. Mélangez délicatement et poursuivez le mijotage à découvert pendant 10 minutes pour que la sauce réduise et devienne onctueuse, brillante et légèrement sirupeuse.",
@@ -7231,7 +7457,8 @@ window.DEFAULT_RECIPES = [
           "Abricots secs moelleux",
           "Miel toutes fleurs"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Réduction de la sauce"
       },
       {
         "instruction": "Dans une poêle sèche, torréfiez les amandes effilées 2 minutes. Préparez la semoule en versant le même volume d'eau bouillante salée sur les grains, couvrez 5 minutes puis égrenez à la fourchette avec une noisette de beurre. Servez le tajine fondant parsemé d'amandes dorées et de coriandre fraîche.",
@@ -7240,7 +7467,8 @@ window.DEFAULT_RECIPES = [
           "Quinoa ou semoule complète",
           "Coriandre fraîche"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos de la semoule"
       }
     ],
     "seasons": [
@@ -7263,7 +7491,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0BxcSy95nRbHzQ.png",
+    "image": "img/recettes/parmentier-confit-canard-puree-mousseline.webp",
     "ingredients": [
       {
         "name": "Cuisses de canard confites",
@@ -7332,7 +7560,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Pendant ce temps, retirez la peau et l'excédent de graisse des cuisses de canard confites (gardez 1 cuillère à soupe de graisse de canard). Effilochez la chair tiède à l'aide de deux fourchettes en retirant tous les petits os.",
@@ -7347,7 +7576,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Persil frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Échalotes caramélisées"
       },
       {
         "instruction": "Égouttez les pommes de terre et passez-les au presse-purée. Incorporez les 40g de beurre en parcelles, le lait tiède et la noix de muscade râpée. Fouettez pour obtenir une purée mousseline bien lisse et légère.",
@@ -7363,7 +7593,8 @@ window.DEFAULT_RECIPES = [
           "Comté AOP râpé",
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin de canard"
       }
     ],
     "seasons": [
@@ -7384,7 +7615,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Usuk4WwIWwIvag.png",
+    "image": "img/recettes/rougail-saucisse-reunionnais.webp",
     "ingredients": [
       {
         "name": "Saucisses de Toulouse ou fumées",
@@ -7456,7 +7687,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Saucisses de Toulouse ou fumées"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure de la saucisse"
       },
       {
         "instruction": "Ajoutez un filet d'huile d'olive, les oignons émincés, l'ail et le gingembre. Laissez suer à feu moyen pendant 4 minutes jusqu'à ce que les oignons deviennent translucides.",
@@ -7466,7 +7698,8 @@ window.DEFAULT_RECIPES = [
           "Gingembre frais",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Suée des oignons"
       },
       {
         "instruction": "Versez les tomates concassées, ajoutez le curcuma, les brins de thym, du sel et du poivre. Mélangez bien, couvrez et laissez mijoter à feu doux pendant 15 minutes pour que la sauce s'épaississe et que les arômes infusent.",
@@ -7475,14 +7708,16 @@ window.DEFAULT_RECIPES = [
           "Curcuma en poudre",
           "Thym frais"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Pendant le mijotage, faites cuire le riz dans une casserole avec 1,5 fois son volume d'eau bouillante salée pendant 11 minutes. Servez le rougail bien chaud et nappant sur le riz fumant.",
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Riz à l'eau bouillante"
       }
     ],
     "seasons": [
@@ -7504,7 +7739,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/401I3EAsi5KSCg.png",
+    "image": "img/recettes/one-pan-gnocchis-saucisses-butternut.webp",
     "ingredients": [
       {
         "name": "Courge Butternut",
@@ -7573,7 +7808,8 @@ window.DEFAULT_RECIPES = [
           "Herbes de Provence sèches",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Butternut et oignon rouge"
       },
       {
         "instruction": "Ajoutez les rondelles de saucisses fumées et les champignons émincés dans la sauteuse. Poursuivez la cuisson 5 minutes à feu vif.",
@@ -7581,7 +7817,8 @@ window.DEFAULT_RECIPES = [
           "Saucisses de Toulouse ou fumées",
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Saucisses et champignons"
       },
       {
         "instruction": "Poussez légèrement les légumes sur les côtés, versez 1 cuillère d'huile au centre et déposez les gnocchis. Faites-les dorer 6 minutes sans les remuer les 2 premières minutes pour obtenir une belle croûte croustillante.",
@@ -7589,14 +7826,16 @@ window.DEFAULT_RECIPES = [
           "Gnocchis à poêler",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Dorure des gnocchis"
       },
       {
         "instruction": "Mélangez le tout délicatement, parsemez généreusement de parmesan AOP râpé, couvrez 1 minute hors du feu pour faire fondre le fromage et servez immédiatement.",
         "ingredients": [
           "Parmesan AOP râpé"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Fonte du parmesan"
       }
     ],
     "seasons": [
@@ -7617,7 +7856,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/blahTncFvzijUA.png",
+    "image": "img/recettes/aubergines-parmigiana-mozzarella.webp",
     "ingredients": [
       {
         "name": "Aubergines fraîches",
@@ -7681,7 +7920,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Aubergines fraîches"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Aubergines au four"
       },
       {
         "instruction": "Pendant ce temps, préparez la sauce tomate : dans une petite casserole, faites revenir l'ail haché dans 1 cuillère d'huile d'olive 1 minute. Ajoutez les tomates concassées, sel, poivre et laissez frémir 8 minutes pour concentrer les saveurs.",
@@ -7690,7 +7930,8 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées / Coulis",
           "Huile d'olive vierge extra"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Dans un plat à gratin, étalez une couche de sauce tomate au fond, disposez une couche d'aubergines rôties, des tranches de mozzarella et un voile de parmesan. Répétez l'opération et terminez par la mozzarella et le parmesan.",
@@ -7705,7 +7946,8 @@ window.DEFAULT_RECIPES = [
           "Persil plat frais",
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Gratin sous le gril"
       }
     ],
     "seasons": [
@@ -7728,7 +7970,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/As2RT0tnh9LrGg.png",
+    "image": "img/recettes/quiche-oignons-chevre-miel.webp",
     "ingredients": [
       {
         "name": "Pâte à tarte (feuilletée ou brisée)",
@@ -7792,14 +8034,16 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Suée des oignons"
       },
       {
         "instruction": "Ajoutez les 2 cuillères à soupe de miel dans la sauteuse et poursuivez la cuisson 3 minutes en remuant pour bien caraméliser les oignons sans les brûler. Laissez tiédir.",
         "ingredients": [
           "Miel toutes fleurs"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons caramélisés"
       },
       {
         "instruction": "Dans un saladier, fouettez les 3 œufs avec la crème fraîche, le lait, du sel, du poivre et une pincée de thym ou muscade.",
@@ -7821,7 +8065,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Quiche au four"
       }
     ],
     "seasons": [
@@ -7843,7 +8088,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eTD0nNqyIUD70g.png",
+    "image": "img/recettes/parmentier-courgettes-boeuf-hache.webp",
     "ingredients": [
       {
         "name": "Bœuf haché frais (pur bœuf)",
@@ -7906,7 +8151,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre fraîches"
         ],
-        "timerMinutes": 18
+        "timerMinutes": 18,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Émincez les oignons et les courgettes en demi-rondelles fines. Dans une poêle avec 1 cuillère d'huile d'olive, faites revenir les oignons et l'ail 3 minutes, puis ajoutez le bœuf haché en l'émiettant. Faites dorer 4 minutes.",
@@ -7915,7 +8161,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Bœuf haché frais (pur bœuf)"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Dorure du bœuf haché"
       },
       {
         "instruction": "Ajoutez les tomates concassées, sel et poivre à la viande. Laissez mijoter 3 minutes puis versez dans le fond d'un plat à gratin. Dans la même poêle, faites sauter rapidement les courgettes 4 minutes pour les attendrir, puis disposez-les sur la viande.",
@@ -7923,7 +8170,8 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées / Coulis",
           "Courgettes fraîches"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Égouttez les pommes de terre et écrasez-les avec le beurre et le lait tiède pour obtenir une purée onctueuse. Étalez la purée sur les courgettes et parsemez d'emmental râpé.",
@@ -7936,7 +8184,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Passez sous le gril du four à 210°C pendant 10 minutes jusqu'à ce que la croûte soit bien gratinée et croustillante. Servez chaud.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Gratin sous le gril"
       }
     ],
     "seasons": [
@@ -7958,7 +8207,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/O6o8fUU1mPyxaw.png",
+    "image": "img/recettes/tex-mex-fajitas-poulet-poivrons.webp",
     "ingredients": [
       {
         "name": "Kit fajitas",
@@ -8023,12 +8272,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une grande poêle chaude avec un filet d'huile d'olive, faites revenir le poulet et les poivrons avec les épices pendant 5 à 6 minutes en remuant.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Sauté du poulet"
       },
       {
         "instruction": "Ajoutez le maïs et les haricots rouges préalablement rincés et égouttés. Faites sauter à feu vif 2 minutes puis couvrez à feu doux.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauté du maïs"
       },
       {
         "instruction": "Écrasez la chair des avocats à la fourchette dans un bol avec une pincée de sel, du poivre et un trait de jus de citron.",
@@ -8059,7 +8310,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XUVXF2zxvJaXRA.png",
+    "image": "img/recettes/dahl-lentilles-corail-oeufs-mollets.webp",
     "ingredients": [
       {
         "name": "Lentilles corail",
@@ -8131,12 +8382,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une sauteuse chaude avec un filet d'huile d'olive, faites revenir l'oignon et le curry pendant 3 minutes sur feu moyen.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Suée de l'oignon"
       },
       {
         "instruction": "Ajoutez les lentilles corail rincées, la pulpe de tomate et 450 ml d'eau. Couvrez et laissez mijoter 15 minutes à petits bouillons.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage des lentilles"
       },
       {
         "instruction": "Faites cuire le riz d'accompagnement en parallèle dans de l'eau bouillante salée.",
@@ -8151,7 +8404,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Creusez 4 petits puits dans le dahl, cassez-y les 4 œufs, couvrez et laissez cuire 3 à 4 minutes : le blanc doit être pris et le jaune coulant.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Œufs dans le dahl"
       },
       {
         "instruction": "Servez bien chaud avec le riz parfumé.",
@@ -8178,7 +8432,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/5D06odtmYABLKw.png",
+    "image": "img/recettes/nouilles-sautees-legumes-oeufs.webp",
     "ingredients": [
       {
         "name": "Nouilles asiatiques",
@@ -8233,7 +8487,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire les nouilles dans une casserole d'eau bouillante en suivant le paquet (généralement 4 minutes). Égouttez et rincez à l'eau froide.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Lavez et émincez les champignons en lamelles. Taillez les carottes en petits bâtonnets et équeutez les haricots verts.",
@@ -8243,7 +8498,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une grande poêle ou un wok bien chaud avec un filet d'huile, faites revenir les légumes et l'ail haché avec un fond d'eau pendant 10 minutes sous couvercle.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des légumes"
       },
       {
         "instruction": "Battez les 4 œufs en omelette avec une pincée de sel et de poivre.",
@@ -8253,12 +8509,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Poussez les légumes sur le côté de la poêle, versez les œufs battus dans l'espace libre et brouillez-les à la spatule pendant 1 minute avant de tout mélanger.",
         "ingredients": [],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Œufs brouillés"
       },
       {
         "instruction": "Ajoutez les nouilles égouttées, la sauce soja et l'huile de sésame. Faites sauter le tout à feu vif pendant 2 minutes en remuant constamment.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauté des nouilles"
       },
       {
         "instruction": "Dressez bien chaud dans des bols avec quelques pluches de coriandre si désiré.",
@@ -8284,7 +8542,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/pVLyQKcnGbUdwA.png",
+    "image": "img/recettes/one-pan-cuisses-poulet-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet fraîches",
@@ -8364,7 +8622,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pour 40 à 45 minutes jusqu'à ce que la peau du poulet soit bien croustillante et les légumes fondants.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Poulet rôti au four"
       },
       {
         "instruction": "Servez chaud directement à la sortie du four.",
@@ -8390,7 +8649,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3OyoX08YR0gJ2w.png",
+    "image": "img/recettes/cabillaud-beurre-blanc-haricots-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -8433,7 +8692,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Épluchez et coupez les pommes de terre en morceaux. Plongez-les dans une casserole d'eau bouillante salée pour 15 minutes.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Épluchez et ciselez très finement les échalotes.",
@@ -8443,7 +8703,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une petite casserole, faites suer les échalotes 2 minutes avec une noisette de beurre. Versez le vinaigre et laissez réduire presque à sec sur feu doux.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Réduction des échalotes"
       },
       {
         "instruction": "Incorporez le reste du beurre froid coupé en dés petit à petit en fouettant énergiquement sur feu très doux pour émulsionner la sauce au beurre blanc. Salez, poivrez et gardez au chaud.",
@@ -8453,12 +8714,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez les haricots verts dans la casserole de pommes de terre 4 minutes avant la fin de cuisson, puis égouttez.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des haricots verts"
       },
       {
         "instruction": "Dans une poêle avec une noisette de beurre à feu moyen, saisissez les dos de cabillaud 2 à 3 minutes par face jusqu'à ce que la chair soit juste nacrée.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poêlage du cabillaud"
       },
       {
         "instruction": "Dressez les assiettes avec les pommes de terre, les haricots verts, le cabillaud et nappez de sauce au beurre blanc.",
@@ -8484,7 +8747,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Q0bdGcBGaq0jIQ.png",
+    "image": "img/recettes/riz-cantonais-poulet-petits-pois.webp",
     "ingredients": [
       {
         "name": "Riz blanc (basmati ou jasmin)",
@@ -8554,17 +8817,20 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans la même poêle, faites revenir les petits dés de poulet 4 minutes jusqu'à ce qu'ils soient dorés.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Ajoutez les petits pois et les cébettes émincées, puis poursuivez la cuisson 2 minutes.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des petits pois"
       },
       {
         "instruction": "Versez le riz cuit dans la poêle, ajoutez les œufs brouillés, la sauce soja et l'huile de sésame. Faites sauter le tout à feu vif 3 minutes en mélangeant bien.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Riz sauté sauce soja"
       },
       {
         "instruction": "Servez chaud et savourez !",
@@ -8590,7 +8856,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/rTDjmbkEJYOUww.png",
+    "image": "img/recettes/galette-complete-bretonne.webp",
     "ingredients": [
       {
         "name": "Galettes de sarrasin (blé noir)",
@@ -8636,14 +8902,16 @@ window.DEFAULT_RECIPES = [
           "Beurre (doux ou demi-sel)",
           "Galettes de sarrasin (blé noir)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de la galette"
       },
       {
         "instruction": "Cassez délicatement un œuf au centre de la galette sans percer le jaune. Salez et poivrez légèrement le blanc.",
         "ingredients": [
           "Œufs frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Œuf sur la galette"
       },
       {
         "instruction": "Dès que le blanc commence à coaguler, disposez une tranche de jambon blanc pliée et parsemez généreusement d'emmental râpé tout autour.",
@@ -8651,12 +8919,14 @@ window.DEFAULT_RECIPES = [
           "Jambon blanc supérieur",
           "Emmental râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Jambon et emmental"
       },
       {
         "instruction": "À l'aide d'une spatule, repliez les 4 bords de la galette vers le centre pour former un carré en laissant le jaune d'œuf apparent. Laissez dorer 1 à 2 minutes.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Dorure de la galette"
       },
       {
         "instruction": "Répétez pour les autres galettes (ou cuisez sur 2 poêles simultanément). Servez bien chaud avec une salade verte croquante assaisonnée.",
@@ -8683,7 +8953,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UD8vtS5s085tpg.png",
+    "image": "img/recettes/pates-carbonara-traditionnelles.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -8716,14 +8986,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes de blé (penne, fusilli ou coquillettes)"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Spaghetti al dente"
       },
       {
         "instruction": "Pendant ce temps, faites dorer les lardons (ou pancetta) à sec dans une grande poêle pendant 5 minutes jusqu'à ce qu'ils soient bien croustillants. Retirez du feu.",
         "ingredients": [
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Dans un bol, séparez les blancs et fouettez les 4 jaunes d'œufs avec le parmesan râpé et beaucoup de poivre noir du moulin.",
@@ -8763,7 +9035,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wzueuYkxZNvcRQ.png",
+    "image": "img/recettes/spaghetti-ail-persil-crevettes.webp",
     "ingredients": [
       {
         "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
@@ -8814,7 +9086,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes de blé (penne, fusilli ou coquillettes)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Hachez finement les gousses d'ail et ciselez le persil plat frais.",
@@ -8830,7 +9103,8 @@ window.DEFAULT_RECIPES = [
           "Crevettes cuites décortiquées",
           "Paprika doux (ou fumé)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure des crevettes"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées dans la poêle, un trait d'eau de cuisson réservée, la crème fraîche et le persil ciselé. Mélangez 1 minute sur feu vif pour bien enrober.",
@@ -8860,7 +9134,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/foG0LeSLah.png",
+    "image": "img/recettes/wok-boeuf-legumes-croquants.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -8923,7 +9197,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Cuisson du riz blanc"
       },
       {
         "instruction": "Taillez le bœuf en fines lamelles. Dans un bol, mélangez le bœuf avec la sauce soja, le gingembre frais râpé et du poivre. Laissez mariner 5 minutes.",
@@ -8946,12 +9221,14 @@ window.DEFAULT_RECIPES = [
           "Huile d'olive vierge extra",
           "Petits pois frais (ou surgelés)"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Sauté des carottes"
       },
       {
         "instruction": "Ajoutez les lamelles de bœuf avec toute la marinade dans la poêle bien chaude. Saisissez vivement 2 à 3 minutes pour garder la viande fondante.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saisie du bœuf"
       },
       {
         "instruction": "Dressez sur un lit de riz blanc et parsemez de graines de sésame dorées.",
@@ -8979,7 +9256,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/nBW01ftuYtDRow.png",
+    "image": "img/recettes/flammekueche-alsacienne-traditionnelle.webp",
     "ingredients": [
       {
         "name": "Pâte à tarte (feuilletée ou brisée)",
@@ -9058,7 +9335,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez 10 à 12 minutes à 220°C jusqu'à ce que la pâte soit bien dorée et croustillante et les lardons saisis.",
         "ingredients": [],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson de la pâte"
       },
       {
         "instruction": "Coupez en parts et dégustez immédiatement avec une belle salade verte fraîche.",
@@ -9085,7 +9363,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/IcBcrJUne6.png",
+    "image": "img/recettes/poulet-tikka-masala-express-riz.webp",
     "ingredients": [
       {
         "name": "Filets de poulet frais",
@@ -9148,7 +9426,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Coupez les filets de poulet en bouchées régulières.",
@@ -9164,7 +9443,8 @@ window.DEFAULT_RECIPES = [
           "Pâte ou poudre de curry doux",
           "Cumin en poudre"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet aux épices"
       },
       {
         "instruction": "Ajoutez les tomates concassées et la crème fraîche. Mélangez bien, couvrez et laissez mijoter 10 minutes sur feu doux pour que la viande s'imprègne des épices.",
@@ -9172,7 +9452,8 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées / Coulis",
           "Crème fraîche (épaisse ou liquide)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Servez le poulet tikka masala bien chaud sur le riz basmati et parsemez de coriandre fraîche ciselée.",
@@ -9198,7 +9479,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XRCY6aA9xQTCNA.png",
+    "image": "img/recettes/gnocchis-epinards-creme-gorgonzola.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -9244,7 +9525,8 @@ window.DEFAULT_RECIPES = [
           "Beurre (doux ou demi-sel)",
           "Gnocchis à poêler"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure des gnocchis"
       },
       {
         "instruction": "Baissez à feu moyen-doux. Ajoutez les pousses d'épinards lavées, la crème liquide et le gorgonzola coupé en petits dés.",
@@ -9257,7 +9539,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez modérément, poivrez et mélangez délicatement. Couvrez et laissez fondre 3 à 4 minutes jusqu'à ce que les épinards aient réduit et la sauce soit bien onctueuse.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Fonte des épinards"
       },
       {
         "instruction": "Servez les gnocchis crémeux dans des assiettes creuses et parsemez de cerneaux de noix grossièrement concassés.",
@@ -9284,7 +9567,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/NkP8LppTL8vnIw.png",
+    "image": "img/recettes/tomates-farcies-traditionnelles-riz.webp",
     "ingredients": [
       {
         "name": "Tomates fraîches",
@@ -9391,7 +9674,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pendant 45 minutes à 180°C : le riz absorbe le jus savoureux des tomates et la farce cuit doucement à cœur.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Tomates au four"
       },
       {
         "instruction": "Servez les tomates bien moelleuses accompagnées du riz parfumé au jus de cuisson.",
@@ -9416,7 +9700,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/fUZ0nCvxV1rZMQ.png",
+    "image": "img/recettes/yakitori-boeuf-fromage-riz.webp",
     "ingredients": [
       {
         "name": "Bavette ou rumsteck de bœuf",
@@ -9461,7 +9745,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Cuisson du riz blanc"
       },
       {
         "instruction": "Coupez l'emmental en bâtonnets épais d'environ 1 cm de large. Enfilez chaque bâtonnet sur un pic à brochette en bois.",
@@ -9485,7 +9770,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle antiadhésive très chaude sans matière grasse, saisissez les brochettes 1 minute par face en les retournant délicatement jusqu'à ce que la viande soit dorée et le fromage commence à fondre sans couler.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Saisie des brochettes"
       },
       {
         "instruction": "Nappez avec le reste de sauce laquée et parsemez de graines de sésame. Servez immédiatement avec le riz blanc bien chaud.",
@@ -9512,7 +9798,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/JPFrUK3vqtYVkw.png",
+    "image": "img/recettes/cabillaud-croute-chorizo-pommes-vapeur.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud / Poisson blanc frais",
@@ -9563,7 +9849,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre fraîches"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre vapeur"
       },
       {
         "instruction": "Dans un mixeur, placez les tranches de chorizo, le parmesan râpé, la chapelure et le beurre mou. Mixez par impulsions pour obtenir une pâte granuleuse comme un crumble.",
@@ -9583,7 +9870,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pour 15 minutes à 200°C jusqu'à ce que la croûte soit croustillante et le cabillaud nacré et fondant.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cabillaud en croûte"
       },
       {
         "instruction": "Dressez les dos de cabillaud gratinés avec les pommes de terre vapeur et une salade verte croquante assaisonnée.",
@@ -9609,7 +9897,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un grand classique réconfortant : fleurettes de chou-fleur fondantes nappées d'une onctueuse béchamel maison à la muscade et gratinées à l'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/9RlLYjSSf5leUg.png",
+    "image": "img/recettes/gratin-chou-fleur-bechamel-emmental.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -9655,7 +9943,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Chou-fleur frais"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des fleurettes"
       },
       {
         "instruction": "Préparez la béchamel : dans une casserole, faites fondre le beurre à feu moyen. Ajoutez la farine d'un coup et fouettez vivement pendant 1 minute.",
@@ -9663,7 +9952,8 @@ window.DEFAULT_RECIPES = [
           "Beurre demi-sel",
           "Farine de blé"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Roux de la béchamel"
       },
       {
         "instruction": "Versez le lait progressivement sans cesser de fouetter pour éviter les grumeaux. Laissez épaissir sur feu doux 3 à 4 minutes en remuant, puis ajoutez la muscade, sel et poivre.",
@@ -9671,7 +9961,8 @@ window.DEFAULT_RECIPES = [
           "Lait demi-écrémé",
           "Noix de muscade"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Épaississement du lait"
       },
       {
         "instruction": "Égouttez bien les fleurettes de chou-fleur et disposez-les dans un plat à gratin. Nappez généreusement de béchamel.",
@@ -9685,7 +9976,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Emmental râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin à l'emmental"
       }
     ],
     "seasons": [
@@ -9705,7 +9997,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Encore un curry dont on ne se lassera jamais ! À base de patates douces, oignon rouge, lentilles corail, lait de coco, concentré de tomates, bouillon cube de légumes.",
-    "image": "https://static.jow.fr/550x550/recipes/nuKZs5MNqpiokw.png",
+    "image": "img/recettes/curry-lentilles-patates-douces-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -9768,7 +10060,8 @@ window.DEFAULT_RECIPES = [
           "Curcuma en poudre",
           "Concentré de tomates"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignon revenu"
       },
       {
         "instruction": "Rincez les lentilles corail à l'eau froide et versez-les dans la sauteuse. Mélangez bien.",
@@ -9783,7 +10076,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Bouillon cube de légumes"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Vérifiez que les patates douces sont fondantes, assaisonnez à votre goût et servez bien chaud.",
@@ -9808,7 +10102,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un burger maison bistronomique avec steak haché pur bœuf juteux, comté affiné fondu, compotée d'oignons caramélisés et frites dorées au four.",
-    "image": "https://static.jow.fr/550x550/recipes/SMpBDC2YJK7inA.png",
+    "image": "img/recettes/burger-parisien-boeuf-comte-frites.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -9854,7 +10148,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Frites au four"
       },
       {
         "instruction": "Façonnez 4 beaux steaks hachés pur bœuf. Coupez le comté en tranches généreuses.",
@@ -9870,14 +10165,16 @@ window.DEFAULT_RECIPES = [
           "Steaks hachés pur bœuf façon bouchère",
           "Comté AOP affiné"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des steaks"
       },
       {
         "instruction": "Toastez légèrement les pains burger briochés sous le grill ou au grille-pain.",
         "ingredients": [
           "Pains burger briochés"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Toastage des pains"
       },
       {
         "instruction": "Montez les burgers : tartinez la base de confit d'oignons, posez quelques feuilles de salade, le steak au comté fondu, puis refermez. Servez avec les frites bien chaudes.",
@@ -9906,7 +10203,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un bouillon asiatique réconfortant et parfumé : aiguillettes de poulet doré, champignons sautés, nouilles udon fondantes et un œuf mollet au jaune coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/Wk8w4MGaoW.png",
+    "image": "img/recettes/bouillon-ramen-poulet-nouilles-udon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -9958,7 +10255,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Œufs frais"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des œufs"
       },
       {
         "instruction": "Dans une grande casserole, portez à ébullition 1,2 litre d'eau avec les 2 bouillons cubes de volaille, la sauce soja et les gousses d'ail écrasées. Laissez infuser à frémissement.",
@@ -9967,7 +10265,8 @@ window.DEFAULT_RECIPES = [
           "Sauce soja salée",
           "Gousses d'ail"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Bouillon de volaille"
       },
       {
         "instruction": "Émincez le poulet en aiguillettes et les champignons en lamelles. Faites-les dorer dans une poêle avec un filet d'huile 5 minutes.",
@@ -9975,14 +10274,16 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Champignons de Paris"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des champignons"
       },
       {
         "instruction": "Cuisez les nouilles asiatiques dans une casserole d'eau bouillante selon le temps indiqué (environ 3 à 4 min) puis égouttez-les.",
         "ingredients": [
           "Nouilles asiatiques (udon ou ramen)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Répartissez les nouilles dans 4 grands bols. Versez le bouillon brûlant, disposez le poulet, les champignons et un demi-œuf mollet coulant. Dégustez aussitôt.",
@@ -10010,7 +10311,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gamelle parfaite sans cuisson : galettes de blé moelleuses garnies de fromage frais à la ciboulette, saumon fumé de qualité et pousses d'épinards croquantes.",
-    "image": "https://static.jow.fr/550x550/recipes/FX00dtD2DtmjvA.png",
+    "image": "img/recettes/wraps-saumon-fume-fromage-frais-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10105,7 +10406,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "La blanquette adorée en version 25 minutes : tendres émincés de poulet, carottes fondantes et champignons dorés dans une sauce veloutée crémée.",
-    "image": "https://static.jow.fr/550x550/recipes/1GtKWPc0vXl0nQ.png",
+    "image": "img/recettes/blanquette-poulet-express-champignons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10167,7 +10468,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans la même cocotte, ajoutez les carottes, poireaux et champignons. Faites revenir 5 minutes, puis émiettez le bouillon cube et versez 25 cl d'eau chaude.",
@@ -10177,19 +10479,22 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris",
           "Bouillon (volaille ou légumes)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poireaux et champignons"
       },
       {
         "instruction": "Couvrez et laissez mijoter à feu doux 15 minutes jusqu'à ce que les légumes soient tendres.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage des légumes"
       },
       {
         "instruction": "Pendant ce temps, faites cuire le riz blanc dans une casserole d'eau bouillante salée pendant 10 minutes puis égouttez.",
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz blanc"
       },
       {
         "instruction": "Remettez le poulet dans la cocotte, incorporez la crème liquide, salez, poivrez et laissez épaissir 3 minutes sans faire bouillir. Servez bien chaud sur le riz.",
@@ -10198,7 +10503,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Crème sur le poulet"
       }
     ],
     "seasons": [
@@ -10218,7 +10524,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le grand classique indémodable : pâte brisée dorée pur beurre garnie de lardons fumés dorés et d'un appareil onctueux aux œufs frais et crème épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/5kjqMkPMJrHoww.png",
+    "image": "img/recettes/quiche-lorraine-traditionnelle-lardons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10271,7 +10577,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Dans un saladier, fouettez les 4 œufs entiers avec la crème fraîche épaisse et le lait. Assaisonnez de muscade, poivre et d'une toute petite pincée de sel.",
@@ -10293,7 +10600,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pendant 30 à 35 minutes jusqu'à ce que la quiche soit bien gonflée et joliment dorée. Délicieuse chaude ou froide en gamelle !",
         "ingredients": [],
-        "timerMinutes": 32
+        "timerMinutes": 32,
+        "timerLabel": "Quiche au four"
       }
     ],
     "seasons": [
@@ -10313,7 +10621,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat star de street food thaïlandaise : nouilles de riz sautées au wok avec des lanières de poulet, sauce soja parfumée, cacahuètes croquantes et filet de citron vert.",
-    "image": "https://static.jow.fr/550x550/recipes/76DlTDazQ563iA.png",
+    "image": "img/recettes/pad-thai-poulet-cacahuetes-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10365,7 +10673,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Nouilles de riz"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Nouilles de riz"
       },
       {
         "instruction": "Coupez les filets de poulet en fines lamelles et hachez l'ail.",
@@ -10381,7 +10690,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet sauté à l'ail"
       },
       {
         "instruction": "Ajoutez les nouilles égouttées, la sauce soja et les pousses d'épinards. Mélangez vivement pendant 2 minutes pour bien enrober.",
@@ -10390,7 +10700,8 @@ window.DEFAULT_RECIPES = [
           "Sauce soja salée",
           "Pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Nouilles aux épinards"
       },
       {
         "instruction": "Servez immédiatement en parsemant de cacahuètes concassées et en arrosant d'un généreux filet de jus de citron vert.",
@@ -10418,7 +10729,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal express crousti-fondant : tortillas pliées en demi-lune dorées à la poêle, farcies de bœuf savoureux mijoté à la tomate et de fromage très filant.",
-    "image": "https://static.jow.fr/550x550/recipes/972sk6yvTEb3MQ.png",
+    "image": "img/recettes/quesadillas-dorees-boeuf-fromage.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10464,14 +10775,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bœuf haché frais (pur bœuf)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Bœuf haché revenu"
       },
       {
         "instruction": "Ajoutez les tomates concassées, sel, poivre et herbes. Laissez réduire 3 minutes à feu moyen jusqu'à obtenir une garniture bien liée.",
         "ingredients": [
           "Tomates concassées / Coulis"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction des tomates"
       },
       {
         "instruction": "Sur une moitié de chaque tortilla, déposez une cuillère de crème fraîche, un quart de la viande en sauce et une généreuse poignée de fromage râpé.",
@@ -10490,7 +10803,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle chaude sans matière grasse, cuisez les quesadillas 2 minutes de chaque côté jusqu'à ce que la galette soit bien dorée et croustillante et le fromage fondu.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des quesadillas"
       },
       {
         "instruction": "Coupez chaque quesadilla en deux et servez avec la salade verte croquante.",
@@ -10517,7 +10831,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette d'une simplicité et d'une gourmandise folles : crevettes croustillantes laquées au miel doux, soja et graines de sésame torréfiées sur riz jasmin.",
-    "image": "https://static.jow.fr/550x550/recipes/kjZKZR3JoL.png",
+    "image": "img/recettes/crevettes-miel-sesame-riz-jasmin.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10569,7 +10883,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz blanc"
       },
       {
         "instruction": "Émincez l'oignon rouge et hachez l'ail.",
@@ -10585,14 +10900,16 @@ window.DEFAULT_RECIPES = [
           "Oignons rouges",
           "Gousses d'ail"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignon et ail revenus"
       },
       {
         "instruction": "Ajoutez les crevettes décortiquées et faites-les sauter 2 minutes.",
         "ingredients": [
           "Crevettes cuites décortiquées"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauté des crevettes"
       },
       {
         "instruction": "Incorporez le miel, 2 cuillères à soupe d'eau et les graines de sésame. Mélangez vivement 2 minutes pour que la sauce laque parfaitement les crevettes.",
@@ -10600,7 +10917,8 @@ window.DEFAULT_RECIPES = [
           "Miel liquide",
           "Graines de sésame"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage des crevettes"
       },
       {
         "instruction": "Arrosez d'un filet de jus de citron vert et servez bien chaud sur le riz.",
@@ -10628,7 +10946,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bowl hawaïen par excellence pour la boîte du midi : cubes de saumon frais mariné au soja et citron vert, avocat crémeux, riz tiède et sésame torréfié.",
-    "image": "https://static.jow.fr/550x550/recipes/EF0ufI0RpiGNIQ.png",
+    "image": "img/recettes/poke-bowl-saumon-avocat-sesame.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10674,7 +10992,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz en casserole"
       },
       {
         "instruction": "Retirez la peau des pavés de saumon et taillez la chair en beaux dés de 1,5 cm.",
@@ -10691,7 +11010,8 @@ window.DEFAULT_RECIPES = [
           "Citrons verts",
           "Graines de sésame"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Marinade du saumon"
       },
       {
         "instruction": "Coupez les avocats en deux, dénoyautez-les et découpez la chair en fines lamelles.",
@@ -10727,7 +11047,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Le grand classique réconfortant du terroir : de fines tranches de pommes de terre fondantes cuites lentement dans le lait entier parfumé à l'ail et à la muscade, nappées de crème dorée au four.",
-    "image": "https://static.jow.fr/550x550/recipes/1Fe62ji0gw49zg.png",
+    "image": "img/recettes/gratin-dauphinois-traditionnel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10783,7 +11103,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Noix de muscade"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Lait à la muscade"
       },
       {
         "instruction": "Plongez les rondelles de pommes de terre dans le lait chaud frémissant. Laissez précuire à feu doux pendant 15 minutes en remuant délicatement.",
@@ -10791,7 +11112,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre à chair ferme",
           "Lait demi-écrémé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre précuites"
       },
       {
         "instruction": "Frottez un plat à gratin avec un peu de beurre ou d'ail, versez-y les pommes de terre et leur lait onctueux. Nappez la surface de crème fraîche épaisse.",
@@ -10806,7 +11128,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre à chair ferme",
           "Crème fraîche épaisse"
         ],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Gratin au four"
       }
     ],
     "seasons": [
@@ -10826,7 +11149,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'iconique recette italo-américaine aux 180 000 likes : de généreuses tagliatelles enrobées d'une sauce crémeuse liée au parmesan râpé, surmontées d'émincés de blanc de poulet dorés à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/edqIvzR7riiiLg.png",
+    "image": "img/recettes/pates-alfredo-au-poulet-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10866,14 +11189,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Tagliatelles fraîches"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Tagliatelles al dente"
       },
       {
         "instruction": "Coupez les blancs de poulet en bouchées régulières. Faites chauffer un filet d'huile d'olive dans une sauteuse à feu moyen, ajoutez le poulet, salez, poivrez et faites dorer 5 minutes de chaque côté.",
         "ingredients": [
           "Blancs de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Hachez finement l'ail et ajoutez-le dans la poêle avec le poulet doré. Faites revenir 1 minute en mélangeant sans brûler l'ail.",
@@ -10881,7 +11206,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Blancs de poulet"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail et poulet"
       },
       {
         "instruction": "Versez la crème liquide et portez à légers frémissements. Incorporez le parmesan râpé, poivrez généreusement et mélangez 2 minutes jusqu'à ce que la sauce devienne veloutée et nappe la cuillère.",
@@ -10889,7 +11215,8 @@ window.DEFAULT_RECIPES = [
           "Crème liquide entière",
           "Parmesan râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce veloutée"
       },
       {
         "instruction": "Versez les tagliatelles égouttées directement dans la sauce chaude, mélangez pour bien les enrober de crème parmesan. Servez aussitôt parsemé d'un supplément de parmesan !",
@@ -10919,7 +11246,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": false,
     "description": "Un plat complet réconfortant qui se bonifie en boîte à lunch : couches de pâtes à lasagnes garnies d'épinards fondants, de morceaux de saumon et d'une béchamel onctueuse gratinée au parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/0zq7FkZzSuSDoA.png",
+    "image": "img/recettes/lasagnes-saumon-et-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -10972,7 +11299,8 @@ window.DEFAULT_RECIPES = [
           "Pousses d'épinards fraîches",
           "Beurre doux"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Épinards à la poêle"
       },
       {
         "instruction": "Préparez la béchamel : faites fondre le beurre dans une casserole, ajoutez la farine et fouettez 1 minute. Versez progressivement le lait froid en fouettant sans cesse jusqu'à épaississement. Salez, poivrez et ajoutez une pincée de muscade.",
@@ -10981,7 +11309,8 @@ window.DEFAULT_RECIPES = [
           "Farine de blé",
           "Lait demi-écrémé"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Béchamel maison"
       },
       {
         "instruction": "Découpez le saumon en fines lanières ou petits dés réguliers.",
@@ -11014,7 +11343,8 @@ window.DEFAULT_RECIPES = [
           "Plaques de lasagnes",
           "Parmesan râpé"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Dessus gratiné au four"
       }
     ],
     "seasons": [
@@ -11035,7 +11365,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plaisir régressif suprême fait maison : escalopes de poulet garnies de jambon blanc et d'emmental coulant, panées dorées à la poêle et servies avec une vraie purée maison onctueuse.",
-    "image": "https://static.jow.fr/550x550/recipes/VJVUnJUZ7vKUkA.png",
+    "image": "img/recettes/cordon-bleu-croustillant-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11093,7 +11423,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre à chair ferme"
         ],
-        "timerMinutes": 18
+        "timerMinutes": 18,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Ouvrez les escalopes de poulet en portefeuille à l'aide d'un couteau bien aiguisé et aplatissez-les légèrement avec le dos d'une poêle.",
@@ -11124,7 +11455,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Beurre doux"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Dorure des cordons bleus"
       },
       {
         "instruction": "Égouttez les pommes de terre, écrasez-les au presse-purée avec le reste de beurre et le lait chaud. Assaisonnez de sel et muscade, puis servez avec les cordons bleus croustillants !",
@@ -11153,7 +11485,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'indémodable salade de bistrot : de croustillants toasts de pain de campagne surmontés de fromage de chèvre fondant rôti au four avec un filet de miel doré, herbes de Provence et pignons.",
-    "image": "https://static.jow.fr/550x550/recipes/qo9RG78XFKvMkw.png",
+    "image": "img/recettes/salade-de-chevre-chaud-et-miel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11224,7 +11556,8 @@ window.DEFAULT_RECIPES = [
           "Bûche de chèvre",
           "Miel toutes fleurs"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Chèvre chaud au four"
       },
       {
         "instruction": "Pendant ce temps, lavez et séchez les jeunes pousses. Répartissez-les dans 4 assiettes ou boîtes repas et assaisonnez d'un filet d'huile d'olive et de vinaigre balsamique.",
@@ -11261,7 +11594,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un plat mexicain chaleureux 100% végétal et plein d'énergie : haricots rouges fondants, grains de maïs doux et concassé de tomates mijotés aux épices chili, servis avec du riz basmati parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/0klC9WzWroH0ng.png",
+    "image": "img/recettes/chili-sin-carne-mexicain.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11313,7 +11646,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz en casserole"
       },
       {
         "instruction": "Épluchez et émincez l'oignon jaune. Épluchez les carottes et taillez-les en petits dés réguliers.",
@@ -11329,7 +11663,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Carottes fraîches"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignon et carottes"
       },
       {
         "instruction": "Rincez et égouttez les haricots rouges et le maïs. Ajoutez-les dans la cocotte avec les tomates concassées et le paprika doux. Salez et poivrez généreusement.",
@@ -11347,7 +11682,8 @@ window.DEFAULT_RECIPES = [
           "Haricots rouges en conserve",
           "Pulpe de tomates en dés"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Saveurs qui mijotent"
       },
       {
         "instruction": "Servez le chili bien fumant dans des bols, accompagné de portions de riz basmati. Parsemez d'un peu de coriandre fraîche ou de quelques gouttes de jus de citron vert si désiré !",
@@ -11376,7 +11712,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "La douceur absolue de l'automne : courge butternut fondante cuite avec oignon et ail, mixée avec du lait de coco soyeux et surmontée de noisettes concassées croquantes. Un délice réchauffant.",
-    "image": "https://static.jow.fr/550x550/recipes/iFW0wVxnak.png",
+    "image": "img/recettes/soupe-veloutee-butternut-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11433,21 +11769,24 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Courge Butternut fraîche"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure du butternut"
       },
       {
         "instruction": "Couvrez d'eau à hauteur de la courge (environ 600 ml), ajoutez une belle pincée de sel et portez à ébullition. Baissez le feu, couvrez et laissez cuire 15 minutes jusqu'à ce que la chair soit très tendre sous la pointe d'un couteau.",
         "ingredients": [
           "Courge Butternut fraîche"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson de la courge"
       },
       {
         "instruction": "Pendant la cuisson, concassez les noisettes au couteau et torréfiez-les 3 minutes à sec dans une petite poêle pour exhaler leurs arômes.",
         "ingredients": [
           "Noisettes décortiquées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Noisettes torréfiées"
       },
       {
         "instruction": "Ajoutez le lait de coco dans la marmite et mixez le tout au mixeur plongeant jusqu'à obtenir un velouté parfaitement lisse et onctueux. Rectifiez l'assaisonnement en sel et poivre.",
@@ -11482,7 +11821,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Une déclinaison ultra gourmande du bistrot parisien : de moelleuses tranches de pain de mie garnies d'une fondue de poireaux à la crème, emmental râpé et parmesan, gratinées à point au four.",
-    "image": "https://static.jow.fr/550x550/recipes/MTiz4SZIpuE83A.png",
+    "image": "img/recettes/croque-monsieur-fondant-poireaux.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11542,7 +11881,8 @@ window.DEFAULT_RECIPES = [
           "Poireaux frais",
           "Beurre doux"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Poireaux à feu doux"
       },
       {
         "instruction": "Préchauffez le four à 220°C en mode chaleur tournante ou grill. Dans un bol, mélangez les poireaux fondus avec la crème fraîche, le parmesan et la moitié de l'emmental râpé.",
@@ -11576,7 +11916,8 @@ window.DEFAULT_RECIPES = [
           "Pain de mie complet ou artisanal",
           "Mélange de jeunes pousses ou mâche"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Croque-monsieur au four"
       }
     ],
     "seasons": [
@@ -11596,7 +11937,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un curry thaï parfumé et réconfortant : bœuf haché frais mijoté avec des dés de carottes et pommes de terre dans un bouillon épicé lié au lait de coco, sauce soja et zeste de citron vert.",
-    "image": "https://static.jow.fr/550x550/recipes/YDWMBNxwtYmhPw.png",
+    "image": "img/recettes/curry-de-boeuf-thai-au-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11662,14 +12003,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du riz basmati"
       },
       {
         "instruction": "Faites chauffer un filet d'huile dans une sauteuse à feu moyen. Ajoutez la pâte de curry vert et faites-la torréfier 30 secondes en mélangeant pour libérer toutes les saveurs.",
         "ingredients": [
           "Pâte de curry vert"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâte de curry torréfiée"
       },
       {
         "instruction": "Déglacez avec 250 ml d'eau chaude, ajoutez la sauce soja et les dés de carottes et pommes de terre. Couvrez et laissez précuire 5 minutes à feu moyen.",
@@ -11678,14 +12021,16 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre à chair ferme",
           "Carottes fraîches"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Carottes précuites"
       },
       {
         "instruction": "Émiettez le bœuf haché dans la sauteuse à l'aide d'une cuillère en bois. Mélangez bien, couvrez et laissez mijoter à feu doux pendant 15 minutes jusqu'à ce que les légumes soient tendres.",
         "ingredients": [
           "Viande hachée pur bœuf 5% MG"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du bœuf haché"
       },
       {
         "instruction": "Versez le lait de coco et pressez le jus d'un demi-citron vert. Laissez frémir 2 minutes à découvert jusqu'à consistance onctueuse.",
@@ -11693,7 +12038,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Citrons verts"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Lait de coco onctueux"
       },
       {
         "instruction": "Servez ce curry thaï bien chaud dans des bols avec le riz basmati tiède et des quartiers de citron vert restants.",
@@ -11722,7 +12068,7 @@ window.DEFAULT_RECIPES = [
     "season": "automne",
     "isBudget": true,
     "description": "Un curry végétarien ultra réconfortant et onctueux : fleurettes de chou-fleur et lentilles corail mijotées au lait de coco, concentré de tomate et curry doux, servis sur un lit de riz basmati.",
-    "image": "https://static.jow.fr/550x550/recipes/vZQOYeQfVs8hBw.png",
+    "image": "img/recettes/curry-chou-fleur-lentilles-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11774,7 +12120,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Épluchez et émincez finement l'oignon jaune. Lavez le chou-fleur et séparez-le en petites fleurettes régulières.",
@@ -11791,7 +12138,8 @@ window.DEFAULT_RECIPES = [
           "Concentré de tomate",
           "Pâte ou poudre de curry doux"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignon et curry doux"
       },
       {
         "instruction": "Ajoutez les lentilles corail rincées, les fleurettes de chou-fleur, le lait de coco et 500 ml d'eau. Salez et poivrez. Mélangez bien, couvrez et laissez mijoter 20 minutes à feu doux en remuant de temps en temps.",
@@ -11800,7 +12148,8 @@ window.DEFAULT_RECIPES = [
           "Chou-fleur frais",
           "Lait de coco"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage des lentilles"
       },
       {
         "instruction": "Vérifiez que le chou-fleur est bien tendre sous la pointe d'un couteau. Servez le curry fumant dans des bols avec le riz basmati.",
@@ -11828,7 +12177,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "S'il ne fallait garder qu'une seule soupe, ce serait bien celle là ! À base de oignons jaunes, emmental français râpé ou en tranches, pain de mie complet ou artisanal, beurre, farine de blé ou fécule, bouillon.",
-    "image": "https://static.jow.fr/550x550/recipes/v0dBOqot71YEjg.png",
+    "image": "img/recettes/soupe-a-l-oignon-gratinee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11882,7 +12231,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Oignons caramélisés"
       },
       {
         "instruction": "Saupoudrez la farine sur les oignons dorés et mélangez vivement pendant 1 minute. Mouillez avec le bouillon chaud en décollant les sucs au fond de la cocotte.",
@@ -11890,14 +12240,16 @@ window.DEFAULT_RECIPES = [
           "Farine de blé ou fécule",
           "Bouillon (volaille ou légumes)"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Farine sur les oignons"
       },
       {
         "instruction": "Portez à ébullition, couvrez et laissez mijoter à feu doux pendant 15 minutes. Préchauffez le four à 200°C en mode grill.",
         "ingredients": [
           "Bouillon (volaille ou légumes)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage à feu doux"
       },
       {
         "instruction": "Répartissez la soupe dans 4 bols allant au four (ou directement dans la cocotte). Posez les tranches de pain de campagne sur le dessus et couvrez généreusement d'emmental râpé.",
@@ -11912,7 +12264,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Emmental français râpé ou en tranches"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Gratin sous le grill"
       }
     ],
     "seasons": [
@@ -11932,7 +12285,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un dîner express prêt en 15 minutes chrono : gnocchis dorés à la poêle avec du beurre, enrobés d'une sauce bolognaise savoureuse au bœuf haché, échalote et coulis de tomate, saupoudrés de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/qUZvfuoSfLY0GA.png",
+    "image": "img/recettes/gnocchis-bolognaise-express.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -11986,14 +12339,16 @@ window.DEFAULT_RECIPES = [
           "Échalotes",
           "Bœuf haché frais (pur bœuf)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Bœuf haché et échalotes"
       },
       {
         "instruction": "Versez le coulis de tomate, salez, poivrez et ajoutez une pincée d'origan. Baissez à feu doux et laissez mijoter 8 minutes.",
         "ingredients": [
           "Tomates concassées / Coulis"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Mijotage du coulis"
       },
       {
         "instruction": "Pendant ce temps, dans une seconde poêle bien chaude avec le beurre, faites dorer les gnocchis 5 minutes en remuant pour obtenir une croûte bien croustillante.",
@@ -12001,7 +12356,8 @@ window.DEFAULT_RECIPES = [
           "Gnocchis à poêler",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des gnocchis"
       },
       {
         "instruction": "Incorporez les gnocchis dorés directement dans la sauce bolognaise chaude, mélangez bien et dressez dans 4 assiettes creuses avec le parmesan râpé.",
@@ -12028,7 +12384,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'incroyable recette balinaise aux 80 000 likes : morceaux de filets de poulet dorés à la poêle, nappés d'une sauce veloutée au beurre de cacahuète, lait de coco et sauce soja salée.",
-    "image": "https://static.jow.fr/550x550/recipes/gaX2hfXTsRiMvw.png",
+    "image": "img/recettes/poulet-satay-sauce-cacahuete.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12080,7 +12436,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz en casserole"
       },
       {
         "instruction": "Coupez les filets de poulet en bouchées régulières. Hachez finement l'ail.",
@@ -12095,7 +12452,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Préparez la sauce satay : dans un bol, fouettez le beurre de cacahuète, le lait de coco, la sauce soja et le jus d'un demi-citron vert jusqu'à texture homogène.",
@@ -12113,7 +12471,8 @@ window.DEFAULT_RECIPES = [
           "Gousses d'ail",
           "Beurre de cacahuète (pot)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Sauce satay mijotée"
       },
       {
         "instruction": "Servez le poulet satay bien chaud sur le riz, accompagné de quartiers de citron vert restants.",
@@ -12142,7 +12501,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une idée originale et gourmande pour le dîner : courgettes poêlées au pesto verde et rondelles de chèvre fondant, recouvertes d'une pâte à crumble dorée au parmesan et beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/HYN8z1w4ro40rQ.png",
+    "image": "img/recettes/crumble-courgettes-chevre-pesto.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12196,7 +12555,8 @@ window.DEFAULT_RECIPES = [
           "Courgettes fraîches",
           "Pesto alla genovese (pot)"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Courgettes sautées"
       },
       {
         "instruction": "Préparez la pâte à crumble : dans un saladier, sablez du bout des doigts la farine, le parmesan et le beurre froid coupé en dés jusqu'à former de gros grains sablés.",
@@ -12205,7 +12565,8 @@ window.DEFAULT_RECIPES = [
           "Parmesan AOP râpé",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Pâte à crumble"
       },
       {
         "instruction": "Dans un plat à four, étalez les courgettes au pesto. Déposez des rondelles de chèvre sur le dessus et recouvrez avec la pâte à crumble sablée.",
@@ -12220,7 +12581,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bûche de chèvre frais"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pâte dorée au four"
       }
     ],
     "seasons": [
@@ -12241,7 +12603,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le gratin familial simple et ultra efficace : penne ou coquillettes mélangées à du thon émietté dans un coulis de tomate parfumé à l'origan et à la crème, gratinées à point à l'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/c0ZS6tfTUFdZRQ.png",
+    "image": "img/recettes/gratin-de-pates-au-thon-coulis.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12287,7 +12649,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes de blé (penne, fusilli ou coquillettes)"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Pâtes al dente"
       },
       {
         "instruction": "Égouttez le thon et émiettez-le dans un saladier avec le coulis de tomate, la crème fraîche et les herbes de Provence. Salez et poivrez.",
@@ -12312,7 +12675,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Emmental râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin à l'emmental"
       }
     ],
     "seasons": [
@@ -12334,7 +12698,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une cuisson saine et pleine de saveurs au four : pavés de saumon frais badigeonnés d'huile d'olive à l'ail et au persil, rôtis et servis avec de tendres haricots verts vapeur.",
-    "image": "https://static.jow.fr/550x550/recipes/612y0AiPw19Eow.png",
+    "image": "img/recettes/saumon-roti-four-ail-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12380,7 +12744,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Haricots verts fins frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Haricots verts croquants"
       },
       {
         "instruction": "Hachez finement les gousses d'ail et ciselez le persil plat. Mélangez-les dans un bol avec l'huile d'olive, du sel et du poivre.",
@@ -12404,7 +12769,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pavés de saumon frais"
         ],
-        "timerMinutes": 11
+        "timerMinutes": 11,
+        "timerLabel": "Pavés de saumon rôtis"
       },
       {
         "instruction": "Égouttez les haricots verts, dressez-les dans les assiettes avec les pavés de saumon et arrosez d'un filet de jus de citron frais.",
@@ -12432,7 +12798,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'omelette épaisse à l'italienne cuite à la poêle puis dorée au four : œufs battus avec un trait de crème, champignons dorés, lardons fumés croustillants et fromage fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/ahQpvq9HxBlCCA.png",
+    "image": "img/recettes/frittata-champignons-poitrine-fumee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12479,7 +12845,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris frais",
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure des lardons"
       },
       {
         "instruction": "Ajoutez les champignons émincés dans la poêle et faites sauter 4 minutes supplémentaires avec les lardons.",
@@ -12487,7 +12854,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris frais",
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Champignons sautés"
       },
       {
         "instruction": "Dans un saladier, battez les œufs entiers avec la crème fraîche, le comté râpé, une pincée de sel et du poivre.",
@@ -12505,7 +12873,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris frais",
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des œufs"
       },
       {
         "instruction": "Passez la poêle 4 minutes sous le grill du four pour faire dorer et gonfler la frittata. Découpez en parts et servez avec la salade verte.",
@@ -12513,7 +12882,8 @@ window.DEFAULT_RECIPES = [
           "Comté AOP râpé",
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Frittata sous le grill"
       }
     ],
     "seasons": [
@@ -12533,7 +12903,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin tex-mex croustillant et ultra convivial : tortillas toastées à la poêle garnies de poulet émincé aux épices, dés de poivrons fondants et double dose de fromage filant.",
-    "image": "https://static.jow.fr/550x550/recipes/HRMpY80DY0J1dQ.png",
+    "image": "img/recettes/quesadillas-poulet-dore-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12583,7 +12953,8 @@ window.DEFAULT_RECIPES = [
           "Poivrons (rouges ou tricolores)",
           "Mélange d'épices (Fajitas / Chili)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet et poivron"
       },
       {
         "instruction": "Déposez une tortilla à plat dans une poêle chaude à sec. Garnissez la moitié de la tortilla avec du fromage râpé, la poêlée de poulet et encore du fromage.",
@@ -12600,7 +12971,8 @@ window.DEFAULT_RECIPES = [
           "Kit pour fajitas (galettes & épices)",
           "Emmental râpé"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Tortilla dorée"
       },
       {
         "instruction": "Découpez chaque quesadilla en deux ou trois triangles et servez aussitôt avec une sauce au yaourt ou guacamole.",
@@ -12627,7 +12999,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Fraîcheur et croquant absolus pour la boîte du midi : galettes de riz roulées serrées avec crevettes roses, vermicelles, carottes râpées, concombre croquant et sauce cacahuète.",
-    "image": "https://static.jow.fr/550x550/recipes/rX7VMOpcgI9szw.png",
+    "image": "img/recettes/rouleaux-de-printemps-crevettes-fraiches.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12679,7 +13051,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Nouilles asiatiques (blé ou soba)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des vermicelles"
       },
       {
         "instruction": "Épluchez les carottes et le concombre, puis taillez-les en fins bâtonnets réguliers.",
@@ -12735,7 +13108,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Tout cuit dans une seule poêle : bœuf haché revenu avec oignons, lanières de poivrons, haricots noirs et épices mexicaines, nappé de cheddar coulant et dégusté avec tortillas croustillantes.",
-    "image": "https://static.jow.fr/550x550/recipes/8R8XZIyRvg0QSw.png",
+    "image": "img/recettes/one-pan-tacos-boeuf-poivrons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12790,7 +13163,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Poivrons (rouges ou tricolores)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignon et poivrons"
       },
       {
         "instruction": "Ajoutez le bœuf haché et les épices. Faites revenir 5 minutes en émiettant la viande à la spatule.",
@@ -12798,21 +13172,24 @@ window.DEFAULT_RECIPES = [
           "Bœuf haché frais (pur bœuf)",
           "Mélange d'épices (Fajitas / Chili)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Bœuf haché aux épices"
       },
       {
         "instruction": "Rincez et égouttez les haricots noirs. Incorporez-les dans la poêle et laissez mijoter 3 minutes.",
         "ingredients": [
           "Haricots noirs (bocal)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Haricots noirs mijotés"
       },
       {
         "instruction": "Parsemez le fromage râpé sur le dessus de la poêle, couvrez 2 minutes pour le faire fondre et servez directement à la cuillère !",
         "ingredients": [
           "Emmental râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Fonte du fromage râpé"
       }
     ],
     "seasons": [
@@ -12832,7 +13209,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "L'alternative fraîche et saine au burger traditionnel : pavés de saumon grillés minute, guacamole d'avocat crémeux au citron et sauce ciboulette dans un pain burger toasté, avec frites maison.",
-    "image": "https://static.jow.fr/550x550/recipes/tklxVdNia8gTCw.png",
+    "image": "img/recettes/burger-avocat-saumon-frais.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12878,7 +13255,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre fraîches"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Frites au four"
       },
       {
         "instruction": "Écrasez la chair des avocats à la fourchette avec le jus d'un demi-citron, sel et poivre. Dans un bol séparé, mélangez la crème fraîche avec sel, poivre et un zeste de citron.",
@@ -12894,14 +13272,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pavés de saumon frais"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Grillade du saumon"
       },
       {
         "instruction": "Toastez légèrement les tranches de pain ou buns à la poêle ou au grille-pain.",
         "ingredients": [
           "Pain de mie complet ou artisanal"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pain toasté"
       },
       {
         "instruction": "Tartinez la base de crème citronnée, déposez le saumon grillé, étalez l'avocat écrasé et refermez le burger. Servez avec les frites dorées !",
@@ -12931,7 +13311,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La recette culte aux 196 000 likes : émincé de filets de poulet doré à la poêle avec champignons de Paris et oignons, nappé d'une sauce veloutée à la moutarde à l'ancienne et crème fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/UKARZIWdBxCHRg.png",
+    "image": "img/recettes/poulet-sauce-moutarde-a-l-ancienne.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -12977,7 +13357,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Épluchez l'oignon rouge et coupez-le en fines lamelles. Lavez et émincez les champignons de Paris. Découpez les filets de poulet en bouchées régulières.",
@@ -12994,14 +13375,16 @@ window.DEFAULT_RECIPES = [
           "Oignons rouges",
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons et champignons"
       },
       {
         "instruction": "Dans la même poêle, faites dorer le poulet à feu vif pendant 5 minutes. Salez et poivrez.",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Remettez les champignons et oignons dans la poêle. Ajoutez la moutarde à l'ancienne et la crème. Laissez mijoter 4 minutes à feu doux pour que la sauce nappe le poulet.",
@@ -13009,7 +13392,8 @@ window.DEFAULT_RECIPES = [
           "Moutarde à l'ancienne ou Dijon",
           "Crème fraîche (épaisse ou liquide)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Sauce moutarde mijotée"
       },
       {
         "instruction": "Servez chaud avec le riz basmati tiède.",
@@ -13035,7 +13419,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette star aux 150 000 likes : de délicieux pancakes salés moelleux à cœur et dorés à la poêle, à base de courgettes râpées, parmesan AOP, œufs et ciboulette fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/Godsgrfs9dimIA.png",
+    "image": "img/recettes/pancakes-de-courgettes-au-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13112,7 +13496,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Farine de blé ou fécule"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Pancakes dorés"
       },
       {
         "instruction": "Dégustez les pancakes bien chauds et croustillants, accompagnés d'une salade verte assaisonnée.",
@@ -13140,7 +13525,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le fameux Kung Pao chicken asiatique : dés de poulet marinés à la sauce soja, sautés au wok à feu vif avec poivrons croquants, oignons et généreuse poignée de noix de cajou dorées.",
-    "image": "https://static.jow.fr/550x550/recipes/T6K9B0nqNkVsGQ.png",
+    "image": "img/recettes/poulet-imperial-poivrons-cajou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13192,7 +13577,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Découpez le poulet en cubes et faites-le mariner dans un bol avec la sauce soja et l'ail haché.",
@@ -13217,21 +13603,24 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Poivrons (rouges ou tricolores)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Oignon et poivrons sautés"
       },
       {
         "instruction": "Ajoutez le poulet avec toute sa marinade dans la poêle. Faites sauter 5 minutes en remuant sans arrêt.",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté du poulet"
       },
       {
         "instruction": "Incorporez les noix de cajou au dernier moment et faites sauter encore 2 minutes pour les dorer. Servez avec le riz chaud !",
         "ingredients": [
           "Noix de cajou non salées"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Noix de cajou dorées"
       }
     ],
     "seasons": [
@@ -13251,7 +13640,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une assiette équilibrée et savoureuse aux 120 000 likes : émincé de poulet doré caramélisé au miel toutes fleurs et sauce soja, accompagné de haricots verts frais croquants revenus à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/tdd1337mDRrP7Q.png",
+    "image": "img/recettes/poulet-laque-miel-haricots-verts.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13297,7 +13686,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Haricots verts fins frais"
         ],
-        "timerMinutes": 9
+        "timerMinutes": 9,
+        "timerLabel": "Cuisson des haricots verts"
       },
       {
         "instruction": "Coupez les filets de poulet en fines lamelles. Hachez l'ail.",
@@ -13312,7 +13702,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Saisie du poulet"
       },
       {
         "instruction": "Ajoutez l'ail, le miel et la sauce soja. Laissez caraméliser 2 minutes à feu moyen en enrobant bien le poulet.",
@@ -13321,7 +13712,8 @@ window.DEFAULT_RECIPES = [
           "Miel toutes fleurs",
           "Sauce soja salée"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Miel et sauce soja"
       },
       {
         "instruction": "Ajoutez les haricots verts dans la poêle pour les réchauffer avec les sucs de cuisson. Parsemez de graines de sésame et servez aussitôt !",
@@ -13329,7 +13721,8 @@ window.DEFAULT_RECIPES = [
           "Haricots verts fins frais",
           "Graines de sésame"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Haricots verts réchauffés"
       }
     ],
     "seasons": [
@@ -13349,7 +13742,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La fraîcheur italienne à son apogée : de généreuses spaghetti nappées d'une sauce veloutée au zeste de citron jaune, parmesan et crème, garnies d'émincé de poulet et pousses d'épinards.",
-    "image": "https://static.jow.fr/550x550/recipes/mKuAgQ2ePp.png",
+    "image": "img/recettes/spaghetti-cremeuses-poulet-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13395,14 +13788,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes de blé (penne, fusilli ou coquillettes)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Pâtes al dente"
       },
       {
         "instruction": "Découpez le poulet en émincés. Faites chauffer une sauteuse avec de l'huile d'olive et dorez le poulet 5 minutes à feu vif. Salez et poivrez.",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Baissez le feu, versez la crème fraîche, le jus d'un citron et le zeste râpé fin d'un demi-citron. Incorporez le parmesan.",
@@ -13411,14 +13806,16 @@ window.DEFAULT_RECIPES = [
           "Citrons jaunes",
           "Parmesan AOP râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crème au citron"
       },
       {
         "instruction": "Ajoutez les pousses d'épinards dans la sauce chaude pour les faire tomber doucement pendant 1 minute.",
         "ingredients": [
           "Pousses d'épinards frais"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Épinards fondants"
       },
       {
         "instruction": "Versez les pâtes égouttées dans la sauteuse, mélangez vivement pour lier le tout et servez avec un supplément de parmesan râpé !",
@@ -13445,7 +13842,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite mexicaine aux 33 000 likes : tortillas garnies d'émincé de poulet doré aux épices mexicaines, poivrons verts fondants, sucrine fraîche et cheddar fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/RjzF1UO00zcLow.png",
+    "image": "img/recettes/tacos-verde-au-poulet.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13519,7 +13916,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Poivrons verts"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poivrons revenus"
       },
       {
         "instruction": "Ajoutez le poulet et les épices mexicaines. Salez, poivrez et saisissez le tout 5 min jusqu'à ce que le poulet soit doré.",
@@ -13527,7 +13925,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Épices mexicaines"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet saisi aux épices"
       },
       {
         "instruction": "Réchauffez les tortillas 30 secondes au micro-ondes ou dans une poêle sèche bien chaude.",
@@ -13564,7 +13963,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense classique toscan réconfortant : blancs de poulet rissolés dans une sauce crémée au parmesan, parfumée à l'ail, tomates séchées et jeunes pousses d'épinards fondantes.",
-    "image": "https://static.jow.fr/550x550/recipes/TKucLFAWSd.png",
+    "image": "img/recettes/poulet-a-la-toscane-ail-epinards.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13616,7 +14015,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz en casserole"
       },
       {
         "instruction": "Coupez les filets de poulet en gros morceaux. Émincez l'ail. Dans une sauteuse avec de l'huile d'olive, faites dorer le poulet 5 minutes à feu vif. Salez et poivrez.",
@@ -13624,14 +14024,16 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Baissez le feu, ajoutez l'ail émincé et laissez suer 1 minute sans brûler.",
         "ingredients": [
           "Gousses d'ail"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail émincé"
       },
       {
         "instruction": "Versez la crème fraîche, la pulpe de tomate et le parmesan. Mélangez bien et laissez frémir 3 minutes.",
@@ -13640,14 +14042,16 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées / Coulis",
           "Parmesan AOP râpé"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Crème fraîche et tomate"
       },
       {
         "instruction": "Ajoutez les pousses d'épinards dans la poêle et laissez-les fondre 2 minutes dans la sauce onctueuse. Servez bien chaud avec le riz !",
         "ingredients": [
           "Pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Épinards fondus"
       }
     ],
     "seasons": [
@@ -13667,7 +14071,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat complet rapide et plein de saveurs : émincé de poulet doré sauté à la poêle avec courgettes, carottes et oignons émincés, enrobé d'une sauce parfumée au curry doux.",
-    "image": "https://static.jow.fr/550x550/recipes/ZAlpZA0XGL.png",
+    "image": "img/recettes/poulet-poelee-legumes-curry.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13713,7 +14117,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Épluchez les carottes et l'oignon. Découpez les carottes et les courgettes en demi-rondelles fines.",
@@ -13729,7 +14134,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans la même poêle, faites revenir les légumes émincés à feu vif pendant 6 minutes avec le curry doux, sel et poivre.",
@@ -13739,14 +14145,16 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Pâte ou poudre de curry doux"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Légumes revenus au curry"
       },
       {
         "instruction": "Remettez le poulet dans la poêle, ajoutez 4 cuillères d'eau pour déglacer et laissez mijoter 3 minutes. Servez avec le riz !",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulet mijoté"
       }
     ],
     "seasons": [
@@ -13766,7 +14174,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort absolu de la cuisine familiale : émincés de poulet dorés à la poêle et nappés d'une sauce crémée, accompagnés d'une vraie purée de pommes de terre maison fondante au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/eKLbtxemdDzGhg.png",
+    "image": "img/recettes/puree-maison-poulet-a-la-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13812,7 +14220,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre fraîches"
         ],
-        "timerMinutes": 18
+        "timerMinutes": 18,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Coupez les filets de poulet en aiguillettes ou morceaux réguliers.",
@@ -13827,14 +14236,16 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Beurre (doux ou demi-sel)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Baissez le feu, versez la crème fraîche sur le poulet et laissez mijoter 3 minutes à feu doux jusqu'à sauce onctueuse.",
         "ingredients": [
           "Crème fraîche (épaisse ou liquide)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulet à la crème"
       },
       {
         "instruction": "Égouttez les pommes de terre et écrasez-les au presse-purée avec le reste de beurre, le lait chaud et une pincée de muscade. Servez la purée nappée de poulet à la crème !",
@@ -13865,7 +14276,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Saveurs orientales et légèreté : morceaux d'escalopes de dinde marinés au cumin et paprika, dorés à la poêle et servis avec un riz chaud et une sauce fraîche au yaourt et ail.",
-    "image": "https://static.jow.fr/550x550/recipes/4wPhTKUlA0TleQ.png",
+    "image": "img/recettes/saute-dinde-libanaise-yaourt.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -13911,7 +14322,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Taillez les escalopes de dinde en lanières. Mélangez-les avec le cumin, le paprika, sel, poivre et un filet d'huile d'olive.",
@@ -13935,7 +14347,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Escalopes de dinde fraîches"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauté de la dinde"
       },
       {
         "instruction": "Dressez le riz chaud dans les assiettes, disposez les lanières de dinde dorée et nappez d'une généreuse cuillère de sauce au yaourt !",
@@ -13962,7 +14375,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Toutes les couleurs et parfums de l'Inde : morceaux de poulet enrobés d'épices tandoori et yaourt, rôtis à la poêle pour une viande ultra tendre et juteuse, accompagnés de riz basmati.",
-    "image": "https://static.jow.fr/550x550/recipes/oHU0vIlHv0o11Q.png",
+    "image": "img/recettes/poulet-tandoori-riz-parfume.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14008,7 +14421,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Découpez le poulet en cubes. Dans un bol, préparez la marinade avec le yaourt, le curry, le paprika, sel, poivre et un trait de jus de citron vert.",
@@ -14033,7 +14447,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Poulet saisi"
       },
       {
         "instruction": "Servez le poulet tandoori bien chaud sur le riz basmati avec des quartiers de citron vert.",
@@ -14060,7 +14475,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croquant et l'énergie du wok : émincé de poulet sauté minute avec gingembre râpé, oignons nouveaux et sauce soja, parsemé de noix de cajou croustillantes et servi sur riz tiède.",
-    "image": "https://static.jow.fr/550x550/recipes/aKU3Shh7GYNsjg.png",
+    "image": "img/recettes/poulet-saute-gingembre-noix-cajou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14112,7 +14527,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz en casserole"
       },
       {
         "instruction": "Émincez le poulet. Râpez le gingembre et l'ail. Coupez les oignons nouveaux en biseaux.",
@@ -14130,7 +14546,8 @@ window.DEFAULT_RECIPES = [
           "Gingembre frais",
           "Gousses d'ail"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Gingembre et ail"
       },
       {
         "instruction": "Ajoutez le poulet et faites sauter 5 minutes à feu vif. Versez la sauce soja salée et mélangez pour bien laquer la viande.",
@@ -14138,7 +14555,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Sauce soja salée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet sauté et laqué"
       },
       {
         "instruction": "Ajoutez les oignons nouveaux et les noix de cajou, faites sauter 2 minutes supplémentaires et dressez sur le riz.",
@@ -14146,7 +14564,8 @@ window.DEFAULT_RECIPES = [
           "Oignons nouveaux (cébettes)",
           "Noix de cajou non salées"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Noix de cajou sautées"
       }
     ],
     "seasons": [
@@ -14165,7 +14584,7 @@ window.DEFAULT_RECIPES = [
     "season": "hiver",
     "isBudget": true,
     "description": "Le remède d'hiver le plus réconfortant : larges rubans de pappardelle baignant dans un bouillon de volaille chaud et parfumé aux carottes, garni d'effiloché de poulet tendre et persil frais.",
-    "image": "https://static.jow.fr/550x550/recipes/UlvBvG00Rm1ddw.png",
+    "image": "img/recettes/bouillon-pappardelle-poulet-fondant.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14220,7 +14639,8 @@ window.DEFAULT_RECIPES = [
           "Échalotes",
           "Carottes fraîches"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Échalotes et carottes"
       },
       {
         "instruction": "Versez le bouillon de volaille chaud, portez à ébullition et plongez-y les filets de poulet entiers. Couvrez et laissez pocher 12 minutes à feu moyen.",
@@ -14228,7 +14648,8 @@ window.DEFAULT_RECIPES = [
           "Bouillon (volaille ou légumes)",
           "Filets de poulet frais"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Pochage du poulet"
       },
       {
         "instruction": "Sortez le poulet, effilochez-le à l'aide de deux fourchettes et remettez-le dans le bouillon.",
@@ -14243,7 +14664,8 @@ window.DEFAULT_RECIPES = [
           "Pâtes de blé (penne, fusilli ou coquillettes)",
           "Persil plat frais"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Pâtes dans le bouillon"
       }
     ],
     "seasons": [
@@ -14264,7 +14686,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une cuisson saine et pleine d'onctuosité : aiguillettes de poulet dorées à la poêle, nappées d'une sauce soyeuse au yaourt grec, ail, jus de citron et ciboulette, servies sur riz chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/AIc9w5XtJ2.png",
+    "image": "img/recettes/saute-poulet-sauce-yaourt-grec.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14310,7 +14732,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Coupez les filets de poulet en bouchées. Hachez l'ail et ciselez la ciboulette.",
@@ -14336,7 +14759,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Baissez le feu au minimum, versez la sauce au yaourt sur le poulet et remuez 1 minute juste pour tiédir sans faire bouillir. Servez avec le riz !",
@@ -14344,7 +14768,8 @@ window.DEFAULT_RECIPES = [
           "Yaourts (nature ou aux fruits)",
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauce au yaourt tiédie"
       }
     ],
     "seasons": [
@@ -14363,7 +14788,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une explosion de textures croquantes et de saveurs douces : poulet doré minute avec brocoli, carottes et pousses de soja dans une sauce crémeuse au beurre de cacahuète et soja.",
-    "image": "https://static.jow.fr/550x550/recipes/HTJwEKY9Mw.png",
+    "image": "img/recettes/wok-poulet-cacahuete-legumes-croquants.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14409,7 +14834,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Nouilles asiatiques (blé ou soba)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Coupez le brocoli en petites fleurettes et les carottes en fines lamelles. Émincez le poulet.",
@@ -14435,7 +14861,8 @@ window.DEFAULT_RECIPES = [
           "Brocoli frais",
           "Carottes fraîches"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Poulet et légumes sautés"
       },
       {
         "instruction": "Ajoutez les nouilles et la sauce au beurre de cacahuète. Mélangez 2 minutes pour bien enrober l'ensemble et servez chaud !",
@@ -14443,7 +14870,8 @@ window.DEFAULT_RECIPES = [
           "Nouilles asiatiques (blé ou soba)",
           "Beurre de cacahuète (pot)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Nouilles enrobées"
       }
     ],
     "seasons": [
@@ -14463,7 +14891,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Aussi belle que gourmande : rubans de courgettes et carottes enroulés en spirale sur un fond de pâte feuilletée croustillante, parsemés de rondelles de fromage de chèvre fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/dec4xIoHl0QtZg.png",
+    "image": "img/recettes/tarte-spirale-legumes-chevre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14548,7 +14976,8 @@ window.DEFAULT_RECIPES = [
           "Pâte à tarte (feuilletée ou brisée)",
           "Salade verte (mâche ou roquette)"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Pâte dorée au four"
       }
     ],
     "seasons": [
@@ -14569,7 +14998,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Les fameuses brochettes de l'izakaya japonais : boulettes allongées de poulet haché parfumées aux oignons et gingembre, dorées à la poêle et laquées à la sauce soja sucrée.",
-    "image": "https://static.jow.fr/550x550/recipes/7cw35syzPbeh3g.png",
+    "image": "img/recettes/brochettes-poulet-tsukune-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14615,7 +15044,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Hachez le poulet au couteau ou robot avec l'ail et la moitié des oignons nouveaux ciselés. Salez et poivrez.",
@@ -14638,7 +15068,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Brochettes dorées"
       },
       {
         "instruction": "Versez la sauce soja sucrée dans la poêle et laissez la sauce épaissir 2 minutes en laquant bien les brochettes. Saupoudrez de graines de sésame et servez avec le riz !",
@@ -14647,7 +15078,8 @@ window.DEFAULT_RECIPES = [
           "Graines de sésame",
           "Riz blanc (basmati ou jasmin)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Laquage des brochettes"
       }
     ],
     "seasons": [
@@ -14666,7 +15098,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Simple, ultra rapide et réconfortant : dés de poulet marinés à l'huile d'olive et au paprika doux, servis sur une semoule parfumée au persil plat frais et amandes effilées.",
-    "image": "https://static.jow.fr/550x550/recipes/OFeSMX9tK29chQ.png",
+    "image": "img/recettes/poulet-dore-semoule-persillee.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14720,7 +15152,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Quinoa ou semoule complète"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Semoule gonflée"
       },
       {
         "instruction": "Dans une poêle à sec, torréfiez les amandes effilées 2 minutes jusqu'à belle couleur dorée. Ciselez le persil plat et incorporez-le à la semoule avec les amandes.",
@@ -14729,14 +15162,16 @@ window.DEFAULT_RECIPES = [
           "Persil plat frais",
           "Quinoa ou semoule complète"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Amandes torréfiées"
       },
       {
         "instruction": "Faites dorer le poulet 5 minutes à feu vif dans une poêle chaude en remuant.",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dressez la semoule persillée dans les assiettes, disposez les morceaux de poulet doré et arrosez d'un filet de jus de citron frais !",
@@ -14767,7 +15202,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette culte aux 150 000 likes : de généreuses escalopes de poulet panées dorées et croustillantes au parmesan, servies avec des spaghetti nappées de coulis de tomate et basilic.",
-    "image": "https://static.jow.fr/550x550/recipes/R4QCAjrWGsWrYA.png",
+    "image": "img/recettes/poulet-pane-a-la-milanaise.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -14825,7 +15260,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâtes (tagliatelles ou penne)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Dans une assiette creuse, ajoutez l'œuf, une pincée de sel, une pincée de poivre et une pincée de piment doux (si vous en avez). Fouettez à l'aide d'une fourchette.",
@@ -14878,7 +15314,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Poulet doré"
       },
       {
         "instruction": "Une fois bien doré, réservez le poulet sur du papier absorbant.",
@@ -14928,7 +15365,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense succès aux 152 000 likes : nouilles de blé sautées au wok à feu vif avec du poulet doré, des fleurettes de brocoli croquantes et une sauce soja ailée.",
-    "image": "https://static.jow.fr/550x550/recipes/ir1C0VePcacuYQ.png",
+    "image": "img/recettes/nouilles-sautees-poulet-brocoli.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15002,7 +15439,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Brocolis frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Marinade du poulet"
       },
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les nouilles selon les instructions du paquet. En fin de cuisson, égouttez-les. Réservez au chaud.",
@@ -15028,21 +15466,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poivron rouge"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Brocoli et poivrons"
       },
       {
         "instruction": "Une fois les légumes cuits et tendres, ajoutez le poulet et sa marinade. Poursuivez la cuisson 5 minutes en mélangeant.",
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet et sa marinade"
       },
       {
         "instruction": "Ajoutez les nouilles égouttées et poursuivez la cuisson 2 minutes en mélangeant.",
         "ingredients": [
           "Nouilles de blé asiatiques"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Nouilles sautées"
       },
       {
         "instruction": "Servez les nouilles sautées au poulet & brocoli dans un bol ou une assiette creuse. Re-assaisonnez selon vos goûts & parsemez de cébette ciselée, si vous en avez. C'est prêt !",
@@ -15070,7 +15511,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée conviviale aux 104 000 likes : des dés de pommes de terre dorées rissolées avec de tendres morceaux de poulet et du chorizo fondant parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/gpdz2MBLfxb0jA.png",
+    "image": "img/recettes/poelee-pommes-de-terre-poulet-chorizo.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15123,7 +15564,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre (primeur)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Pommes de terre précuites"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les poivrons en retirant le cœur avec les pépins. Coupez-les en fines fines lamelles, puis en petits cubes.",
@@ -15158,7 +15600,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre (primeur)",
           "Thym (feuilles)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Pommes de terre revenues"
       },
       {
         "instruction": "Ajoutez les cubes de poulet et les rondelles de chorizo. Faites cuire le tout 5 à 6 minutes supplémentaires, jusqu'à ce que le poulet soit bien grillé et cuit à cœur.",
@@ -15166,7 +15609,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Chorizo doux ou fort"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Poulet et chorizo"
       },
       {
         "instruction": "Servez la poêlée dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -15190,7 +15634,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette express aux 55 000 likes : penne al dente enrobées d'une crème onctueuse au poulet doré, parfumée aux olives noires de Méditerranée et origan.",
-    "image": "https://static.jow.fr/550x550/recipes/noyqoWoyDSQQNg.png",
+    "image": "img/recettes/pates-cremeuses-poulet-olives.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15262,7 +15706,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Piment d'Espelette"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet au piment"
       },
       {
         "instruction": "Baissez le feu, puis ajoutez la ricotta, la crème, les olives et l'eau de cuisson réservée. Mélangez bien, puis ajoutez les pâtes égouttées. Mélangez à nouveau et laissez cuire 1 minute supplémentaire.",
@@ -15271,7 +15716,8 @@ window.DEFAULT_RECIPES = [
           "Ricotta",
           "Olives noires dénoyautées"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauce à la ricotta"
       },
       {
         "instruction": "Servez les pâtes dans une assiette. Re-assaisonnez d'une pincée de piment et d'un filet d'huile d'olive. C'est prêt !",
@@ -15299,7 +15745,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un bol complet aux 78 000 likes : riz parfumé chaud, aiguillettes de poulet sautées, concombre croquant frais et une irrésistible sauce cacahuète au soja.",
-    "image": "https://static.jow.fr/550x550/recipes/3wb9RIqLCOUIfg.png",
+    "image": "img/recettes/bowl-poulet-sauce-cacahuete-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15369,7 +15815,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet à l'ail râpé"
       },
       {
         "instruction": "Ajoutez le beurre de cacahuètes et le lait de coco. Mélangez bien et poursuivez la cuisson 1 à 2 minutes, jusqu'à ce que la sauce épaississe.",
@@ -15378,7 +15825,8 @@ window.DEFAULT_RECIPES = [
           "Beurre de cacahuète",
           "Cacahuète"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce aux cacahuètes"
       },
       {
         "instruction": "En parallèle, lavez puis coupez le concombre en lamelles fines, à l'aide d'un économe.",
@@ -15413,7 +15861,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La star japonaise aux 94 000 likes : blanc de poulet caramélisé dans une sauce teriyaki maison brillante, parsemé de graines de sésame sur un bol de riz fumant.",
-    "image": "https://static.jow.fr/550x550/recipes/OtP47dljmcQezA.png",
+    "image": "img/recettes/bowl-poulet-teriyaki-sesame-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15457,7 +15905,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le riz selon les indications du paquet soit environ 8 à 10 min.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz selon le paquet"
       },
       {
         "instruction": "Pendant ce temps, coupez les tomates cerises en deux. Réservez.",
@@ -15497,7 +15946,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cubes de poulet dorés"
       },
       {
         "instruction": "Ajoutez la sauce teriyaki. Continuez de cuire pendant 2 min sur feu doux en arrosant les cubes de poulet de sauce.",
@@ -15505,7 +15955,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Sauce Teriyaki"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce teriyaki"
       },
       {
         "instruction": "Ajoutez le sésame et mélangez. Les morceaux de poulet doivent être caramélisés. Une fois le poulet cuit, réservez.",
@@ -15556,7 +16007,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un curry doux aux 90 000 likes : émincé de poulet cuit dans une sauce veloutée au lait de coco, curry doux et tomates cerises qui éclatent sous la dent.",
-    "image": "https://static.jow.fr/550x550/recipes/2YeglMxKyT9mGw.png",
+    "image": "img/recettes/poulet-coco-curry-tomates-cerises.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15606,7 +16057,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le riz selon les instructions de préparation du paquet (soit environ 10 min dans une casserole d'eau bouillante salée). Égouttez en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz selon le paquet"
       },
       {
         "instruction": "Pendant ce temps, coupez le poulet en lamelles. Enlevez les nerfs si besoin.",
@@ -15629,7 +16081,8 @@ window.DEFAULT_RECIPES = [
           "Poudre de curry doux",
           "Oignon jaune"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poulet et curry"
       },
       {
         "instruction": "Continuez la cuisson pendant 4 minutes, le temps que le poulet commence à dorer puis ajoutez les tomates cerises.",
@@ -15637,7 +16090,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Tomates fraîches"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Versez le lait de coco et 5cl d'eau par portion et mélangez. Couvrez et laissez cuire 5 minutes sur feu doux.",
@@ -15645,7 +16099,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Poudre de curry doux"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Découvrez puis mélangez une dernière fois avant de servir.",
@@ -15680,7 +16135,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat familial réconfortant aux 35 000 likes : filets de poulet dorés au beurre, nappés d'une crème onctueuse aux épinards frais fondants et riz blanc.",
-    "image": "https://static.jow.fr/550x550/recipes/TXdHb0f0eD4s9g.png",
+    "image": "img/recettes/poulet-epinards-creme-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15731,7 +16186,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Paprika fumé"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "En parallèle, réchauffez les épinards à la crème selon les instructions du paquet.",
@@ -15763,7 +16219,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite croustillante aux 84 000 likes : bouchées de poulet panées au parmesan râpé doré au four, accompagnées de fleurettes de brocoli rissolées à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/W0YPZEsdu300eQ.png",
+    "image": "img/recettes/poulet-croustillant-parmesan-brocoli.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15818,7 +16274,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le brocoli 10 minutes.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "Déposez le poulet sur du film alimentaire et recouvrez-le, puis munissez vous d'une casserole ou d'un rouleau à pâtisserie et aplatissez l'escalope.",
@@ -15879,7 +16336,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Sortez le poulet de la poêle et déposez-le sur du papier absorbant puis salez selon vos goûts. Coupez-le en lamelles si vous le souhaitez.",
@@ -15915,7 +16373,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand classique des pâtes aux 108 000 likes : tagliatelles fraîches enrobées d'une crème généreuse de champignons de Paris poêlés et aiguillettes de poulet.",
-    "image": "https://static.jow.fr/550x550/recipes/YLpmHhnpTY909Q.png",
+    "image": "img/recettes/tagliatelle-poulet-champignons-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -15976,7 +16434,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignon jaune"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "En parallèle, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petit louche d'eau de cuisson, puis égouttez les pâtes.",
@@ -15991,7 +16450,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Champignons de Paris"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet et champignons"
       },
       {
         "instruction": "Baissez le feu à doux, puis ajoutez la crème fraîche et l'eau de cuisson des pâtes. Salez, poivrez et mélangez, jusqu'à obtenir une sauce crémeuse.* Ajoutez les pâtes et mélangez bien.\n*Consultez nos tips pour cette étape",
@@ -16026,7 +16486,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée saine et gourmande aux 37 000 likes : émincé de poulet doré à la poêle avec champignons émincés et brocolis fondants, relevés d'une touche d'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/NDGnOsz7gCc2Sg.png",
+    "image": "img/recettes/poelee-poulet-brocolis-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16073,7 +16533,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Pendant ce temps, coupez les brocolis en sommités.",
@@ -16088,7 +16549,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Brocolis frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Brocolis à couvert"
       },
       {
         "instruction": "Coupez les champignons en deux.",
@@ -16103,7 +16565,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris",
           "Sauce soja"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Champignons à couvert"
       },
       {
         "instruction": "Ajoutez le poulet et parsemez de graines de sésame si vous en avez. Ré-assaisonnez selon vos goûts, c'est prêt !",
@@ -16131,7 +16594,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une recette festive aux 30 000 likes : aiguillettes de canard saisies et glacées au jus d'orange doux, servies sur un écrasé onctueux de patates douces au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/YEmsz006qtaPOg.png",
+    "image": "img/recettes/canard-orange-ecrase-patate-douce.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16165,7 +16628,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Patates douces"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Patates douces à l'eau"
       },
       {
         "instruction": "Pendant ce temps, dégraissez votre magret. Réalisez des entailles dans le sens de la longueur dans la peau du canard, jusqu’à la chair. Salez et poivrez.",
@@ -16179,7 +16643,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Magrets ou aiguillettes de canard"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du magret"
       },
       {
         "instruction": "Pendant ce temps, prélevez les zestes des oranges à l'aide d'un couteau ou d'un économe. Ôtez le partie blanche du zeste pour enlever de l'amertume. Tranchez-les finement. Réservez.",
@@ -16198,7 +16663,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Une fois les 6 minutes achevées, retournez le magret côté chair, salez et poivrez. Laissez cuire à feu moyen encore 10 minutes. Arrosez le magret à l'aide d'une cuillère et continuez d'enlever la graisse au fur et à mesure.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Magret côté chair"
       },
       {
         "instruction": "Quand les patates douces sont cuites, égouttez-les puis écrasez-les à l'aide d'une fourchette en ajoutant quelques petits morceaux de beurre. Salez et poivrez. Réservez au chaud.",
@@ -16210,14 +16676,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le magret sur les côtés quelques secondes, puis retirez le magret de la poêle et placez-le dans du papier aluminium. Refermez et laissez reposer 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos du magret"
       },
       {
         "instruction": "Gardez la poêle bien chaude et versez le jus d'orange, grattez le fond de la poêle avec une spatule, ajoutez le miel et les zestes. Laissez réduire 3 minutes sur feu doux. Votre sauce est prête !",
         "ingredients": [
           "Miel (liquide)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction du jus d'orange"
       },
       {
         "instruction": "Sortez le magret du papier aluminium, placez-le dans la poêle avec la sauce et arrosez-le du jus.",
@@ -16252,7 +16720,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une salade-repas complète aux 58 000 likes : lit de pousses de salade fraîche, poulet encore tiède, tranches d'avocat crémeux et petits lardons dorés croustillants.",
-    "image": "https://static.jow.fr/550x550/recipes/zftcPB6iKdgAAw.png",
+    "image": "img/recettes/salade-poulet-avocat-lard-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16305,14 +16773,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poulet saisi"
       },
       {
         "instruction": "Retournez le poulet sur l'autre face et faites-le cuire 8 minutes à feu moyen. Continuez d'arroser, salez et poivrez.",
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates en deux puis en quartiers.",
@@ -16331,7 +16801,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Lard grillé"
       },
       {
         "instruction": "Coupez le poulet en tranches.",
@@ -16379,7 +16850,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas du soir réconfortant aux 85 000 likes : tortillas de blé moelleuses garnies de poulet grillé, champignons poêlés et dés de comté fondant.",
-    "image": "https://static.jow.fr/550x550/recipes/JmZBSeQdjuExGA.png",
+    "image": "img/recettes/tacos-champignons-poulet-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16451,7 +16922,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet en lamelles"
       },
       {
         "instruction": "Ajoutez les oignons rouges et les champignons dans la poêle. Mélangez.",
@@ -16464,7 +16936,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez le mélange aux épices qui se trouve dans le kit (1/2 c. à café par personne environ). Mélangez et laissez cuire 3 minutes à feu doux.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Épices à feu doux"
       },
       {
         "instruction": "Pendant ce temps, hachez le persil finement.",
@@ -16519,7 +16992,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat mijoté au four aux 45 000 likes : cuisses de poulet à la peau bien croustillante, cuites sur un lit de courgettes, poivrons et tomates confits au thym.",
-    "image": "https://static.jow.fr/550x550/recipes/Shs5KKnJS7KM3w.png",
+    "image": "img/recettes/cuisse-poulet-legumes-rotis-herbes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16593,7 +17066,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poulet (cuisse)"
         ],
-        "timerMinutes": 50
+        "timerMinutes": 50,
+        "timerLabel": "Cuisses de poulet rôties"
       },
       {
         "instruction": "Sortez le plat du four et servez avec quelques feuilles de basilic fraîches. C'est prêt !",
@@ -16622,7 +17096,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un réconfort d'automne-hiver aux 10 000 likes : dés de dinde dorés sautés aux marrons entiers et servis avec une purée de pommes de terre maison bien beurrée.",
-    "image": "https://static.jow.fr/550x550/recipes/PL1eqvoKoNXkbA.png",
+    "image": "img/recettes/dinde-aux-marrons-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16669,7 +17143,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre vapeur"
       },
       {
         "instruction": "Ajoutez les marrons dans une poêle chaude avec 1/3 du beurre. Faites-les revenir pendant 2 minutes à feu vif tout en remuant.",
@@ -16677,7 +17152,8 @@ window.DEFAULT_RECIPES = [
           "Beurre",
           "Marrons entiers cuits"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Marrons revenus"
       },
       {
         "instruction": "Une fois les marrons légèrement dorés, mettre la moitié de côté pour plus tard. Ajoutez un autre tiers du beurre et la dinde dans la poêle et cuire 3 minutes à feu moyen sur chaque face.",
@@ -16686,7 +17162,8 @@ window.DEFAULT_RECIPES = [
           "Filets de dinde",
           "Marrons entiers cuits"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure de la dinde"
       },
       {
         "instruction": "Retirez le panier vapeur du Cookeo, placez les pommes de terre dans un récipient. Ajoutez le lait et le reste du beurre, salez et poivrez. Écrasez la purée à le fourchette.",
@@ -16723,7 +17200,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un incontournable asiatique aux 80 000 likes : morceaux de poulet caramélisés à la sauce soja douce, enrobés de graines de sésame torréfiées et accompagnés de riz.",
-    "image": "https://static.jow.fr/550x550/recipes/kLKTCSiP0QKcJw.png",
+    "image": "img/recettes/poulet-au-sesame-dore-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16777,7 +17254,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante, faites cuire le brocoli pendant 10 minutes. Égouttez-le en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "Pendant ce temps, coupez le poulet en morceaux.",
@@ -16793,7 +17271,8 @@ window.DEFAULT_RECIPES = [
           "Sauce soja",
           "Gingembre (moulu)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet au gingembre"
       },
       {
         "instruction": "Servez le poulet au sésame dans une assiette avec le riz les brocolis et le poulet. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -16822,7 +17301,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La star street food aux 60 000 likes : wrap de blé garni de poulet croustillant, tranches de bacon grillées et cheddar fondu, toasté à la poêle pour un croustillant parfait.",
-    "image": "https://static.jow.fr/550x550/recipes/sLrJdDc00izkvA.png",
+    "image": "img/recettes/croustiwrap-poulet-croustillant-bacon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -16875,7 +17354,8 @@ window.DEFAULT_RECIPES = [
           "Poulet (pané)",
           "Salade verte (sucrine)"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Poulet pané au four"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates en rondelles.",
@@ -16887,7 +17367,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle bien chaude, ajoutez les tranches de lard et faites-les griller 2 minutes de chaque côté sur feu vif. Elles doivent devenir presque croustillantes. Débarrassez ensuite sur une feuille de papier essuie-tout.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Lard grillé"
       },
       {
         "instruction": "Une fois doré, sortez le poulet pané du four.*\n*Consultez nos tips pour cette étape",
@@ -16928,7 +17409,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pépite gourmande aux 55 000 likes : galettes naan garnies de fromage fondant et cuites à la poêle, servies avec un savoureux émincé de poulet au curry crémeux.",
-    "image": "https://static.jow.fr/550x550/recipes/DuZmoJraWMMmIA.png",
+    "image": "img/recettes/cheese-naan-express-poulet-curry.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17001,7 +17482,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle chaude à feu moyen, ajoutez un naan. Faites-le chauffer 2 minutes de chaque côté, puis réservez. Répétez l'opération jusqu'à épuisement des naans.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Naan grillé"
       },
       {
         "instruction": "Pendant ce temps, coupez les filets de poulet en morceaux.",
@@ -17015,7 +17497,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulet revenu"
       },
       {
         "instruction": "Ajoutez le curry sur le poulet et mélangez bien. Poursuivez la cuisson 2 minutes.",
@@ -17023,14 +17506,16 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Poudre de curry doux"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poulet au curry"
       },
       {
         "instruction": "Versez ensuite le lait de coco et mélangez à nouveau. Couvrez, puis laissez cuire 5 minutes.",
         "ingredients": [
           "Lait de coco"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Servez le curry de poulet avec le cheese naan.* Parsemez de coriandre fraîche et poivrez. C'est prêt !\n*Consultez nos tips pour cette étape",
@@ -17063,7 +17548,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Un plat bistrot express aux 30 000 likes : aiguillettes de canard dorées minute, accompagnées de ravioles du Dauphiné pochées dans une crème de champignons persillée.",
-    "image": "https://static.jow.fr/550x550/recipes/pURRB1NfvQaxhQ.png",
+    "image": "img/recettes/canard-dore-ravioles-forestieres.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17104,14 +17589,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Magrets ou aiguillettes de canard"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Magrets côté peau"
       },
       {
         "instruction": "Les 6 minutes achevées, retirez le magret de la poêle, videz la graisse de canard et mettez-la de côté, replacez le magret côté chair et cuire pendant 5 minutes.",
         "ingredients": [
           "Magrets ou aiguillettes de canard"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Magret côté chair"
       },
       {
         "instruction": "Pendant ce temps, cuire les ravioles selon les indications de préparation du paquet. Égouttez-les en fin de cuisson.",
@@ -17121,7 +17608,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Une fois la cuisson terminée, retirer le magret de la poêle et placez-le dans du papier aluminium. Refermez-le et laissez reposer 5 min.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos du magret"
       },
       {
         "instruction": "Déglacez la poêle avec le vin blanc, ajoutez les pâtes égouttées, et 1 cuillère à soupe de la graisse de canard/personne, salez, poivrez, mélangez.",
@@ -17162,7 +17650,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Comme vous avez pu le deviner, ce poulet est venu tout droit du pays basque ! À base de tomates fraîches ou concassées, poivrons, poulet, vin blanc, oignons jaunes, bouquet garni.",
-    "image": "https://static.jow.fr/550x550/recipes/5uv0HdXp6BMqiQ.png",
+    "image": "img/recettes/poulet-basquaise-poivrons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17239,21 +17727,24 @@ window.DEFAULT_RECIPES = [
           "Poivrons (rouges ou jaunes)",
           "Oignons jaunes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons et poivrons"
       },
       {
         "instruction": "Ajoutez les tomates, du sel et du poivre puis mélangez. Couvrez et laissez cuire pendant 20 minutes.",
         "ingredients": [
           "Tomates fraîches ou concassées"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Pendant ce temps, faites chauffer une poêle à feu vif avec un filet d'huile d'olive. Faites dorer les cuisses de poulet pendant 2 minutes de chaque côté.",
         "ingredients": [
           "Poulet (cuisse)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisses de poulet dorées"
       },
       {
         "instruction": "Ajoutez ensuite les cuisses de poulet aux légumes ainsi que le bouquet garni et le vin blanc. Couvrez et laissez mijoter le tout pendant 35 minutes.",
@@ -17262,7 +17753,8 @@ window.DEFAULT_RECIPES = [
           "Vin blanc",
           "Bouquet garni"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Servez le poulet et les légumes accompagnés de riz ou de pâtes. C'est prêt !",
@@ -17289,7 +17781,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal des petits et grands aux 28 000 likes : escalopes de volaille panées croustillantes garnies de jambon et fromage fondant, servies avec des spaghetti aux tomates cerises.",
-    "image": "https://static.jow.fr/550x550/recipes/n0Kuc5ROMuDRuw.png",
+    "image": "img/recettes/cordon-bleu-spaghetti-tomates-cerises.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17349,12 +17841,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Tomates fraîches ou concassées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Tomates cerises revenues"
       },
       {
         "instruction": "Baissez le feu, puis versez l'eau de cuisson réservée dans la poêle. Salez, poivrez et poursuivez la cuisson 2 minutes, en remuant.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Eau de cuisson réservée"
       },
       {
         "instruction": "Écrasez les tomates légèrement à l'aide d'une fourchette ou d'un presse-purée, puis ajoutez les pâtes égouttées. Salez, poivrez*, puis mélangez.\n*Consultez nos tips pour cette étape",
@@ -17370,7 +17864,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche épaisse",
           "Basilic (frais)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crème et basilic"
       },
       {
         "instruction": "Vérifiez la cuisson des cordons bleus, ils doivent être bien dorés et croustillants.",
@@ -17407,7 +17902,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Un grand classique du Sud-Ouest : canard effiloché savoureux cuit avec échalotes et persil, surmonté d'un écrasé onctueux de patates douces gratiné au four.",
-    "image": "https://static.jow.fr/550x550/recipes/0CGnWW2yVabnFg.png",
+    "image": "img/recettes/parmentier-canard-patates-douces.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17454,7 +17949,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Cuisses de canard confites"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Canard effiloché"
       },
       {
         "instruction": "Épluchez et coupez les patates douces en cubes. Préchauffez le four à 200°C.",
@@ -17468,14 +17964,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Patates douces"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Patates douces"
       },
       {
         "instruction": "Retirez le panier amovible, videz le bol de son eau et versez le contenu du panier cuisson au fond de la cuve. Ajoutez le lait. Salez et poivrez. Fermez le couvercle muni du bouchon mesureur et programmez : vitesse 5 / 1 minute.",
         "ingredients": [
           "Lait"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Mixage avec le lait"
       },
       {
         "instruction": "Étalez uniformément cette purée sur le hachis de canard. Saupoudrez de chapelure puis enfournez pendant 20 min à 200°C. Servez. C'est prêt !",
@@ -17483,7 +17981,8 @@ window.DEFAULT_RECIPES = [
           "Cuisses de canard confites",
           "Chapelure"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Chapelure au four"
       }
     ],
     "seasons": [
@@ -17503,7 +18002,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une version light et green du canard à l'orange tout en légèreté. À base de magrets ou aiguillettes de canard, orange, miel, salade.",
-    "image": "https://static.jow.fr/550x550/recipes/T9uwTXc2LVfL0g.png",
+    "image": "img/recettes/magret-canard-orange-glace.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17544,7 +18043,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Magrets ou aiguillettes de canard"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du magret"
       },
       {
         "instruction": "Pendant ce temps, prélevez les zestes des oranges à l'aide d'un couteau ou d'un économe. Ôtez le partie blanche du zeste pour enlever l'amertume. Tranchez-les finement. Réservez.",
@@ -17563,12 +18063,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Une fois les 6 minutes achevées, retournez le magret côté chair, salez et poivrez. Laissez cuire à feu moyen encore 10 minutes. Enlevez la graisse au fur et a mesure.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Magret côté chair"
       },
       {
         "instruction": "Une fois la cuisson terminée, retirez le magret de la poêle et placez-le dans du papier aluminium. Refermez et laissez reposer 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos du magret"
       },
       {
         "instruction": "Gardez la poêle bien chaude et versez le jus d'orange, grattez le fond de la poêle avec une spatule, ajoutez le miel et les zestes. Laissez réduire 3 minutes sur feu doux. Votre sauce est prête !",
@@ -17576,7 +18078,8 @@ window.DEFAULT_RECIPES = [
           "Orange",
           "Miel (liquide)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction du jus d'orange"
       },
       {
         "instruction": "Replacez le magret dans la poêle et enrobez-le de sauce.",
@@ -17609,7 +18112,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Le bistrot par excellence aux 29 000 likes : magret de canard à la peau quadrillée croustillante et chair rosée, servi avec une véritable purée maison bien beurrée.",
-    "image": "https://static.jow.fr/550x550/recipes/AR8nxXey1T.png",
+    "image": "img/recettes/magret-canard-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17662,24 +18165,28 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Réalisez des entailles en forme de croisillons dans la peau du canard jusqu’à la chair. Déposez les magrets dans une poêle chaude côté peau. Cuire 2 minutes à feu vif puis baissez le feu et cuire 6 de plus.",
         "ingredients": [
           "Magrets ou aiguillettes de canard"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Magrets côté peau"
       },
       {
         "instruction": "Les 6 minutes achevées, retirez l'huile de la poêle et retournez le magret. Cuire 5 minutes côté chair.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Magret côté chair"
       },
       {
         "instruction": "Une fois la cuisson terminée, retirer le magret de la poêle et placez-le dans du papier aluminium. Refermez-le et laissez reposer 5 min.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos du magret"
       },
       {
         "instruction": "Une fois la cuisson des pommes de terre écoulée, égouttez-les puis ajoutez-les dans un récipient.",
@@ -17703,7 +18210,8 @@ window.DEFAULT_RECIPES = [
           "Vinaigre de vin rouge",
           "Échalote"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce aux échalotes"
       },
       {
         "instruction": "Sortez le magret du papier aluminium et coupez-le en fines tranches. Servez la purée, ajoutez le magret avec la purée et la sauce, salez, poivrez, c'est prêt !",
@@ -17727,7 +18235,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le repas du dimanche par excellence : le poulet rôti, en version relevée à la harissa À base de poulet, poivrons, oignons jaunes, harissa.",
-    "image": "https://static.jow.fr/550x550/recipes/mJl62tFYI01ynw.png",
+    "image": "img/recettes/poulet-roti-harissa-epices.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17809,7 +18317,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food de Sichuan aux 22 000 likes : poulet effiloché tendre nappé d'une sauce veloutée sésame-soja-cacahuète sur un lit de concombre croquant.",
-    "image": "https://static.jow.fr/550x550/recipes/mmVFatIb0WskSQ.png",
+    "image": "img/recettes/poulet-bang-bang-asiatique.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17875,7 +18383,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Pendant ce temps, lavez la salade puis hachez-la finement.",
@@ -17937,7 +18446,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des brochettes savoureuses aux 17 000 likes : cubes de poulet marinés alternés de morceaux de poivrons grillés, servis avec une semoule fine persillée.",
-    "image": "https://static.jow.fr/550x550/recipes/IW0D9W6McDqHGA.png",
+    "image": "img/recettes/brochette-poulet-poivrons-semoule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -17975,7 +18484,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le blé dans une casserole d'eau salée pendant 10 minutes. Égouttez le en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Blé en casserole"
       },
       {
         "instruction": "Coupez les poivrons en cubes.",
@@ -18010,12 +18520,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pics à brochette"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Brochettes revenues"
       },
       {
         "instruction": "Puis baissez le feu, couvrez et laissez cuire 5 minutes de plus.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuire les brochettes"
       },
       {
         "instruction": "Servez le blé et les brochettes, salez, poivrez, ajoutez un filet d'huile d'olive (optionnel : quelques herbes aromatiques). C'est prêt !",
@@ -18041,7 +18553,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Je te veux coco-coriandre, je te veux coco ! À base de filets de poulet, pics à brochette, riz blanc ou basmati, coriandre, ail, crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/4fxk4Rh50RXRUg.png",
+    "image": "img/recettes/brochettes-poulet-coco-coriandre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18106,7 +18618,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pics à brochette"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Brochettes dorées"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis retirez le germe de l'ail.",
@@ -18150,7 +18663,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un équilibre parfait aux 26 000 likes : aiguillettes de dinde dorées au thym, carottes émincées rôties au four et sauce fraîche au yaourt grec et ciboulette.",
-    "image": "https://static.jow.fr/550x550/recipes/bgea4w0jA52a0A.png",
+    "image": "img/recettes/bouchees-dinde-carottes-roties-yaourt.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18213,7 +18726,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Placez-les dans un plat allant au four*, ajoutez un filet d'huile d'olive, salez, poivrez. Enfournez pendant 20 à 25 minutes.\n*Consultez nos tips pour cette étape",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Plat au four"
       },
       {
         "instruction": "Mixez (ou hachez) grossièrement la dinde.",
@@ -18239,7 +18753,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Cuire 4 minutes de chaque côté jusqu'à ce que ma viande soit légèrement dorée.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson de la viande"
       },
       {
         "instruction": "Pendant que la viande cuit, réalisez la sauce au yaourt en mélangeant : le yaourt, le jus de citron, sel, poivre.",
@@ -18297,7 +18812,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand bol réchauffant aux 30 000 likes : bouillon de volaille épicé, émincé de poulet, nouilles de blé et légumes croquants relevés au piment doux.",
-    "image": "https://static.jow.fr/550x550/recipes/kOlJ7qy6oJjT7g.png",
+    "image": "img/recettes/soupe-poulet-pimentee-nouilles.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18352,7 +18867,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez l'ail et faites-le cuire 1 minute, jusqu'à ce qu'il soit légèrement doré. Réservez dans un bol.",
         "ingredients": [],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail doré"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis émincez finement les oignons.",
@@ -18373,7 +18889,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignons jaunes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des oignons"
       },
       {
         "instruction": "Ajoutez 350 ml d'eau par personne, le bouillon, le poulet et le riz*. Mélangez, pour dissoudre le bouillon puis couvrez et poursuivez la cuisson 15 minutes, sur feu moyen.\n*Consultez nos astuces pour cette étape",
@@ -18381,14 +18898,16 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Bouillon de volaille (cube)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Au bout de 15 minutes, retirer le poulet de la casserole et émiettez-le à l'aide de deux fourchettes.",
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Remettez le poulet dans la soupe et ajoutez les épinards. Salez, poivrez et mélangez.",
@@ -18424,7 +18943,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Tout cuit dans un seul plat aux 10 000 likes : hauts de cuisses de poulet dorés avec des morceaux de pommes de terre, rondelles de citron confites et romarin.",
-    "image": "https://static.jow.fr/550x550/recipes/9Myh1OA7lz4I6w.png",
+    "image": "img/recettes/one-pot-poulet-pommes-de-terre-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18484,7 +19003,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Échalote"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Échalotes revenues"
       },
       {
         "instruction": "Pendant ce temps, lavez, épluchez et coupez les pommes de terre en cubes de 3 à 4 cm environ.",
@@ -18499,7 +19019,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Fond de veau"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre vapeur"
       },
       {
         "instruction": "Placez le poulet et sa marinade dans le plateau vapeur et les petits pois avec les pommes de terre dans le Varoma. Prolongez la cuisson de 15 min / Varoma /vitesse 1.",
@@ -18508,7 +19029,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Petits pois (frais)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Vapeur du poulet"
       },
       {
         "instruction": "Retirez l'ensemble Varoma.",
@@ -18541,7 +19063,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un immense succès aux 63 000 likes : nouilles japonaises dans un bouillon crémeux au soja et beurre de cacahuète, garnies de poulet doré et ciboule.",
-    "image": "https://static.jow.fr/550x550/recipes/kyeLsD076Bnvhw.png",
+    "image": "img/recettes/ramen-poulet-cacahuetes-bouillon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18605,14 +19127,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole, faites chauffer 1,5 tasse d'eau par personne (350 ml). Portez à ébullition puis ajoutez les nouilles instantanées, cuire pendant 2 minutes.",
         "ingredients": [
           "Nouilles de blé asiatiques"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des nouilles"
       },
       {
         "instruction": "Préparez la sauce. Dans un bol, mélangez : la sauce soja, le beurre de cacahuètes, le gingembre râpé, la sauce piquante et le sachet d'assaisonnement ramen, si vous en avez.",
@@ -18666,7 +19190,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La soupe-repas complète aux 57 000 likes : lentilles vertes cuisinées avec carottes, oignons et dés de poulet doré dans un bouillon aromatique.",
-    "image": "https://static.jow.fr/550x550/recipes/jz4XcLrfXd.png",
+    "image": "img/recettes/soupe-lentilles-poulet-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18767,7 +19291,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Gingembre (frais)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson du curry"
       },
       {
         "instruction": "Salez, poivrez, puis ajoutez la chair de tomates. Mélangez et portez à petite ébullition.",
@@ -18782,7 +19307,8 @@ window.DEFAULT_RECIPES = [
           "Lentilles (vertes ou corail)",
           "Carottes fraîches"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage des lentilles"
       },
       {
         "instruction": "Une fois les carottes tendres à cœur, ajoutez le lait de coco et mélangez. Servez la soupe de lentilles au poulet dans un bol. Ajoutez quelques feuilles de coriandre, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -18813,7 +19339,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat du dimanche soir aux 32 000 likes : poulet fermier rôti avec un mélange gourmand de pommes de terre grenailles et patates douces caramélisées.",
-    "image": "https://static.jow.fr/550x550/recipes/Tk8wfeLJo3.png",
+    "image": "img/recettes/poulet-roti-duo-patates-four.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18892,7 +19418,8 @@ window.DEFAULT_RECIPES = [
           "Poulet (entier)",
           "Pommes de terre"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Poulet rôti au four"
       },
       {
         "instruction": "A mi-cuisson ajoutez un demi verre d'eau sur le poulet. C'est prêt !",
@@ -18918,7 +19445,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La pépite fondante aux 78 000 likes : tranches de pain de mie garnies d'escalope de dinde dorée au curry, comté AOP et concombre croquant, toastées au beurre.",
-    "image": "https://static.jow.fr/550x550/recipes/TQ1tlD6Z1iEkdA.png",
+    "image": "img/recettes/grilled-cheese-dinde-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -18992,7 +19519,8 @@ window.DEFAULT_RECIPES = [
           "Filets de dinde",
           "Curry (poudre)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Dinde au curry"
       },
       {
         "instruction": "Tartinez les deux tranches de pain de mie avec le fromage frais.",
@@ -19014,7 +19542,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites fondre une noisette de beurre dans une poêle, sur feu moyen. Faites revenir les grilled cheese 2 minutes sur chaque face, jusqu'à ce qu'ils soient bien dorés. Coupez le feu, couvrez la poêle et laissez reposer hors du feu pendant 1 minute.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Grilled cheese poêlés"
       },
       {
         "instruction": "Coupez les grilled cheese en deux et dégustez-les aussitôt avec une salade verte. C'est prêt !",
@@ -19042,7 +19571,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique indémodable aux 67 000 likes : steak haché pur bœuf saisi à la poêle, haricots verts persillés sautés au beurre et purée de pommes de terre.",
-    "image": "https://static.jow.fr/550x550/recipes/106avgDOR1J8aA.png",
+    "image": "img/recettes/boeuf-haricots-verts-puree-beurre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19089,7 +19618,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Dans une seconde casserole d'eau bouillante salée, faites cuire les haricots verts 7 à 8 minutes. En fin de cuisson, égouttez-les, puis plongez-les dans l'eau froide pour stopper la cuisson.",
@@ -19097,7 +19627,8 @@ window.DEFAULT_RECIPES = [
           "Bœuf émincé pour wok",
           "Haricots verts frais"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Haricots verts cuits"
       },
       {
         "instruction": "Vérifiez la cuisson des pommes de terre, puis égouttez-les. Ajoutez le beurre et le lait. Écrasez le tout à l'aide d'une fourchette ou d'un presse-purée. Salez et poivrez.",
@@ -19114,7 +19645,8 @@ window.DEFAULT_RECIPES = [
           "Bœuf émincé pour wok",
           "Beurre doux"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson du steak"
       },
       {
         "instruction": "Réservez hors du feu quelques minutes, avant de le découper, si vous le souhaitez.",
@@ -19148,7 +19680,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La recette bistrot aux 32 000 likes : pièce de bœuf saisie à point, nappée d'une sauce veloutée au roquefort AOP fondu dans la crème fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/AIoUBxe2Mw.png",
+    "image": "img/recettes/boeuf-sauce-roquefort-frites-four.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19197,7 +19729,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Bœuf émincé pour wok"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de la viande"
       }
     ],
     "seasons": [
@@ -19218,7 +19751,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le ramen street food aux 89 000 likes : lamelles de bœuf marinées au soja et gingembre, bouillon fumant parfumé, nouilles et légumes sautés.",
-    "image": "https://static.jow.fr/550x550/recipes/GnYx7QZdtPk0Pw.png",
+    "image": "img/recettes/ramen-boeuf-nouilles-bouillon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19254,7 +19787,8 @@ window.DEFAULT_RECIPES = [
           "Œufs frais",
           "Bœuf émincé pour wok"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des œufs"
       },
       {
         "instruction": "Pendant ce temps, dans une seconde casserole, portez 200 ml d'eau par personne à ébullition. Ajoutez les nouilles instantanées et faites-les cuire selon les indications du paquet.",
@@ -19301,7 +19835,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin mexicain aux 143 000 likes : tortillas roulées et farcies de bœuf mijoté aux épices et haricots rouges, nappées de sauce tomate et cheddar gratiné.",
-    "image": "https://static.jow.fr/550x550/recipes/kTHX7vgHs5oNug.png",
+    "image": "img/recettes/enchiladas-boeuf-cheddar-gratine.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19368,14 +19902,16 @@ window.DEFAULT_RECIPES = [
           "Poivrons (rouges ou jaunes)",
           "Oignons jaunes"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Cuisson des poivrons"
       },
       {
         "instruction": "Ajoutez le bœuf haché dans la poêle, 1/3 de la chair de tomate (optionnel : ajoutez un mélange d'épices mexicaines et du cumin) et laissez mijoter 5 minutes supplémentaires.",
         "ingredients": [
           "Steaks hachés pur bœuf"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage du bœuf haché"
       },
       {
         "instruction": "Garnir chaque tortilla de crème fraîche, de la poêlée, roulez-les et placez-les dans un plat allant au four",
@@ -19389,7 +19925,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Cheddar râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Enchiladas au four"
       }
     ],
     "seasons": [
@@ -19411,7 +19948,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food aux 94 000 likes : généreuses tortillas garnies de bœuf haché, riz parfumé, haricots rouges et cheddar fondant, roulées bien serrées.",
-    "image": "https://static.jow.fr/550x550/recipes/RGnMOZBlhPi8lw.png",
+    "image": "img/recettes/burrito-boeuf-cheddar-fondant.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19477,12 +20014,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, ajoutez un filet d'huile d'olive puis faites revenir l'oignon pendant 2 min.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignon revenu"
       },
       {
         "instruction": "Ajoutez ensuite la viande hachée et faites cuire pendant 7 minutes.",
         "ingredients": [],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Viande hachée"
       },
       {
         "instruction": "Une fois la viande cuite, ajoutez les épices du kit et les haricots rouges. Mélangez bien.",
@@ -19518,7 +20057,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une assiette gourmande aux 9 000 likes : fine escalope de veau dorée au beurre blanc, accompagnée de plaques de lasagnes aux petits pois doux et crème.",
-    "image": "https://static.jow.fr/550x550/recipes/W7HnsGktLl.png",
+    "image": "img/recettes/escalope-veau-lasagnes-petits-pois.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19565,7 +20104,8 @@ window.DEFAULT_RECIPES = [
           "Lasagnes (frais)",
           "Petits pois (frais)"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des lasagnes"
       },
       {
         "instruction": "Pendant ce temps, découpez le veau en fines lamelles.",
@@ -19577,7 +20117,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire 5 min dans une poêle bien chaude avec une noisette de beurre. Remuez jusqu'à ce qu'il obtienne une belle couleur dorée.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson à la poêle"
       },
       {
         "instruction": "Ajoutez la crème dans la poêle, les lasagnes et les petits pois égouttés. Salez, poivrez, mélangez.",
@@ -19614,7 +20155,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort des Alpes : petits crozets de sarrasin cuits al dente, mélangés à des dés de jambon et champignons, gratinés sous un camembert coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/hcY6E0dF8wTlQg.png",
+    "image": "img/recettes/croziflette-camembert-jambon-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19682,7 +20223,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris",
           "Oignons jaunes"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Champignons et oignons"
       },
       {
         "instruction": "Dans un plat à gratin, ajoutez les crozets, la crème fraîche, le mélange champignon/oignon et les dés de jambon. Salez, poivrez puis mélangez bien.",
@@ -19698,7 +20240,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Camembert au lait cru"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Camembert au four"
       },
       {
         "instruction": "Une fois le fromage bien doré et gratiné, sortez le plat du four. Servez la croziflette au camembert, jambon & champignons dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -19727,7 +20270,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'omelette italienne cuite au four aux 77 000 likes : œufs battus, rondelles de courgettes poêlées, lanières de jambon et mozzarella fondante dorée.",
-    "image": "https://static.jow.fr/550x550/recipes/FlYD4P0kaCdlNg.png",
+    "image": "img/recettes/frittata-courgette-jambon-mozza.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19768,7 +20311,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Courgettes"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Courgettes revenues"
       },
       {
         "instruction": "Pendant ce temps, cassez les œufs dans un saladier. Salez, poivrez, puis battez-les avec une fourchette ou un fouet.",
@@ -19802,7 +20346,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Mozzarella râpée ou en boule"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Gratin à la mozzarella"
       },
       {
         "instruction": "Une fois dorée, sortez la frittata du four et démoulez-la. Servez-la accompagnée d'une salade verte. C'est prêt !",
@@ -19827,7 +20372,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un tajine en version express & végé ! À base de semoule de couscous moyenne, émincé végétal, citron jaune, olives vertes, oignons jaunes, cumin.",
-    "image": "https://static.jow.fr/550x550/recipes/eH6bpioHDNCMaQ.png",
+    "image": "img/recettes/tajine-vege-legumes-semoule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -19880,14 +20425,16 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Cumin (moulu)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons au cumin"
       },
       {
         "instruction": "Ajoutez les émincés végétaux et laissez cuire 5 minutes.",
         "ingredients": [
           "Émincé végétal"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des émincés"
       },
       {
         "instruction": "Ajoutez 100g d'eau par personne, le bouillon cube, le zeste et le jus d'1/2 citron par personne. Ajoutez les olives. Laissez cuire 10 minutes à feu doux, à couvert.",
@@ -19896,7 +20443,8 @@ window.DEFAULT_RECIPES = [
           "Olives vertes (dénoyautées)",
           "Bouillon de légumes (cube)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage aux olives"
       },
       {
         "instruction": "Pendant ce temps, versez la semoule dans un récipient, salez, poivrez et ajoutez un filet d'huile d'olive. Versez la même quantité d'eau chaude que de semoule dans le récipient. Couvrez et laissez gonfler. Égrenez à l'aide d'une fourchette.",
@@ -19931,7 +20479,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une escapade thaïlandaise aux 46 000 likes : crevettes roses décortiquées sautées dans une sauce parfumée au lait de coco, pâte de curry doux et poivrons.",
-    "image": "https://static.jow.fr/550x550/recipes/Sug62chFqFf2Tw.png",
+    "image": "img/recettes/curry-crevettes-lait-coco-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20003,7 +20551,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poivrons (rouges ou jaunes)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poivrons revenus"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis hachez finement l'ail (en retirant le germe).",
@@ -20017,7 +20566,8 @@ window.DEFAULT_RECIPES = [
           "Pâte de curry (rouge)",
           "Lait de coco"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des crevettes"
       },
       {
         "instruction": "(Optionnel : En fin de cuisson, ajoutez le basilic ou la coriandre ciselée).",
@@ -20052,7 +20602,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des nouilles épaisses ultra réconfortantes aux 20 000 likes : udon sautées avec crevettes, carottes et brocolis dans une sauce soja légèrement caramélisée.",
-    "image": "https://static.jow.fr/550x550/recipes/8eKOkHjk0Hl00A.png",
+    "image": "img/recettes/nouilles-udon-crevettes-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20118,7 +20668,8 @@ window.DEFAULT_RECIPES = [
           "Pois gourmands",
           "Huile de sésame"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Pois gourmands mijotés"
       },
       {
         "instruction": "Mélangez les légumes et créez un peu d'espace pour les crevettes. Ajoutez un filet d'huile d'olive et les crevettes. Salez, poivrez et faites revenir les crevettes 2 à 3 minutes de chaque côté.",
@@ -20126,7 +20677,8 @@ window.DEFAULT_RECIPES = [
           "Crevettes roses décortiquées",
           "Huile de sésame"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Crevettes poêlées"
       },
       {
         "instruction": "Ajoutez les nouilles dans la poêle avec la sauce d'huître. Mélangez. Ajoutez les carottes et mélangez à nouveau.",
@@ -20162,7 +20714,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une assiette de fête aux 60 000 likes : riz arborio cuit au bouillon avec une fondue de poireaux fondante, parmesan AOP et noix de Saint-Jacques snackées.",
-    "image": "https://static.jow.fr/550x550/recipes/T8IsrhBD5B.png",
+    "image": "img/recettes/risotto-saint-jacques-poireaux-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20235,14 +20787,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Blancs de poireaux"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poireaux à feu vif"
       },
       {
         "instruction": "Ajoutez l'équivalent d'une louche du bouillon et laissez cuire 2 minutes de plus.",
         "ingredients": [
           "Bouillon de légumes (cube)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson au bouillon"
       },
       {
         "instruction": "Ajoutez alors le riz et 1 louche de bouillon. Laisser le bouillon s'évaporer puis en rajouter ensuite une nouvelle louche.",
@@ -20256,7 +20810,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bouillon de légumes (cube)"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Riz au bouillon"
       },
       {
         "instruction": "Une fois la cuisson terminée, ajoutez le parmesan, 2/3 du beurre, (option : un peu de crème pour les gourmands), sel, poivre et mélangez le tout.",
@@ -20277,7 +20832,8 @@ window.DEFAULT_RECIPES = [
           "Beurre doux",
           "Noix de Saint-Jacques"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poêlée de saint-jacques"
       },
       {
         "instruction": "Ajoutez-les aussitôt sur le risotto, c'est prêt !",
@@ -20303,7 +20859,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La tarte salée préférée aux 95 000 likes : pâte brisée dorée garnie de poireaux fondants à la crème et de dés de feta grecque fondants au four.",
-    "image": "https://static.jow.fr/550x550/recipes/O7Xm9c1MA1shpA.png",
+    "image": "img/recettes/quiche-poireaux-feta-doree.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20355,7 +20911,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâte feuilletée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Coupez les extrémités du poireau puis émincez-le finement. Placez-le dans une passoire et rincez abondamment pour retirer les impuretés.",
@@ -20367,7 +20924,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Blancs de poireaux"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des poireaux"
       },
       {
         "instruction": "Pendant ce temps, dans un saladier, mélangez : les œufs, le lait et la crème. Salez et poivrez.",
@@ -20390,7 +20948,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Versez ensuite l'appareil à quiche par-dessus. Enfournez la quiche 40 à 45 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Quiche au four"
       },
       {
         "instruction": "Une fois la quiche aux poireaux et feta bien dorée et cuite, sortez le plat du four. Servez la quiche dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -20419,7 +20978,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le burger bistrot par excellence aux 26 000 likes : pain burger doré, steak pur bœuf fondant garni de bleu émietté chaud, confit d'oignons et frites de patates douces.",
-    "image": "https://static.jow.fr/550x550/recipes/L0hA5XSyE4mC7w.png",
+    "image": "img/recettes/cheeseburger-bleu-frites-patates-douces.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20484,7 +21043,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Patates douces"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Patates douces rôties"
       },
       {
         "instruction": "Dans un récipient ajoutez les steaks, salez, poivrez, malaxez puis reformez les steaks.",
@@ -20498,14 +21058,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Steaks hachés pur bœuf"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des steaks"
       },
       {
         "instruction": "Cuire 2 minutes sur une face, retournez-les, ajoutez le fromage émietté sur le dessus. Terminez la cuisson à feu moyen selon vos goûts.",
         "ingredients": [
           "Fromage bleu crémeux"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson première face"
       },
       {
         "instruction": "Profitez-en pour faire dorer vos pains : 15 à 30 secondes suffisent pour qu'ils soient juste dorés.",
@@ -20549,7 +21111,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une recette prête en 15 min aux 43 000 likes : gnocchi dorés avec tomates cerises rôties qui éclatent en jus, mozzarella fondue et basilic frais.",
-    "image": "https://static.jow.fr/550x550/recipes/83DqXt70id.png",
+    "image": "img/recettes/gnocchi-poeles-tomates-cerises-basilic.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20639,7 +21201,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le record absolu aux 193 000 likes : gnocchi à base de pâte à choux moelleuse, disposés dans un plat avec béchamel au fromage et gratinés à four chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/ggYaS6RDPP0x8g.png",
+    "image": "img/recettes/gnocchi-parisienne-bechamel-gratine.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20679,14 +21241,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Gnocchi à poêler"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Gnocchi dorés"
       },
       {
         "instruction": "Une fois les gnocchi bien dorés, ajoutez un petit fond d'eau. Mélangez, couvrez et poursuivez la cuisson 1 minute. Réservez.",
         "ingredients": [
           "Gnocchi à poêler"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Gnocchi à couvert"
       },
       {
         "instruction": "Pendant ce temps, coupez le comté en fines lamelles, à l'aide d'un économe.",
@@ -20716,7 +21280,8 @@ window.DEFAULT_RECIPES = [
           "Comté AOP",
           "Jambon blanc supérieur"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Gratin jambon comté"
       },
       {
         "instruction": "Une fois les gnocchi dorés et le fromage fondu, sortez le plat du four. Ajoutez de la ciboulette ciselée sur le dessus, si vous en avez. Servez les gnocchi à la parisienne dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -20745,7 +21310,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Avez-vous déjà imaginé mettre de la grenade dans une aubergine ? Et bien, faites-nous confiance, c'est un délice ! À base de aubergines, feta aop, grenade, mélange céréales, ail, menthe.",
-    "image": "https://static.jow.fr/550x550/recipes/HgsPcAgOxf.png",
+    "image": "img/recettes/aubergines-gratinees-tomate-mozzarella.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20804,7 +21369,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Aubergines"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Aubergines au four"
       },
       {
         "instruction": "Pendant ce temps, faites cuire le mélange de céréales selon les instructions du paquet. En fin de cuisson, égouttez-les et réservez.",
@@ -20862,7 +21428,8 @@ window.DEFAULT_RECIPES = [
           "Aubergines",
           "Mélange céréales"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Aubergines farcies"
       },
       {
         "instruction": "Servez les aubergines farcies avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -20892,7 +21459,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Quand le curry déclare sa flamme à l’aubergine et la rend fondante et délicieusement épicée. À base de aubergines, lentilles, tomates fraîches ou concassées, lait de coco, oignons jaunes, curry.",
-    "image": "https://static.jow.fr/550x550/recipes/HqLvSCl2NQ.png",
+    "image": "img/recettes/curry-aubergines-lait-coco-pois-chiches.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -20955,14 +21522,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Placez sur un plaque de cuisson ou dans un plat allant au four, ajoutez un filet d'huile d'olive, salez, poivrez et enfournez 10 à 15 min.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson au four"
       },
       {
         "instruction": "Dans une casserole, versez les lentilles dans 1,5 fois leur volume d'eau. Cuire à feu moyen pendant 10 minutes. Égouttez et rincez.",
         "ingredients": [
           "Lentilles (vertes ou corail)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des lentilles"
       },
       {
         "instruction": "Pendant ce temps, épluchez et émincez les oignons.",
@@ -20982,7 +21551,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Curry (poudre)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Curry et oignons"
       },
       {
         "instruction": "Ajoutez ensuite le concentré de tomates et le lait de coco. Mélangez.",
@@ -20998,7 +21568,8 @@ window.DEFAULT_RECIPES = [
           "Aubergines",
           "Lentilles (vertes ou corail)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage des aubergines"
       },
       {
         "instruction": "Salez, poivrez. C'est prêt ! SI vous en avez, ajoutez quelques feuilles de coriandre si vous en avez et quelques amandes effilées torréfiées.",
@@ -21024,7 +21595,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La simplicité a du bon quand il s'agit de lentilles et de poivrons. À base de curry, lentilles, lait de coco, poivrons, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/UI8FlKq359Zbig.png",
+    "image": "img/recettes/curry-lentilles-poivrons-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21064,7 +21635,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Lentilles (vertes ou corail)"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson des lentilles"
       },
       {
         "instruction": "Pendant ce temps, égouttez et rincez les poivrons. Si besoin, coupez-les en fines lamelles.",
@@ -21080,7 +21652,8 @@ window.DEFAULT_RECIPES = [
           "Lentilles (vertes ou corail)",
           "Lait de coco"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des poivrons"
       },
       {
         "instruction": "Servez, c'est prêt ! (Optionnel : servir avec de la coriandre fraîche)",
@@ -21108,7 +21681,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le velouté des soirs d'automne aux 27 000 likes : champignons de Paris sués au beurre, mixés finement avec crème fraîche et parmesan AOP.",
-    "image": "https://static.jow.fr/550x550/recipes/Ecvqxzaj7B.png",
+    "image": "img/recettes/veloute-champignons-parmesan-croutons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21170,7 +21743,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris",
           "Échalote"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Échalotes suées"
       },
       {
         "instruction": "Ajoutez 200 ml d'eau/personne, le cube de bouillon et les pommes de terre. Recouvrir et laissez mijoter pendant 10 à 15 minutes.",
@@ -21178,7 +21752,8 @@ window.DEFAULT_RECIPES = [
           "Pommes de terre",
           "Bouillon de légumes (cube)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du bouillon"
       },
       {
         "instruction": "Ajoutez le parmesan puis mixez le tout à l'aide d'un mixeur. Vous pouvez ajouter un filet de crème si vous en avez pour un peu plus de gourmandise. C'est prêt !",
@@ -21205,7 +21780,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Plus besoin d'aller au bistrot pour savourer un bon croque-monsieur ! À base de pain de mie complet ou blanc, jambon blanc supérieur, fromage râpé, crème fraîche épaisse, parmesan râpé, beurre doux.",
-    "image": "https://static.jow.fr/550x550/recipes/R7I529gwWaQcqA.png",
+    "image": "img/recettes/croque-monsieur-four-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21292,7 +21867,8 @@ window.DEFAULT_RECIPES = [
           "Fromage râpé",
           "Crème fraîche épaisse"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Croque-monsieur au four"
       },
       {
         "instruction": "Une fois les croque-monsieur bien dorés et gratinés, sortez le plat du four. Coupez-les en deux, si vous le souhaitez.",
@@ -21324,7 +21900,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des boulettes parfumées aux 24 000 likes : émincé de poulet haché et assaisonné à la citronnelle et gingembre, doré à la poêle dans une sauce douce au lait de coco.",
-    "image": "https://static.jow.fr/550x550/recipes/oJoFM8XF0jaLqg.png",
+    "image": "img/recettes/boulettes-poulet-thai-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21407,14 +21983,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, ajoutez un filet d'huile d'olive et faire revenir les boulettes à feu vif pendant 5 minutes en les retournant sur les 4 faces.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Boulettes dorées"
       },
       {
         "instruction": "Une fois les boulettes bien dorées, ajoutez la sauce soja et faire revenir 1 minute de plus.",
         "ingredients": [
           "Sauce soja sucrée"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Boulettes sauce soja"
       },
       {
         "instruction": "Ajoutez ensuite le lait de coco et le curry, mélangez. Couvrez puis laissez mijoter à feu doux pendant 2 minutes.",
@@ -21422,12 +22000,14 @@ window.DEFAULT_RECIPES = [
           "Pâte de curry (vert)",
           "Lait de coco"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Mijotage du lait de coco"
       },
       {
         "instruction": "Pendant ce temps, placez les vermicelles dans un récipient. Versez de l'eau bouillante et laissez tremper 5 minutes. Égouttez.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Trempage des vermicelles"
       },
       {
         "instruction": "Servir les nouilles avec les boulettes et la sauce sur le dessus. Optionnel : ajoutez quelques feuilles de coriandre et un quartier de citron si vous en avez. C'est prêt !",
@@ -21457,7 +22037,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La grande recette italienne aux 43 000 likes : fines escalopes de poulet dorées minute au beurre, déglacées au jus de citron et câpres avec tagliatelles fraîches.",
-    "image": "https://static.jow.fr/550x550/recipes/tluHRvhfqhBTHg.png",
+    "image": "img/recettes/poulet-piccata-citron-capres.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21511,7 +22091,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet",
           "Beurre doux"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet poêlé"
       },
       {
         "instruction": "Pendant ce temps, faites cuire les pâtes selon les instructions de préparation du paquet. Égouttez-les en fin de cuisson.",
@@ -21532,7 +22113,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Câpres"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Câpres revenues"
       },
       {
         "instruction": "Ajoutez alors le vin blanc, le jus de citron et le reste du beurre. Laissez le fondre à feu doux tout en mélangeant pour former la sauce.",
@@ -21577,7 +22159,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un bon plat du dimanche comme on les aime ! À base de poulet, clémentine, oignons jaunes, haricots blancs nature, moutarde à l'ancienne, jus d'orange.",
-    "image": "https://static.jow.fr/550x550/recipes/qB7yShDGPL0COg.png",
+    "image": "img/recettes/poulet-clementine-moutarde-miel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21661,7 +22243,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Moutarde à l'ancienne"
         ],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Gratin sauce moutarde"
       },
       {
         "instruction": "Une fois le poulet cuit & doré, sortez le plat du four et servez chaud avec du riz. C'est prêt !",
@@ -21687,7 +22270,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croustillant japonais aux 37 000 likes : morceaux de poulet enrobés de chapelure panko dorée, servis avec un bol de riz blanc et une mayo relevée au wasabi.",
-    "image": "https://static.jow.fr/550x550/recipes/h3u39KvwgWozXA.png",
+    "image": "img/recettes/poulet-pane-mayo-wasabi-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21763,7 +22346,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de filets de poulet"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet doré"
       },
       {
         "instruction": "Si vous en avez, mélangez la mayonnaise avec le wasabi.",
@@ -21814,7 +22398,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un sommet de réconfort aux 75 000 likes : riz arborio cuit au bouillon de volaille, lié au comté affiné et garni de rondelles de saucisse fumée dorées à cœur.",
-    "image": "https://static.jow.fr/550x550/recipes/ZMgDx4H5VWl7fg.png",
+    "image": "img/recettes/risotto-comte-saucisse-ancienne.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21885,7 +22469,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Échalote"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saucisse revenue"
       },
       {
         "instruction": "Faire bouillir 25cl d'eau par personne et y dissoudre le bouillon de volaille.",
@@ -21911,7 +22496,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Le riz doit cuire entre 15 à 18 minutes. Vérifiez la cuisson du riz et coupez le feu.",
         "ingredients": [],
-        "timerMinutes": 18
+        "timerMinutes": 18,
+        "timerLabel": "Cuisson du riz"
       },
       {
         "instruction": "Ajoutez le comté râpé et mélangez.",
@@ -21945,7 +22531,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'incontournable d'enfance aux 86 000 likes : blancs de poireaux tendres enroulés dans des tranches de jambon blanc, nappés de béchamel et gratinés au four.",
-    "image": "https://static.jow.fr/550x550/recipes/siqo0g5GjMSimA.png",
+    "image": "img/recettes/poireaux-gratines-jambon-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -21987,7 +22573,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Blancs de poireaux"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Précuisson des poireaux"
       },
       {
         "instruction": "Pendant ce temps, coupez les tranches de jambon en lamelles épaisses.",
@@ -22004,7 +22591,8 @@ window.DEFAULT_RECIPES = [
           "Jambon blanc supérieur",
           "Crème fraîche épaisse"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Gratin de poireaux"
       },
       {
         "instruction": "Une fois les poireaux gratinés au jambon bien dorés et gratinés sur le dessus, sortez-les du four. Servez-les dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -22032,7 +22620,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La version royale du croque aux 109 000 likes : pain doré garni de jambon et béchamel, surmonté d'un œuf au plat frais dont le jaune coule à la découpe.",
-    "image": "https://static.jow.fr/550x550/recipes/TazGA1Oi8cGmaQ.png",
+    "image": "img/recettes/croque-madame-four-oeuf-coule.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22138,7 +22726,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pendant 10 minutes.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Croque-madame au four"
       },
       {
         "instruction": "Pendant ce temps faites cuire les œufs au plat dans une poêle avec une noisette de beurre.",
@@ -22175,7 +22764,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La trattoria italienne : chair à saucisse rissolée aux graines de fenouil aromatiques et ail, enrobant des rigatoni al dente avec copeaux de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/62EP746MBr.png",
+    "image": "img/recettes/pates-saucisses-fenouil-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22242,7 +22831,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Saucisses fumées de campagne"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Saucisses et légumes"
       },
       {
         "instruction": "Pendant ce temps, faites cuire les pâtes selon les indications du paquet. Égouttez-les une fois cuites.",
@@ -22279,7 +22869,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Envie de grand large et de pâtes chaleureuses ? La Sicile vous invite à tester une de ses recettes les plus simples & les plus douces. À base de pâtes italiennes, câpres, tomates fraîches ou concassées, thon, origan, échalote.",
-    "image": "https://static.jow.fr/550x550/recipes/rJhZyBgf1i.png",
+    "image": "img/recettes/pates-a-la-sicilienne-aubergines.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22355,7 +22945,8 @@ window.DEFAULT_RECIPES = [
           "Câpres",
           "Échalote"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Échalotes et câpres"
       },
       {
         "instruction": "Ajoutez les tomates, l'origan et le thon*. Faites revenir le tout 2 minutes supplémentaires.\n*Consultez nos tips pour cette étape",
@@ -22364,14 +22955,16 @@ window.DEFAULT_RECIPES = [
           "Thon (conserve)",
           "Origan (séché)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Thon aux tomates"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées et l'eau de cuisson réservée. Faites revenir le tout 2 minutes, en mélangeant.",
         "ingredients": [
           "Pâtes italiennes (spaghetti ou penne)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pâtes sautées"
       },
       {
         "instruction": "Servez les pâtes à la Sicilienne dans une assiette. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -22397,7 +22990,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Des pâtes avec une sauce maison onctueuse à l'avocat À base de pâtes italiennes, avocat, basilic, amandes, parmesan râpé, herbes de provence.",
-    "image": "https://static.jow.fr/550x550/recipes/pCZ5XWjEGp.png",
+    "image": "img/recettes/pates-cremeuses-avocat-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22504,7 +23097,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le péché mignon d'hiver aux 72 000 likes : pâte brisée repliée sur une généreuse compotée d'oignons fondants et des tranches de fromage à raclette coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/Q90himz5NpFKtw.png",
+    "image": "img/recettes/tarte-rustique-oignons-raclette.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22557,7 +23150,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pâte brisée pur beurre"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage au beurre"
       },
       {
         "instruction": "Pendant ce temps, mélangez la crème, la moutarde, une pincée de sel et du poivre.",
@@ -22572,7 +23166,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignons jaunes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons sans couvercle"
       },
       {
         "instruction": "Coupez le fromage à raclette en petits dés.",
@@ -22610,7 +23205,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Fromage à raclette au lait cru"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Gratin au fromage"
       },
       {
         "instruction": "A déguster avec une petite salade verte avec une vinaigrette à la moutarde à l'ancienne par exemple. C'est prêt !",
@@ -22638,7 +23234,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le wrap fraîcheur star aux 46 000 likes : fines lanières de courgettes crues marinées, fromage de chèvre frais onctueux, noisettes concassées torréfiées et filet de miel.",
-    "image": "https://static.jow.fr/550x550/recipes/x3pkI8VKjEV67g.png",
+    "image": "img/recettes/wraps-courgettes-chevre-noisettes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22745,7 +23341,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une tarte fraîche et colorée aux 18 000 likes : pâte croustillante garnie d'un appareil crémeux aux petits pois doux, dés de feta AOP et feuilles de menthe fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/ezx3ZgMopfWovw.png",
+    "image": "img/recettes/tarte-petits-pois-feta-menthe.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22791,14 +23387,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Petits pois (surgelés)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des petits pois"
       },
       {
         "instruction": "Pendant ce temps, étalez la pâte sur la plaque de four et piquez là. Enfournez pendant 5 minutes.",
         "ingredients": [
           "Pâte feuilletée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Pendant ce temps, émincez finement l'ail et réduisez-le en purée : ajoutez du gros sel et écrasez le tout avec la tranche de votre couteau.",
@@ -22835,7 +23433,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bouquet de menthe fraîche"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson au four"
       }
     ],
     "seasons": [
@@ -22854,7 +23453,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'élégance italienne aux 21 000 likes : lit de ricotta crémeuse au parmesan sur pâte brisée, surmonté de fines lamelles de courgettes rôties à l'huile d'olive.",
-    "image": "https://static.jow.fr/550x550/recipes/DdVpnMkCAzzeFw.png",
+    "image": "img/recettes/tarte-rustique-courgettes-ricotta.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -22939,7 +23538,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Courgettes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes à feu vif"
       },
       {
         "instruction": "Pendant ce temps, mélangez : la ricotta, la menthe ciselée, sel, poivre.",
@@ -22954,7 +23554,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Courgettes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes à couvert"
       },
       {
         "instruction": "Pendant ce temps, munissez-vous de papier cuisson et étalez la pâte dessus à l'aide d'un rouleau à pâtisserie.",
@@ -22996,7 +23597,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez le tout 30 minutes à 180°C. Servez, c'est prêt !",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Tout au four"
       }
     ],
     "seasons": [
@@ -23018,7 +23620,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un mariage gourmand aux 23 000 likes : rondelles d'aubergines poêlées posées sur un fond de ricotta fraîche, parsemées de cerneaux de noix torréfiés.",
-    "image": "https://static.jow.fr/550x550/recipes/1bONrnbb8L.png",
+    "image": "img/recettes/tarte-aubergines-ricotta-noix.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23124,7 +23726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique d'été aux 68 000 likes : pâte dorée badigeonnée de moutarde forte, recouverte de tranches de tomates juteuses, herbes de Provence et filet d'huile d'olive.",
-    "image": "https://static.jow.fr/550x550/recipes/MJRWBMg0gvqvNw.png",
+    "image": "img/recettes/tarte-fine-tomates-moutarde-herbes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23165,7 +23767,8 @@ window.DEFAULT_RECIPES = [
           "Pâte feuilletée",
           "Moutarde"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates cerises en deux. Faites-les dégorger dans une passoire avec un peu de sel.",
@@ -23188,7 +23791,8 @@ window.DEFAULT_RECIPES = [
           "Mozzarella râpée ou fraîche",
           "Herbes de Provence"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Tarte à la mozzarella"
       },
       {
         "instruction": "Une fois bien dorée, sortez la tarte du four et servez accompagnée d'une salade verte. C'est prêt !",
@@ -23212,7 +23816,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le réconfort automnal aux 39 000 likes : fines rondelles de patates douces alternées de châtaignes émiettées, cuites dans une crème infusée à l'ail et muscade.",
-    "image": "https://static.jow.fr/550x550/recipes/QZYSQ8PerP.png",
+    "image": "img/recettes/gratin-patates-douces-chataignes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23253,14 +23857,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Patates douces"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Patates douces cuites"
       },
       {
         "instruction": "Sortez les patates douces du micro-onde : elles doivent être tendres. (Replacez 2 minutes au micro-onde si ce n'est pas le cas). Égouttez-les.",
         "ingredients": [
           "Patates douces"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Patates douces tendres"
       },
       {
         "instruction": "Placez les patates douces dans un plat allant au four. Ajoutez les marrons égouttés.* Salez, poivrez et mélangez.\n*Consultez nos tips pour cette étape",
@@ -23276,7 +23882,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche épaisse",
           "Fromage râpé"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Gratin au fromage râpé"
       },
       {
         "instruction": "Une fois doré, sortez le plat du four et servez. C'est prêt !",
@@ -23301,7 +23908,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un plat de quenelles gratinées à souhait & prêt en un clin d’œil ! À base de quenelle nature, fromage râpé, salade verte, beurre doux, farine de blé, lait.",
-    "image": "https://static.jow.fr/550x550/recipes/4diueUhke0SWqQ.png",
+    "image": "img/recettes/quenelles-gratinees-salade-verte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23372,7 +23979,8 @@ window.DEFAULT_RECIPES = [
           "Quenelle nature",
           "Fromage râpé"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Quenelles gratinées"
       },
       {
         "instruction": "Une fois les quenelles bien dorées et gratinées, sortez le plat du four. Servez-les dans une assiette avec la salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -23402,7 +24010,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Du caractère dans l'assiette aux 68 000 likes : gnocchi crousti-fondants poêlés dans une sauce tomate relevée au piment doux, ail et feuilles de basilic frais.",
-    "image": "https://static.jow.fr/550x550/recipes/pRwZUYa8ns.png",
+    "image": "img/recettes/gnocchi-piquants-all-arrabbiata.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23459,7 +24067,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Parmesan râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin au parmesan"
       },
       {
         "instruction": "Une fois bien doré, sortez le plat du four. Servez les gnocchi pique all'Arrabbiata accompagnés d'une salade verte. C'est prêt !",
@@ -23486,7 +24095,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas express aux 20 000 likes : gnocchi dorés au beurre avec lamelles de champignons frais sautés, parsemés de feta grecque chaude et persil.",
-    "image": "https://static.jow.fr/550x550/recipes/Z4brn0OOdFb9SQ.png",
+    "image": "img/recettes/gnocchi-champignons-feta-poeles.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23545,14 +24154,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Champignons de Paris"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Dorure des champignons"
       },
       {
         "instruction": "Ajoutez les gnocchi. Poursuivez la cuisson en mode 'dorer' pendant 4 à 5 minutes.",
         "ingredients": [
           "Gnocchi à poêler"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure des gnocchi"
       },
       {
         "instruction": "Déglacez au vin blanc, puis ajoutez la crème. Salez et poivrez.  Lancez le mode 'mijotage' pendant 5 minutes.",
@@ -23560,7 +24171,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche épaisse",
           "Vin blanc"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage de la crème"
       },
       {
         "instruction": "Servez les gnocchi aux champignons dans une assiette. Parsemez de feta émiettée et des feuilles de menthe, si vous en avez. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -23590,7 +24202,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "La grillade italienne aux 18 000 likes : pavé de bœuf saisi saignant puis tranché finement, disposé sur des courgettes dorées à l'ail avec copeaux de parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/5JHNOu97YwRS4g.png",
+    "image": "img/recettes/tagliata-boeuf-courgettes-poelees.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23646,12 +24258,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bœuf émincé pour wok ou mijoté"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson saignante"
       },
       {
         "instruction": "Une fois cuite transférez-la sur une planche à découper et laissez reposer 5 minutes (la viande sera plus tendre).",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Repos de la viande"
       },
       {
         "instruction": "Coupez la viande en lamelles,",
@@ -23685,7 +24299,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un petit délice épicé à manger avec des tortilla, des nachos ou du riz. A vous de voir ce qui vous fait envie ! À base de bœuf émincé pour wok ou mijoté, mélange épices mexicaines, oignons jaunes, tomates fraîches ou concassées, haricots rouges, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/NyKOdT0pdUPFmw.png",
+    "image": "img/recettes/boeuf-mijjote-mexicaine-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23742,7 +24356,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Mélange épices mexicaines"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Épices revenues"
       },
       {
         "instruction": "Ajoutez la chair de tomate et le bouillon émietté. Poursuivez la cuisson 5 min/ 100°C / sens inverse / vitesse Mijotage.",
@@ -23750,7 +24365,8 @@ window.DEFAULT_RECIPES = [
           "Bœuf émincé pour wok ou mijoté",
           "Bœuf émincé pour wok ou mijoté"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage de la tomate"
       },
       {
         "instruction": "Ajoutez ensuite le bœuf haché. Poivrez et laissez cuire 5 min / 100°C / sens inverse / vitesse Mijotage.",
@@ -23758,7 +24374,8 @@ window.DEFAULT_RECIPES = [
           "Bœuf émincé pour wok ou mijoté",
           "Bœuf émincé pour wok ou mijoté"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du bœuf haché"
       },
       {
         "instruction": "Ajoutez les haricots rouges préalablement égouttés. Mélangez le tout et laissez cuire 3 min / 100°C / sens inverse / vitesse Mijotage.",
@@ -23766,7 +24383,8 @@ window.DEFAULT_RECIPES = [
           "Mélange épices mexicaines",
           "Haricots rouges (cuits)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des haricots"
       },
       {
         "instruction": "Garnissez les tortillas du bœuf à la mexicaine et parsemez le tout de coriandre, si vous en avez. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -23796,7 +24414,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La salade-repas idéale en boîte déjeuner aux 69 000 likes : penne al dente, lanières de jambon cru affiné, petits pois croquants et vinaigrette légère au citron.",
-    "image": "https://static.jow.fr/550x550/recipes/140tfaBK7AhBvg.png",
+    "image": "img/recettes/salade-pates-jambon-cru-petits-pois.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23843,7 +24461,8 @@ window.DEFAULT_RECIPES = [
           "Pâtes italiennes (spaghetti ou penne)",
           "Petits pois (frais)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des petits pois"
       },
       {
         "instruction": "Pendant que les pâtes et les petits pois cuisent, dans un saladier, réalisez la sauce en mélangeant : 1 cuillère à soupe d'huile d'olive/personne, le jus et le zeste de citron, sel, poivre.",
@@ -23882,7 +24501,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "On dirait le suuuud... La courgette est magique, elle s’adapte à tout, même aux salades. Un plat léger et vitaminé parfait pour le soir. À base de courgettes, sauce pesto, tomates fraîches ou concassées, salade verte, olives noires, jambon blanc supérieur.",
-    "image": "https://static.jow.fr/550x550/recipes/3wVEONZ6lL.png",
+    "image": "img/recettes/salade-courgettes-poelees-jambon-cru.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -23926,7 +24545,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Lavez puis coupez la courgette en 2 dans la longueur puis en tranches de 1 cm environ. Faire revenir dans une poêle chaude avec un filer d'huile d'olive pendant 5 minutes pour qu'elles soient juste dorées.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgette poêlée"
       },
       {
         "instruction": "Lavez puis coupez les tomates cerises en 2. Dans un petit récipient, mélangez le pesto et de l'huile d'olive (1 cuillère à café de pesto pour 1 cuillère à soupe d'huile d'olive.",
@@ -23963,7 +24583,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Terre et mer gourmand aux 16 000 likes : riz crémeux imprégné des sucs du chorizo doré et de crevettes roses décortiquées sautées à l'ail.",
-    "image": "https://static.jow.fr/550x550/recipes/Tv6NA5tiOWPpjg.png",
+    "image": "img/recettes/risotto-crevettes-chorizo-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24028,7 +24648,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Échalote"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Chorizo et échalotes"
       },
       {
         "instruction": "Ajoutez le vin blanc, le riz et poursuivez la cuisson 3 minutes / 120°C / sens inverse / vitesse 'Mijotage'.",
@@ -24037,14 +24658,16 @@ window.DEFAULT_RECIPES = [
           "Riz rond pour risotto ou basmati",
           "Vin blanc"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Riz au vin blanc"
       },
       {
         "instruction": "Ajoutez le cube de bouillon et 150 ml d'eau bouillante par personne. Prolongez la cuisson 20 minutes / 100°C / sens inverse / vitesse 1.",
         "ingredients": [
           "Bouillon de volaille (cube)"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Risotto au bouillon"
       },
       {
         "instruction": "Une fois le risotto cuit, ajoutez : les crevettes et le parmesan. Salez et poivrez. Mélangez puis laissez cuire 1 minute / 100°C / sens inverse / vitesse 'Mijotage'.",
@@ -24053,7 +24676,8 @@ window.DEFAULT_RECIPES = [
           "Riz rond pour risotto ou basmati",
           "Crevettes roses décortiquées"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Risotto aux crevettes"
       },
       {
         "instruction": "Servez le risotto de crevettes et chorizo dans une assiette creuse. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -24082,7 +24706,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La régression gourmande aux 114 000 likes : coquillettes cuites comme un risotto dans un bouillon chaud, liées à la crème fraîche, dés de jambon et comté râpé.",
-    "image": "https://static.jow.fr/550x550/recipes/a0032ZrW0h8pzg.png",
+    "image": "img/recettes/risotto-coquillettes-jambon-comte.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24139,14 +24763,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites-les rissoler 2 minutes dans une casserole avec une noisette de beurre.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Rissolage au beurre"
       },
       {
         "instruction": "Ajoutez les coquillettes et laissez-les dorer 2 minutes.",
         "ingredients": [
           "Coquillettes d'Alsace"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Coquillettes dorées"
       },
       {
         "instruction": "Versez le vin blanc et mélangez jusqu'à absorption.",
@@ -24169,7 +24795,8 @@ window.DEFAULT_RECIPES = [
           "Coquillettes d'Alsace",
           "Bouillon de volaille (cube)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des coquillettes"
       },
       {
         "instruction": "Une fois les coquillettes cuites, salez, poivrez, ajoutez la crème, le comté râpé et mélangez.",
@@ -24214,7 +24841,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La douceur italienne aux 96 000 likes : riz rond carnaroli mijoté au bouillon avec de petits dés de courgettes confites, monté au beurre et parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/XNsY0OATcpe9uQ.png",
+    "image": "img/recettes/risotto-cremeux-courgettes-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24267,12 +24894,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Échalote"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Échalotes revenues"
       },
       {
         "instruction": "Ajoutez le riz et faites-le dorer 2 à 3 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Riz à dorer"
       },
       {
         "instruction": "Déglacez au vin blanc Mélangez jusqu'à absorption.",
@@ -24309,7 +24938,8 @@ window.DEFAULT_RECIPES = [
           "Riz rond pour risotto ou basmati",
           "Courgettes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Vérifiez la cuisson du riz, puis ajoutez le parmesan râpé et une noisette de beurre (optionnel). Salez, poivrez et mélangez.",
@@ -24360,7 +24990,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "En ce qui concerne le pesto, il n'y en a pas que pour les pâtes ! Le risotto aussi le vaut bien ! À base de riz rond pour risotto ou basmati, basilic, parmesan râpé, noix de cajou, échalote, vin blanc.",
-    "image": "https://static.jow.fr/550x550/recipes/CpC0Rec0dzt1fw.png",
+    "image": "img/recettes/risotto-express-pesto-burrata.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24432,7 +25062,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez une noisette de beurre et cuire 3 min / 120°C / sens inverse / vitesse 1.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Revenu au beurre"
       },
       {
         "instruction": "Ajoutez le riz et le vin blanc et laissez rissoler 3 min / 120°C / sens inverse / vitesse Mijotage. Versez 150g d'eau bouillante par personne, le bouillon de volaille, salez et poivrez. Laissez cuire 15min /100°C / sens inverse / vitesse Mijotage.",
@@ -24440,7 +25071,8 @@ window.DEFAULT_RECIPES = [
           "Vin blanc",
           "Bouillon de volaille (cube)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Riz au vin blanc"
       },
       {
         "instruction": "En fin de cuisson, incorporez le pesto et le reste de parmesan au risotto (Optionnel : ajoutez quelques noisettes sur le dessus si vous en avez). C'est prêt !",
@@ -24467,7 +25099,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une revisite iodée aux 122 000 likes : crevettes roses cuites dans une sauce blanche onctueuse au citron et champignons de Paris, servies sur un lit de riz.",
-    "image": "https://static.jow.fr/550x550/recipes/64hFX400z7dksg.png",
+    "image": "img/recettes/blanquette-express-crevettes-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24545,7 +25177,8 @@ window.DEFAULT_RECIPES = [
           "Blancs de poireaux",
           "Champignons de Paris"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Carottes et poireaux"
       },
       {
         "instruction": "Ajoutez les crevettes, le bouillon cube, 80 ml d'eau par personne et la crème liquide. Mélangez bien, puis couvrez et laissez mijoter 15 à 20 minutes, sur feu doux.",
@@ -24554,7 +25187,8 @@ window.DEFAULT_RECIPES = [
           "Bouillon de légumes (cube)",
           "Crème fraîche épaisse"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage des crevettes"
       },
       {
         "instruction": "En fin de cuisson, préparez le riz selon les instructions du paquet. Servez-le avec la blanquette de crevettes. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -24584,7 +25218,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bol asiatique aux 26 000 likes : nouilles de blé fumantes dans un bouillon aromatique aux épices, crevettes dorées et pousses de légumes croquants.",
-    "image": "https://static.jow.fr/550x550/recipes/oahmWOYkZCmu0Q.png",
+    "image": "img/recettes/ramen-crevettes-bouillon-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24670,7 +25304,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La street food de Bangkok aux 90 000 likes : nouilles de riz sautées au tamarin avec crevettes roses, œuf brouillé, germes de soja et cacahuètes pilées.",
-    "image": "https://static.jow.fr/550x550/recipes/OqYMAdMnVIxUag.png",
+    "image": "img/recettes/pad-thai-crevettes-cacahuetes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24756,7 +25390,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Crevettes roses décortiquées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Crevettes revenues"
       },
       {
         "instruction": "Une fois cuites, ajoutez les nouilles égouttées et la sauce dans la poêle.",
@@ -24778,7 +25413,8 @@ window.DEFAULT_RECIPES = [
           "Pousses de haricots mungo",
           "Sauce soja salée"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pousses de soja"
       },
       {
         "instruction": "Servez avec quelques brins de coriandre et des cacahuètes concassées si vous en avez. C'est prêt !",
@@ -24807,7 +25443,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un repas froid parfait pour la gamelle aux 40 000 likes : riz blanc, crevettes marinées au jus de citron vert, cubes d'avocat tendre et ciboulette.",
-    "image": "https://static.jow.fr/550x550/recipes/0sGqdPhUZaTXJw.png",
+    "image": "img/recettes/salade-riz-crevettes-avocat-citron.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24902,7 +25538,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'évasion thaïlandaise aux 55 000 likes : bouillon velouté au lait de coco infusé à la citronnelle et gingembre, garni de crevettes fondantes et coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/wgaR1WWVEk.png",
+    "image": "img/recettes/bouillon-coco-crevettes-gingembre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -24975,7 +25611,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignons jaunes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "Pendant ce temps, préparez le bouillon de légumes. Faites dissoudre le bouillon cube dans 300ml d'eau chaude par personne.",
@@ -24990,14 +25627,16 @@ window.DEFAULT_RECIPES = [
           "Crevettes roses décortiquées",
           "Bouillon de légumes (cube)"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Mijotage des nouilles"
       },
       {
         "instruction": "Ajoutez le lait de coco dans la casserole. Mélangez et laissez cuire 2 à 3 minutes supplémentaires.",
         "ingredients": [
           "Lait de coco"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson au lait de coco"
       },
       {
         "instruction": "Servez le bouillon coco crevettes dans une assiette creuse ou un bol. Ajoutez les feuilles de basilic, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -25030,7 +25669,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": false,
     "description": "Une recette d'exception aux 14 000 likes : noix de Saint-Jacques délicatement pochées dans une sauce crémée au curry jaune doux et lait de coco.",
-    "image": "https://static.jow.fr/550x550/recipes/Q4uiW7o4yEa4RA.png",
+    "image": "img/recettes/curry-doux-saint-jacques-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25093,7 +25732,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Noix de Saint-Jacques"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Noix poêlées"
       },
       {
         "instruction": "Ajoutez le lait de coco et la pâte de curry et laissez mijotez 10 minutes.",
@@ -25101,7 +25741,8 @@ window.DEFAULT_RECIPES = [
           "Pâte de curry (rouge)",
           "Lait de coco"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage du lait de coco"
       },
       {
         "instruction": "Servez le riz avec les noix de Saint-Jacques. (Optionnel : ajoutez de la coriandre fraîche). C'est prêt !",
@@ -25129,7 +25770,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Poisson & curry, une alliance merveilleuse qui frétille dans la bouche ! À base de filets de cabillaud ou poisson blanc, lait de coco, tomates fraîches ou concassées, sauce curry korma, riz rond pour risotto ou basmati, coriandre.",
-    "image": "https://static.jow.fr/550x550/recipes/Hzcdn7GQ5s.png",
+    "image": "img/recettes/curry-poisson-blanc-legumes-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25182,7 +25823,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Tomates fraîches ou concassées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Tomates à feu vif"
       },
       {
         "instruction": "En parallèle, coupez le cabillaud en gros morceaux.",
@@ -25198,7 +25840,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Sauce Curry Korma"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Mijotage du cabillaud"
       },
       {
         "instruction": "Servez le curry de poisson avec le riz. Ajoutez quelques feuilles de coriandre, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -25227,7 +25870,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un grand bol de nouilles aux 23 000 likes : bouillon épicé au curry doux et lait de coco, garni de nouilles de blé et fleurettes de légumes croquants.",
-    "image": "https://static.jow.fr/550x550/recipes/CDg8LvBrVMvxKA.png",
+    "image": "img/recettes/soupe-nouilles-curry-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25301,14 +25944,16 @@ window.DEFAULT_RECIPES = [
           "Citron vert",
           "Carotte (frais)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des carottes"
       },
       {
         "instruction": "Pendant ce temps, dans une autre casserole, faites cuire les oeufs pendant 7 minutes. Une fois cuits, plongez-les immédiatement dans l'eau froide pour stopper la cuisson.",
         "ingredients": [
           "320 g de nouilles de riz"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Cuisson des oeufs"
       },
       {
         "instruction": "Une fois les 5 minutes écoulées, ajoutez le lait de coco, les nouilles et les champignons dans la 1ère casserole. Salez, poivrez, couvrez et laissez mijoter 5 minutes de plus.",
@@ -25316,7 +25961,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Champignons de Paris"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des nouilles"
       },
       {
         "instruction": "Pendant ce temps, écalez les oeufs délicatement.",
@@ -25358,7 +26004,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'arôme du basilic thaï aux 23 000 likes : ramen dans un bouillon de curry vert parfumé et piquant doux, lait de coco et légumes verts du marché.",
-    "image": "https://static.jow.fr/550x550/recipes/jEMeo283lhl0Lw.png",
+    "image": "img/recettes/green-curry-ramen-legumes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25443,7 +26089,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le régal indien aux 69 000 likes : lentilles corail mijotées avec tomates concassées, gingembre frais râpé et lait de coco onctueux servi avec du riz.",
-    "image": "https://static.jow.fr/550x550/recipes/szXDJpisSkDECg.png",
+    "image": "img/recettes/dahl-lentilles-gingembre-coco.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25497,12 +26143,14 @@ window.DEFAULT_RECIPES = [
           "Curry (poudre)",
           "Oignons jaunes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons au curry"
       },
       {
         "instruction": "Ajoutez l'ail râpé dans la poêle. Mélangez et laissez cuire 1 minute de plus.",
         "ingredients": [],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail râpé"
       },
       {
         "instruction": "Ajoutez les lentilles corail, le gingembre râpé, le lait de coco et l'eau (150ml par personne). Couvrez et laissez mijoter, à feu doux, pendant 15 minutes, en mélangeant occasionnellement.",
@@ -25511,7 +26159,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Gingembre (frais)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage des lentilles"
       },
       {
         "instruction": "Servez le dahl avec un filet de lait de coco et un peu de poivre. Ajoutez quelques feuilles de coriandre fraîche et des chips de coco, si vous en avez. C'est prêt !",
@@ -25539,7 +26188,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un classique végétal aux 131 000 likes : carottes, courgettes et poivrons mijotés dans une sauce onctueuse au lait de coco et curry parfumé.",
-    "image": "https://static.jow.fr/550x550/recipes/P6sbPngiCIvgxQ.png",
+    "image": "img/recettes/legumes-fondants-coco-curry-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25620,7 +26269,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignons jaunes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "Ajoutez les carottes, les poireaux et le chou-fleur. Assaisonnez de curry* et mélangez le tout.\n*Consultez nos Astuces pour cette étape",
@@ -25634,7 +26284,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Versez 100 ml d'eau chaude par personne. Portez à ébullition, puis couvrez et laissez mijoter 20 à 25 minutes, sur feu doux.",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Mijotage à feu doux"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d’eau bouillante salée, faites cuire le riz selon les instructions du paquet. En fin de cuisson, égouttez-le.",
@@ -25647,7 +26298,8 @@ window.DEFAULT_RECIPES = [
           "Lait de coco",
           "Riz rond pour risotto ou basmati"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson au lait de coco"
       },
       {
         "instruction": "Servez le riz dans une assiette creuse avec le curry de légumes au coco. Ajoutez de la coriandre fraîche, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -25677,7 +26329,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le mariage ibérique adoré aux 165 000 likes : morceaux de poulet et chorizo relevé revenus ensemble, liés d'une sauce crémée au paprika et parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/yw89SNt0Pt1W5A.png",
+    "image": "img/recettes/pates-poulet-chorizo-creme-paprika.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25744,7 +26396,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Échalote"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Échalotes revenues"
       },
       {
         "instruction": "Ajoutez le poulet. Salez, poivrez, puis faites-le cuire 5 à 6 minutes.",
@@ -25752,7 +26405,8 @@ window.DEFAULT_RECIPES = [
           "Chorizo doux ou fort à cuire",
           "Filets de poulet frais"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson. Égouttez les pâtes.",
@@ -25768,7 +26422,8 @@ window.DEFAULT_RECIPES = [
           "Chorizo doux ou fort à cuire",
           "Filets de poulet frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Chorizo revenu"
       },
       {
         "instruction": "Ajoutez la crème fraîche, le parmesan râpé et l'eau de cuisson réservée. Mélangez puis laissez mijoter 1 minute, afin que la sauce épaississe légèrement.",
@@ -25776,7 +26431,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche épaisse",
           "Parmesan râpé"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauce à la crème"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées et mélangez à nouveau.",
@@ -25814,7 +26470,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Dégustez ce savoureux gratin pour un repas complet ! À base de gnocchis à poêler, filets de poulet frais, tomates concassées en boîte ou fraîches, courgettes fraîches, oignons jaunes, crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/T45Aueu7n5Upag.png",
+    "image": "img/recettes/gratin-gnocchi-poulet-pesto-rosso-mozza.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -25864,7 +26520,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Préchauffez le four à 180°C. Faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez les gnocchi et faites-les dorer 2 minutes. Couvrez et poursuivez la cuisson 3 minutes, sur feu doux.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Gnocchi dorés"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates cerises en deux.",
@@ -25878,7 +26535,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Courgettes fraîches"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Épluchez puis coupez l'oignon en fines lamelles.",
@@ -25920,7 +26578,8 @@ window.DEFAULT_RECIPES = [
           "Crème fraîche épaisse",
           "Pesto verde ou rosso"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Cuisson au pesto rosso"
       },
       {
         "instruction": "Sortez le gratin du four et servez-le avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -25947,7 +26606,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gamelle fraîcheur star aux 60 000 likes : penne fraîches, aiguillettes de poulet rôti, avocat fondant et sauce onctueuse au fromage ail et fines herbes.",
-    "image": "https://static.jow.fr/550x550/recipes/zg6AhnIonFPWVQ.png",
+    "image": "img/recettes/salade-pates-boursin-avocat-poulet.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26042,7 +26701,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le goût du terroir aux 48 000 likes : gnocchis crousti-moelleux poêlés avec lamelles de poulet, champignons de Paris frais et petits chèvres cabécous fondants.",
-    "image": "https://static.jow.fr/550x550/recipes/zsPm9sulle0Jyw.png",
+    "image": "img/recettes/poelee-gnocchi-poulet-champignons-cabecou.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26097,19 +26756,22 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulet revenu"
       },
       {
         "instruction": "Ajoutez ensuite les champignons dans la poêle et faites cuire le tout pendant 7 minutes. Réservez.",
         "ingredients": [
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Ré-utilisez la même poêle pour faire cuire les gnocchi dans une noisette de beurre pendant 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Gnocchi au beurre"
       },
       {
         "instruction": "Ajoutez le mélange poulet/champignons aux gnocchi, la crème fraîche et le cabécou. Mélangez bien puis laissez cuire à couvert à feu moyen/doux pendant 3 minutes.",
@@ -26118,7 +26780,8 @@ window.DEFAULT_RECIPES = [
           "Champignons de Paris frais",
           "Crème fraîche épaisse"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Gnocchi au cabécou"
       },
       {
         "instruction": "Dressez ensuite dans une assiette. Option : ajoutez quelques brins de persil si vous en avez. C'est prêt !",
@@ -26143,7 +26806,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'équilibre gourmand aux 32 000 likes : aiguillettes de poulet nappées d'une sauce douce au miel et moutarde à l'ancienne, accompagnées de brocolis vapeur.",
-    "image": "https://static.jow.fr/550x550/recipes/r6piDE45muMa0g.png",
+    "image": "img/recettes/poulet-miel-moutarde-brocolis-pates.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26196,7 +26859,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Pendant ce temps, faites cuire le brocoli dans une casserole d’eau bouillante salée, pendant 4 à 5 minutes. En fin de cuisson, égouttez-le et réservez. Conservez l'eau dans la casserole pour cuire les pâtes.",
@@ -26204,7 +26868,8 @@ window.DEFAULT_RECIPES = [
           "Pâtes italiennes de qualité (penne ou rigatoni)",
           "Fleurettes de brocoli frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "Dans une même casserole d'eau bouillante salée, faites cuire les pâtes selon les indications du paquet. En fin de cuisson, égouttez-les.",
@@ -26256,7 +26921,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat familial du dimanche soir aux 30 000 likes : macaronis fondants et dés de poulet nappés de béchamel crémée, gratinés sous une belle croûte d'emmental.",
-    "image": "https://static.jow.fr/550x550/recipes/T1A8W0gBQmNe0w.png",
+    "image": "img/recettes/gratin-pates-poulet-emmental-bechamel.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26313,7 +26978,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Fromage râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin au fromage"
       },
       {
         "instruction": "Une fois le fromage bien fondu et doré, sortez le plat du four. Servez aussitôt avec une salade assaisonnée selon vos goûts. C'est prêt !",
@@ -26341,7 +27007,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le burger maison aux 20 000 likes : filet de poulet pané extra-croustillant, cheddar fondu, sauce deluxe onctueuse et pommes potatoes rôties au paprika.",
-    "image": "https://static.jow.fr/550x550/recipes/HVw8hZcdJi9Dkw.png",
+    "image": "img/recettes/burger-poulet-croustillant-deluxe-potatoes.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26444,7 +27110,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Poulet pané au four"
       },
       {
         "instruction": "Disposez les potatoes sur une plaque recouverte de papier cuisson et enfournez selon le temps indiqué sur le paquet.",
@@ -26456,7 +27123,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pains burger briochés"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pains à burger toastés"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates en fines rondelles.",
@@ -26513,7 +27181,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Un pain brioché doré aux 18 000 likes garni d'un steak de poulet fondant, salade croquante, oignons rouges et sauce sucrée-salée au miel et moutarde.",
-    "image": "https://static.jow.fr/550x550/recipes/saonoHNYSMqiJw.png",
+    "image": "img/recettes/cheeseburger-poulet-cheddar-miel-moutarde.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26559,14 +27227,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Poulet (pané)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulets panés grillés"
       },
       {
         "instruction": "Dans la même poêle, faites chauffer un filet d'huile d'olive, sur feu moyen. Faites toaster les pains burger 1 à 2 minutes, jusqu'à ce qu'ils soient dorés.",
         "ingredients": [
           "Pains burger briochés"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pains burger toastés"
       },
       {
         "instruction": "Préparez la sauce miel moutarde. Dans un bol, mélangez : la moutarde et le miel.",
@@ -26602,7 +27272,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Bouchées de volaille enfilées en brochettes, saisies et laquées au teriyaki, accompagnées d'un riz sauté minute aux petits légumes.",
-    "image": "https://static.jow.fr/550x550/recipes/03v0iMwwzbnY3Q.png",
+    "image": "img/recettes/brochettes-poulet-teriyaki-riz-saute.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26652,7 +27322,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le riz selon les indications du paquet soit environ 8 à 10 min dans une eau bouillante salée. Égouttez en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Pendant ce temps, coupez le poulet en gros morceaux.",
@@ -26688,7 +27359,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Pics à brochette"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Brochettes de poulet"
       },
       {
         "instruction": "Quand le poulet est doré versez la sauce soja et continuez de cuire pendant 3 à 4 min en arrosant les brochettes de sauce. Le poulet doit être caramélisé.",
@@ -26697,7 +27369,8 @@ window.DEFAULT_RECIPES = [
           "Sauce soja sucrée ou teriyaki",
           "Pics à brochette"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Caramélisation du poulet"
       },
       {
         "instruction": "Parsemez de graines de sésame si vous en avez et réservez au chaud.",
@@ -26711,14 +27384,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Sauce soja sucrée ou teriyaki"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Riz dans la poêle"
       },
       {
         "instruction": "Ajoutez les petits pois et la gousse d'ail râpée ou hachée. Faites revenir 2 minutes sur feu vif tout en remuant.",
         "ingredients": [
           "Petits pois (surgelés)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Petits pois et ail"
       },
       {
         "instruction": "Dressez dans une assiette. Ajoutez le riz sauté, puis les brochettes, arrosez de sauce s'il vous en reste, c'est prêt !",
@@ -26746,7 +27421,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Parfums méditerranéens aux 12 000 likes : morceaux de poulet dorés puis mijotés avec rondelles de citron, olives vertes et bouillon parfumé sur semoule fine.",
-    "image": "https://static.jow.fr/550x550/recipes/tF0Z3Kqo0kgB1g.png",
+    "image": "img/recettes/poulet-citron-confit-olives-couscous.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26813,7 +27488,8 @@ window.DEFAULT_RECIPES = [
           "Oignons jaunes",
           "Cumin (moulu)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet aux oignons"
       },
       {
         "instruction": "Pendant ce temps, préparez le bouillon de volaille. Faites dissoudre le bouillon cube dans 100ml d'eau chaude par personne.",
@@ -26828,12 +27504,14 @@ window.DEFAULT_RECIPES = [
           "Bouillon de volaille (cube)",
           "Citron jaune"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage au citron"
       },
       {
         "instruction": "En fin de cuisson, préparez la semoule. Dans un bol, mélangez la semoule avec du sel, du poivre et un filet d'huile d'olive. Versez par-dessus le même volume de semoule en eau chaude. Couvrez et laissez gonfler 5 minutes. Mélangez bien et réservez au chaud.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Gonflement de la semoule"
       },
       {
         "instruction": "Ajoutez les olives dans le Themomix et mélangez bien.",
@@ -26870,7 +27548,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'exotisme sucré-salé aux 9 000 likes : émincé de poulet et dés d'ananas dorés, mijotés dans un bain de lait de coco au curry doux et coriandre fraîche.",
-    "image": "https://static.jow.fr/550x550/recipes/I6hYgHOK4Rc0eQ.png",
+    "image": "img/recettes/curry-doux-poulet-ananas-coco-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -26928,7 +27606,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Boisson coco"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Riz au lait de coco"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis coupez les oignons en fines lamelles.",
@@ -26958,14 +27637,16 @@ window.DEFAULT_RECIPES = [
           "Curry (poudre)",
           "Curcuma (poudre)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons au curcuma"
       },
       {
         "instruction": "Ajoutez les morceaux de poulet. Salez, poivrez et poursuivez la cuisson 3 à 4 minutes sur chaque face, jusqu'à ce qu'ils soient bien dorés.",
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Une fois le poulet cuit, ajoutez le reste de la boisson coco (50 ml par personne) et les morceaux d'ananas. Mélangez, puis poursuivez la cuisson, jusqu'à ce que la sauce épaississe légèrement.",
@@ -27004,7 +27685,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La gourmandise absolue : couches de pâtes fraîches, émincé de poulet, courgettes revenues à l'ail et tranches de reblochon coulant au four.",
-    "image": "https://static.jow.fr/550x550/recipes/3zOK64GN8mFAOg.png",
+    "image": "img/recettes/lasagnes-poulet-courgettes-reblochon-dore.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27065,7 +27746,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Courgettes fraîches"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Poulet et courgettes"
       },
       {
         "instruction": "Pendant ce temps, coupez le reblochon en tranches.",
@@ -27088,7 +27770,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Reblochon fermier AOP"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Gratin au reblochon"
       },
       {
         "instruction": "Une fois les lasagnes bien dorées et gratinées, sortez le plat du four. Servez les lasagnes au poulet, courgettes & reblochon dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -27118,7 +27801,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le festin mexicain aux 60 000 likes : tortillas de blé roulées garnies de poulet rôti et champignons, nappées de coulis de tomate épicé et gratinées au cheddar.",
-    "image": "https://static.jow.fr/550x550/recipes/QVaSoj6h70tfog.png",
+    "image": "img/recettes/enchiladas-gratinees-poulet-champignons-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27189,14 +27872,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet à feu vif"
       },
       {
         "instruction": "Ajoutez les champignons dans la poêle et faites cuire 5 minutes à feu moyen.",
         "ingredients": [
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Dans un plat à gratin, versez la moitié de la crème. Salez et poivrez.",
@@ -27228,7 +27913,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Basilic (frais)"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson au four"
       }
     ],
     "seasons": [
@@ -27251,7 +27937,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une alliance fondante : blancs de poireaux tombés au beurre, dés de poulet dorés et cuillères de pesto genovese liant des pennes al dente.",
-    "image": "https://static.jow.fr/550x550/recipes/9Q101Lv96BTJ4A.png",
+    "image": "img/recettes/pennes-poulet-poireaux-pesto-verde.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27316,7 +28002,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Filets de poulet frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poulet poêlé"
       },
       {
         "instruction": "Dans la même poêle, ajoutez l'ail râpé. Faites-le revenir 30 secondes, en mélangeant.",
@@ -27329,7 +28016,8 @@ window.DEFAULT_RECIPES = [
           "Blancs de poireaux",
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Poireaux et champignons"
       },
       {
         "instruction": "En parallèle, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson, puis égouttez-les.",
@@ -27345,7 +28033,8 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Pesto verde ou rosso"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes au pesto"
       },
       {
         "instruction": "Servez les pâtes au pesto, poulet & poireaux dans une assiette creuse. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -27375,7 +28064,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une poêlée express aux 18 000 likes : gnocchis dorés au beurre, morceaux de poulet croustillants et jeunes pousses d'épinards fondantes dans une sauce parmesan.",
-    "image": "https://static.jow.fr/550x550/recipes/LxavMJ3NmtLUIw.png",
+    "image": "img/recettes/gnocchis-poulet-epinards-creme-parmesan.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27435,12 +28124,14 @@ window.DEFAULT_RECIPES = [
           "Filets de poulet frais",
           "Parmesan râpé"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Poulet à l'ail"
       },
       {
         "instruction": "En parallèle, dans une seconde poêle, faites fondre une noisette de beurre, sur feu vif. Ajoutez les gnocchi et faites-les dorer 2 minutes, en remuant. Couvrez et poursuivez la cuisson 3 minutes, sur feu doux, jusqu'à ce qu'ils soient bien dorés.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Gnocchi dorés"
       },
       {
         "instruction": "Ajoutez la crème liquide et le parmesan râpé dans la poêle avec le poulet. Mélangez, jusqu'à ce que la sauce soit crémeuse et homogène.",
@@ -27463,7 +28154,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Jeunes pousses d'épinards frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Épinards à couvert"
       },
       {
         "instruction": "Servez la poêlée de gnocchis crémeux dans une assiette creuse ou un bol. Poivrez et ajoutez quelques feuilles de persil, si vous en avez. C'est prêt !",
@@ -27490,7 +28182,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le grand classique tex-mex aux 110 000 likes : bœuf haché revenu aux oignons et cumin, mijoté longuement dans une sauce tomate riche avec haricots rouges et maïs doux.",
-    "image": "https://static.jow.fr/550x550/recipes/d0ZGvEFc2Qwx2w.png",
+    "image": "img/recettes/chili-con-carne-traditionnel-haricots-rouges.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27567,14 +28259,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Oignons jaunes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "Ajoutez le bœuf haché, salez et poivrez. Faites-le revenir 5 à 6 minutes, en mélangeant pour détacher les morceaux, jusqu'à ce qu'ils soient bien cuits.",
         "ingredients": [
           "Bœuf haché frais (15% MG)"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du bœuf haché"
       },
       {
         "instruction": "Ajoutez l'origan, le chili, le tabasco, si vous le souhaitez, la pulpe de tomate et les haricots rouges égouttés. Mélangez.",
@@ -27588,7 +28282,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Couvrez et laissez mijoter 10 minutes, sur feu doux.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage à feu doux"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d’eau bouillante salée, faites cuire le riz selon les instructions du paquet. Égouttez-le en fin de cuisson.",
@@ -27624,7 +28319,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "L'ambiance conviviale aux 83 000 likes : lamelles de bœuf saisies vivement avec oignons et poivrons aux épices fajitas, à rouler dans des tortillas chaudes.",
-    "image": "https://static.jow.fr/550x550/recipes/kj0y0LdAaJJmYw.png",
+    "image": "img/recettes/fajitas-tex-mex-boeuf-poivrons-guacamole.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27682,7 +28377,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Bœuf émincé pour wok"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Bœuf aux épices"
       },
       {
         "instruction": "Une fois le bœuf bien doré, ajoutez le maïs et les haricots préalablement égouttés et faites revenir à feu vif pendant 2 minutes. Laissez ensuite mijoter à couvert le temps de l'étape suivante.",
@@ -27691,7 +28387,8 @@ window.DEFAULT_RECIPES = [
           "Haricots rouges (cuits)",
           "Maïs doux en boîte"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Maïs et haricots"
       },
       {
         "instruction": "Pendant ce temps, préparez l'avocat, placez-le dans un bol et écrasez-le à l'aide d'une fourchette. Salez, poivrez (optionnel : ajoutez un peu de jus de citron), mélangez.",
@@ -27725,7 +28422,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La version express du soir aux 75 000 likes : bœuf haché assaisonné à la mexicaine, garni dans des galettes moelleuses avec dés de tomates fraîches et fromage fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/EGKfHWv98SOvcQ.png",
+    "image": "img/recettes/fajitas-express-boeuf-hache-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27771,14 +28468,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Steaks hachés du boucher (pur bœuf)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Steaks à la poêle"
       },
       {
         "instruction": "Ajoutez les tomates, mélangez et laissez mijoter 2 minutes de plus à feu doux. N'hésitez pas à ajouter un peu de piment si vous en avez.",
         "ingredients": [
           "Tomates concassées en boîte ou fraîches"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Tomates mijotées"
       },
       {
         "instruction": "Pendant ce temps, faites réchauffer vos tortillas à la poêle (30 sec de chaque côté) ou au micro-ondes (30 secondes).",
@@ -27814,7 +28513,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le bon bœuf bourguignon de mamie enfin sur votre table ! À base de morceaux de bœuf à braiser ou mijoter, carottes fraîches, oignons jaunes, ail, vin rouge, lardons fumés pur porc.",
-    "image": "https://static.jow.fr/550x550/recipes/W5SLqOWDew393w.png",
+    "image": "img/recettes/boeuf-bourguignon-mijjote-carottes-champignons.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27881,7 +28580,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffez un filet d'huile dans une cocotte. Ajoutez votre viande et faites colorer environ 3 minutes à feu vif.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Viande colorée"
       },
       {
         "instruction": "Ajoutez l'oignon, les carottes et les lardons. Faites revenir le tout pendant 3 minutes en mélangeant.",
@@ -27889,7 +28589,8 @@ window.DEFAULT_RECIPES = [
           "Carottes fraîches",
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Lardons et carottes"
       },
       {
         "instruction": "Ajoutez l'ail râpé. Poivrez et salez.",
@@ -27933,7 +28634,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La douceur asiatique aux 90 000 likes : dés d'échine de porc confits dans un caramel maison relevé de sauce soja, ail et gingembre, servis sur un riz jasmin chaud.",
-    "image": "https://static.jow.fr/550x550/recipes/qYXxwBjq6q3iZA.png",
+    "image": "img/recettes/porc-au-caramel-ambre-gingembre-riz.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -27987,7 +28688,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, faites fondre une noisette de beurre, sur feu vif. Ajoutez les tranches de filet mignon et faites-les revenir 5 minutes, en les retournant à mi-cuisson.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Filet mignon poêlé"
       },
       {
         "instruction": "Baissez à feu moyen, puis ajoutez la sauce soja, le vinaigre, le sucre et le gingembre râpé. Mélangez et couvrez. Laissez mijoter 6 à 7 minutes, sur feu doux.",
@@ -27996,7 +28698,8 @@ window.DEFAULT_RECIPES = [
           "Vinaigre de Xérès",
           "Sucre (en poudre)"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Mijotage à la sauce soja"
       },
       {
         "instruction": "Dans un bol ou une assiette creuse, servez le riz avec le porc au caramel.* Re-assaisonnez selon vos goûts, c'est prêt !\n*Consultez nos tips pour cette étap",
@@ -28023,7 +28726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le plat sain et rapide aux 59 000 likes : viande de porc émiettée et saisie avec dés de courgettes croquantes, aillée et déglacée à la sauce soja.",
-    "image": "https://static.jow.fr/550x550/recipes/MNbhH0i8O0qXvQ.png",
+    "image": "img/recettes/poelee-porc-hache-courgettes-soja.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28068,7 +28771,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Chair à saucisse"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Chair à saucisse revenue"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez la courgette en deux dans le sens de la longueur puis en fines lamelles.",
@@ -28085,7 +28789,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Courgettes fraîches"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Courgettes à l'ail"
       },
       {
         "instruction": "Une fois les courgettes cuites, ajoutez la viande et la sauce soja. Mélangez bien.",
@@ -28120,7 +28825,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Une pasta d'exception aux 18 000 likes : cuisses de canard confit effilochées et mijotées dans une réduction de tomates et herbes aromatiques enrobant des rigatoni.",
-    "image": "https://static.jow.fr/550x550/recipes/DDRcGvguFNr3rQ.png",
+    "image": "img/recettes/rigatoni-ragout-canard-confit-tomate.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28188,7 +28893,8 @@ window.DEFAULT_RECIPES = [
           "Cuisses de canard confit",
           "Échalote"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Canard et échalotes"
       },
       {
         "instruction": "Ajoutez les tomates pelées et le vin rouge, salez, poivrez, couvrez et laissez cuire à feu doux 5 minutes.",
@@ -28196,14 +28902,16 @@ window.DEFAULT_RECIPES = [
           "Tomates concassées en boîte ou fraîches",
           "Vin rouge"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage au vin rouge"
       },
       {
         "instruction": "Placez les pâtes dans la poêle et faites les sauter 2 minutes dans la sauce.",
         "ingredients": [
           "Pâtes italiennes de qualité (penne ou rigatoni)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pâtes sautées"
       },
       {
         "instruction": "Servez (optionnel : ajoutez du parmesan ou des herbes fraîches). C'est prêt !",
@@ -28231,7 +28939,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le délice du Sud-Ouest aux 40 000 likes : lit de canard confit effiloché avec échalotes caramélisées, surmonté d'une écrasée de pommes de terre muscadée bien dorée.",
-    "image": "https://static.jow.fr/550x550/recipes/egoSb1AZFSivnQ.png",
+    "image": "img/recettes/hachis-parmentier-canard-confit-puree-maison.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28284,7 +28992,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Épluchez et émincez les échalotes.",
@@ -28313,21 +29022,24 @@ window.DEFAULT_RECIPES = [
           "Cuisses de canard confit",
           "Échalote"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Échalotes à la graisse"
       },
       {
         "instruction": "Ajoutez le confit de canard dans la poêle. Salez, poivrez et faites revenir 3 minutes à feu vif.",
         "ingredients": [
           "Cuisses de canard confit"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Confit de canard revenu"
       },
       {
         "instruction": "Après 20 minutes de cuisson, vérifiez que les pommes de terre sont bien cuites et égouttez-les.",
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Replacez les pommes de terre dans la casserole. Salez, poivrez et ajoutez un peu de muscade si vous en avez.",
@@ -28356,7 +29068,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Noisette"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Parmentier au four"
       },
       {
         "instruction": "Servez, c'est prêt !",
@@ -28381,7 +29094,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le retour en enfance aux 19 000 likes : escalope croustillante panée renfermant du jambon blanc et du fromage coulant, servie avec un riz poêlé gourmand.",
-    "image": "https://static.jow.fr/550x550/recipes/yj0d2JJgaw02Aw.png",
+    "image": "img/recettes/cordon-bleu-dore-maison-riz-saute.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28433,7 +29146,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Petits pois (surgelés)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Trempage des petits pois"
       },
       {
         "instruction": "En parallèle, dans une casserole d'eau bouillante salée, faites cuire le riz selon les instructions du paquet. En fin de cuisson, égouttez-le.",
@@ -28468,14 +29182,16 @@ window.DEFAULT_RECIPES = [
           "Courgettes fraîches",
           "Curry (poudre)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Curry de courgettes"
       },
       {
         "instruction": "Ajoutez ensuite les petits pois et le riz. Poursuivez la cuisson 1 à 2 minutes, en mélangeant.",
         "ingredients": [
           "Petits pois (surgelés)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Petits pois et riz"
       },
       {
         "instruction": "En parallèle, réchauffez les cordons bleus selon les instructions du paquet.",
@@ -28509,7 +29225,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "La noblesse savoyarde aux 64 000 likes : pâtes enrobées d'une crème généreuse de Beaufort AOP affiné et de fines lamelles de jambon blanc supérieur.",
-    "image": "https://static.jow.fr/550x550/recipes/nz9urVhYzY2hng.png",
+    "image": "img/recettes/coquillettes-beaufort-fondu-jambon-blanc.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28598,7 +29314,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le classique des soirs de semaine aux 63 000 likes : lardons fumés rissolés et déglacés, mijotés avec petits pois doux et crème fraîche épaisse.",
-    "image": "https://static.jow.fr/550x550/recipes/jkk2G8R1Rt.png",
+    "image": "img/recettes/penne-petits-pois-lardons-fumes-creme.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28652,7 +29368,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Lardons fumés pur porc"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lardons revenus"
       },
       {
         "instruction": "Ajoutez la crème, le parmesan, les petits pois et les pâtes égouttés. Salez, poivrez et mélangez le tout.",
@@ -28690,7 +29407,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le roi de la montagne aux 118 000 likes : pommes de terre fondantes et oignons rissolés aux lardons, coiffés d'un demi-reblochon fermier gratiné au four.",
-    "image": "https://static.jow.fr/550x550/recipes/jA0tuxtH2OjT7A.png",
+    "image": "img/recettes/tartiflette-savoyarde-express-lardons-reblochon.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28750,7 +29467,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Pommes de terre"
         ],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Pendant ce temps, faites chauffer une poêle, sur feu moyen. Ajoutez les oignons et les lardons. Poivrez et faites-les revenir 4 à 5 minutes.",
@@ -28758,7 +29476,8 @@ window.DEFAULT_RECIPES = [
           "Lardons fumés pur porc",
           "Oignons jaunes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lardons et oignons"
       },
       {
         "instruction": "Déglacez au vin blanc puis mélangez et poursuivez la cuisson, jusqu'à absorption.",
@@ -28779,7 +29498,8 @@ window.DEFAULT_RECIPES = [
           "Lardons fumés pur porc",
           "Oignons jaunes"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre gratinées"
       },
       {
         "instruction": "Une fois le fromage bien fondu et gratiné, sortez le plat du four. Servez la tartiflette express dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -28804,7 +29524,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le brunch parfait aux 19 000 likes : pain bagel toasté aux graines de sésame, garni d'œufs brouillés onctueux, tranches de bacon croustillant et cheddar fondu.",
-    "image": "https://static.jow.fr/550x550/recipes/wXkhHUEIXJFRUQ.png",
+    "image": "img/recettes/bagel-oeufs-brouilles-bacon-grille-cheddar.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28839,7 +29559,8 @@ window.DEFAULT_RECIPES = [
           "Tranches de cheddar affiné",
           "Lard (tranches)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Lard grillé"
       },
       {
         "instruction": "Pendant ce temps, dans un bol, cassez les œufs. Salez, poivrez et fouettez-les.",
@@ -28853,7 +29574,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "Œufs frais"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Omelette au fromage"
       },
       {
         "instruction": "Coupez le pain bagel en deux et faites toaster les tranches au grille-pain ou au four sur le mode grill.",
@@ -28888,7 +29610,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le chef-d'œuvre végétal aux 95 000 likes : étages de pâtes à lasagnes, poêlée de champignons et courgettes à l'ail, mozzarella veloutée et coulis de tomate gratiné.",
-    "image": "https://static.jow.fr/550x550/recipes/J0OOIxfN7eNuYw.png",
+    "image": "img/recettes/lasagnes-vegetariennes-courgettes-champignons-ricotta.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -28956,7 +29678,8 @@ window.DEFAULT_RECIPES = [
           "Courgettes fraîches",
           "Champignons de Paris frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes et champignons"
       },
       {
         "instruction": "Préchauffez le four à 180°C. Dans un plat allant au four (le nôtre fait 24 x 17 cm), étalez une première couche de sauce tomate suivie des feuilles de lasagnes, d'une couche de légumes et de mozzarella. Répétez l'opération sur deux couches supplémentaires. Terminez par une couche de mozzarella et de sauce tomate.",
@@ -28972,7 +29695,8 @@ window.DEFAULT_RECIPES = [
           "Feuilles de lasagnes fraîches",
           "Herbes de Provence"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Lasagnes au four"
       },
       {
         "instruction": "Une fois les lasagnes bien dorées et le fromage fondu, sortez le plat du four. Servez les lasagnes accompagnées d'une salade verte, assaisonnée selon vos goûts. C'est prêt !",
@@ -29002,7 +29726,7 @@ window.DEFAULT_RECIPES = [
     "season": "toute_saison",
     "isBudget": true,
     "description": "Le croustillant express aux 36 000 likes : tortillas dorées à la poêle, garnies d'avocat écrasé au citron vert, tomates concassées et fromage coulant.",
-    "image": "https://static.jow.fr/550x550/recipes/hTCfbZNsbNEF7g.png",
+    "image": "img/recettes/quesadillas-avocat-cheddar-fondu-coriandre.webp",
     "basePortions": 4,
     "ingredients": [
       {
@@ -29124,7 +29848,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UUaisOVEiuy06g.png",
+    "image": "img/recettes/poulet-mafe-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -29188,14 +29912,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un petit filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et faites-les revenir 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "Ajoutez ensuite la chair de tomates. Mélangez et laissez mijoter 5 minutes.",
         "ingredients": [
           "400 g de tomates concassées"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Ajoutez ensuite 60 ml d'eau chaude par personne, le cube de bouillon et le beurre de cacahuètes. Mélangez bien.",
@@ -29208,7 +29934,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez le poulet. Salez et poivrez. Mélangez puis laissez mijoter 8 à 10 minutes, jusqu'à ce qu'il soit tendre.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Servez le riz dans une assiette avec le poulet façon mafé. Ajoutez quelques feuilles de persil, si vous en avez, et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -29234,7 +29961,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MqgJoX1tbxyB3A.png",
+    "image": "img/recettes/tagliatelles-crevettes-chorizo-petits-pois.webp",
     "ingredients": [
       {
         "name": "Pâtes (tagliatelles)",
@@ -29287,7 +30014,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "320 g de crevettes cuites décortiquées"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Chorizo et crevettes"
       },
       {
         "instruction": "Ajoutez les petits pois et la crème fraîche. Salez légèrement, poivrez et poursuivez la cuisson 3 à 4 minutes, sur feu moyen, en mélangeant.",
@@ -29295,7 +30023,8 @@ window.DEFAULT_RECIPES = [
           "240 g de petits pois surgelés",
           "4 c. à soupe de crème fraîche épaisse"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Mijotage des petits pois"
       },
       {
         "instruction": "Ajoutez les pâtes égouttées avec l'eau de cuisson réservée, si besoin, et mélangez à nouveau.",
@@ -29326,7 +30055,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YtSBA2C7kF.png",
+    "image": "img/recettes/riz-facon-grand-mere-poulet-champignons.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -29392,14 +30121,16 @@ window.DEFAULT_RECIPES = [
           "4 Escalopes de poulet",
           "200 g de lardons fumés"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Lardons et poulet"
       },
       {
         "instruction": "Ajoutez les champignons et prolongez la cuisson de 2 minutes.",
         "ingredients": [
           "320 g de champignons de Paris"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Une fois les champignons légèrement dorés, ajoutez la crème.",
@@ -29411,7 +30142,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez, poivrez. Faire mijoter à feu doux pendant 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Mijotage à feu doux"
       },
       {
         "instruction": "Ajoutez ensuite le riz égoutté dans la poêle et mélangez.",
@@ -29446,7 +30178,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/As2Vh2tVbqfOUQ.png",
+    "image": "img/recettes/quiche-chevre-epinards.webp",
     "ingredients": [
       {
         "name": "Pâte brisée",
@@ -29492,7 +30224,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 Pâte brisée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Pendant ce temps, coupez la moitié du chèvre en rondelles.",
@@ -29522,7 +30255,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Versez l'appareil à quiche dans le fond de tarte et ajoutez les rondelles de chèvre par-dessus. Enfournez 40 à 45 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Quiche au chèvre"
       },
       {
         "instruction": "Une fois cuite et bien dorée, sortez la quiche chèvre épinards du four. Servez-la chaude ou froide avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -29549,7 +30283,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2E4WjN0BYr5uqA.png",
+    "image": "img/recettes/poulet-ail-fines-herbes-lard-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -29593,7 +30327,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans un plat allant au four, ajoutez les pommes de terre et un bon filet d'huile d'olive. Salez, poivrez et mélangez bien. Enfournez à 200°C pour 35 minutes de cuisson.",
         "ingredients": [],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Pommes de terre rôties"
       },
       {
         "instruction": "Pendant ce temps, ouvrez le filet de poulet en deux de façon à obtenir une épaisseur plus fine.",
@@ -29619,7 +30354,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Au bout de 35 minutes, sortez votre plat du four puis ajoutez le poulet farci sur les pommes de terre. Salez, poivrez et ajoutez un filet d'huile d'olive sur le poulet si vous le souhaitez. Enfournez à nouveau à 200°C pour 20 minutes.",
         "ingredients": [],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Poulet farci au four"
       },
       {
         "instruction": "Sortez votre plat du four et ciselez un peu de ciboulette sur le plat si vous en avez. C'est prêt !",
@@ -29646,7 +30382,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eet9Hh6duFazUQ.png",
+    "image": "img/recettes/paella-express-chorizo-petits-pois.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -29704,7 +30440,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle. Ajoutez les oignons émincés et le chorizo. Faites-les revenir 5 minutes, sur feu vif.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons et chorizo"
       },
       {
         "instruction": "Ajoutez les petits pois, le riz égoutté et le paprika, si vous en avez, dans la poêle. Poivrez et mélangez. Laissez cuire 4 à 5 minutes, en remuant régulièrement, jusqu'à ce que le riz soit légèrement croustillant.",
@@ -29712,7 +30449,8 @@ window.DEFAULT_RECIPES = [
           "320 g de petits pois frais",
           "4 pincées de paprika"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Riz croustillant"
       },
       {
         "instruction": "Servez la paëlla express dans une assiette, c'est prêt !",
@@ -29737,7 +30475,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hvsCX6b6cHUE0A.png",
+    "image": "img/recettes/poelee-patates-douces-feta-oeuf-au-plat.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -29787,7 +30525,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez les patates douces et faites-les revenir 10 à 12 minutes.",
         "ingredients": [],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Patates douces revenues"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis émincez finement l'ail.",
@@ -29801,14 +30540,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 pincées de piment d'Espelette"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson au piment"
       },
       {
         "instruction": "Pendant ce temps, préparez les œufs au plat. Faites fondre une noisette de beurre dans une second poêle. Cassez-y délicatement les œufs et faites-les cuire 4 minutes.",
         "ingredients": [
           "4 œufs"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Œufs au plat"
       },
       {
         "instruction": "Vérifiez la cuisson des patates douces.",
@@ -29841,7 +30582,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/IRqcP1bAAHlHdQ.png",
+    "image": "img/recettes/lasagnes-express-ratatouille-mozzarella.webp",
     "ingredients": [
       {
         "name": "Plaques de lasagne",
@@ -29901,7 +30642,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez à 200°C pendant 40 minutes.",
         "ingredients": [],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Lasagnes au four"
       },
       {
         "instruction": "Sortez le plat du four et décorez-le avec quelques feuilles de basilic si vous en avez. C'est prêt !",
@@ -29928,7 +30670,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Tqt5ucmpP0VDew.png",
+    "image": "img/recettes/ravioli-toscane-tomates-sechees-epinards.webp",
     "ingredients": [
       {
         "name": "Ravioli frais ricotta-épinards",
@@ -30001,14 +30743,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "8 poignées de pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Épinards fondus"
       },
       {
         "instruction": "Ajoutez les ravioli et le parmesan râpé. Poivrez, puis mélangez le tout délicatement pendant 1 à 2 minutes supplémentaires.",
         "ingredients": [
           "30 g de parmesan râpé"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Ravioli au parmesan"
       },
       {
         "instruction": "Servez les ravioles à la toscane dans une assiette. Ajoutez un peu de parmesan râpé, s'il vous en reste. C'est prêt !",
@@ -30033,7 +30777,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hAw94YPOF4SoTw.png",
+    "image": "img/recettes/pates-chorizo-ricotta-sauce-tomate.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -30103,14 +30847,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez le chorizo et faites-le revenir 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Chorizo revenu"
       },
       {
         "instruction": "Ajoutez la sauce tomate. Mélangez et laissez cuire 2 minutes.",
         "ingredients": [
           "320 g de sauce tomate au basilic"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson sauce tomate"
       },
       {
         "instruction": "Ajoutez l'eau de cuisson réservée et les pâtes. Mélangez à nouveau jusqu'à ce qu'elles soient recouvertes de sauce.",
@@ -30143,7 +30889,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/n9u8tOQKvz1YNw.png",
+    "image": "img/recettes/huevos-rotos-pommes-de-terre-chorizo.webp",
     "ingredients": [
       {
         "name": "Pommes de terre primeur",
@@ -30202,7 +30948,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "800 g de pommes de terre primeur"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre mijotées"
       },
       {
         "instruction": "Pendant ce temps, coupez le chorizo en rondelles.",
@@ -30225,14 +30972,16 @@ window.DEFAULT_RECIPES = [
           "1 gousse d'ail",
           "1 Oignon jaune"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Chorizo et oignons"
       },
       {
         "instruction": "Formez des petit puits (1 par personne) et cassez-y les œufs délicatement. Salez et poivrez. Couvrez puis laissez cuire 5 minutes, sur feu doux.",
         "ingredients": [
           "4 œufs"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des œufs"
       },
       {
         "instruction": "Servez les huevos rotos avec des herbes fraîche & une salade verte. C'est prêt !",
@@ -30257,7 +31006,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/euxIV0fwR0dGHA.png",
+    "image": "img/recettes/gratin-gnocchi-brocolis-ricotta.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -30327,14 +31076,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "500 g de gnocchis à poêler"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Brocolis et gnocchi"
       },
       {
         "instruction": "Vérifiez la cuisson des brocolis et gnocchi. Salez, poivrez puis ajoutez les épinards. Poursuivez la cuisson 2 minutes, en mélangeant.",
         "ingredients": [
           "4 poignées de pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des épinards"
       },
       {
         "instruction": "En fin de cuisson, ajoutez la ricotta et mélangez bien.",
@@ -30348,7 +31099,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "30 g de parmesan râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Gratin de gnocchi"
       },
       {
         "instruction": "Une fois le gratin bien doré sur le dessus, sortez le plat du four et râpez-y le zeste de citron (optionnel). Servez le gratin de gnocchi au brocoli avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -30378,7 +31130,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/c8kKhoyPn2.png",
+    "image": "img/recettes/lasagnes-boscaiola-lardons-champignons.webp",
     "ingredients": [
       {
         "name": "Lardons fumés",
@@ -30417,7 +31169,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de plaques de lasagne"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des lasagnes"
       },
       {
         "instruction": "Pendant ce temps, lavez puis émincez finement les champignons.",
@@ -30438,19 +31191,22 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "360 g de lardons fumés"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Lardons grillés"
       },
       {
         "instruction": "Ajoutez l'ail et les champignons. Poursuivez la cuisson 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Ail et champignons"
       },
       {
         "instruction": "Déglacez au vin blanc puis ajoutez la crème. Poivrez et poursuivez la cuisson 1 à 2 minutes, sur feu moyen.",
         "ingredients": [
           "400 ml de crème liquide"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce au vin blanc"
       },
       {
         "instruction": "Ajoutez les lasagnes dans la sauce et mélangez.",
@@ -30482,7 +31238,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/94Q0Gac02UDlEQ.png",
+    "image": "img/recettes/ravioli-creme-champignons.webp",
     "ingredients": [
       {
         "name": "Ravioli frais aux champignons",
@@ -30536,7 +31292,8 @@ window.DEFAULT_RECIPES = [
           "400 g de champignons de Paris",
           "1 gousse d'ail"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Champignons à l'ail"
       },
       {
         "instruction": "Pendant ce temps, dans une grande casserole d'eau chaude, faites cuire les ravioli, selon les instructions du paquet.",
@@ -30548,7 +31305,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "(Optionnel : ajoutez le cognac dans la poêlé hors du feu et faites bien attention au possible retour de flamme. Laissez fondre 2 minutes).",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Flambage au cognac"
       },
       {
         "instruction": "Ajoutez la crème et mélangez.",
@@ -30562,7 +31320,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "500 g de ravioli frais aux champignons"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des ravioli"
       },
       {
         "instruction": "Servez, ajoutez du parmesan. C'est prêt !",
@@ -30589,7 +31348,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/W3XGc0FzO4TdtA.png",
+    "image": "img/recettes/rosti-pommes-de-terre-salade.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -30668,12 +31427,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Aplatissez les galettes et laissez cuire 7 à 8 minutes à feu vif avant de les retourner.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Galettes à feu vif"
       },
       {
         "instruction": "Retournez les galettes et faites-les cuire 7 à 8 minutes de l'autre côté.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Galettes retournées"
       },
       {
         "instruction": "Les galettes doivent être bien dorées.",
@@ -30705,7 +31466,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xWD6sotDlR90Pg.png",
+    "image": "img/recettes/salade-pates-grecque-feta-olives.webp",
     "ingredients": [
       {
         "name": "Pâtes (fusilli)",
@@ -30818,7 +31579,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eoHnid9u7vJ58Q.png",
+    "image": "img/recettes/filet-mignon-moutarde-miel-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -30873,7 +31634,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "500 g de filet mignon de porc"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Marinade du filet mignon"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les pommes de terre en petits cubes.",
@@ -30885,12 +31647,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans un plat allant au four, ajoutez les pommes de terre. Versez un filet d'huile d'olive, salez et poivrez. Mélangez, puis enfournez 20 à 25 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Pommes de terre au four"
       },
       {
         "instruction": "Sortez le plat du four. Versez un petit fond d'eau dans le plat puis ajoutez le filet mignon. Badigeonnez-le du reste de la marinade, puis re-enfournez 35 minutes à 200°C (en fonction de la taille du filet mignon, comptez environ une demi-heure par 500g).",
         "ingredients": [],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Filet mignon au four"
       },
       {
         "instruction": "Une fois le tout bien doré & cuit, sortez le plat du four. Coupez le filet mignon en tranches et servez-le avec les pommes de terre et une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -30915,7 +31679,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/8Xpz3mUDBln9Vg.png",
+    "image": "img/recettes/riz-saute-tomate-curcuma-yaourt.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -30974,7 +31738,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 Oignon jaune"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons revenus"
       },
       {
         "instruction": "Dans la poêle, ajoutez le curcuma et le concentré de tomate.",
@@ -31001,14 +31766,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 g de riz basmati"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Riz à dorer"
       },
       {
         "instruction": "Remuez, pressez à nouveau, puis cuire 3 minutes de plus jusqu'à ce qu'il soit légèrement doré et croustillant. Salez, poivrez.",
         "ingredients": [
           "200 g de riz basmati"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson légèrement dorée"
       },
       {
         "instruction": "Servez le riz avec quelques feuilles de menthe et un filet de yaourt. C'est prêt !",
@@ -31037,7 +31804,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7a5UKfndSKeGhQ.png",
+    "image": "img/recettes/patates-douces-chevre-rotis-thym-miel.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -31090,7 +31857,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 pincées de thym frais"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Patates douces au four"
       },
       {
         "instruction": "Sortez le plat du four. Mélangez les légumes, puis créez un peu d'espace pour ajouter les crottins de chèvre.",
@@ -31104,7 +31872,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 c. à café de miel"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Chèvre au miel"
       },
       {
         "instruction": "Sortez le plat du four et dégustez. C'est prêt !",
@@ -31130,7 +31899,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3qfJCI0wjf1X4w.png",
+    "image": "img/recettes/gratin-ravioles-courgettes-comte.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -31195,7 +31964,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 pincées d'herbes de Provence"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes aux herbes"
       },
       {
         "instruction": "Pendant ce temps, dans une bol, mélangez : un tiers de la crème fraîche avec le comté râpé. Salez et poivrez.",
@@ -31210,14 +31980,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 c. à café de moutarde à l'ancienne"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce à la moutarde"
       },
       {
         "instruction": "Huilez un plat allant au four, puis disposez-y une première couche de courgettes crémeuses. Ajoutez la moitié des ravioles crues par-dessus, puis répétez l'opération une seconde fois. Terminez par une couche du mélange crème fraîche / comté râpé. Poivrez, puis enfournez 15 à 20 minutes à 220°C.",
         "ingredients": [
           "600 g de ravioles du Dauphiné"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Gratin de ravioles"
       },
       {
         "instruction": "Une fois le gratin bien doré sur le dessus, sortez-le du four et servez avec une salade verte. C'est prêt !",
@@ -31244,7 +32016,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/USGKMX2Vwb7Yug.png",
+    "image": "img/recettes/quiche-thon-tomate-moutarde.webp",
     "ingredients": [
       {
         "name": "Moutarde",
@@ -31295,7 +32067,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 Pâte brisée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Dans un récipient, ajoutez : les oeufs, le lait, la crème, sel, poivre et fouettez le tout énergiquement.",
@@ -31324,7 +32097,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez votre quiche pendant 45 minutes à 180°C. Laissez reposer 10 minutes avant de déguster, c'est prêt ! À accompagner d'une salade verte.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
       }
     ],
     "seasons": [
@@ -31346,7 +32120,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/e2lzsszkN5nLZw.png",
+    "image": "img/recettes/salade-pommes-de-terre-saumon-fume-creme-herbes.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -31396,7 +32170,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les pommes de terre 20 minutes, sur feu moyen. En fin de cuisson, égouttez-les et plongez-les dans l'eau froide pour stopper la cuisson.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Pendant ce temps, préparez la crème aux herbes. Épluchez puis ciselez finement les échalotes.",
@@ -31440,7 +32215,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dPTldvQ0g4B0jA.png",
+    "image": "img/recettes/bricks-courgette-curry-feta-yaourt-ail.webp",
     "ingredients": [
       {
         "name": "Feuilles de brick",
@@ -31503,7 +32278,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites-les revenir à feu vif pendant 5 minutes en remuant régulièrement.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Revenir des courgettes"
       },
       {
         "instruction": "Pendant ce temps, dans un bol ajoutez le yaourt grec avec un filet d'huile d'olive. Ajoutez la gousse d'ail râpée ou hachée, salez et poivrez. Mélangez et réservez.",
@@ -31555,7 +32331,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites-les revenir à feu moyen 2 minutes sur chaque face.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Revenir à feu moyen"
       },
       {
         "instruction": "Une fois bien dorées, servez-les accompagnées de la sauce au yaourt et de la salade. C'est prêt !",
@@ -31584,7 +32361,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0V8f0HHXw8mY4w.png",
+    "image": "img/recettes/brochettes-dinde-paprika-haricots-semoule.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -31629,7 +32406,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g d'haricots verts frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Haricots verts bouillis"
       },
       {
         "instruction": "Pendant ce temps, coupez la dinde en lamelles de 2 à 3 cm.",
@@ -31660,7 +32438,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites revenir les brochettes à feu doux dans une poêle avec un filet d'huile d'olive pendant 10 à 12 minutes en les retournant régulièrement.",
         "ingredients": [],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des brochettes"
       },
       {
         "instruction": "Pendant ce temps, faites bouillir de l'eau chaude. Versez la semoule dans un récipient et versez par-dessus le même volume de semoule en eau. Couvrez et laissez gonfler.",
@@ -31715,7 +32494,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3TmxlOmjfKzYNA.png",
+    "image": "img/recettes/pates-brocoli-anchois-parmesan.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -31761,14 +32540,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de brocoli"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson en casserole"
       },
       {
         "instruction": "Après 6 minutes de cuisson, ajoutez les pâtes et laissez cuire selon les instructions du paquet. Égouttez en fin de cuisson.",
         "ingredients": [
           "400 g de pâtes (orecchiette)"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Pendant ce temps, émincez l'ail.",
@@ -31783,7 +32564,8 @@ window.DEFAULT_RECIPES = [
           "1 gousse d'ail",
           "8 Filets d'anchois à l'huile"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Revenir de l'ail"
       },
       {
         "instruction": "Écrasez les anchois à l'aide d'une fourchette.",
@@ -31801,7 +32583,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez, poivrez et faites sauter 2 minutes à feu vif.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Pâtes sautées"
       },
       {
         "instruction": "Servez les pâtes, assaisonnez et saupoudrez de parmesan. C'est prêt !",
@@ -31828,7 +32611,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/msUQwBmyKo0xYA.png",
+    "image": "img/recettes/pates-brie-courgette-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes (pipe rigate)",
@@ -31894,7 +32677,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 gousses d'ail"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Courgettes à la poêle"
       },
       {
         "instruction": "Dans la même poêle, sur feu moyen, ajoutez la crème liquide et le brie. Salez, poivrez et mélangez, puis laissez réduire 3 minutes, pour que le fromage fonde et que vous obteniez une sauce crémeuse.",
@@ -31902,7 +32686,8 @@ window.DEFAULT_RECIPES = [
           "280 ml de crème liquide",
           "160 g de brie fondant"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction de la crème"
       },
       {
         "instruction": "Ajoutez les pâtes et les courgettes poêlées dans la poêle. Mélangez bien le tout.",
@@ -31936,7 +32721,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YcFlQtcudhkJtg.png",
+    "image": "img/recettes/gratin-poireaux-reblochon.webp",
     "ingredients": [
       {
         "name": "Reblochon",
@@ -31974,14 +32759,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites fondre une noisette de beurre dans une poêle, sur feu moyen. Ajoutez les poireaux. Salez, poivrez, puis faites-les revenir 2 à 3 minutes, en mélangeant. Couvrez et laissez cuire 7 à 8 minutes, sur feu doux.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poireaux à la poêle"
       },
       {
         "instruction": "Une fois les poireaux tendres, ajoutez la crème liquide. Mélangez 1 à 2 minutes, puis réservez hors du feu.",
         "ingredients": [
           "60 ml de crème liquide"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crème sur les poireaux"
       },
       {
         "instruction": "Coupez le reblochon en tranches.",
@@ -32000,7 +32787,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Disposez les tranches de reblochon par-dessus la fondue, puis enfournez 20 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Reblochon au four"
       },
       {
         "instruction": "Une fois le gratin de poireaux et reblochon bien doré et gratiné sur le dessus, sortez-le du four. Servez-le dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -32026,7 +32814,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wDtLu899cJiwYw.png",
+    "image": "img/recettes/spaghetti-bolognese-express.webp",
     "ingredients": [
       {
         "name": "Oignons jaunes",
@@ -32100,14 +32888,16 @@ window.DEFAULT_RECIPES = [
           "1 gousse d'ail",
           "1 Oignon jaune"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Revenir des carottes"
       },
       {
         "instruction": "Ajoutez la viande. Faites la brunir pendant 5 minutes à feu vif.",
         "ingredients": [
           "400 g de bœuf haché"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Brunissage de la viande"
       },
       {
         "instruction": "Ajoutez la purée de tomate et l'origan, salez, poivrez. Laissez cuire 10 minutes à feu doux en remuant de temps en temps.",
@@ -32115,7 +32905,8 @@ window.DEFAULT_RECIPES = [
           "400 g de purée de tomates",
           "4 pincées d'origan séché"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage de la tomate"
       },
       {
         "instruction": "Dans une casserole d'eau chaude, faites cuire les spaghetti selon les instructions du paquet. Égouttez-les en fin de cuisson.",
@@ -32127,7 +32918,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Après 10 minutes de cuisson, ajoutez les spaghetti égouttées dans la sauce bolognese.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Spaghetti dans la sauce"
       },
       {
         "instruction": "Servez, ajoutez de l'origan et du parmesan. C'est prêt !",
@@ -32156,7 +32948,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/In89rwWbLVDvwg.png",
+    "image": "img/recettes/curry-haricots-rouges-coco-riz.webp",
     "ingredients": [
       {
         "name": "Haricots rouges (bocal)",
@@ -32225,7 +33017,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et faites-les revenir 2 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignons à la poêle"
       },
       {
         "instruction": "Ajoutez le cumin, le curry et du piment selon vos goûts (optionnel). Mélangez bien et poursuivez la cuisson 1 minute.",
@@ -32233,7 +33026,8 @@ window.DEFAULT_RECIPES = [
           "4 pincées de cumin en poudre",
           "1 pincée de curry en poudre"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Cumin et curry"
       },
       {
         "instruction": "Ajoutez le lait de coco, le concassé de tomates et 30 ml d'eau par personne. Salez, poivrez et mélangez bien. Couvrez et laissez mijoter 5 minutes, sur feu doux.",
@@ -32241,14 +33035,16 @@ window.DEFAULT_RECIPES = [
           "240 ml de lait de coco",
           "200 g de tomates concassées"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Au bout de 5 minutes, ajoutez les haricots rouges égouttés. Mélangez bien, puis couvrez et poursuivez la cuisson 5 minutes supplémentaires.",
         "ingredients": [
           "400 g d'haricots rouges (bocal)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Haricots rouges au curry"
       },
       {
         "instruction": "Servez le riz dans une assiette avec le curry de haricots rouges. Ajoutez quelques feuilles de coriandre, si vous en avez et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -32275,7 +33071,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Eou88KCuY9DK5A.png",
+    "image": "img/recettes/endives-au-jambon-bechamel.webp",
     "ingredients": [
       {
         "name": "Endives",
@@ -32320,7 +33116,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1200 g d'endives"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Précuisson des endives"
       },
       {
         "instruction": "En parallèle, préparez la béchamel. Dans une casserole, ajoutez le beurre et faites-le fondre, sur feu doux. Ajoutez la farine et mélangez rapidement à l'aide d'un fouet.",
@@ -32349,7 +33146,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "120 g de fromage râpé"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Endives gratinées"
       },
       {
         "instruction": "Une fois le gratin d'endives au jambon bien doré et gratiné sur le dessus, sortez-le du four. Servez les endives au jambon dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -32374,7 +33172,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/utjs32az2C2eFg.png",
+    "image": "img/recettes/cabillaud-puree-carottes-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Dos de cabillaud",
@@ -32406,7 +33204,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire vos carottes 15 minutes dans une casserole d'eau bouillante.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson des carottes"
       },
       {
         "instruction": "Pendant ce temps, coupez les tomates cerises en deux.",
@@ -32420,14 +33219,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de tomates cerises"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Tomates cerises poêlées"
       },
       {
         "instruction": "Ajoutez le cabillaud dans la poêle et faites cuire 4 minutes de chaque côté. Salez et poivrez en fin de cuisson.",
         "ingredients": [
           "4 Dos de cabillaud"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson du cabillaud"
       },
       {
         "instruction": "Une fois les carottes cuites, égouttez-les. Salez, poivrez, ajoutez un filet d'huile d'olive et écrasez-les avec une fourchette.",
@@ -32459,7 +33260,7 @@ window.DEFAULT_RECIPES = [
     "type": "poisson",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/us0GiFWHJOLlHg.png",
+    "image": "img/recettes/pates-thon-citron-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (linguine)",
@@ -32552,7 +33353,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QTzN0XpO8vH7tA.png",
+    "image": "img/recettes/nouilles-riz-champignons-sesame.webp",
     "ingredients": [
       {
         "name": "Nouilles de riz",
@@ -32620,7 +33421,8 @@ window.DEFAULT_RECIPES = [
           "4 c. à café d'huile de sésame",
           "1 c. à café de graines de sésame"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Nouilles au sésame"
       },
       {
         "instruction": "Servez le tout dans une assiette. Parsemez de graines de sésame, s'il vous en reste. C'est prêt !",
@@ -32645,7 +33447,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2KMpStdIzqYu3A.png",
+    "image": "img/recettes/tarte-fine-pommes-de-terre-morbier.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -32730,7 +33532,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 pincée de thym frais"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Tarte au morbier"
       },
       {
         "instruction": "Une fois bien dorée, sortez la tarte du four et servez-la avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -32755,7 +33558,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/9k973J9nABCVjg.png",
+    "image": "img/recettes/couscous-merguez-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -32813,24 +33616,28 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites revenir 3 minutes à feu vif.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Revenir des merguez"
       },
       {
         "instruction": "Ajoutez 250 ml d'eau/personne, salez, poivrez, couvrez et laissez cuire 30 minutes.",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Cuire à couvert"
       },
       {
         "instruction": "Une fois les 30 minutes de cuisson écoulées, couvrez la semoule avec le bouillon du couscous.",
         "ingredients": [
           "160 g de semoule"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Bouillon sur la semoule"
       },
       {
         "instruction": "Salez, poivrez la semoule et mélangez. Couvrez le plat de semoule et laissez gonfler 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Gonflement de la semoule"
       },
       {
         "instruction": "Ajoutez la chair de tomate et les pois chiches avec les légumes. Mélangez et laissez cuire 5 minutes.",
@@ -32838,14 +33645,16 @@ window.DEFAULT_RECIPES = [
           "160 g de tomates concassées",
           "200 g de pois chiches (bocal)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Pois chiches aux légumes"
       },
       {
         "instruction": "Pendant ce temps, piquez les merguez et faites les cuire à feu vif 4 minutes en les retournant à mi-cuisson.",
         "ingredients": [
           "8 Merguez"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des merguez"
       },
       {
         "instruction": "Servez la semoule avec le couscous et les merguez. C'est prêt !",
@@ -32871,7 +33680,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/13LltiMay8XMxw.png",
+    "image": "img/recettes/cote-porc-miel-curry-puree-patate-douce.webp",
     "ingredients": [
       {
         "name": "Côtes de porc",
@@ -32923,7 +33732,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1000 g de patates douces"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Cubes de patate douce"
       },
       {
         "instruction": "Pendant ce temps préparez la sauce. Dans un bol, ajoutez : le miel, le curry, les zestes de citron, le jus de citron et 1 cuillère à café d'huile d'olive par personne. Salez, poivrez et mélangez.",
@@ -32939,7 +33749,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Côtes de porc"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Côtes de porc grillées"
       },
       {
         "instruction": "En parallèle, vérifiez la cuisson des patates douces et égouttez-les lorsqu'elles sont cuites.",
@@ -32956,7 +33767,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Une fois les côtes de porc cuites, baissez le feu et ajoutez la sauce. Laissez cuire 2 minutes tout en arrosant.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce sur les côtes"
       },
       {
         "instruction": "Dressez ensuite votre assiette : ajoutez la purée de patate douce, les côtes de porc et la sauce. Parsemez le tout de quelques graines de sésame si vous en avez, c'est prêt !",
@@ -32985,7 +33797,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/00k5hkPMHoNHaA.png",
+    "image": "img/recettes/poelee-pommes-de-terre-saucisse-fumee.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -33035,7 +33847,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Déposez les pommes de terre dans une poêle avec un bon filet d'huile puis faites-les revenir au moins 10 minutes à couvert sur feu moyen en remuant de temps en temps. Salez et poivrez.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Pommes de terre poêlées"
       },
       {
         "instruction": "En parallèle, coupez les saucisses en rondelles.",
@@ -33065,14 +33878,16 @@ window.DEFAULT_RECIPES = [
           "1 Oignon jaune",
           "2 Échalotes"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Saucisses et oignons"
       },
       {
         "instruction": "Ajoutez les pommes de terre et le thym dans la poêlée oignon/saucisse, couvrez puis faites cuire le tout ensemble pendant encore 10 minutes sur feu moyen.",
         "ingredients": [
           "4 pincées de thym frais"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson de la poêlée"
       },
       {
         "instruction": "Servez bien chaud, avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -33097,7 +33912,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/liPrvs8Gwqhe0w.png",
+    "image": "img/recettes/rigatoni-tomates-cerises-prosciutto-burrata.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -33142,7 +33957,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de pâtes (rigatoni)"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Pendant ce temps, dans une poêle à feu vif, faites cuire les tomates cerises. Après 2 minutes, ajoutez l'ail râpé et couvrez-les pour 2 minutes de cuisson supplémentaires.",
@@ -33150,7 +33966,8 @@ window.DEFAULT_RECIPES = [
           "400 g de tomates cerises",
           "1 gousse d'ail"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Tomates cerises à l'ail"
       },
       {
         "instruction": "Avant la fin de cuisson des pâtes, réservez une tasse d'eau de cuisson. Égouttez les pâtes.",
@@ -33160,7 +33977,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez les pâtes dans la poêle et versez quelques cuillères d'eau de cuisson. Salez, poivrez et mélangez. Faites cuire 1 minute de plus.",
         "ingredients": [],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes dans la poêle"
       },
       {
         "instruction": "Servez les pâtes dans une assiette, ajoutez le prosciutto, la burrata et quelques feuilles de basilic si vous en avez. Salez, poivrez, c'est prêt !",
@@ -33189,7 +34007,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/P3YY077tJ0LLcw.png",
+    "image": "img/recettes/quiche-ratatouille-mozzarella.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -33245,7 +34063,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Une fois le four chaud, faites pré-cuire votre pâte pendant 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Dans un récipient, ajoutez : la crème, le lait, les œufs, sel, poivre et fouettez le tout énergiquement.",
@@ -33279,7 +34098,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez votre quiche pendant 45 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
       },
       {
         "instruction": "C'est prêt ! À accompagner d'une salade verte.",
@@ -33306,7 +34126,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/HB0HvjzuIRZrow.png",
+    "image": "img/recettes/feuilletes-epinards-feta-salade.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -33377,7 +34197,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Badigeonnez les feuilletées avec un jaune d'œuf s'il vous en reste et enfournez pour 20 minutes de cuisson à 200°C.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson des feuilletées"
       },
       {
         "instruction": "Servez avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -33405,7 +34226,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/E7leR9PqtHfIXQ.png",
+    "image": "img/recettes/quiche-brocoli-fromage-frais-lardons.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -33461,14 +34282,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire le brocoli 2 à 3 minutes.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "Pendant ce temps, placez la pâte feuilletée dans un moule à tarte et piquez-la avec une fourchette. Faites-la pré-cuire 5 minutes à 180°C.",
         "ingredients": [
           "1 Pâte feuilletée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
       },
       {
         "instruction": "Vérifiez la cuisson des brocolis, puis égouttez-les.",
@@ -33501,7 +34324,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "100 g de fromage frais"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Quiche au fromage frais"
       },
       {
         "instruction": "Une fois bien dorée et cuite, sortez la quiche du four et servez-la avec une salade verte. C'est prêt !",
@@ -33528,7 +34352,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/GrPcDOZ6fyRm0Q.png",
+    "image": "img/recettes/quiche-chorizo-courgette.webp",
     "ingredients": [
       {
         "name": "Pâte brisée",
@@ -33614,7 +34438,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez la quiche pendant 40-45 minutes à 180°C, jusqu'à ce qu'elle soit bien dorée. Servir chaud ou froid avec une petite salade verte. C'est prêt !",
         "ingredients": [],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
       }
     ],
     "seasons": [
@@ -33636,7 +34461,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/clJsumdInEYj3w.png",
+    "image": "img/recettes/boeuf-thai-riz-soja-gingembre.webp",
     "ingredients": [
       {
         "name": "Bavette de bœuf",
@@ -33710,12 +34535,14 @@ window.DEFAULT_RECIPES = [
           "2 cm de gingembre frais",
           "1 Citron vert"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Marinade du bœuf"
       },
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez le bœuf et la marinade. Faites-le revenir 1 à 2 minutes, jusqu'à ce que la sauce réduise.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Bœuf à feu vif"
       },
       {
         "instruction": "Servez le riz avec le bœuf mariné. Ajoutez de la ciboulette ciselée, si vous en avez, et la roquette. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -33743,7 +34570,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eAe6J2gC5xOwgA.png",
+    "image": "img/recettes/poelee-gnocchi-petits-pois-chevre-citron.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -33794,7 +34621,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "320 g de petits pois surgelés"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des petits pois"
       },
       {
         "instruction": "En parallèle, faites fondre une noisette de beurre dans une poêle. Ajoutez l'ail râpé et faites-le rissoler 30 secondes, sur feu moyen.",
@@ -33808,7 +34636,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de gnocchis à poêler"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure des gnocchi"
       },
       {
         "instruction": "Ajoutez les petits pois égouttés dans la poêle avec les gnocchi. Salez, poivrez et ajoutez les herbes de Provence. Mélangez.",
@@ -33844,7 +34673,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eXN3ohQcuT.png",
+    "image": "img/recettes/fusillotti-roquefort-noix.webp",
     "ingredients": [
       {
         "name": "Pâtes (fusillotti)",
@@ -33917,7 +34746,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/avuI3nxBYBaluA.png",
+    "image": "img/recettes/bo-bun-nems-vermicelles.webp",
     "ingredients": [
       {
         "name": "Nems au porc",
@@ -34039,7 +34868,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/k0WnVDqjPMqTwA.png",
+    "image": "img/recettes/bricks-poireaux-champignons-feta.webp",
     "ingredients": [
       {
         "name": "Feuilles de brick",
@@ -34090,7 +34919,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle. Ajoutez les champignons et les poireaux. Faites-les revenir 5 à 6 minutes, en remuant régulièrement.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Poireaux et champignons"
       },
       {
         "instruction": "Une fois dorés, coupez le feu et ajoutez la feta émiettée. Mélangez puis assaisonnez selon vos goûts.",
@@ -34124,7 +34954,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un petit filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez les bricks et faites-les griller 2 minutes sur chaque face. Alternativement, vous pouvez cuire vos bricks au four pendant 10 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Bricks grillés"
       },
       {
         "instruction": "Une fois bien dorées, servez-les accompagnée d'une salade verte assaisonnée selon vos envies. C'est prêt !",
@@ -34152,7 +34983,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3JbRsCB7N9.png",
+    "image": "img/recettes/bavette-echalotes-puree-maison.webp",
     "ingredients": [
       {
         "name": "Bavette de bœuf",
@@ -34198,7 +35029,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1000 g de pommes de terre"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Pendant ce temps, émincez les échalotes.",
@@ -34212,7 +35044,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "8 Échalotes"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Échalotes à la poêle"
       },
       {
         "instruction": "Si vous en avez, émincez la ciboulette finement pendant ce temps.",
@@ -34226,7 +35059,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "640 g de bavette de bœuf"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de la bavette"
       },
       {
         "instruction": "À l'aide d'une fourchette, écrasez les pommes de terre, salez, poivrez et ajoutez 1/3 du beurre (ou de l'huile d'olive).",
@@ -34276,7 +35110,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/jPqNOdxnQEW7TQ.png",
+    "image": "img/recettes/tian-legumes-mozzarella.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -34374,7 +35208,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 pincées d'herbes de Provence"
         ],
-        "timerMinutes": 50
+        "timerMinutes": 50,
+        "timerLabel": "Tian aux herbes"
       },
       {
         "instruction": "Une fois les légumes bien cuits et la mozzarella fondue, sortez le plat du four et dégustez le tian accompagné d'une salade verte. C'est prêt !",
@@ -34399,7 +35234,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gXimPrJzSY.png",
+    "image": "img/recettes/one-pot-ble-patates-douces-epinards-chevre.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -34455,14 +35290,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les patates douces et faites-les revenir 3 à 4 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Revenir des patates douces"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis ciselez finement les oignons. Ajoutez-les dans la casserole et faites revenir le tout 2 à 3 minutes supplémentaires, en remuant.",
         "ingredients": [
           "1 Oignon jaune"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons dans la casserole"
       },
       {
         "instruction": "Ajoutez ensuite le blé, 125ml d'eau par personne et le bouillon cube. Mélangez et portez à ébullition. Couvrez et laissez mijoter 15 minutes, sur feu doux. Mélangez occasionnelement.",
@@ -34470,7 +35307,8 @@ window.DEFAULT_RECIPES = [
           "240 g de blé (à cuire)",
           "1 cube de bouillon de légumes"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Blé à mijoter"
       },
       {
         "instruction": "Vérifiez la cuisson, puis assaisonnez selon vos goûts. Ajoutez le jus de citron, les épinards frais. Mélangez et poursuivez la cuisson 1 à 2 minutes afin que les épinards soient fondants.",
@@ -34478,7 +35316,8 @@ window.DEFAULT_RECIPES = [
           "4 quartiers de citron jaune",
           "8 poignées de pousses d'épinards frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Épinards fondants"
       },
       {
         "instruction": "Servez le one pot dans un bol ou une assiette creuse. Ajoutez le chèvre émietté sur le dessus. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -34505,7 +35344,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/7fCFiU4vRvJnBw.png",
+    "image": "img/recettes/butternut-roti-chevre-creme-thym.webp",
     "ingredients": [
       {
         "name": "Courge butternut",
@@ -34576,7 +35415,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pendant 60 à 70 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 70
+        "timerMinutes": 70,
+        "timerLabel": "Butternut au four"
       },
       {
         "instruction": "Sortez du four, (vous pouvez mélanger le crottin fondu avec la chair du butternut à l'aide d'une fourchette). Servez un demi-butternut pour deux. Dégustez avec une salade et assaisonnez avec la vinaigrette de votre choix. C'est prêt !",
@@ -34604,7 +35444,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4VA0SIAypLvwpw.png",
+    "image": "img/recettes/curry-dinde-coco-riz-brocoli.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -34661,7 +35501,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites cuire le brocoli dans une casserole d’eau bouillante salée, pendant 6 minutes puis égouttez-le.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "En parallèle, épluchez et émincez les oignons en fines lamelles.",
@@ -34675,21 +35516,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Escalopes de dinde"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure de la dinde"
       },
       {
         "instruction": "Dans la même poêle, ajoutez les oignons et le curry. Faites-les dorer environ 4 minutes.",
         "ingredients": [
           "4 pincées de curry en poudre"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Dorure des oignons"
       },
       {
         "instruction": "Ajoutez le lait de coco et du sel. Ajoutez la dinde, puis laissez cuire le tout à couvert, pendant 2 minutes, sur feu moyen.",
         "ingredients": [
           "200 ml de lait de coco"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de la dinde"
       },
       {
         "instruction": "Dans une assiette, ajoutez le riz, les brocolis et la dinde au curry. Ré-assaisonnez selon vos goûts. C’est prêt !",
@@ -34714,7 +35558,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/RqVpD0bkY0r5Hg.png",
+    "image": "img/recettes/gratin-courgettes-feta-jambon.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -34769,7 +35613,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "80 g de comté râpé"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Couche de comté râpé"
       },
       {
         "instruction": "Une fois le fromage fondue et le dessus du gratin bien doré, sortez le plat du four. Servez le gratin de courgette, feta & jambon avec une salade verte, c'est prêt !",
@@ -34798,7 +35643,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZkYIc0VFtEN0og.png",
+    "image": "img/recettes/pates-cremeuses-courge-parmesan.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -34849,7 +35694,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites bouillir une casserole d'eau. Salez puis ajoutez les morceaux de courge. Cuire pendant 20 minutes à feu moyen.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson de la courge"
       },
       {
         "instruction": "Cuire les pâtes selon les indications de préparation du paquet.",
@@ -34868,7 +35714,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 gousse d'ail"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Revenir de l'ail"
       },
       {
         "instruction": "Ajoutez la courge, salez, poivrez, puis ajoutez la crème et la moitié du parmesan.",
@@ -34916,7 +35763,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/QIcYaqUCEfeDgQ.png",
+    "image": "img/recettes/spaghetti-bolognaise-vege-lentilles.webp",
     "ingredients": [
       {
         "name": "Pâtes (spaghetti)",
@@ -34975,21 +35822,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 gousses d'ail"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Légumes à la poêle"
       },
       {
         "instruction": "Ajoutez la sauce tomate. Salez, poivrez et mélangez bien. Couvrez et laissez mijoter 15 minutes, sur feu doux.",
         "ingredients": [
           "600 g de sauce tomate au basilic"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage de la sauce"
       },
       {
         "instruction": "Au bout de 15 minutes, ajoutez les lentilles dans la poêle. Mélangez bien, puis poursuivez la cuisson 4 minutes, en remuant.",
         "ingredients": [
           "320 g de lentilles cuites (bocal)"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson des lentilles"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson, puis égouttez les pâtes.",
@@ -35027,7 +35877,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/DeHJooUxnBqIug.png",
+    "image": "img/recettes/risotto-quinoa-carottes-parmesan.webp",
     "ingredients": [
       {
         "name": "Quinoa",
@@ -35086,7 +35936,8 @@ window.DEFAULT_RECIPES = [
           "80 ml de vin blanc",
           "400 g de carottes"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Revenir des échalotes"
       },
       {
         "instruction": "Pendant ce temps, faites bouillir 25cl d'eau par personne et y dissoudre le bouillon de légumes.",
@@ -35101,14 +35952,16 @@ window.DEFAULT_RECIPES = [
           "80 ml de vin blanc",
           "280 g de quinoa"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du quinoa"
       },
       {
         "instruction": "Couvrez de bouillon. Laissez le bouillon s'évaporer puis en rajouter ensuite une nouvelle louche. Faire de même pendant 18 à 20 minutes. Au bout de 18/20 minutes, le quinoa doit être cuit.",
         "ingredients": [
           "1 cube de bouillon de légumes"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Ajout du bouillon"
       },
       {
         "instruction": "Une fois le risotto cuit, ajoutez le parmesan, et les noix de cajou (optionnel : ajoutez du persil), sel, poivre et mélangez le tout.",
@@ -35142,7 +35995,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/y17wIW4Hyz8Afw.png",
+    "image": "img/recettes/one-pot-riz-legumes-poulet.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -35213,12 +36066,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une grande casserole ou un fait-tout, faites fondre une noisette de beurre par personne. Ajoutez l'oignon et faites-le revenir 3 à 4 minutes sur feu moyen en remuant.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Oignon à la poêle"
       },
       {
         "instruction": "Ajoutez les carottes et les poireaux. Salez légèrement, poivrez, puis faites revenir le tout 3 à 4 minutes supplémentaires, en remuant.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Carottes et poireaux"
       },
       {
         "instruction": "Ajoutez ensuite le riz et le bouillon de volaille (220 ml par personne). Mélangez puis portez à ébullition.",
@@ -35231,7 +36086,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Baissez le feu et ajoutez les morceaux de poulet. Mélangez bien puis couvrez et laissez mijoter pendant 10 à 12 minutes, sur feu doux, en vérifiant la cuisson. Si besoin rajoutez de l'eau.",
         "ingredients": [],
-        "timerMinutes": 12
+        "timerMinutes": 12,
+        "timerLabel": "Mijotage du poulet"
       },
       {
         "instruction": "Re-assaisonnez selon vos goûts et servez aussitôt. C'est prêt !",
@@ -35256,7 +36112,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gsZ0eUImSHoHlA.png",
+    "image": "img/recettes/one-pan-poulet-riz-tomate.webp",
     "ingredients": [
       {
         "name": "Pilons de poulet",
@@ -35308,7 +36164,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "880 g de pilons de poulet"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Dans la même poêle, ajoutez l'ail râpé, le concentré de tomate, le riz, le bouillon de volaille et mélangez bien.",
@@ -35323,7 +36180,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez le poulet par-dessus, couvrez et laissez cuire le tout à feu moyen-doux pendant 25 minutes.",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson du poulet"
       },
       {
         "instruction": "Une fois le tout cuit, ajoutez le persil émincé si vous en avez. C'est prêt !",
@@ -35350,7 +36208,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xmvN3AUgF5fz5Q.png",
+    "image": "img/recettes/faux-filet-sauce-echalote-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Faux-filet de bœuf",
@@ -35416,7 +36274,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 pincées de thym frais"
         ],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Légumes rôtis au four"
       },
       {
         "instruction": "Vers la fin de la cuisson des légumes au four, ajoutez la moitié du beurre dans une poêle chaude. Faites cuire le faux filet 1 minute de chaque côté, à feu vif, pour une cuisson saignante. Salez et poivrez chaque face. Retirez de la poêle.",
@@ -35424,12 +36283,14 @@ window.DEFAULT_RECIPES = [
           "80 g de beurre doux",
           "640 g de faux-filet de bœuf"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson du faux-filet"
       },
       {
         "instruction": "Ajoutez l'autre moitié du beurre et faites revenir les échalotes pendant 2 minutes. Déglacez avec un fond d'eau et laissez réduire 3 minutes pour obtenir un jus. Si besoin, ajoutez encore une petite noisette de beurre.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Échalotes revenues"
       },
       {
         "instruction": "Si vous le souhaitez, coupez le faux-filet en tranches.",
@@ -35459,7 +36320,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/SPODbxXreBzIlg.png",
+    "image": "img/recettes/legumes-soleil-feta-rotis.webp",
     "ingredients": [
       {
         "name": "Courgettes",
@@ -35534,7 +36395,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez à 240°C jusqu'à ce que la feta soit bien dorée (environ 20 minutes).",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Feta rôtie au four"
       },
       {
         "instruction": "Servir aussitôt avec une salade et/ou un peu de pain pour saucer le tout, c'est prêt !",
@@ -35559,7 +36421,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/mz12CXOh8UAHyA.png",
+    "image": "img/recettes/tagliatelles-jambon-champignons-creme.webp",
     "ingredients": [
       {
         "name": "Allumettes de jambon",
@@ -35618,17 +36480,20 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280 g de pâtes (tagliatelles)"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Pendant ce temps, faites chauffer une poêle avec un filet d'huile d'olive et faites-y revenir l'oignon pendant 2 minutes.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignon à la poêle"
       },
       {
         "instruction": "Ajoutez ensuite les champignons. Salez, poivrez et faites-les cuire environ 5-6 minutes, jusqu'à ce qu'ils soient dorés.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des champignons"
       },
       {
         "instruction": "Ajoutez les allumettes de jambon.",
@@ -35668,7 +36533,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Bmp0uavGRwKXcQ.png",
+    "image": "img/recettes/one-pan-saucisses-riz-tomate.webp",
     "ingredients": [
       {
         "name": "Saucisses fumées",
@@ -35725,7 +36590,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, ajoutez un filet d'huile d'olive, l'oignon émincé et les rondelles de saucisse. Faites cuire 5 minutes sur feu moyen en remuant.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Saucisses à la poêle"
       },
       {
         "instruction": "Dans un récipient, mélangez le cube de bouillon de légumes à de l'eau chaude (comptez 150 ml d'eau par personne).",
@@ -35746,7 +36612,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Couvrez et laissez cuire environ 15 minutes à feu doux, en vérifiant la cuisson. Si besoin rajoutez de l'eau.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson à feu doux"
       },
       {
         "instruction": "Servez avec un peu de persil haché si vous en avez. C'est prêt !",
@@ -35771,7 +36638,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0opNyRV9lGV70g.png",
+    "image": "img/recettes/souffle-au-fromage.webp",
     "ingredients": [
       {
         "name": "Beurre doux",
@@ -35852,7 +36719,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Versez la préparation dans le moule beurré, puis enfournez 30 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Soufflé dans le moule"
       },
       {
         "instruction": "Une fois bien doré et gonflé, sortez le soufflé au fromage du four et dégustez aussitôt avec une salade verte. C'est prêt !",
@@ -35878,7 +36746,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cj8FTFlhs9B0eQ.png",
+    "image": "img/recettes/croquettes-brocolis-feta-salade.webp",
     "ingredients": [
       {
         "name": "Brocoli",
@@ -35923,7 +36791,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de brocoli"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des brocolis"
       },
       {
         "instruction": "Dans le bol d'un mixeur, ajoutez les brocolis cuits. Mixez grossièrement (il devrait rester des morceaux dans votre mélange).",
@@ -35949,7 +36818,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Disposez les boulettes aux légumes sur une plaque recouverte de papier cuisson, puis aplatissez-les légèrement. Badigeonnez-les d'un petit filet d'huile d'olive et enfournez 15 à 20 minutes à 190°C, en les retournant à mi-cuisson.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Boulettes au four"
       },
       {
         "instruction": "Une fois bien dorés, sortez les croquettes du four et servez-les avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -35977,7 +36847,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TbBu3Csbmd8O8g.png",
+    "image": "img/recettes/pates-chevre-champignons-epinards.webp",
     "ingredients": [
       {
         "name": "Pâtes (farfalle)",
@@ -36049,7 +36919,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 pincées d'herbes de Provence"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Champignons et épinards"
       },
       {
         "instruction": "En parallèle, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, égouttez-les.",
@@ -36063,7 +36934,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 poignées de pousses d'épinards frais"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Épinards dans les pâtes"
       },
       {
         "instruction": "Servez les farfalle automnales dans une assiette avec le chèvre frais émietté. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -36090,7 +36962,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UDa0955jBHkZvw.png",
+    "image": "img/recettes/tarte-potimarron-chevre.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -36139,7 +37011,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez la tarte pendant 5 minutes à 200°C pour la pré-cuire.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la tarte"
       },
       {
         "instruction": "Pendant ce temps, lavez le potimarron, videz-le et coupez-le en tranches fines.",
@@ -36166,7 +37039,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Sortez le fond de tarte du four après 5 minutes de cuisson.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Fond de tarte cuit"
       },
       {
         "instruction": "Enfournez les légumes 15 minutes à 200°C.",
@@ -36174,7 +37048,8 @@ window.DEFAULT_RECIPES = [
           "1 Potimarron",
           "1 Oignon rouge"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Légumes rôtis au four"
       },
       {
         "instruction": "Une fois les légumes cuits, badigeonnez le fond de tarte de crème fraîche.",
@@ -36201,7 +37076,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez, poivrez et enfournez 20 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Tarte au four"
       },
       {
         "instruction": "Servez. C'est prêt !",
@@ -36227,7 +37103,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xjNriYLLbaBarw.png",
+    "image": "img/recettes/one-pot-curry-pommes-de-terre-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -36311,7 +37187,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 c. à café de curry en poudre"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignon au curry"
       },
       {
         "instruction": "Ajoutez le concentré de tomate, les carottes et les pommes de terre puis mélangez bien.",
@@ -36325,14 +37202,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 ml de lait de coco"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Ajoutez ensuite les pois chiches. Salez, poivrez puis poursuivez la cuisson pendant encore 3 minutes.",
         "ingredients": [
           "200 g de pois chiches (bocal)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Pois chiches au curry"
       },
       {
         "instruction": "Servez dans un bol avec de la coriandre et du citron vert si vous en avez. C’est prêt !",
@@ -36360,7 +37239,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/czKymNNCKfJCTw.png",
+    "image": "img/recettes/legumes-sautes-gingembre-cajou.webp",
     "ingredients": [
       {
         "name": "Gousses d'ail",
@@ -36417,12 +37296,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle. Ajoutez les légumes et faites-les revenir 2 minutes, sur sur feu vif.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Légumes sautés"
       },
       {
         "instruction": "Baissez le feu à feu moyen et ajoutez un fond d'eau dans la poêle. Couvrez, puis poursuivez la cuisson 5 à 6 minutes.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson à couvert"
       },
       {
         "instruction": "Une fois les légumes cuits (ils doivent rester légèrement croquants), ajoutez : les noix de cajou, la sauce soja, l'ail, le gingembre râpé et 1 cuillère à café de sucre (optionnel). Mélangez, puis faites revenir le tout 2 minutes, à nouveau sur feu vif.",
@@ -36432,7 +37313,8 @@ window.DEFAULT_RECIPES = [
           "2 gousses d'ail",
           "4 cm de gingembre frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Légumes au gingembre"
       },
       {
         "instruction": "Servez les légumes sautés aussitôt, c'est prêt !",
@@ -36458,7 +37340,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/TsRg5KNMuFYiZQ.png",
+    "image": "img/recettes/patates-douces-rotis-roquefort-noix.webp",
     "ingredients": [
       {
         "name": "Patates douces",
@@ -36502,14 +37384,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Placez-les sur une plaque de cuisson (piquez-les si vous souhaitez une cuisson plus rapide). Enfournez 40 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Cuisson sur plaque"
       },
       {
         "instruction": "Après 40 minutes de cuisson, sortez les patates douces du four.",
         "ingredients": [
           "800 g de patates douces"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Patates douces cuites"
       },
       {
         "instruction": "Coupez-les en deux.",
@@ -36528,7 +37412,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Replacez le tout au four pendant 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Retour au four"
       },
       {
         "instruction": "Sortez les patates douces du four, servez avec quelques feuilles de salade assaisonnées selon votre goût, c'est prêt !",
@@ -36557,7 +37442,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/AvQbzJ800ahqEQ.png",
+    "image": "img/recettes/risotto-potimarron.webp",
     "ingredients": [
       {
         "name": "Riz à risotto",
@@ -36627,7 +37512,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole, ajoutez une noisette de beurre, les échalotes et les cubes de potimarron, faites-les revenir 8 à 10 minutes.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Revenir du potimarron"
       },
       {
         "instruction": "Ajoutez le riz et le vin. Laissez cuire jusqu'à absorption.",
@@ -36649,7 +37535,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 cube de bouillon de légumes"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Riz et bouillon"
       },
       {
         "instruction": "Une fois le riz cuit, salez, poivrez, ajoutez le parmesan et mélangez le tout.",
@@ -36663,7 +37550,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "40 g de noisettes décortiquées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Noisettes dorées"
       },
       {
         "instruction": "Servez le risotto, poivrez et ajoutez les noisettes concassées. C'est prêt !",
@@ -36690,7 +37578,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/p8Bb4hsFUhY47w.png",
+    "image": "img/recettes/enchiladas-poulet-courgettes-mozzarella.webp",
     "ingredients": [
       {
         "name": "Tortillas de blé",
@@ -36757,14 +37645,16 @@ window.DEFAULT_RECIPES = [
           "1 Oignon jaune",
           "4 Escalopes de poulet"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Poulet à feu vif"
       },
       {
         "instruction": "Ajoutez les courgettes dans la poêle et faites cuire 5 minutes à feu moyen.",
         "ingredients": [
           "500 g de courgettes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des courgettes"
       },
       {
         "instruction": "Dans un plat à gratin, versez la moitié de la crème. Salez et poivrez.",
@@ -36791,7 +37681,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pour 15 à 20 minutes de cuisson à 200°C. À la sortie du four, parsemez de basilic si vous en avez. C'est prêt !",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Enchiladas au four"
       }
     ],
     "seasons": [
@@ -36814,7 +37705,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/F894ytjrnz03pA.png",
+    "image": "img/recettes/risotto-tomate-parmesan.webp",
     "ingredients": [
       {
         "name": "Riz à risotto",
@@ -36864,14 +37755,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les échalotes. Faites-les revenir 2 à 3 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Échalotes à la poêle"
       },
       {
         "instruction": "Ajoutez le riz arborio et faites-le dorer 2 minutes, en mélangeant.",
         "ingredients": [
           "280 g de riz à risotto"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Riz arborio doré"
       },
       {
         "instruction": "Pendant ce temps, lavez puis coupez les tomates en cubes.",
@@ -36892,7 +37785,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 cube de bouillon de légumes"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Bouillon du risotto"
       },
       {
         "instruction": "Une fois le riz cuit, ajoutez le parmesan râpé et mélangez bien.",
@@ -36924,7 +37818,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UY50NUDl5X.png",
+    "image": "img/recettes/carottes-rotis-miel-cereales-feta.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -36969,7 +37863,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "800 g de carottes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Carottes à la vapeur"
       },
       {
         "instruction": "Déposez les carottes sur une plaque recouverte de papier cuisson. Salez, poivrez et assaisonnez-les de cumin et d'un filet de miel et d'huile d'olive.",
@@ -36982,7 +37877,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez 25 à 30 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Carottes au four"
       },
       {
         "instruction": "Pendant ce temps, faites cuire le mélange de céréales selon les instructions du paquet. En fin de cuisson, égouttez-les et réservez.",
@@ -37018,7 +37914,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/0cxCV4rqVO70fw.png",
+    "image": "img/recettes/poulet-cidre-puree-potimarron.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -37062,7 +37958,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire le potimarron 20 minutes.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson du potimarron"
       },
       {
         "instruction": "Pendant ce temps, coupez le poulet en lamelles.",
@@ -37074,7 +37971,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer une filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez le poulet. Salez, poivre et faites le revenir 2 à 3 minutes d'un côté jusqu'à ce qu'il soit doré.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis coupez l'oignon en lamelles.",
@@ -37086,14 +37984,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez et poivrez le poulet et ajoutez les oignons. Mélangez et poursuivez la cuisson 4 minutes sur feu moyen, en remuant.",
         "ingredients": [],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Oignons et poulet"
       },
       {
         "instruction": "Déglacez avec le cidre et laissez réduire 3 minutes.",
         "ingredients": [
           "200 ml de cidre brut"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Réduction du cidre"
       },
       {
         "instruction": "Ajoutez ensuite la crème et mélangez. Réservez au chaud.",
@@ -37130,7 +38030,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZcqPTCM4bnaV0g.png",
+    "image": "img/recettes/poulet-croustillant-parmesan-legumes-rotis.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -37180,7 +38080,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans un plat allant au four, ajoutez les pommes de terre. Badigeonnez d'un filet d'huile d'olive, salez et poivrez. Mélangez, puis enfournez 30 à 35 min à 190°C.",
         "ingredients": [],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Pommes de terre rôties"
       },
       {
         "instruction": "Pendant ce temps, préparez le mélange croustillant beurre / parmesan. Dans un bol, mélangez : le beurre fondu, le parmesan râpé et la chapelure. Salez et poivrez.",
@@ -37196,14 +38097,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g d'haricots verts surgelés"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Haricots verts au four"
       },
       {
         "instruction": "Ajoutez le poulet par-dessus les légumes, puis recouvrez-les du reste du mélange croustillant beurre / parmesan. Enfournez à nouveau 25 minutes à 190°C.",
         "ingredients": [
           "4 Escalopes de poulet"
         ],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Poulet au four"
       },
       {
         "instruction": "Une fois le poulet et les légumes bien dorés, sortez le plat du four. Servez le poulet croustillant dans une assiette avec les légumes rôtis. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -37229,7 +38132,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ibxkKhKza0S2Ng.png",
+    "image": "img/recettes/feta-rotie-gnocchi-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Feta",
@@ -37284,12 +38187,14 @@ window.DEFAULT_RECIPES = [
           "200 g de feta",
           "4 pincées d'herbes de Provence"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Feta rôtie au four"
       },
       {
         "instruction": "Au bout de 10 minutes, sortez le plat du four et ajoutez un petit filet d'eau (ou de crème liquide) dans le fond du plat. Re-enfournez 10 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Gnocchi au four"
       },
       {
         "instruction": "Sortez le plat du four, mélangez le tout et servez, c'est prêt !",
@@ -37315,7 +38220,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4za2MYFtQ4.png",
+    "image": "img/recettes/pappardelle-cremeuses-prosciutto-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (pappardelle)",
@@ -37360,7 +38265,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 œufs"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des œufs"
       },
       {
         "instruction": "Cuire les pâtes selon les instructions de préparation du paquet. En fin de cuisson, égouttez-les.",
@@ -37408,7 +38314,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/p0kGMg006ZgoBQ.png",
+    "image": "img/recettes/nouilles-sautees-courgettes-tomates-oeufs.webp",
     "ingredients": [
       {
         "name": "Nouilles chinoises aux œufs",
@@ -37467,21 +38373,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "2 gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes à la poêle"
       },
       {
         "instruction": "Ajoutez les tomates cerises et poursuivez la cuisson 4 à 5 minutes.",
         "ingredients": [
           "400 g de tomates cerises"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des tomates"
       },
       {
         "instruction": "Au bout de 5 minutes, ajoutez les nouilles égouttées et la sauce soja. Faites sauter le tout 2 minutes supplémentaires.",
         "ingredients": [
           "4 c. à soupe de sauce soja salée"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Nouilles sautées"
       },
       {
         "instruction": "Servez les nouilles aux légumes sautés dans une assiette ou un bol et parsemez de graines de sésame, si vous en avez. C'est prêt !",
@@ -37508,7 +38417,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/nBqvsU05Cl4QFQ.png",
+    "image": "img/recettes/poulet-orange-soja-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -37553,14 +38462,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "280 g de riz basmati"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Riz à l'eau bouillante"
       },
       {
         "instruction": "Découpez le poulet en petits morceaux puis faites-le dorer à la poêle durant 5 minutes à feu vif.",
         "ingredients": [
           "4 Escalopes de poulet"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du poulet"
       },
       {
         "instruction": "Pendant ce temps, préparez la sauce. Commencez par presser les oranges. Dans un bol, mélangez le jus d'orange, la sauce soja sucrée, l'ail râpé, la maïzena et les zestes d'oranges. Si besoin, ajoutez un filet d'eau.",
@@ -37575,7 +38486,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Baissez le feu à feu doux et ajoutez ensuite la sauce dans la poêle. Mélangez et laissez épaissir le tout pendant 2 minutes.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Sauce épaissie"
       },
       {
         "instruction": "Servez le poulet avec le riz et ré-assaisonnez selon vos goûts. C'est prêt !",
@@ -37603,7 +38515,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MYuxXs3QUL0bkg.png",
+    "image": "img/recettes/poulet-grec-cereales-yaourt.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -37661,7 +38573,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Escalopes de poulet"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Marinade du poulet"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis coupez les oignons en fines lamelles.",
@@ -37692,7 +38605,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez le poulet mariné et faites-le revenir 4 à 5 minutes sur chaque face, jusqu'à ce qu'il soit bien doré.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet mariné doré"
       },
       {
         "instruction": "Pendant ce temps, préparez la sauce. Dans un bol, mélangez : le yaourt et un filet d'huile d'olive. Salez et poivrez.",
@@ -37726,7 +38640,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/rnOEBCQFecXkQw.png",
+    "image": "img/recettes/poulet-poireaux-carottes-thym.webp",
     "ingredients": [
       {
         "name": "Cuisses de poulet",
@@ -37800,7 +38714,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 cube de bouillon de volaille"
         ],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Poulet au four"
       },
       {
         "instruction": "Une fois le poulet et les légumes bien dorés, sortez-les du four. Servez-les dans une assiette et re-assaisonnez selon vos goûts. C'est prêt !",
@@ -37826,7 +38741,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/aW0sOygl7teUmQ.png",
+    "image": "img/recettes/poulet-italienne-tomates-sechees-olives.webp",
     "ingredients": [
       {
         "name": "Pilons de poulet",
@@ -37892,7 +38807,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "880 g de pilons de poulet"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Pilons au four"
       },
       {
         "instruction": "Pendant ce temps, égouttez puis coupez les tomates séchées en petits morceaux.",
@@ -37906,7 +38822,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "120 g d'olives vertes dénoyautées"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Olives et tomates séchées"
       },
       {
         "instruction": "Une fois le poulet et les légumes bien dorés et cuits à cœur, sortez le plat du four. Servez le poulet à l'italienne dans une assiette avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
@@ -37932,7 +38849,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/OIH9mgrmyxpe1g.png",
+    "image": "img/recettes/tagliatelles-dinde-tomates-cerises-fromage-ail.webp",
     "ingredients": [
       {
         "name": "Pâtes (tagliatelles)",
@@ -37991,7 +38908,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "480 g de filets de dinde"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson de la dinde"
       },
       {
         "instruction": "Coupez le filet de dinde en morceaux.",
@@ -38010,7 +38928,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "120 g de fromage frais ail & fines herbes"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauce au fromage"
       },
       {
         "instruction": "Vérifiez la cuisson des tomates, puis ajoutez les morceaux de dinde et les pâtes égouttées. Mélangez bien le tout.",
@@ -38042,7 +38961,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/CvsiHu0OJsndMg.png",
+    "image": "img/recettes/dinde-creme-champignons-puree.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -38092,7 +39011,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d’eau froide, ajoutez les pommes de terre. Portez à ébullition, puis faites-les cuire pendant 15 minutes à feu moyen.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre cuites"
       },
       {
         "instruction": "Pendant ce temps lavez puis coupez les champignons en tranches.",
@@ -38106,12 +39026,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Escalopes de dinde"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Escalope de dinde"
       },
       {
         "instruction": "Dans la même poêle, ajoutez les champignons. Salez, poivrez et faites les revenir 5 minutes à feu vif.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Champignons à feu vif"
       },
       {
         "instruction": "Vérifiez la cuisson des pommes de terre, puis égouttez-les. À l'aide d'une fourchette ou d'un presse-purée, écrasez les pommes de terre. Ajoutez le lait en plusieurs fois, tout en mélangeant. Ajoutez ensuite le beurre, du sel et de poivre, puis mélangez à nouveau. Réservez au chaud.",
@@ -38126,7 +39048,8 @@ window.DEFAULT_RECIPES = [
           "4 c. à soupe de crème fraîche épaisse",
           "4 c. à café de moutarde à l'ancienne"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Escalope à la crème"
       },
       {
         "instruction": "Dans une assiette, ajoutez la purée et l'escalope à la crème de champignons. Assaisonnez selon vos goûts et ajoutez quelques brins de persil, si vous en avez. C'est prêt !",
@@ -38152,7 +39075,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/oWTF3Ky0xL5QVg.png",
+    "image": "img/recettes/dinde-courgettes-curry-coco-riz.webp",
     "ingredients": [
       {
         "name": "Escalopes de dinde",
@@ -38218,21 +39141,24 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Escalopes de dinde"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Escalopes de dinde"
       },
       {
         "instruction": "Dans la même poêle, ajoutez les oignons et les courgettes. Salez, poivrez et ajoutez le curry. Mélangez, puis faites revenir le tout 4 à 5 minutes.",
         "ingredients": [
           "2 c. à café de curry en poudre"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes au curry"
       },
       {
         "instruction": "Versez un petit fond d'eau et le lait de coco. Mélangez, puis couvrez et poursuivez la cuisson 4 à 5 minutes.",
         "ingredients": [
           "200 ml de lait de coco"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lait de coco mijoté"
       },
       {
         "instruction": "Pendant ce temps, coupez l'escalope de dinde en morceaux.",
@@ -38268,7 +39194,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Mc0HOP0Hypj91A.png",
+    "image": "img/recettes/boulettes-poulet-creme-coquillettes.webp",
     "ingredients": [
       {
         "name": "Escalopes de poulet",
@@ -38313,7 +39239,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de pâtes (coquillettes)"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des pâtes"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis coupez l'oignon en fines lamelles. Réservez.",
@@ -38344,14 +39271,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, ajoutez un filet d'huile d'olive, les oignons, les boulettes et faites revenir à feu vif pendant 7 à 8 minutes en les retournant sur les 4 faces.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Boulettes à feu vif"
       },
       {
         "instruction": "Dans la poêle, ajoutez un fond d'eau, puis la crème liquide. Salez et poivrez. Laissez mijoter 2 minutes sur feu vif.",
         "ingredients": [
           "280 ml de crème liquide"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Crème liquide mijotée"
       },
       {
         "instruction": "Servez les boulettes à la crème avec les coquillettes, ajoutez un peu de persil si vous en avez, c'est prêt !",
@@ -38378,7 +39307,7 @@ window.DEFAULT_RECIPES = [
     "type": "volaille",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/Hqm5GPYRgWjBXg.png",
+    "image": "img/recettes/gnocchi-alfredo-poulet.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -38442,14 +39371,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez le poulet, salez et poivrez. Faites-le revenir 4 à 5 minutes, jusqu'à ce qu'il soit légèrement doré. Réservez hors du feu.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Poulet doré"
       },
       {
         "instruction": "Dans la même poêle, faites fondre un noisette de beurre, sur feu vif. Ajoutez les gnocchi à poêler et faites-les dorer 2 minutes, en remuant. Couvrez et poursuivez la cuisson 3 minutes, sur feu doux, jusqu'à ce qu'ils soient bien dorés.",
         "ingredients": [
           "640 g de gnocchis à poêler"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Gnocchi dorés"
       },
       {
         "instruction": "Ajoutez la crème liquide, l'ail râpé et le parmesan râpé dans la poêle. Mélangez, jusqu'à ce que la sauce soit homogène et crémeuse.",
@@ -38463,7 +39394,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Rajoutez ensuite le poulet grillé. Poursuivez la cuisson 2 à 3 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Poulet grillé"
       },
       {
         "instruction": "Servez les gnocchi alfredo dans une assiette creuse ou un bol. Poivrez et ajoutez un peu de parmesan râpé. C'est prêt !",
@@ -38491,7 +39423,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/6GGqDQz32oMdJQ.png",
+    "image": "img/recettes/nouilles-sautees-boeuf-brocolis.webp",
     "ingredients": [
       {
         "name": "Nouilles chinoises aux œufs",
@@ -38547,7 +39479,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire le brocoli 5 minutes. En fin de cuisson, égouttez-le et réservez au chaud.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du brocoli"
       },
       {
         "instruction": "Pendant ce temps, coupez le bœuf en tranches.",
@@ -38574,7 +39507,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez le tranches de bœuf dans la poêle et faites-les revenir 1 à 2 minutes sur chaque face.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Bœuf dans la poêle"
       },
       {
         "instruction": "Ajoutez ensuite le brocoli, les nouilles égouttées, les pousses de soja et la sauce soja. Mélangez et poursuivez la cuisson 1 à 2 minutes, sur feu vif, en mélangeant.",
@@ -38582,7 +39516,8 @@ window.DEFAULT_RECIPES = [
           "160 g de pousses de soja",
           "4 c. à soupe de sauce soja salée"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Brocoli et nouilles"
       },
       {
         "instruction": "Servez le tout dans une assiette creuse et parsemez de graines de sésame, si vous en avez. C'est prêt !",
@@ -38607,7 +39542,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/wczhbK0GOCaRkg.png",
+    "image": "img/recettes/boeuf-creme-persillee-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Steaks de bœuf",
@@ -38680,7 +39615,8 @@ window.DEFAULT_RECIPES = [
           "4 Carottes",
           "800 g de pommes de terre"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Légumes rôtis au four"
       },
       {
         "instruction": "Pendant ce temps, préparez la sauce en mélangeant : la crème, le vinaigre, le jus de citron, sel, poivre.",
@@ -38710,12 +39646,14 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de steaks de bœuf"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du bœuf"
       },
       {
         "instruction": "2 minutes de chaque côté pour une cuisson saignante. Salez, poivrez en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson saignante"
       },
       {
         "instruction": "Coupez la viande en fines lamelles.",
@@ -38751,7 +39689,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/onihtb5h6Pdp5g.png",
+    "image": "img/recettes/saute-boeuf-olives-pommes-de-terre.webp",
     "ingredients": [
       {
         "name": "Bœuf à sauter",
@@ -38801,7 +39739,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, ajoutez les pommes de terre. Faites-les cuire 20 minutes, sur feu moyen, jusqu'à ce qu'elles soient tendres.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis coupez l'oignon en fines lamelles.",
@@ -38820,12 +39759,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez les cubes de bœuf. Salez, poivrez et faites-les revenir 7 à 8 minutes, jusqu'à ce qu'ils soient saisis et dorés sur chaque côté. Réservez hors du feu.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Cubes de bœuf saisis"
       },
       {
         "instruction": "Dans la même poêle, ajoutez un filet d'huile d'olive et les oignons. Faites-les revenir 3 minutes, sur feu moyen.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons à la poêle"
       },
       {
         "instruction": "Ajoutez ensuite les olives, les herbes de Provences, du sel, du poivre, la sauce tomate et un fond d'eau (soit environ 50ml par personne). Mélangez, puis couvrez et laissez mijoter 10 à 15 minutes, sur feu doux.",
@@ -38834,12 +39775,14 @@ window.DEFAULT_RECIPES = [
           "4 pincées d'herbes de Provence",
           "400 g de purée de tomates"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage des olives"
       },
       {
         "instruction": "Ajoutez à nouveau les morceaux de bœuf dans la poêle. Mélangez et laissez cuire le tout 2 à 3 minutes supplémentaires.",
         "ingredients": [],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Bœuf remis à cuire"
       },
       {
         "instruction": "Servez le sauté de bœuf aux olives avec les pommes de terre. Ajoutez un peu de persil haché, si vous en avez et ré-assaisonnez selon vos goûts. C'est prêt !",
@@ -38864,7 +39807,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/x0ZwQ1iv18t00w.png",
+    "image": "img/recettes/aiguillettes-boeuf-legumes-poeles-riz.webp",
     "ingredients": [
       {
         "name": "Aiguillettes de bœuf",
@@ -38937,14 +39880,16 @@ window.DEFAULT_RECIPES = [
           "1 Oignon jaune",
           "4 Poivrons"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Oignons et poivrons"
       },
       {
         "instruction": "Ajoutez les tomates cerises et un fond d'eau dans la poêle (environ 1 cuillère à soupe par personne). Mélangez puis couvrez et laissez mijoter à feu doux 5 minutes.",
         "ingredients": [
           "400 g de tomates cerises"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Tomates cerises mijotées"
       },
       {
         "instruction": "Pendant ce temps dans une deuxième poêle, ajoutez un filet d'huile d'olive. Faites cuire les aiguillettes 30 secondes de chaque côté à feu vif pour une cuisson saignante. Salez et poivrez.",
@@ -38958,7 +39903,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "8 c. à soupe de sauce soja salée"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Sauce soja"
       },
       {
         "instruction": "Dans une assiette, servez le riz avec la poêlée de légumes et les aiguillettes de bœuf. Ajoutez des feuilles de coriandre si vous en avez.",
@@ -38990,7 +39936,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/cI1ZCEsHMgcA3g.png",
+    "image": "img/recettes/moussaka-aubergines-boeuf.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -39064,7 +40010,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Disposez les tranches d'aubergines sur une plaque recouverte de papier cuisson. Salez, poivrez puis badigeonnez-les d'huile d'olive. Enfournez 15 à 20 minutes à 180°C.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Aubergines au four"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis émincez finement l'oignon.",
@@ -39078,14 +40025,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g de bœuf haché"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Viande à la poêle"
       },
       {
         "instruction": "Ajoutez les oignons et l'ail râpé puis poursuivez la cuisson 5 minutes.",
         "ingredients": [
           "2 gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Oignons et ail"
       },
       {
         "instruction": "Ajoutez la moitié de la muscade et la sauce tomate. (Optionnel : ajoutez une pincée de cannelle). Mélangez puis poursuivez la cuisson 5 minutes à couvert sur feu doux.",
@@ -39093,7 +40042,8 @@ window.DEFAULT_RECIPES = [
           "4 pincées de noix de muscade",
           "400 g de sauce tomate au basilic"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauce tomate muscade"
       },
       {
         "instruction": "Pendant ce temps, préparez la béchamel : dans une casserole, ajoutez le beurre et faites-le fondre sur feu doux. Ajoutez la farine et mélangez rapidement.",
@@ -39130,7 +40080,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "120 g de mozzarella râpée"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Gratin de béchamel"
       },
       {
         "instruction": "Une fois le fromage bien fondu et doré, sortez la moussaka du four. Servez aussitôt. C'est prêt !",
@@ -39155,7 +40106,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/d1eFS0cS1a7NOA.png",
+    "image": "img/recettes/classic-cheeseburger.webp",
     "ingredients": [
       {
         "name": "Moutarde jaune",
@@ -39229,7 +40180,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de pommes de terre"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Frites au four"
       },
       {
         "instruction": "Coupez les oignons en deux puis émincez-les finement.",
@@ -39250,7 +40202,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 Steaks hachés pur bœuf"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des steaks"
       },
       {
         "instruction": "Une fois le steak retourné une fois, ajoutez le cheddar sur le dessus. Terminez la cuisson selon vos goûts.",
@@ -39309,7 +40262,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qFSHE540700HHw.png",
+    "image": "img/recettes/haricots-verts-sauce-tomate-viande-hachee.webp",
     "ingredients": [
       {
         "name": "Haricots verts en conserve",
@@ -39342,7 +40295,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "600 g de bœuf haché"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Viande hachée dorée"
       },
       {
         "instruction": "Ajoutez la sauce tomate et l'ail râpé puis mélangez bien.",
@@ -39357,7 +40311,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "800 g d'haricots verts en conserve"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Haricots verts à couvert"
       },
       {
         "instruction": "Servez les haricots avec un peu de persil si vous en avez. C’est prêt !",
@@ -39383,7 +40338,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/yhXSXYXcw0WbBw.png",
+    "image": "img/recettes/steak-beurre-ail-pommes-de-terre-courgettes.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -39433,7 +40388,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Sur une plaque recouverte de papier cuisson, disposez les pommes de terre, puis arrosez-les d'un filet d'huile d'olive et ajoutez une pincée d'herbes séchées si vous en avez. Salez, poivrez et mélangez. Enfournez 30 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Pommes de terre rôties"
       },
       {
         "instruction": "Pendant ce temps, lavez puis hachez finement le persil.",
@@ -39460,14 +40416,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une poêle, faites chauffer une noisette du beurre d'ail et ajoutez les courgettes. Salez, poivrez et faites revenir pendant 6 à 8 minutes.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Courgettes au beurre d'ail"
       },
       {
         "instruction": "Ajoutez une autre noisette du beurre d'ail dans la poêle et ajoutez-y le steak. Salez et poivrez et faites cuire 2 minutes de chaque côté pour une cuisson saignante.",
         "ingredients": [
           "600 g de steaks de bœuf"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson du steak"
       },
       {
         "instruction": "Coupez le steak en tranches si vous le souhaitez.",
@@ -39499,7 +40457,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/ZAtCpj0NbyFpZA.png",
+    "image": "img/recettes/polpette-italienne-polenta.webp",
     "ingredients": [
       {
         "name": "Polenta",
@@ -39582,7 +40540,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites revenir 5 minutes à la poêle bien chaude avec un filet d'huile d'olive.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Polpette à la poêle"
       },
       {
         "instruction": "En fin de cuisson, baissez le feu au minimum, ajoutez la sauce tomate, 1 cuillère à soupe d'eau/personne et laissez mijoter le temps de la prochaine étape.",
@@ -39603,7 +40562,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 g de polenta"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Polenta crémeuse"
       },
       {
         "instruction": "Salez, poivrez et incorporez le reste du parmesan râpé (1 c. à soupe/personne) et un peu plus de lait si trop épais.",
@@ -39642,7 +40602,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eZFfhGHZ3vf3NA.png",
+    "image": "img/recettes/chou-braise-saucisse-lardons.webp",
     "ingredients": [
       {
         "name": "Carottes",
@@ -39721,14 +40681,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 g de lardons fumés"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Chou aux lardons"
       },
       {
         "instruction": "Versez le bouillon de légumes dans la casserole. Mélangez, puis couvrez et laissez mijoter 5 à 6 minutes, sur feu doux.",
         "ingredients": [
           "1 cube de bouillon de légumes"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Chou au bouillon"
       },
       {
         "instruction": "Pendant ce temps, coupez la saucisse fumée en rondelles.",
@@ -39740,7 +40702,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Vérifiez la cuisson du chou, puis ajoutez les carottes, les pommes de terre et la saucisse dans la casserole. Mélangez, puis couvrez et laissez mijoter 15 à 20 minutes, sur feu doux, jusqu'à ce que les légumes soient tendres. Vérifiez la cuisson et rajoutez un peu de bouillon si besoin.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage des légumes"
       },
       {
         "instruction": "Servez le tout dans un bol ou une assiette creuse. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -39765,7 +40728,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/RdE0YNGdsD9Ebw.png",
+    "image": "img/recettes/poelee-choux-bruxelles-lardons.webp",
     "ingredients": [
       {
         "name": "Choux de Bruxelles",
@@ -39816,14 +40779,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les choux de Bruxelles, à couvert 8 minutes. Égouttez-les en fin de cuisson.",
         "ingredients": [],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Choux de Bruxelles cuits"
       },
       {
         "instruction": "Dans une poêle chaude, ajoutez les oignons et les lardons. Faites-les revenir 5 à 6 minutes, sur feu vif, en mélangeant.",
         "ingredients": [
           "200 g de lardons fumés"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Oignons et lardons"
       },
       {
         "instruction": "Ajoutez les choux de Bruxelles et l'ail râpé et poursuivez la cuisson 5 minutes. Assaisonnez d'herbes de Provence, salez et poivrez.",
@@ -39831,7 +40796,8 @@ window.DEFAULT_RECIPES = [
           "1 gousse d'ail",
           "2 c. à café d'herbes de Provence"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Choux à l'ail râpé"
       },
       {
         "instruction": "Servez la poêlée de choux de Bruxelles & lardons dans une assiette. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -39856,7 +40822,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/hRRRU0mvCy0YdQ.png",
+    "image": "img/recettes/pappardelle-ragout-chair-saucisse.webp",
     "ingredients": [
       {
         "name": "Pâtes (pappardelle)",
@@ -39914,21 +40880,24 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Salez, poivrez, mélangez et faites dorer 5 minutes à feu vif.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure de la saucisse"
       },
       {
         "instruction": "Ajoutez les tomates pelées, mélangez et laissez mijoter 5 minutes.",
         "ingredients": [
           "320 g de tomates pelées"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage des tomates"
       },
       {
         "instruction": "Après 5 minutes, ajoutez le basilic, mélangez et laissez mijoter 2 minutes à feu doux.",
         "ingredients": [
           "0,5 botte de basilic frais"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Basilic dans la sauce"
       },
       {
         "instruction": "Servez les pâtes avec le ragoût. Ajoutez un peu de parmesan et de basilic. C'est prêt !",
@@ -39957,7 +40926,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/VuTsrYqK0507kA.png",
+    "image": "img/recettes/one-pan-filet-mignon-balsamique-legumes.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -40021,7 +40990,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Sur une plaque de cuisson ou dans un plat allant au four, ajoutez les légumes. Badigeonnez d'un filet d'huile d'olive, salez et poivrez. Mélangez bien, puis enfournez 35-40 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Légumes rôtis au four"
       },
       {
         "instruction": "Pendant ce temps préparez la sauce. Dans une bol, mélangez : le vinaigre balsamique et le miel.",
@@ -40041,7 +41011,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Au bout de 40 minutes, sortez le plat du four et ajoutez-y le filet mignon. Nappez du reste de la marinade et d'un filet d'eau (environ 20ml d'eau). Salez, poivrez et re-enfournez 20 minutes à 200°C (en fonction de la taille du filet mignon, comptez environ une demi-heure par 500g).",
         "ingredients": [],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Filet mignon au four"
       },
       {
         "instruction": "Sortez le plat du four, coupez le filet mignon en tranches et servez-le avec les légumes rôtis. C'est prêt !",
@@ -40066,7 +41037,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eupLS4RnyD0osg.png",
+    "image": "img/recettes/saute-porc-ananas-curry-riz.webp",
     "ingredients": [
       {
         "name": "Filet mignon de porc",
@@ -40134,7 +41105,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Placez-les dans une casserole ou une sauteuse avec un filet d'huile d'olive. Faites-les dorer 5 minutes en les retournant à mi-cuisson.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Dorure du porc"
       },
       {
         "instruction": "Pendant ce temps, émincez l'échalote.",
@@ -40171,7 +41143,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Couvrez la casserole et faites mijoter 20 minutes à feu moyen.",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Mijotage du curry"
       },
       {
         "instruction": "Dans une casserole d'eau chaude, faites cuire le riz selon les instructions du paquet.",
@@ -40207,7 +41180,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/tcu4eRwndWu4Ng.png",
+    "image": "img/recettes/aubergines-braisees-porc-gingembre-riz.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -40297,7 +41270,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez les aubergines et faites-les dorer 5 à 6 minutes. Réservez sur du papier absorbant.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Aubergines dorées"
       },
       {
         "instruction": "Dans la même poêle, faites chauffer un petit filet d'huile d'olive, sur feu doux. Ajoutez le gingembre et l'ail râpés et faites-les revenir 30 secondes, en remuant.",
@@ -40309,7 +41283,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "240 g de chair à saucisse"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Chair à saucisse"
       },
       {
         "instruction": "Ajoutez la sauce par-dessus le tout et poivrez généreusement. Mélangez bien.",
@@ -40319,7 +41294,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Rajoutez les aubergines dans la poêle, puis versez-y environ 30 ml d’eau par portion. Baissez le feu et laissez mijoter 10 minutes, en remuant de temps en temps.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage des aubergines"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d'eau bouillante salée, faites cuire le riz selon les indications du paquet.",
@@ -40362,7 +41338,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qAVMTUNXAoyTSQ.png",
+    "image": "img/recettes/gratin-pates-lard-cabecou.webp",
     "ingredients": [
       {
         "name": "Pâtes (macaroni)",
@@ -40416,7 +41392,8 @@ window.DEFAULT_RECIPES = [
           "60 g de fromage râpé",
           "2 Petits chèvres Cabécous"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Fromage et cabécou"
       },
       {
         "instruction": "Dans un plat allant au four préalablement beurré, ajoutez les pâtes égouttées. Versez la crème au cabécou par-dessus et mélangez.",
@@ -40428,7 +41405,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "12 tranches de lard (tranches)"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Lard gratiné au four"
       },
       {
         "instruction": "Une fois le fromage bien gratiné, sortez le plat du four et servez le gratin de pâtes au lard & cabécou accompagné d'une salade verte, assaisonnée selon vos goûts. C'est prêt !",
@@ -40455,7 +41433,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/3T0J73tIyxSZVA.png",
+    "image": "img/recettes/saucisses-oignons-puree-moutarde.webp",
     "ingredients": [
       {
         "name": "Pommes de terre",
@@ -40507,7 +41485,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1000 g de pommes de terre"
         ],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre bouillies"
       },
       {
         "instruction": "Dans une casserole, cuire les saucisses selon les instructions de préparation du paquet.",
@@ -40527,7 +41506,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites-les revenir 5 minutes à feu vif, puis ajoutez 5cl d'eau par personne.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Revenir à feu vif"
       },
       {
         "instruction": "Laissez mijoter à feu moyen jusqu'à ce que la cuisson des saucisses soit terminée.",
@@ -40588,7 +41568,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/EocS007AsXmb6w.png",
+    "image": "img/recettes/pates-brocolis-facon-carbonara.webp",
     "ingredients": [
       {
         "name": "Pâtes (spaghetti)",
@@ -40650,7 +41630,8 @@ window.DEFAULT_RECIPES = [
           "4 c. à soupe de crème fraîche épaisse",
           "15 g de parmesan râpé"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lardons à la poêle"
       },
       {
         "instruction": "Une fois les pâtes et les brocolis cuits, égouttez-les puis ajoutez-les dans la poêle avec la crème et les lardons. Mélangez bien.",
@@ -40683,7 +41664,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/WNNR0mv49jeY9Q.png",
+    "image": "img/recettes/gnocchiflette-lardons-reblochon.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -40729,14 +41710,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 g de lardons fumés"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Lardons et oignons"
       },
       {
         "instruction": "En parallèle, faites bien dorer les gnocchi à la poêle durant 2 minutes à feu vif dans un filet d'huile d'olive. Couvrez et laissez cuire à feu doux pendant 3 minutes.",
         "ingredients": [
           "800 g de gnocchis à poêler"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Dorure des gnocchi"
       },
       {
         "instruction": "Option : une fois les lardons et les oignons cuits, déglacez au vin blanc si vous en avez.",
@@ -40760,7 +41743,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "4 c. à soupe de crème fraîche épaisse"
         ],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Gnocchi au gratin"
       },
       {
         "instruction": "Une fois le fromage bien fondu et doré, sortez le plat du four. Servez avec une salade assaisonnée selon vos goûts. C'est prêt !",
@@ -40786,7 +41770,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/oqZh8wjMprJgHA.png",
+    "image": "img/recettes/pates-vodka-tomate-creme.webp",
     "ingredients": [
       {
         "name": "Pâtes (pipe rigate)",
@@ -40838,7 +41822,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 gousse d'ail"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail à la poêle"
       },
       {
         "instruction": "Ajoutez alors la crème, le concentré de tomate, la vodka.",
@@ -40891,7 +41876,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/UeljbwrzfENkKg.png",
+    "image": "img/recettes/tikka-masala-chou-fleur-riz.webp",
     "ingredients": [
       {
         "name": "Chou-fleur",
@@ -40930,14 +41915,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez le chou-fleur et faites-le revenir 4 à 5 minutes. Versez un petit fond d'eau dans la poêle, puis couvrez et poursuivez la cuisson 4 à 5 minutes.",
         "ingredients": [],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Chou-fleur à la poêle"
       },
       {
         "instruction": "Ajoutez la sauce Tikka Masala et poursuivez la cuisson 5 minutes supplémentaires, sur feu doux, jusqu'à ce que le chou-fleur soit tendre et cuit à cœur.",
         "ingredients": [
           "320 g de sauce tikka masala"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Sauce Tikka Masala"
       },
       {
         "instruction": "Dans une assiette, servez le riz avec le chou-fleur à la sauce Tikka Massala. Parsemez de coriandre fraîche, si vous en avez. C'est prêt !",
@@ -40963,7 +41950,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/8berDQBcifrKjg.png",
+    "image": "img/recettes/bourguignon-vege-champignons-polenta.webp",
     "ingredients": [
       {
         "name": "Polenta",
@@ -41033,21 +42020,24 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu vif. Ajoutez les champignons. Salez, poivrez et faites-les revenir 5 à 6 minutes, jusqu'à ce qu'ils soient bien dorés. Réservez hors du feu.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Champignons dorés"
       },
       {
         "instruction": "Dans la même casserole, faites chauffer un filet d'huile d'olive, sur feu moyen. Ajoutez les oignons, les carottes et le concentré de tomate et un petit fond d'eau. Salez, poivrez et faites revenir le tout 8 à 10 minutes, en remuant.",
         "ingredients": [
           "4 c. à café de concentré de tomate"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Oignons et carottes"
       },
       {
         "instruction": "Déglacez au vin rouge, puis rajoutez les champignons et mélangez bien. Couvrez et poursuivez la cuisson 30 à 35 minutes, sur feu doux.",
         "ingredients": [
           "360 ml de vin rouge"
         ],
-        "timerMinutes": 35
+        "timerMinutes": 35,
+        "timerLabel": "Mijotage des champignons"
       },
       {
         "instruction": "Préparez la polenta. Dans une casserole, versez le lait. Salez, poivrez et portez à petite ébullition. Sur feu doux, ajoutez la polenta en pluie, tout en remuant au fouet pendant 3 à 4 minutes, jusqu'à obtenir une texture crémeuse.",
@@ -41055,7 +42045,8 @@ window.DEFAULT_RECIPES = [
           "1000 ml de lait demi-écrémé",
           "200 g de polenta"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Polenta au lait"
       },
       {
         "instruction": "Une fois la polenta épaissie, ajoutez une noisette de beurre et mélangez à nouveau.",
@@ -41087,7 +42078,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/4WZ0OfLAydIekQ.png",
+    "image": "img/recettes/pates-norma-aubergines-ricotta.webp",
     "ingredients": [
       {
         "name": "Pâtes (rigatoni)",
@@ -41144,7 +42135,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez les aubergines. Salez, poivrez et faites-les revenir 10 minutes.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Aubergines à la poêle"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson. Égouttez les pâtes.",
@@ -41156,14 +42148,16 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Après 10 minutes de cuisson, ajoutez l'ail dans la poêle avec les aubergines. Poursuivez la cuisson 10 minutes supplémentaires.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Ail et aubergines"
       },
       {
         "instruction": "Une fois les aubergines cuites, ajoutez la chair de tomates et faites revenir 2 à 3 minutes. Salez, poivrez.",
         "ingredients": [
           "400 g de tomates concassées"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Tomates et aubergines"
       },
       {
         "instruction": "Ajoutez les pâtes dans la poêle, avec les aubergines et la tomate. Mélangez bien le tout.",
@@ -41197,7 +42191,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/vTfd9AS9cmQTlg.png",
+    "image": "img/recettes/lasagnes-poireaux-ricotta.webp",
     "ingredients": [
       {
         "name": "Plaques de lasagne",
@@ -41241,12 +42235,14 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites fondre un noisette de beurre dans une poêle, sur feu vif. Ajoutez les poireaux et faites-les revenir 2 minutes, en remuant. Salez et poivrez.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Poireaux à la poêle"
       },
       {
         "instruction": "Baissez le feu à moyen. Couvrez et poursuivez la 8 à 10 minutes.",
         "ingredients": [],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Fondue de poireaux"
       },
       {
         "instruction": "Une fois les poireaux bien tendres et dorés, ajoutez la ricotta dans la poêle. Mélangez afin d'obtenir une texture crémeuse.",
@@ -41262,7 +42258,8 @@ window.DEFAULT_RECIPES = [
           "80 g de parmesan râpé",
           "180 g de plaques de lasagne"
         ],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Lasagnes au four"
       },
       {
         "instruction": "Une fois les lasagnes bien dorées et le fromage fondu, sortez le plat du four. Servez les lasagnes poireaux & ricotta accompagnées d'une salade verte. C'est prêt !",
@@ -41290,7 +42287,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/g3G0Po360J3b8g.png",
+    "image": "img/recettes/curry-courgettes-petits-pois-nouilles-riz.webp",
     "ingredients": [
       {
         "name": "Nouilles de riz",
@@ -41343,7 +42340,8 @@ window.DEFAULT_RECIPES = [
           "4 pincées de curry en poudre",
           "2 gousses d'ail"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Courgettes au curry"
       },
       {
         "instruction": "Baissez le feu, puis ajoutez les petits pois et le lait de coco. Salez, poivrez et mélangez, puis laissez mijoter 5 à 6 minutes.",
@@ -41351,7 +42349,8 @@ window.DEFAULT_RECIPES = [
           "280 g de petits pois surgelés",
           "200 ml de lait de coco"
         ],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Mijotage des petits pois"
       },
       {
         "instruction": "Pendant ce temps, dans une casserole d'eau bouillante salée, faites cuire les nouilles de riz selon les indications du paquet. Une fois cuites, égouttez-les.",
@@ -41386,7 +42385,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xcoyO0CgTfS15g.png",
+    "image": "img/recettes/golden-pot-chou-fleur-pois-chiches.webp",
     "ingredients": [
       {
         "name": "Chou-fleur",
@@ -41461,7 +42460,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et faites-les revenir 2 minutes, en mélangeant.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Oignons à la poêle"
       },
       {
         "instruction": "Pendant ce temps, épluchez puis émincez finement l'ail.",
@@ -41476,21 +42476,24 @@ window.DEFAULT_RECIPES = [
           "2 c. à café de curcuma en poudre",
           "4 cm de gingembre frais"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Curcuma et gingembre"
       },
       {
         "instruction": "Ajoutez ensuite le lait de coco et le chou-fleur. Mélangez puis ajoutez 100ml d'eau par personne. Assaisonnez selon vos goûts, couvrez et laissez mijoter 5 minutes, sur feu doux.",
         "ingredients": [
           "200 ml de lait de coco"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Mijotage du chou-fleur"
       },
       {
         "instruction": "Égouttez les pois chiches et ajoutez-les dans la casserole. Mélangez puis couvrez et laissez mijoter 5 minutes supplémentaores.",
         "ingredients": [
           "200 g de pois chiches (bocal)"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Pois chiches mijotés"
       },
       {
         "instruction": "Servez le golden pot dans un bol ou une assiette creuse. Ajoutez des herbes fraîches et du jus de citron, si vous en avez. Re-assaisonnez selon vos goûts, c'est prêt !",
@@ -41520,7 +42523,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/eUikCWoIhC0v1Q.png",
+    "image": "img/recettes/gratin-butternut-bleu-noisettes.webp",
     "ingredients": [
       {
         "name": "Fromage bleu crémeux",
@@ -41581,7 +42584,8 @@ window.DEFAULT_RECIPES = [
           "4 pincées de thym frais",
           "1 Courge butternut"
         ],
-        "timerMinutes": 45
+        "timerMinutes": 45,
+        "timerLabel": "Gratin au four"
       },
       {
         "instruction": "En fin de cuisson, ajoutez quelques noisettes concassées par-dessus. C'est prêt !",
@@ -41609,7 +42613,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/dRURdMuUPQ.png",
+    "image": "img/recettes/potimarron-roti-fourme-ambert.webp",
     "ingredients": [
       {
         "name": "Potimarron",
@@ -41660,7 +42664,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pendant 40 minutes à 180°C, jusqu'à ce que le potimarron soit tendre et le fromage fondu. Accompagnez le tout d'une salade verte, c'est prêt !",
         "ingredients": [],
-        "timerMinutes": 40
+        "timerMinutes": 40,
+        "timerLabel": "Potimarron au four"
       }
     ],
     "seasons": [
@@ -41681,7 +42686,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/gdiS2tEVU3MY5g.png",
+    "image": "img/recettes/one-pan-gnocchi-poivrons-tomate.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -41742,7 +42747,8 @@ window.DEFAULT_RECIPES = [
           "600 g de gnocchis à poêler",
           "4 c. à café d'herbes de Provence"
         ],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Gnocchi sur plaque"
       },
       {
         "instruction": "Une fois les légumes et gnocchi bien dorés et cuits, sortez le plat du four et servez chaud. C'est prêt !",
@@ -41767,7 +42773,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/S9yJgV21W76Ffg.png",
+    "image": "img/recettes/conchiglioni-farcis-ricotta-epinards.webp",
     "ingredients": [
       {
         "name": "Pâtes (conchiglioni)",
@@ -41853,7 +42859,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "65 g de parmesan râpé"
         ],
-        "timerMinutes": 10
+        "timerMinutes": 10,
+        "timerLabel": "Conchiglioni au parmesan"
       },
       {
         "instruction": "Une fois bien cuit & légèrement doré, sortez le plat du four et servez avec un peu de parmesan râpé et une salade verte. C'est prêt !",
@@ -41878,7 +42885,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/XVLIKO00aYqFBg.png",
+    "image": "img/recettes/aubergines-roties-burrata-pignons.webp",
     "ingredients": [
       {
         "name": "Aubergines",
@@ -41929,7 +42936,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Sur une plaque recouverte de papier cuisson, disposez les rondelles d'aubergine. Salez, poivrez, puis ajoutez l'ail et un filet d'huile d'olive. Enfournez 30 minutes à 200°C.",
         "ingredients": [],
-        "timerMinutes": 30
+        "timerMinutes": 30,
+        "timerLabel": "Rondelles d'aubergine"
       },
       {
         "instruction": "En parallèle, toastez les pignons de pin dans une poêle chaude à sec quelques minutes, jusqu'à ce qu'ils soient bien dorés. Réservez.",
@@ -41976,7 +42984,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/xlm2zojqlGaIbA.png",
+    "image": "img/recettes/polenta-legumes-grilles-tomates-cerises.webp",
     "ingredients": [
       {
         "name": "Tomates cerises",
@@ -42034,7 +43042,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "1 gousse d'ail"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ail à la poêle"
       },
       {
         "instruction": "Ajoutez les courgettes et faites-les revenir pendant 3-4 min en remuant puis ajoutez les tomates cerises. Salez, poivrez et ajoutez le thym. Faites cuire 4 min de plus.",
@@ -42043,7 +43052,8 @@ window.DEFAULT_RECIPES = [
           "2 Courgettes",
           "4 pincées de thym frais"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Courgettes et tomates"
       },
       {
         "instruction": "Faites bouillir le lait végétal dans une casserole, salez et poivrez.",
@@ -42057,7 +43067,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "200 g de polenta"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Polenta en pluie"
       },
       {
         "instruction": "Servez la polenta avec les légumes. Ajoutez une poignée de roquette, un filet d'huile d'olive, salez et poivrez. C'est prêt !",
@@ -42084,7 +43095,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/uAgWOfJWjamFjg.png",
+    "image": "img/recettes/curry-boulettes-vege-epinards-riz.webp",
     "ingredients": [
       {
         "name": "Boulettes végétales",
@@ -42136,7 +43147,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "400 g d'épinards surgelés"
         ],
-        "timerMinutes": 5
+        "timerMinutes": 5,
+        "timerLabel": "Épinards surgelés"
       },
       {
         "instruction": "Ajoutez le curry et le concentré de tomate, puis mélangez. Ajoutez ensuite le lait de coco. Mélangez puis laissez mijoter 3 à 4 minutes.",
@@ -42145,14 +43157,16 @@ window.DEFAULT_RECIPES = [
           "4 c. à café de concentré de tomate",
           "320 ml de lait de coco"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Mijotage du curry"
       },
       {
         "instruction": "Ajoutez les boulettes végétales et mélangez. Salez, poivrez, puis laissez mijoter à nouveau 3 à 4 minutes.",
         "ingredients": [
           "320 g de boulettes végétales"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Boulettes végétales"
       },
       {
         "instruction": "Servez le curry végé sur le riz. Ré-assaisonnez selon vos goûts, c'est prêt !",
@@ -42177,7 +43191,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/YbNKHyAEZHCHgw.png",
+    "image": "img/recettes/poelee-pois-chiches-epinards-oeuf-feta.webp",
     "ingredients": [
       {
         "name": "Épinards surgelés",
@@ -42224,21 +43238,24 @@ window.DEFAULT_RECIPES = [
           "2 gousses d'ail",
           "2 c. à café de paprika fumé"
         ],
-        "timerMinutes": 7
+        "timerMinutes": 7,
+        "timerLabel": "Épinards à la poêle"
       },
       {
         "instruction": "Égouttez les pois-chiches puis ajoutez-les dans la poêle. Re-assaisonnez selon vos goûts puis mélangez. Poursuivez la cuisson 2 à 3 minutes supplémentaires.",
         "ingredients": [
           "400 g de pois chiches (bocal)"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Pois chiches poêlés"
       },
       {
         "instruction": "Creusez des puits dans le mélange, puis cassez-y délicatement les œufs. Salez et poivrez-les. Couvrez et laissez cuire 3 à 4 minutes, sur feu doux.",
         "ingredients": [
           "8 œufs"
         ],
-        "timerMinutes": 4
+        "timerMinutes": 4,
+        "timerLabel": "Œufs dans les puits"
       },
       {
         "instruction": "Une fois les œufs cuits, ajoutez la feta émiettée et parsemez de paprika fumé. Dégustez aussitôt accompagné de pain grillé frotté à l'ail et d'une sauce au yaourt. C'est prêt !",
@@ -42266,7 +43283,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/aaPZx6Cqa71rEg.png",
+    "image": "img/recettes/haricots-verts-gratines-comte.webp",
     "ingredients": [
       {
         "name": "Haricots verts en conserve",
@@ -42319,7 +43336,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez quelques morceaux de beurre sur le dessus, puis assaisonnez selon vos goûts. Enfournez 20 minutes à 180°C. C'est prêt !",
         "ingredients": [],
-        "timerMinutes": 20
+        "timerMinutes": 20,
+        "timerLabel": "Beurre au four"
       },
       {
         "instruction": "Une fois le gratin bien doré sur le dessus, sortez-le four et servez avec une salade verte. C'est prêt !",
@@ -42345,7 +43363,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qHBa4rctkj0sSA.png",
+    "image": "img/recettes/riz-saute-pimente-oeuf-au-plat.webp",
     "ingredients": [
       {
         "name": "Riz basmati",
@@ -42409,14 +43427,16 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "360 g de riz basmati"
         ],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Riz sauté"
       },
       {
         "instruction": "Ajoutez la sauce soja et remuez, puis faites cuire 3 minutes jusqu'à ce que le riz soit légèrement doré et croustillant. Salez, poivrez.",
         "ingredients": [
           "4 c. à café de sauce soja salée"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Riz et sauce soja"
       },
       {
         "instruction": "Pendant ce temps, dans une autre poêle, faites chauffer un filet d'huile. Cassez vos oeufs et laissez cuire à feu moyen.",
@@ -42456,7 +43476,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qiH0IRayEd.png",
+    "image": "img/recettes/orecchiette-ricotta-courgettes-pignons.webp",
     "ingredients": [
       {
         "name": "Pâtes (orecchiette)",
@@ -42520,7 +43540,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Ajoutez les courgettes dans la poêle & faites revenir le tout 5 à 6 minutes. Salez et poivrez.",
         "ingredients": [],
-        "timerMinutes": 6
+        "timerMinutes": 6,
+        "timerLabel": "Courgettes à la poêle"
       },
       {
         "instruction": "Pendant ce temps, toastez les pignons dans une poêle chaude à sec quelques minutes, jusqu'à ce qu'ils soient bien dorés. Réservez.",
@@ -42541,7 +43562,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "80 g de ricotta"
         ],
-        "timerMinutes": 1
+        "timerMinutes": 1,
+        "timerLabel": "Ricotta et menthe"
       },
       {
         "instruction": "Servez les pâtes dans une assiette. Ajoutez un filet d'huile d'olive, les pignons de pin torréfiés, quelques feuilles de menthe et du zeste de citron, si vous en avez. C'est prêt !",
@@ -42566,7 +43588,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/OhOqRlGZVgVtbQ.png",
+    "image": "img/recettes/camembert-roti-potatoes.webp",
     "ingredients": [
       {
         "name": "Camembert",
@@ -42625,7 +43647,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez le camembert pendant 15 minutes à 220°C dans un plat allant au four ou sur une plaque de cuisson recouverte de papier de cuisson.",
         "ingredients": [],
-        "timerMinutes": 15
+        "timerMinutes": 15,
+        "timerLabel": "Camembert rôti"
       },
       {
         "instruction": "Une fois le camembert coulant à cœur & les potatoes bien dorées, sortez-les du four.",
@@ -42657,7 +43680,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/2Ywkv96zoZCt1A.png",
+    "image": "img/recettes/gnocchi-poeles-choux-bruxelles-parmesan.webp",
     "ingredients": [
       {
         "name": "Gnocchis à poêler",
@@ -42697,7 +43720,8 @@ window.DEFAULT_RECIPES = [
         "ingredients": [
           "480 g de choux de Bruxelles"
         ],
-        "timerMinutes": 8
+        "timerMinutes": 8,
+        "timerLabel": "Choux de Bruxelles cuits"
       },
       {
         "instruction": "Une fois le temps de cuisson des choux de Bruxelles terminé, plantez un couteau dans les choux pour vérifier la cuisson : le couteau doit s'y planter facilement. Égouttez.",
@@ -42713,12 +43737,14 @@ window.DEFAULT_RECIPES = [
           "480 g de choux de Bruxelles",
           "40 g de beurre doux"
         ],
-        "timerMinutes": 3
+        "timerMinutes": 3,
+        "timerLabel": "Gnocchi et choux"
       },
       {
         "instruction": "Ajoutez l'équivalent de 2 cuillères à soupe d'eau par personne dans la poêle, couvrez, puis laissez mijoter 2 minutes de plus à feu moyen.",
         "ingredients": [],
-        "timerMinutes": 2
+        "timerMinutes": 2,
+        "timerLabel": "Gnocchis et choux"
       },
       {
         "instruction": "Une fois le temps de cuisson écoulé, si besoin, laissez l'eau de cuisson restante s'évaporer.",
@@ -42750,7 +43776,7 @@ window.DEFAULT_RECIPES = [
     "type": "viande",
     "isBudget": true,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/MFPGCEp5NpeNwA.png",
+    "image": "img/recettes/feuilletes-saucisse-moutarde.webp",
     "ingredients": [
       {
         "name": "Pâte feuilletée",
@@ -42813,7 +43839,8 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Enfournez pour 25 min, c'est prêt ! Dégustez à l'apéro ou avec une salade.",
         "ingredients": [],
-        "timerMinutes": 25
+        "timerMinutes": 25,
+        "timerLabel": "Apéro au four"
       }
     ],
     "seasons": [
@@ -42834,7 +43861,7 @@ window.DEFAULT_RECIPES = [
     "type": "vege",
     "isBudget": false,
     "basePortions": 4,
-    "image": "https://static.jow.fr/550x550/recipes/qigd0sLW4PXOjg.png",
+    "image": "img/recettes/pates-pesto-petits-pois-burrata.webp",
     "ingredients": [
       {
         "name": "Pâtes (penne)",

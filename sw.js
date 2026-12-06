@@ -1,16 +1,24 @@
 // Service worker Gamelle & Panier : fonctionne hors-ligne (magasin, sous-sol…)
-const VERSION = 'v74';
+const VERSION = 'v79';
+// Empreinte de recipes.js : le catalogue (1,3 Mo) n'est retéléchargé que s'il change.
+// Valeur imposée par tests/recipes.test.js (sinon le test donne la bonne valeur à recopier).
+const CATALOG_VERSION = '4a1f6c4508';
 const APP_CACHE = `gamelle-app-${VERSION}`;
-const IMG_CACHE = 'gamelle-images-v1';
+const CATALOG_CACHE = `gamelle-catalog-${CATALOG_VERSION}`;
+const PHOTO_CACHE = 'gamelle-photos-v1'; // photos du catalogue hébergées sur le site (img/recettes/), noms immuables
+const IMG_CACHE = 'gamelle-images-v1';   // photos externes (recettes maison)
 const IMG_MAX = 250;
 const VENDOR_CACHE = 'gamelle-vendor-v1'; // lecteurs de codes-barres / tickets : gros fichiers, conservés d'une version à l'autre
 const ASSETS = [
-  './', './index.html', './styles.css', './tailwind.css', './app.js', './recipes.js', './logic.js', './nutrition.js', './theme.js', './groceries.js', './sync.js', './receipt.js', './ticket.js', './extras.js',
+  './', './index.html', './styles.css', './tailwind.css', './app.js', './logic.js', './nutrition.js', './theme.js', './groceries.js', './sync.js', './receipt.js', './ticket.js', './extras.js', './cooking.js',
   './manifest.json', './logo.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(APP_CACHE).then((c) => c.addAll(ASSETS)));
+  e.waitUntil(Promise.all([
+    caches.open(APP_CACHE).then((c) => c.addAll(ASSETS)),
+    caches.open(CATALOG_CACHE).then(async (c) => { if (!(await c.match('./recipes.js', { ignoreSearch: true }))) await c.add(new Request('./recipes.js', { cache: 'reload' })); })
+  ]));
 });
 
 self.addEventListener('message', (e) => {
@@ -21,10 +29,23 @@ self.addEventListener('message', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== APP_CACHE && k !== IMG_CACHE && k !== VENDOR_CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => ![APP_CACHE, CATALOG_CACHE, PHOTO_CACHE, IMG_CACHE, VENDOR_CACHE].includes(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
+
+async function cacheFirst(name, req) {
+  const cache = await caches.open(name);
+  const hit = await cache.match(req, { ignoreSearch: true });
+  if (hit) return hit;
+  try {
+    const res = await fetch(req);
+    if (res && res.ok) cache.put(req, res.clone());
+    return res;
+  } catch (err) {
+    return (await caches.match(req, { ignoreSearch: true })) || Response.error();
+  }
+}
 
 async function trimImages() {
   const cache = await caches.open(IMG_CACHE);
@@ -56,6 +77,18 @@ self.addEventListener('fetch', (e) => {
   }
 
   if (url.origin !== location.origin) return; // synchro ntfy, QR : réseau uniquement
+
+  // Catalogue de recettes : cache d'abord (le cache change de nom quand recipes.js change)
+  if (url.pathname.endsWith('/recipes.js')) {
+    e.respondWith(cacheFirst(CATALOG_CACHE, req));
+    return;
+  }
+
+  // Photos du catalogue (img/recettes/) : cache d'abord, gardées d'une version à l'autre
+  if (url.pathname.includes('/img/recettes/')) {
+    e.respondWith(cacheFirst(PHOTO_CACHE, req));
+    return;
+  }
 
   // Bibliothèques embarquées (vendor/) : cache d'abord, téléchargées une seule fois
   if (url.pathname.includes('/vendor/')) {

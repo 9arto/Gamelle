@@ -39,15 +39,18 @@ const IMG_PLACEHOLDER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
   "<path d='M54 118H146C146 146 124 164 100 164C76 164 54 146 54 118Z'/></g></svg>"
 );
 
-// Vignettes de liste : version légère (≈ 140 Ko au lieu de ≈ 430 Ko) pour les photos Jow ; la fiche garde la grande photo
+// Photos du catalogue hébergées avec l'appli (img/recettes/, WebP 550 px) ; vignette de liste : img/recettes/mini/ (304 px).
+// Les anciennes adresses Jow (recettes maison copiées avant la v77) gardent leur version légère.
+const LOCAL_PHOTO = /^img\/recettes\/[a-z0-9-]+\.webp$/;
 function thumbImg(url) {
   const u = safeImg(url);
+  if (LOCAL_PHOTO.test(u)) return u.replace('img/recettes/', 'img/recettes/mini/');
   return u.replace('static.jow.fr/550x550/', 'static.jow.fr/304x304/');
 }
 
 function safeImg(url) {
   const u = String(url || '').trim();
-  return /^https?:\/\//i.test(u) ? u : IMG_PLACEHOLDER;
+  return /^https?:\/\//i.test(u) || LOCAL_PHOTO.test(u) ? u : IMG_PLACEHOLDER;
 }
 
 // Photo introuvable : secours (data-fallback) puis visuel du logo. Écouteurs globaux : pas de code dans le HTML (compatible CSP).
@@ -270,7 +273,8 @@ function sanitizeCustomRecipe(r) {
     return {
       instruction,
       ingredients: sanitizeStringList(s.ingredients, 30, 100),
-      timerMinutes: Number.isFinite(t) && t > 0 ? Math.min(600, Math.round(t)) : null
+      timerMinutes: Number.isFinite(t) && t > 0 ? Math.min(600, Math.round(t)) : null,
+      ...(typeof s.timerLabel === 'string' && s.timerLabel.trim() ? { timerLabel: cleanStr(s.timerLabel, 30) } : {})
     };
   }).filter(Boolean);
   return {
@@ -283,7 +287,7 @@ function sanitizeCustomRecipe(r) {
     type: KNOWN_RECIPE_TYPES.includes(r.type) ? r.type : 'volaille',
     isBudget: r.isBudget === true,
     basePortions: Math.round(cleanNum(r.basePortions, 1, 24, 4)),
-    image: /^https?:\/\//i.test(String(r.image || '').trim()) ? String(r.image).trim().slice(0, 600) : '',
+    image: /^https?:\/\//i.test(String(r.image || '').trim()) || LOCAL_PHOTO.test(String(r.image || '').trim()) ? String(r.image).trim().slice(0, 600) : '',
     ingredients,
     steps
   };
@@ -1912,7 +1916,7 @@ function renderPlanning() {
         </div>
         
         <div class="flex items-center gap-3.5 cursor-pointer btn-open-detail py-0.5" data-id="${esc(recipe.id)}">
-          <img src="${esc(thumbImg(recipe.image))}" alt="" loading="lazy" decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover shadow-sm flex-shrink-0">
+          <img src="${esc(thumbImg(recipe.image))}" alt="" loading="lazy" decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover flex-shrink-0">
           <div class="flex-1 min-w-0">
             <h3 class="font-bold text-sm text-slate-900 leading-snug">${esc(recipe.title)}</h3>
             <div class="flex items-center gap-2 mt-2 text-[11px] text-slate-600 font-medium flex-wrap">
@@ -2322,7 +2326,7 @@ function recipeCardHTML(recipe, idx = 99) {
   return `
     <div class="ios-card p-3.5 flex gap-3 hover:border-brand-300 transition-all cursor-pointer btn-open-detail" data-id="${esc(recipe.id)}" role="button" tabindex="0">
       <div class="relative flex-shrink-0">
-        <img src="${esc(thumbImg(recipe.image))}" alt="" ${idx < 3 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover shadow-sm">
+        <img src="${esc(thumbImg(recipe.image))}" alt="" ${idx < 3 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="img-soft w-24 h-24 rounded-2xl object-cover">
         ${recipe.isBudget ? `<span class="card-cheap-badge">Pas cher</span>` : ''}
       </div>
       <div class="flex-1 min-w-0 flex flex-col justify-between">
@@ -2679,316 +2683,6 @@ function openSelectMealModal(day) {
 }
 
 // ==========================================
-// MODE CUISINE PAS-À-PAS (STYLE JOW)
-// ==========================================
-function startCookingMode(recipeId) {
-  const recipe = state.recipes.find(r => r.id === recipeId);
-  if (!recipe) return;
-
-  // Si on change de recette, on remet le minuteur à zéro
-  if (!state.cookingRecipe || state.cookingRecipe.id !== recipeId) {
-    resetCookingTimer();
-  }
-
-  state.cookingRecipe = recipe;
-  state.cookingStepIndex = 0;
-
-  document.getElementById('cooking-recipe-title').textContent = recipe.title;
-  document.getElementById('cooking-recipe-tag').textContent = recipe.tag;
-  document.getElementById('cooking-recipe-time').textContent = `⏱️ ${recipe.timeMinutes} min`;
-  document.getElementById('cooking-recipe-portions').textContent = `🥘 ${state.portions} portions`;
-
-  renderCookingStep();
-  document.getElementById('cooking-modal').classList.remove('hidden');
-
-  // Demander le WakeLock (garder l'écran allumé)
-  requestWakeLock();
-}
-
-function renderCookingStep() {
-  const recipe = state.cookingRecipe;
-  const stepIndex = state.cookingStepIndex;
-  const step = recipe.steps[stepIndex];
-  const totalSteps = recipe.steps.length;
-
-  document.getElementById('cooking-step-indicator').textContent = `Étape ${stepIndex + 1} sur ${totalSteps}`;
-  document.getElementById('cooking-step-text').textContent = typeof step === 'string' ? step : (step.instruction || '');
-
-  // Ingrédients spécifiques à cette étape
-  const ingBox = document.getElementById('cooking-step-ingredients-box');
-  const ingList = document.getElementById('cooking-step-ingredients-list');
-  ingList.innerHTML = '';
-
-  if (step.ingredients && step.ingredients.length > 0) {
-    ingBox.classList.remove('hidden');
-    const ratio = (state.portions || 4) / (recipe.basePortions || 4);
-    step.ingredients.forEach(ingName => {
-      const badge = document.createElement('span');
-      badge.className = 'text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-lg';
-      // Cherche l'ingrédient correspondant dans la recette pour afficher la quantité
-      const matched = (recipe.ingredients || []).find(i => {
-        const iName = (i.name || '').toLowerCase();
-        const sName = ingName.toLowerCase();
-        return iName === sName
-          || iName.includes(sName.split(' ')[0])
-          || sName.includes(iName.split(' ')[0]);
-      });
-      if (matched && matched.quantity) {
-        const qty = matched.quantity * ratio;
-        const formatted = formatQuantityAndUnit(qty, matched.unit, matched.name);
-        badge.textContent = `${formatted} — ${matched.name}`;
-      } else {
-        badge.textContent = ingName;
-      }
-      ingList.appendChild(badge);
-    });
-  } else {
-    ingBox.classList.add('hidden');
-  }
-
-  // Minuteur intégré pour cette étape
-  const timerContainer = document.getElementById('cooking-timer-container');
-  if (step.timerMinutes) {
-    timerContainer.classList.remove('hidden');
-  } else {
-    timerContainer.classList.add('hidden');
-  }
-
-  // Mettre à jour l'affichage du minuteur sans couper le compte à rebours
-  updateCookingTimerUI();
-
-  // Boutons Suivant / Précédent
-  const prevBtn = document.getElementById('btn-cooking-prev');
-  const nextBtn = document.getElementById('btn-cooking-next');
-
-  prevBtn.disabled = stepIndex === 0;
-  prevBtn.classList.toggle('opacity-50', stepIndex === 0);
-
-  if (stepIndex === totalSteps - 1) {
-    nextBtn.innerHTML = `<span>Bon appétit</span>`;
-    nextBtn.className = " w-2/3 bg-emerald-700 text-white font-bold py-3 rounded-2xl text-xs active:scale-95";
-  } else {
-    nextBtn.innerHTML = `<span>Étape suivante</span> →`;
-    nextBtn.className = " w-2/3 bg-brand-600 hover:bg-brand-700 text-white font-bold py-3 rounded-2xl text-xs active:scale-95";
-  }
-}
-
-// ==========================================
-// GESTION DES MINUTEURS MULTIPLES & INDÉPENDANTS
-// (Chaque étape ayant une durée possède son propre minuteur, qui continue
-//  de tourner même en changeant d'étape ou en passant à une autre)
-// ==========================================
-function formatCookingTime(totalSeconds) {
-  const m = Math.floor(totalSeconds / 60);
-  const s = totalSeconds % 60;
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-
-function getStepTimer(stepIndex) {
-  if (!state.activeTimers) state.activeTimers = {};
-  return state.activeTimers[stepIndex];
-}
-
-function initStepTimer(stepIndex, durationMinutes) {
-  if (!state.activeTimers) state.activeTimers = {};
-  if (!state.activeTimers[stepIndex]) {
-    state.activeTimers[stepIndex] = {
-      stepIndex: stepIndex,
-      label: `Étape ${stepIndex + 1}`,
-      totalSeconds: durationMinutes * 60,
-      remainingSeconds: durationMinutes * 60,
-      running: false,
-      intervalId: null
-    };
-  }
-  return state.activeTimers[stepIndex];
-}
-
-function toggleCookingTimer(targetStepIndex = null) {
-  const stepIdx = targetStepIndex !== null ? targetStepIndex : state.cookingStepIndex;
-  const currentStep = state.cookingRecipe?.steps[stepIdx];
-  if (!currentStep || !currentStep.timerMinutes) return;
-
-  const timer = initStepTimer(stepIdx, currentStep.timerMinutes);
-
-  if (timer.running) {
-    // Pause
-    timer.running = false;
-    if (timer.intervalId) {
-      clearInterval(timer.intervalId);
-      timer.intervalId = null;
-    }
-  } else {
-    // Démarrer ou reprendre
-    if (timer.remainingSeconds <= 0) {
-      timer.remainingSeconds = timer.totalSeconds;
-    }
-    timer.running = true;
-    timer.intervalId = setInterval(() => {
-      if (timer.remainingSeconds > 0) {
-        timer.remainingSeconds--;
-        updateCookingTimerUI();
-      } else {
-        clearInterval(timer.intervalId);
-        timer.intervalId = null;
-        timer.running = false;
-        playTimerSound();
-        if ('vibrate' in navigator) {
-          try { navigator.vibrate([400, 200, 400, 200, 800]); } catch (e) {}
-        }
-        showToast(`Minuteur terminé : ${timer.label}`, { duration: 9000 });
-        updateCookingTimerUI();
-      }
-    }, 1000);
-  }
-
-  updateCookingTimerUI();
-}
-
-function resetCookingTimer(targetStepIndex = null) {
-  const stepIdx = targetStepIndex !== null ? targetStepIndex : state.cookingStepIndex;
-  const timer = getStepTimer(stepIdx);
-  if (timer) {
-    if (timer.intervalId) {
-      clearInterval(timer.intervalId);
-      timer.intervalId = null;
-    }
-    timer.running = false;
-    timer.remainingSeconds = timer.totalSeconds;
-  }
-  updateCookingTimerUI();
-}
-
-function resetAllCookingTimers() {
-  if (state.activeTimers) {
-    Object.values(state.activeTimers).forEach(t => {
-      if (t.intervalId) {
-        clearInterval(t.intervalId);
-        t.intervalId = null;
-      }
-    });
-  }
-  state.activeTimers = {};
-  updateCookingTimerUI();
-}
-
-function updateCookingTimerUI() {
-  const currentStep = state.cookingRecipe?.steps[state.cookingStepIndex];
-  const stepTimerBox = document.getElementById('cooking-timer-container');
-  const stepTimerDisplay = document.getElementById('timer-display');
-  const stepTimerToggle = document.getElementById('btn-timer-toggle');
-  const stepTimerReset = document.getElementById('btn-timer-reset');
-
-  // 1. Mise à jour du timer de l'étape courante
-  if (currentStep && currentStep.timerMinutes) {
-    if (stepTimerBox) stepTimerBox.classList.remove('hidden');
-    const timer = getStepTimer(state.cookingStepIndex);
-    const remaining = timer ? timer.remainingSeconds : currentStep.timerMinutes * 60;
-    const isRunning = timer ? timer.running : false;
-
-    if (stepTimerDisplay) stepTimerDisplay.textContent = formatCookingTime(remaining);
-    if (stepTimerToggle) {
-      stepTimerToggle.textContent = isRunning ? 'Pause' : (timer && timer.remainingSeconds < timer.totalSeconds ? 'Reprendre' : 'Démarrer');
-      stepTimerToggle.className = isRunning
-        ? "bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs px-3 py-1.5 rounded-xl shadow-sm active:scale-95"
-        : "bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3 py-1.5 rounded-xl shadow-sm active:scale-95";
-    }
-    if (stepTimerReset) {
-      if (timer && timer.remainingSeconds < timer.totalSeconds) {
-        stepTimerReset.classList.remove('hidden');
-      } else {
-        stepTimerReset.classList.add('hidden');
-      }
-    }
-  } else {
-    if (stepTimerBox) stepTimerBox.classList.add('hidden');
-  }
-
-  // 2. Bannière sticky en haut : affiche tous les minuteurs actifs ou en pause
-  const stickyBanner = document.getElementById('sticky-cooking-timer-banner');
-  if (stickyBanner) {
-    const activeTimersList = Object.values(state.activeTimers || {}).filter(t => t.running || (t.remainingSeconds > 0 && t.remainingSeconds < t.totalSeconds));
-    if (activeTimersList.length > 0) {
-      stickyBanner.classList.remove('hidden');
-      let timersContainer = stickyBanner.querySelector('.timers-list');
-      if (!timersContainer) {
-        timersContainer = document.createElement('div');
-        timersContainer.className = 'timers-list px-4 py-2 flex flex-col gap-2';
-        stickyBanner.appendChild(timersContainer);
-      }
-      timersContainer.innerHTML = '';
-
-      activeTimersList.forEach(t => {
-        const row = document.createElement('div');
-        row.className = 'flex items-center justify-between gap-2 py-0.5 border-b border-emerald-700/50 last:border-0';
-        row.innerHTML = `
-          <div class="flex items-center gap-2 min-w-0">
-            <span class="text-xs">${t.running ? '⏳' : '⏸️'}</span>
-            <span class="font-mono font-bold text-sm bg-emerald-900/90 px-2 py-0.5 rounded-md tracking-wider text-emerald-200">
-              ${formatCookingTime(t.remainingSeconds)}
-            </span>
-            <span class="text-xs font-semibold truncate text-white">
-              ${t.label} ${t.running ? '' : '(en pause)'}
-            </span>
-          </div>
-          <div class="flex items-center gap-1.5 flex-shrink-0">
-            <button class="btn-sub-timer-toggle bg-white text-emerald-800 hover:bg-emerald-50 font-bold text-[11px] px-2.5 py-1 rounded-lg active:scale-95 shadow-xs" data-step="${t.stepIndex}">
-              ${t.running ? 'Pause' : 'Reprendre'}
-            </button>
-            <button class="btn-sub-timer-reset bg-emerald-700 hover:bg-emerald-900 text-white text-[11px] px-2 py-1 rounded-lg active:scale-95" data-step="${t.stepIndex}" title="Réinitialiser">
-              ↺
-            </button>
-          </div>
-        `;
-
-        row.querySelector('.btn-sub-timer-toggle').addEventListener('click', () => {
-          toggleCookingTimer(t.stepIndex);
-        });
-        row.querySelector('.btn-sub-timer-reset').addEventListener('click', () => {
-          resetCookingTimer(t.stepIndex);
-        });
-
-        timersContainer.appendChild(row);
-      });
-    } else {
-      stickyBanner.classList.add('hidden');
-    }
-  }
-}
-
-function playTimerSound() {
-  try {
-    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    const osc = audioCtx.createOscillator();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(587.33, audioCtx.currentTime); // Ré
-    osc.connect(audioCtx.destination);
-    osc.start();
-    osc.stop(audioCtx.currentTime + 0.6);
-  } catch (e) {
-    console.log("Audio not allowed", e);
-  }
-}
-
-// WakeLock API (garde l'écran iPhone allumé)
-async function requestWakeLock() {
-  try {
-    if ('wakeLock' in navigator) {
-      state.wakeLock = await navigator.wakeLock.request('screen');
-      document.getElementById('wake-lock-label').textContent = 'Écran actif';
-    }
-  } catch (err) {
-    console.log('WakeLock non supporté ou refusé', err);
-  }
-}
-
-function releaseWakeLock() {
-  if (state.wakeLock) {
-    state.wakeLock.release().then(() => state.wakeLock = null);
-  }
-}
-
-// ==========================================
 // EXPORTS & PARTAGE FAMILLE
 // ==========================================
 
@@ -3316,55 +3010,8 @@ function setupEventListeners() {
     }
   });
 
-  // Mode Cuisine
-  document.getElementById('btn-close-cooking').addEventListener('click', () => {
-    document.getElementById('cooking-modal').classList.add('hidden');
-    resetCookingTimer();
-    releaseWakeLock();
-  });
-
-  // Navigation dans les étapes : conserve le minuteur en arrière-plan sans le remettre à zéro !
-  document.getElementById('btn-cooking-prev').addEventListener('click', () => {
-    if (state.cookingStepIndex > 0) {
-      state.cookingStepIndex--;
-      renderCookingStep();
-    }
-  });
-
-  document.getElementById('btn-cooking-next').addEventListener('click', () => {
-    const total = state.cookingRecipe.steps.length;
-    if (state.cookingStepIndex < total - 1) {
-      state.cookingStepIndex++;
-      renderCookingStep();
-    } else {
-      if (state.cookingRecipe && state.cookingRecipe.id) setNote(state.cookingRecipe.id, { cooked: Date.now() }, true);
-      document.getElementById('cooking-modal').classList.add('hidden');
-      resetAllCookingTimers();
-      releaseWakeLock();
-    }
-  });
-
-  // Glisser pour changer d'étape (gauche = suivante, droite = précédente ; jamais de fin de recette par un glissement)
-  const cookBody = document.getElementById('cooking-step-text').closest('.overflow-y-auto');
-  let cx = 0, cy = 0;
-  cookBody.addEventListener('touchstart', (e) => { cx = e.touches[0].clientX; cy = e.touches[0].clientY; }, { passive: true });
-  cookBody.addEventListener('touchend', (e) => {
-    const dx = e.changedTouches[0].clientX - cx, dy = e.changedTouches[0].clientY - cy;
-    if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6) return;
-    const total = state.cookingRecipe ? state.cookingRecipe.steps.length : 0;
-    if (dx < 0 && state.cookingStepIndex < total - 1) { state.cookingStepIndex++; renderCookingStep(); }
-    else if (dx > 0 && state.cookingStepIndex > 0) { state.cookingStepIndex--; renderCookingStep(); }
-  }, { passive: true });
-
-  // Contrôles du minuteur (dans l'étape)
-  const timerToggleBtn = document.getElementById('btn-timer-toggle');
-  if (timerToggleBtn) {
-    timerToggleBtn.addEventListener('click', () => toggleCookingTimer());
-  }
-  const timerResetBtn = document.getElementById('btn-timer-reset');
-  if (timerResetBtn) {
-    timerResetBtn.addEventListener('click', () => resetCookingTimer());
-  }
+  // Mode cuisine (boutons, glisser, minuteur) : cooking.js
+  setupCookingListeners();
 
   // Modals Fermetures
   document.getElementById('btn-close-select-meal').addEventListener('click', () => {
