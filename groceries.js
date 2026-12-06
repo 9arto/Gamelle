@@ -110,6 +110,7 @@ const UNIT_WEIGHTS = {
   "Cuisses de poulet fraîches": { piece: 250 },
   "Filets de poulet frais": { piece: 150, morceau: 150 },
   "Escalopes de dinde fraîches": { piece: 130 },
+  "Paupiettes de dinde": { piece: 150 },
   "Cuisses de canard confites": { piece: 250 },
   "Filet de porc français": { piece: 150 },
   "Veau français (sauté ou blanquette)": { piece: 150 },
@@ -255,6 +256,7 @@ const SPECIAL_PRODUCTS = [
   [/\bkit\b.*\bfajitas?\b/, "Kit pour fajitas (galettes & épices)", "piece", "epicerie"],
   [/\b(ravioli|ravioles?|tortellini)\b/, null, "g", "cremerie"],
   [/\b(puree\s+de\s+tomates?|sauce\s+tomate|passata)\b/, "Tomates concassées / Coulis", "g", "epicerie"],
+  [/\bpuree\s+de\s+carottes?\b/, "Purée de carottes surgelée", "g", "epicerie"],
   [/\bthon\b/, "Thon au naturel (boîte)", "g", "epicerie"],
   [/\bepices?\b.*\bcouscous\b|\bras\s+el\s+hanout\b/, "Épices à couscous (ras el hanout)", "c. à café", "epicerie"]
 ];
@@ -672,6 +674,10 @@ function normalizeIngredient(ing) {
     name = "Filets de poulet frais";
     unit = "g";
     rayon = "boucherie";
+  } else if (/\bpaupiettes?\b/.test(raw)) {
+    name = "Paupiettes de dinde";
+    unit = "piece";
+    rayon = "boucherie";
   } else if (/\bdinde\b/.test(raw)) {
     name = "Escalopes de dinde fraîches";
     unit = "g";
@@ -887,7 +893,7 @@ function computeGroceries() {
     const recipe = state.recipes.find(r => r.id === recipeId);
     if (!recipe) return;
 
-    const ratio = state.portions / (recipe.basePortions || 4);
+    const ratio = mealPortionsFor(recipeId) / (recipe.basePortions || 4);
 
     (recipe.ingredients || []).forEach(rawIng => {
       const norm = normalizeIngredient(rawIng);
@@ -977,4 +983,10 @@ function computeGroceries() {
     delete item.candidates;
     return item;
   });
+}
+
+// Portions d'un plat du menu : réglage propre au plat (fiche recette), sinon le nombre par défaut de l'en-tête (v80)
+function mealPortionsFor(recipeId) {
+  const n = state.mealPortions && state.mealPortions[recipeId];
+  return (Number.isInteger(n) && n >= 1 && n <= 12 && Array.isArray(state.plan) && state.plan.includes(recipeId)) ? n : state.portions;
 }
