@@ -1,0 +1,24 @@
+# Suivi — Gamelle & Panier
+
+**Version en ligne (`main`)** : v78 (fusionnée le 02/12/2026, PR #17) · **Branche de travail** : à jour avec main · Tests : `npm test` (118, dont 18 e2e) + `npm run test:webkit`.
+
+## Fait
+- 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
+- 02/12/2026 : reprise en local sur le Mac (clone, `gh` connecté, Playwright installé).
+- 02/12/2026 : **v74** — fin de minuteur en plein écran orange, sonnerie répétée jusqu'à « C'est noté », « + 1 min », décompte sur l'heure réelle.
+- 02/12/2026 : mémoire du projet réorganisée (`CLAUDE.md` court + `docs/`).
+- 02/12/2026 : tests de navigateur aussi sous **WebKit** (17/17 OK ; 3 corrections dans les tests eux-mêmes, aucun bug Safari trouvé dans l'appli).
+
+- 02/12/2026 : **v75** — minuteurs nommés (1 027 noms), durcissements de sécurité, audits `docs/DETTE_TECHNIQUE.md` et `docs/ACCESSIBILITE.md`.
+- 02/12/2026 : **v76** — mode cuisine : en-tête photo, « Étape N/T » dans Précédent, bouton « Écran allumé » supprimé.
+- 02/12/2026 : **v77** — photos du catalogue hébergées dans le dépôt (WebP, 24 Mo), cache séparé catalogue/photos, mode cuisine sorti dans `cooking.js`.
+- 06/12/2026 : **v79** — « 7 repas » avec des repas gardés : 7 **nouveaux** repas en plus des repas gardés (avant : complétait jusqu'à 7 au total, donc 5 nouveaux si 2 gardés). Branche de travail, pas encore fusionnée.
+- 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
+
+## En attente d'une décision de l'utilisateur
+- Accessibilité : vert de la marque plus foncé (`#059669` → `#047857`) et gris plus lisibles → maquette à valider.
+- Dette restante (voir `docs/DETTE_TECHNIQUE.md`) : test « version CHANGELOG = VERSION », revue des `innerHTML`, suite du découpage de `app.js`.
+
+## À faire / à vérifier
+- Sur un vrai iPhone après fusion : son de l'alarme (y compris bouton silencieux), caméra du scanner, ticket papier photographié.
+- Calories officielles Ciqual (base Anses injoignable depuis l'environnement de dev ; valeurs actuelles = estimations).
