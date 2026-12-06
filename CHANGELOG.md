@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 06/12/2026 — v74 : « 7 repas » avec des repas gardés
+- Quand on garde des repas (déjà achetés) puis qu'on génère, l'app crée maintenant **7 nouveaux repas en plus** des repas gardés (avant : elle complétait seulement jusqu'à 7 au total, donc 5 nouveaux repas si 2 étaient gardés). Les repas gardés restent intacts, en tête du menu, et ne comptent pas dans le budget.
+
 ## 27/11/2026 — v73 : Réglages plus sobres
 - Textes explicatifs retirés du bloc foyer (le voyant « En direct » et la dernière synchro suffisent).
 

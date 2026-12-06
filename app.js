@@ -807,52 +807,37 @@ async function applyPendingShare() {
 // ==========================================
 function generateBalancedWeek(forceAll = false, filtersArg) {
   const filters = filtersArg || state.genFilters || {};
-  const targetCount = 7;
+  const targetCount = 7; // nombre de NOUVEAUX repas générés
   const lockedIndices = (!forceAll && Array.isArray(state.lockedSlots)) ? state.lockedSlots : [];
 
-  // Si tous les plats sont verrouillés, avertir l'utilisateur
-  if (lockedIndices.length >= targetCount && state.plan.length >= targetCount) {
-    showToast('Tous vos repas sont gardés : retirez-en un pour renouveler le menu');
-    return;
-  }
-
-  // Plats verrouillés à préserver
-  const lockedRecipeIds = new Set();
-  const newPlan = [];
-  for (let i = 0; i < targetCount; i++) {
-    if (lockedIndices.includes(i) && state.plan[i]) {
-      newPlan[i] = state.plan[i];
-      lockedRecipeIds.add(state.plan[i]);
-    } else {
-      newPlan[i] = null;
-    }
-  }
+  // Repas gardés = déjà achetés : ils restent tels quels (à leur place) et NE comptent PAS dans les 7 nouveaux repas
+  const kept = [];            // [index d'origine, id]
+  lockedIndices.forEach(idx => { if (state.plan[idx]) kept.push([idx, state.plan[idx]]); });
+  const keptIds = kept.map(k => k[1]);
 
   // Tirage proportionnel à la place de chaque type de plat dans le catalogue (filtré), sans doublon
-  const need = newPlan.filter(x => x === null).length;
   const pickOpts = {
-    recipes: state.recipes, count: need, filters, excludeIds: [...lockedRecipeIds],
+    recipes: state.recipes, count: targetCount, filters, excludeIds: keptIds,
     favorites: state.favorites, notes: state.notes, mood: state.weatherMood
   };
   const budgetMax = Number(filters.budgetMax) || 0;
-  if (budgetMax > 0) { // « 7 repas à moins de X € » : on remplace les plats les plus chers
+  if (budgetMax > 0) { // « 7 repas à moins de X € » : on remplace les plats les plus chers (les repas gardés, déjà achetés, ne comptent pas)
     pickOpts.budget = budgetMax; pickOpts.costOf = recipeMealCost;
-    pickOpts.fixedCost = [...lockedRecipeIds].reduce((sum, id) => { const r = state.recipes.find(x => x.id === id); return sum + (r ? recipeMealCost(r) : 0); }, 0);
   }
   const res = GL.pickMenu(pickOpts);
   state._budgetMsg = budgetMax > 0 && res.cost != null
-    ? (res.withinBudget ? `Menu à ≈ ${euro(res.cost + (pickOpts.fixedCost || 0))} (budget ${euro(budgetMax)})` : `Impossible sous ${euro(budgetMax)} avec ces filtres : ≈ ${euro(res.cost + (pickOpts.fixedCost || 0))} (les moins chers choisis)`)
+    ? (res.withinBudget ? `Menu à ≈ ${euro(res.cost)} (budget ${euro(budgetMax)})` : `Impossible sous ${euro(budgetMax)} avec ces filtres : ≈ ${euro(res.cost)} (les moins chers choisis)`)
     : null;
-  if (res.ids.length === 0 && need > 0) {
+  if (res.ids.length === 0) {
     showToast('Aucun plat ne correspond à ces filtres');
     return;
   }
-  let k = 0;
-  for (let i = 0; i < targetCount; i++) if (newPlan[i] === null) newPlan[i] = res.ids[k++] || null;
-  if (res.ids.length < need) showToast(`Seulement ${res.ids.length} plat${res.ids.length > 1 ? 's' : ''} correspond${res.ids.length > 1 ? 'ent' : ''} à vos filtres`);
+  if (res.ids.length < targetCount) showToast(`Seulement ${res.ids.length} plat${res.ids.length > 1 ? 's' : ''} correspond${res.ids.length > 1 ? 'ent' : ''} à vos filtres`);
 
-  state.plan = newPlan.filter(Boolean);
-  state.lockedSlots = state.lockedSlots.filter(idx => idx < state.plan.length);
+  // Nouveau menu : les repas gardés d'abord (leur ordre d'origine), puis les nouveaux repas
+  kept.sort((a, b) => a[0] - b[0]);
+  state.plan = [...keptIds, ...res.ids];
+  state.lockedSlots = keptIds.map((_, i) => i);
   state.checkedGroceries = {};
   saveToLocalStorage();
   renderAll();
