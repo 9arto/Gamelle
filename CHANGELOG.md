@@ -2,6 +2,15 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 06/12/2026 — v80 : portions par plat, fiche à glisser, 51 nouvelles recettes
+- **Portions par plat** : les −/+ de la fiche d'un repas du menu ne changent plus que ce plat (avant : tous les plats). Liste de courses, prix, placard et mode cuisine suivent ; réglage gardé avec le menu, synchronisé avec le foyer et enregistré dans « Mes menus ». Le compteur du haut règle toujours tous les repas d'un coup (et efface les réglages par plat).
+- **Fiche recette** : se ferme en la glissant vers le bas.
+- **51 nouvelles recettes Jow** (443 au total) parmi les plus aimées et absentes du catalogue : 15 volaille, 15 viande, 15 végétariennes, 6 poisson. Quantités revues pour 4 portions, étapes nettoyées, minuteurs nommés, photos hébergées. Nouveaux produits reconnus en courses : paupiettes de dinde, purée de carottes surgelée ; valeurs nutritionnelles ajoutées (tortellini, gésiers, Kiri, tzatziki, skyr, tomme, frites, artichauts…).
+- Liste de courses : la laitue iceberg passe au rayon fruits & légumes (était en crèmerie).
+
+## 06/12/2026 — v79 : « 7 repas » avec des repas gardés
+- Quand on garde des repas (déjà achetés) puis qu'on génère, l'app crée maintenant **7 nouveaux repas en plus** des repas gardés (avant : elle complétait seulement jusqu'à 7 au total, donc 5 nouveaux repas si 2 étaient gardés). Les repas gardés restent intacts, en tête du menu **dans leur ordre d'origine** (même si on les a gardés dans le désordre), et ne comptent pas dans le budget.
+
 ## 02/12/2026 — v78 : photos détourées
 - Listes Recettes et Planning : plus de carré gris derrière les photos, l'assiette repose directement sur la carte (clair et sombre).
 - Fiche recette et mode cuisine : la photo (toujours zoomée) est posée sur un fond **blanc en clair, noir en sombre** au lieu de bleu nuit ; dégradé seulement en bas pour le titre ; boutons ♡ et ✕ gris foncé pour rester visibles. Mode cuisine : fond bleu nuit conservé si la photo ne charge pas.

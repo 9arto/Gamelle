@@ -1,7 +1,7 @@
 # Gamelle & Panier — référence de l'application
 
 > Document de base : **ce que fait l'application, comment elle le fait, et ce qu'il faut vérifier** avant chaque mise en ligne.
-> À tenir à jour à chaque évolution (voir §12 « Règles de travail »). Dernière mise à jour : 25/11/2026 — service worker **v73**.
+> À tenir à jour à chaque évolution (voir §12 « Règles de travail »). Dernière mise à jour : 25/11/2026 — service worker **v74**.
 
 ---
 
@@ -35,7 +35,7 @@ Principes de conception (à ne pas casser) :
 | Stockage | `localStorage` (voir §6). Tout est validé/nettoyé à la lecture (`sanitize*`). |
 | Synchro foyer | Service public **ntfy.sh** (un « topic » par code foyer). Voir §6. |
 | Hors-ligne | `sw.js` : fichiers de l'app en cache (mise à jour discrète), pages réseau d'abord ; catalogue `recipes.js` dans un cache à part (`gamelle-catalog-<empreinte>`) ; photos du catalogue mémorisées au fil des consultations (`gamelle-photos-v1`) ; photos externes des recettes maison (250 max). |
-| Mise à jour | Changer `VERSION` dans `sw.js` (actuellement `v77`) à **chaque** modification de `app.js`, `recipes.js`, `index.html` ou des CSS, sinon les téléphones gardent l'ancienne version. Une carte « Mise à jour » (Réglages) permet de vérifier/installer. |
+| Mise à jour | Changer `VERSION` dans `sw.js` (actuellement `v79`) à **chaque** modification de `app.js`, `recipes.js`, `index.html` ou des CSS, sinon les téléphones gardent l'ancienne version. Une carte « Mise à jour » (Réglages) permet de vérifier/installer. |
 | Tests | `npm test` (ou `node --test tests/`). Node ≥ 20, aucune dépendance. Voir §9. |
 
 Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Réglages** (id interne `tab-partager`). Le dernier onglet ouvert est mémorisé.
@@ -50,7 +50,7 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
 - **Météo (invisible)** : en lançant « 7 repas », l'app consulte la météo de la semaine (Open-Meteo, **gratuit, sans clé API**) et oriente le tirage : par temps froid ou pluvieux, plus de plats réconfortants (gratins, mijotés, soupes) ; par temps chaud, plus de plats frais (salades, bowls, grillades). **Aucun plat n'est exclu** et **rien n'est affiché** à l'écran. La position (arrondie à ≈ 10 km) est demandée une seule fois par le téléphone et reste uniquement sur l'appareil ; si elle est refusée, l'app ne la redemande jamais et le tirage reste inchangé.
 - **« 7 repas »** ouvre **« Composer mes 7 repas »** : filtres facultatifs **Saison** (🌸 ☀️ 🍁 ❄️, bouton « saison actuelle »), **Type** (volaille, viande, poisson, végétarien), **Style** (Street food, Italien, Asiatique, Orient & Indien, Tex-Mex, Terroir, Frais & bowls, Du quotidien), **Pratique** (pas cher, < 20 min, 1 seule poêle, mes favoris), **Régime** (sans porc, sans lactose) et **« J'ai dans le frigo »** (ingrédients à utiliser en priorité). Un compteur indique combien de plats correspondent ; les filtres sont mémorisés.
   - Tirage **proportionnel à la place de chaque type dans le catalogue** (tous les plats peuvent sortir), sans doublon, jamais plus de 3 plats du même type tant qu'il y a du choix ; les plats notés « 👎 Bof » et ceux cuisinés depuis moins de 21 jours sont évités, les « 👍 À refaire » favorisés.
-  - Les repas **gardés** sont conservés, seuls les autres sont renouvelés. Remet à zéro les cases cochées de la liste de courses.
+  - Les repas **gardés** (= déjà achetés) sont conservés **en plus** : « 7 repas » génère toujours **7 nouveaux repas** ; les repas gardés passent en tête du menu, intacts, et ne comptent pas dans les 7 ni dans le budget (ex. 2 gardés → 9 repas au total). Remet à zéro les cases cochées de la liste de courses.
 - **Planning vide** : écran d'accueil « Qu'est-ce qu'on mange ? » avec un grand bouton « Composer mes 7 repas » (et « Ou choisir dans les recettes »). Un menu volontairement vidé reste vide ; seul le tout premier lancement génère un menu d'exemple.
 - **Aperçu des repas** : une ligne de pastilles (photo + numéro) sous le compteur ; toucher une pastille fait défiler jusqu'au repas. Ambre = repas gardé, ✓ = cuisiné ces 3 derniers jours. Volontairement **sans jours ni semaines** (les courses peuvent couvrir plusieurs semaines).
 - **Carte du catalogue** : étiquette verte « Pas cher » sur la photo, puis sous le titre deux pastilles sur une ligne (temps — verte si 20 min ou moins —, prix par portion — verte si « Pas cher »).
@@ -58,14 +58,16 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
 - **Fiche recette** : sous la photo, deux pastilles sur une ligne (temps — verte si 20 min ou moins — et prix par portion — verte si « Pas cher ») ; **liste d'ingrédients unique**, sans titres de rayons, l'essentiel en haut : féculents → viandes/poissons/œufs → légumes et fruits → laitiers → autres → aromates (ail, herbes, citron) → épices, huiles, condiments en bas (`ingredientGroup`, testé sur tout le catalogue).
 - **Prix par repas** : chaque carte du catalogue (y compris dans les résultats de recherche) et la fiche de chaque recette affichent le prix par portion (« ≈ 2,40 €/portion », « ≈ 9,60 € »), **toujours**. Dans le menu, un repas « **gardé** » (= déjà acheté) n'affiche plus son prix et n'entre plus dans le total (« 7 repas sélectionnés · ≈ 54 € ») : une fois les courses faites, l'accueil est propre. Le coût d'une recette = tous ses ingrédients au prix de **vos tickets** quand ils sont connus, sinon au prix de référence (§7 quinquies), calculé en tâche de fond au démarrage.
 - **« Pas cher » réel** : un plat est « Pas cher » s'il coûte **2,20 € ou moins par portion** (environ un tiers du catalogue) ; le tag, le filtre et le tri « Moins cher d'abord » suivent ce calcul (les recettes maison gardent votre choix).
-- **Menu sous budget** : dans « Composer mes 7 repas », champ **« Budget des repas »** (ex. 60 €, pour vos portions) : les plats les plus chers sont remplacés par des alternatives moins chères (au hasard parmi les moins chères, donc varié) ; les repas gardés comptent dans le budget. Message : « Menu à ≈ 54 € (budget 60 €) » ou « Impossible sous 10 € avec ces filtres : ≈ 38 € (les moins chers choisis) ».
+- **Menu sous budget** : dans « Composer mes 7 repas », champ **« Budget des repas »** (ex. 60 €, pour vos portions) : les plats les plus chers sont remplacés par des alternatives moins chères (au hasard parmi les moins chères, donc varié) ; les repas gardés (déjà achetés) ne comptent pas dans le budget. Message : « Menu à ≈ 54 € (budget 60 €) » ou « Impossible sous 10 € avec ces filtres : ≈ 38 € (les moins chers choisis) ».
 - **Équilibre de vos N repas** (sous la liste des repas, dès 2 repas) : protéines et légumes/fruits moyens **par repas et par personne** face à des repères (25 g, 200 g), calories moyennes, répartition volaille/viande/poisson/végétarien, et alertes (« 3 repas pauvres en légumes »). Estimation d'après les ingrédients des recettes.
 - **« Garder / 🔓 »** sur un repas = « déjà à la maison » : le repas reste au menu mais **ses ingrédients sont exclus de la liste de courses**.
 - **« Changer »** : choisir un autre plat. **« ✕ »** retire le repas. **« + Ajouter un plat »**.
 - **Sauvegarder / Mes menus** : enregistre le menu en cours (nom, portions, plan, articles courants), 30 menus maximum ; ouverture/suppression.
 - **Un seul bouton principal : « 7 repas »**. Le menu **« … »** contient : Créer ma recette (studio), Finir mes restes, Sauvegarder ce menu, Mes menus (voir `docs/hierarchie-avant-apres.png`).
 - Toutes les actions destructrices proposent **« Annuler »** (bandeau en bas).
-- Compteur de portions en haut à droite : **−/+**, de 1 à 12 (4 par défaut) ; tout se recalcule (courses incluses).
+- Compteur de portions en haut à droite : **−/+**, de 1 à 12 (4 par défaut) ; tout se recalcule (courses incluses) Il fixe les portions **de tous les repas** (et efface les réglages par plat).
+- **Portions par plat** : les **−/+** de la fiche d'un repas du menu ne changent **que ce plat** (ex. 6 portions du mafé pour en garder, 4 pour le reste) ; liste de courses, prix du repas, placard et mode cuisine suivent. Le réglage est gardé avec le menu, synchronisé avec le foyer et enregistré dans « Mes menus » (`gamelle_meal_portions`) ; il disparaît quand le plat quitte le menu. Sur une recette **hors menu**, les −/+ servent juste à lire les quantités et ne changent rien ailleurs.
+- **Fiche recette** : se ferme aussi en la **glissant vers le bas** (depuis la photo, ou depuis le contenu quand on est tout en haut) ; un petit glissé la remet en place.
 
 ### 3.2 Courses (« Liste de courses »)
 - Liste **simplifiée** calculée à partir des repas non « gardés » (§7) : un produit = une ligne, quantités additionnées, classés en **6 rayons** : 🥬 Fruits & Légumes, 🥩 Boucherie, 🐟 Poissonnerie, 🧀 Fromagerie & Crèmerie, 🥫 Épicerie, 🛒 Articles courants (hors recettes).
@@ -166,8 +168,8 @@ Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Ré
 - Rayons : `fruits-legumes`, `boucherie`, `poissonnerie`, `cremerie`, `epicerie` (le rayon `courants` est réservé aux articles courants). **Le rayon final est recalculé par l'application** (voir §7) ; celui du fichier sert de secours pour un produit inconnu.
 - Unités reconnues : g, kg, ml, cl, l, c. à soupe, c. à café, pièce(s), gousse, botte/bouquet, brin, branche, tige, tête, tranche, pavé, œuf, pincée, poignée, quartier, pot, cube, boîte, paquet, cm, portion, sachet, morceau, bouteille.
 
-### 5.2 État du catalogue (25/11/2026)
-- **392 recettes** : 305 d'origine − 41 doublons fusionnés + **38** (lot 1) + **40** (lot 2) + **50** (lot 3) nouvelles « Top Jow ». Les lots 2 et 3 ne contiennent **aucun poisson ni fruit de mer** (donc pas de « terre et mer »). Liste complète, répartitions et calories : `CATALOGUE.md` (généré par `npm run docs`). (priorité donnée aux recettes Jow les plus « likées » : dans chaque groupe de doublons, la version la plus proche de la recette Jow d'origine a été gardée).
+### 5.2 État du catalogue (06/12/2026)
+- **443 recettes** : 305 d'origine − 41 doublons fusionnés + **38** (lot 1) + **40** (lot 2) + **50** (lot 3) + **51** (lot 4, v80) nouvelles « Top Jow ». Les lots 2 et 3 ne contiennent **aucun poisson ni fruit de mer** ; le lot 4 est réparti 15 volaille / 15 viande / 15 végé / 6 poisson. Liste complète, répartitions et calories : `CATALOGUE.md` (généré par `npm run docs`). (priorité donnée aux recettes Jow les plus « likées » : dans chaque groupe de doublons, la version la plus proche de la recette Jow d'origine a été gardée).
 - Répartition par saison (une recette peut compter dans 2–4 saisons) : voir le test « classement ». Chaque saison couvre au moins 25 % du catalogue.
 - Quantités des 38 nouvelles recettes recalculées pour 4 portions ; photos officielles Jow (`static.jow.fr`, 550×550).
 
@@ -241,7 +243,7 @@ Pour les **lots récents** (1 à 3) : en plus, chaque ingrédient est **cité da
 ## 6. Données, synchronisation, partage
 
 ### 6.1 Clés `localStorage` (ne jamais renommer sans migration)
-`gamelle_plan`, `gamelle_portions`, `gamelle_locked_slots`, `gamelle_checked`, `gamelle_staples`, `gamelle_favorites`, `gamelle_saved_menus`, `gamelle_custom_recipes`, `gamelle_notes`, `gamelle_gen_filters`, `gamelle_pantry`, `gamelle_pantry_needed`, `gamelle_spices`, `gamelle_stock_basics`, `gamelle_aisle_order`, `gamelle_off_cache`, `gamelle_notify`, `gamelle_member_name`, `gamelle_weather`, `gamelle_geo`, `gamelle_weather_off`, `gamelle_household_code`, `gamelle_last_sync`, `gamelle_device_id`, `gamelle_tab`, `gamelle_price_book`, `gamelle_pantry_expiry`, `gamelle_weekly_pack`, `gamelle_onboarded`, `gamelle_recent_searches`, plus le thème.
+`gamelle_plan`, `gamelle_portions`, `gamelle_locked_slots`, `gamelle_checked`, `gamelle_staples`, `gamelle_favorites`, `gamelle_saved_menus`, `gamelle_custom_recipes`, `gamelle_notes`, `gamelle_gen_filters`, `gamelle_pantry`, `gamelle_pantry_needed`, `gamelle_spices`, `gamelle_stock_basics`, `gamelle_aisle_order`, `gamelle_off_cache`, `gamelle_notify`, `gamelle_member_name`, `gamelle_weather`, `gamelle_geo`, `gamelle_weather_off`, `gamelle_household_code`, `gamelle_last_sync`, `gamelle_device_id`, `gamelle_tab`, `gamelle_price_book`, `gamelle_pantry_expiry`, `gamelle_weekly_pack`, `gamelle_onboarded`, `gamelle_recent_searches`, `gamelle_meal_portions`, plus le thème.
 
 ### 6.2 Synchronisation « foyer »
 - Chaque appareil publie son état complet (portions, plan, repas gardés, articles courants, cases cochées, recettes maison, menus enregistrés, favoris, placard, niveau d'épices, ordre des rayons, avis) sur `https://ntfy.sh/gamelle_foyer_<CODE>`, **400 ms après** chaque modification, et écoute le flux en direct (SSE) + une lecture au démarrage.

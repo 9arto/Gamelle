@@ -118,6 +118,33 @@ function sanitizeChecked(map) {
   }
   return out;
 }
+// Portions par plat du menu : { idRecette: 1..12 } (v80)
+function sanitizeMealPortions(obj) {
+  const out = {};
+  if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return out;
+  Object.keys(obj).slice(0, 60).forEach(k => {
+    const id = cleanStr(k, 120), n = Number(obj[k]);
+    if (id && Number.isInteger(n) && n >= 1 && n <= 12) out[id] = n;
+  });
+  return out;
+}
+// Portions affichées sur la fiche (et le mode cuisine) : celles du plat s'il est au menu ; sinon un réglage d'affichage, non enregistré
+function detailPortionsFor(recipeId) {
+  if (Array.isArray(state.plan) && state.plan.includes(recipeId)) return mealPortionsFor(recipeId);
+  return state.detailPortions && state.detailPortions.id === recipeId ? state.detailPortions.n : state.portions;
+}
+function setDetailPortions(recipeId, n) {
+  n = Math.min(12, Math.max(1, n));
+  if (Array.isArray(state.plan) && state.plan.includes(recipeId)) {
+    state.mealPortions = { ...(state.mealPortions || {}) };
+    if (n === state.portions) delete state.mealPortions[recipeId]; else state.mealPortions[recipeId] = n;
+    saveToLocalStorage();
+  } else {
+    state.detailPortions = { id: recipeId, n };
+  }
+  renderAll();
+}
+
 function sanitizeSavedMenus(list) {
   if (!Array.isArray(list)) return [];
   return list.slice(0, 30).map(m => {
@@ -128,6 +155,7 @@ function sanitizeSavedMenus(list) {
       name: cleanStr(m.name, 80) || 'Menu',
       date: cleanStr(m.date, 40),
       portions: Math.round(cleanNum(m.portions, 1, 12, 4)),
+      mealPortions: sanitizeMealPortions(m.mealPortions),
       plan: sanitizePlan(planSrc),
       staples: sanitizeStaples(m.staples)
     };
@@ -445,6 +473,48 @@ function updateScrollLock() {
   }) || !!document.querySelector('.dlg-backdrop');
   document.body.classList.toggle('scroll-locked', anyOpen);
 }
+// Fenêtre « tiroir » : la tirer vers le bas la ferme, comme sur iOS (v80). Depuis l'en-tête, ou depuis le contenu
+// quand il est déjà tout en haut ; sinon le glissé fait défiler normalement. Seuil : 110 px, ou un geste rapide.
+function enableSwipeToClose(modalId, closeBtnId) {
+  const modal = document.getElementById(modalId);
+  const sheet = modal && modal.firstElementChild;
+  if (!sheet) return;
+  const scroller = sheet.querySelector('.overflow-y-auto');
+  let y0 = 0, t0 = 0, dy = 0, active = false, dragging = false;
+  sheet.addEventListener('touchstart', (e) => {
+    dragging = false; dy = 0;
+    if (e.touches.length !== 1 || e.target.closest('button, input, select, textarea, a')) { active = false; return; }
+    active = !(scroller && scroller.contains(e.target)) || scroller.scrollTop <= 0;
+    y0 = e.touches[0].clientY; t0 = Date.now();
+  }, { passive: true });
+  sheet.addEventListener('touchmove', (e) => {
+    if (!active) return;
+    dy = e.touches[0].clientY - y0;
+    if (!dragging) {
+      if (dy < -6) { active = false; return; } // vers le haut : défilement normal
+      if (dy < 8) return;
+      dragging = true; sheet.style.transition = 'none';
+    }
+    if (e.cancelable) e.preventDefault();
+    sheet.style.transform = `translateY(${Math.max(0, dy)}px)`;
+  }, { passive: false });
+  const end = () => {
+    if (!dragging) { active = false; return; }
+    active = dragging = false;
+    const fast = dy / Math.max(1, Date.now() - t0) > 0.6;
+    sheet.style.transition = 'transform .2s ease-out';
+    if (dy > 110 || (fast && dy > 40)) {
+      sheet.style.transform = 'translateY(100%)';
+      setTimeout(() => { document.getElementById(closeBtnId).click(); sheet.style.transition = ''; sheet.style.transform = ''; }, 190);
+    } else {
+      sheet.style.transform = '';
+      setTimeout(() => { sheet.style.transition = ''; }, 210);
+    }
+  };
+  sheet.addEventListener('touchend', end);
+  sheet.addEventListener('touchcancel', end);
+}
+
 function initModalBehaviour() {
   const closeButtons = {
     'custom-recipe-modal': 'btn-close-custom-recipe',
@@ -490,6 +560,7 @@ function takeSnapshot() {
   return JSON.stringify({
     plan: state.plan,
     lockedSlots: state.lockedSlots,
+    mealPortions: state.mealPortions,
     checkedGroceries: state.checkedGroceries,
     staples: state.staples,
     pantry: state.pantry,
@@ -501,6 +572,7 @@ function restoreSnapshot(snapshot) {
     const s = JSON.parse(snapshot);
     state.plan = sanitizePlan(s.plan);
     state.lockedSlots = sanitizeSlots(s.lockedSlots);
+    state.mealPortions = sanitizeMealPortions(s.mealPortions);
     state.checkedGroceries = sanitizeChecked(s.checkedGroceries);
     state.staples = sanitizeStaples(s.staples);
     state.pantry = sanitizeStringList(s.pantry, 400, 120);
@@ -531,6 +603,8 @@ let state = {
   portions: 4, // 2 dîners + 2 gamelles par défaut
   recipes: [],
   plan: [], // liste ordonnée d'identifiants de recettes choisies (sans restriction de jour ni de nombre)
+  mealPortions: {}, // { idRecette: n } portions propres à un plat du menu (sinon state.portions) — v80
+  detailPortions: null, // { id, n } portions choisies sur la fiche d'un plat hors menu (affichage seulement)
   lockedSlots: [], // [slotIndex, ...] indices des plats verrouillés/gardés (non cuisinés)
   savedMenus: [], // [ { id, name, date, portions, plan, staples } ]
   staples: [], // Produits courants hors-recettes [ { id, name, checked } ]
@@ -660,6 +734,7 @@ function loadFromLocalStorage() {
 
   const savedPortions = parseInt(safeGetItem('gamelle_portions'), 10);
   if (Number.isFinite(savedPortions)) state.portions = Math.min(12, Math.max(1, savedPortions));
+  state.mealPortions = sanitizeMealPortions(readJSON('gamelle_meal_portions', {}));
 
   // Plats gardés (chargés avant toute génération de menu)
   state.lockedSlots = sanitizeSlots(readJSON('gamelle_locked_slots', []));
@@ -705,6 +780,9 @@ function loadFromLocalStorage() {
 // Écrit tout l'état local (sans diffuser) — utilisé aussi quand on applique une synchro reçue ou une restauration
 function persistLocal() {
   safeSetItem('gamelle_portions', state.portions);
+  // Réglages de portions : seulement pour les plats encore au menu
+  state.mealPortions = Object.fromEntries(Object.entries(sanitizeMealPortions(state.mealPortions)).filter(([id]) => (state.plan || []).includes(id)));
+  safeSetItem('gamelle_meal_portions', JSON.stringify(state.mealPortions));
   safeSetItem('gamelle_plan', JSON.stringify(state.plan));
   safeSetItem('gamelle_saved_menus', JSON.stringify(state.savedMenus));
   safeSetItem('gamelle_staples', JSON.stringify(state.staples));
@@ -786,6 +864,7 @@ async function applyPendingShare() {
       state.lockedSlots = [];
       state.checkedGroceries = {};
       state.portions = share.menu.portions;
+      state.mealPortions = {};
       if (share.menu.staples) state.staples = share.menu.staples;
       saveToLocalStorage();
       renderAll();
@@ -811,52 +890,37 @@ async function applyPendingShare() {
 // ==========================================
 function generateBalancedWeek(forceAll = false, filtersArg) {
   const filters = filtersArg || state.genFilters || {};
-  const targetCount = 7;
+  const targetCount = 7; // nombre de NOUVEAUX repas générés
   const lockedIndices = (!forceAll && Array.isArray(state.lockedSlots)) ? state.lockedSlots : [];
 
-  // Si tous les plats sont verrouillés, avertir l'utilisateur
-  if (lockedIndices.length >= targetCount && state.plan.length >= targetCount) {
-    showToast('Tous vos repas sont gardés : retirez-en un pour renouveler le menu');
-    return;
-  }
-
-  // Plats verrouillés à préserver
-  const lockedRecipeIds = new Set();
-  const newPlan = [];
-  for (let i = 0; i < targetCount; i++) {
-    if (lockedIndices.includes(i) && state.plan[i]) {
-      newPlan[i] = state.plan[i];
-      lockedRecipeIds.add(state.plan[i]);
-    } else {
-      newPlan[i] = null;
-    }
-  }
+  // Repas gardés = déjà achetés : ils restent tels quels (à leur place) et NE comptent PAS dans les 7 nouveaux repas
+  const kept = [];            // [index d'origine, id]
+  lockedIndices.forEach(idx => { if (state.plan[idx] && !kept.some(k => k[1] === state.plan[idx])) kept.push([idx, state.plan[idx]]); });
+  kept.sort((a, b) => a[0] - b[0]); // ordre du menu, quel que soit l'ordre où on les a gardés
+  const keptIds = kept.map(k => k[1]);
 
   // Tirage proportionnel à la place de chaque type de plat dans le catalogue (filtré), sans doublon
-  const need = newPlan.filter(x => x === null).length;
   const pickOpts = {
-    recipes: state.recipes, count: need, filters, excludeIds: [...lockedRecipeIds],
+    recipes: state.recipes, count: targetCount, filters, excludeIds: keptIds,
     favorites: state.favorites, notes: state.notes, mood: state.weatherMood
   };
   const budgetMax = Number(filters.budgetMax) || 0;
-  if (budgetMax > 0) { // « 7 repas à moins de X € » : on remplace les plats les plus chers
+  if (budgetMax > 0) { // « 7 repas à moins de X € » : on remplace les plats les plus chers (les repas gardés, déjà achetés, ne comptent pas)
     pickOpts.budget = budgetMax; pickOpts.costOf = recipeMealCost;
-    pickOpts.fixedCost = [...lockedRecipeIds].reduce((sum, id) => { const r = state.recipes.find(x => x.id === id); return sum + (r ? recipeMealCost(r) : 0); }, 0);
   }
   const res = GL.pickMenu(pickOpts);
   state._budgetMsg = budgetMax > 0 && res.cost != null
-    ? (res.withinBudget ? `Menu à ≈ ${euro(res.cost + (pickOpts.fixedCost || 0))} (budget ${euro(budgetMax)})` : `Impossible sous ${euro(budgetMax)} avec ces filtres : ≈ ${euro(res.cost + (pickOpts.fixedCost || 0))} (les moins chers choisis)`)
+    ? (res.withinBudget ? `Menu à ≈ ${euro(res.cost)} (budget ${euro(budgetMax)})` : `Impossible sous ${euro(budgetMax)} avec ces filtres : ≈ ${euro(res.cost)} (les moins chers choisis)`)
     : null;
-  if (res.ids.length === 0 && need > 0) {
+  if (res.ids.length === 0) {
     showToast('Aucun plat ne correspond à ces filtres');
     return;
   }
-  let k = 0;
-  for (let i = 0; i < targetCount; i++) if (newPlan[i] === null) newPlan[i] = res.ids[k++] || null;
-  if (res.ids.length < need) showToast(`Seulement ${res.ids.length} plat${res.ids.length > 1 ? 's' : ''} correspond${res.ids.length > 1 ? 'ent' : ''} à vos filtres`);
+  if (res.ids.length < targetCount) showToast(`Seulement ${res.ids.length} plat${res.ids.length > 1 ? 's' : ''} correspond${res.ids.length > 1 ? 'ent' : ''} à vos filtres`);
 
-  state.plan = newPlan.filter(Boolean);
-  state.lockedSlots = state.lockedSlots.filter(idx => idx < state.plan.length);
+  // Nouveau menu : les repas gardés d'abord (leur ordre d'origine), puis les nouveaux repas
+  state.plan = [...keptIds, ...res.ids];
+  state.lockedSlots = keptIds.map((_, i) => i);
   state.checkedGroceries = {};
   saveToLocalStorage();
   renderAll();
@@ -925,6 +989,7 @@ async function saveCurrentMenu() {
     name: cleanStr(name, 80),
     date: new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }),
     portions: state.portions,
+    mealPortions: { ...(state.mealPortions || {}) },
     plan: Array.isArray(state.plan) ? [...state.plan] : Object.values(state.plan),
     staples: [...state.staples]
   };
@@ -1008,6 +1073,7 @@ function renderSavedMenusList() {
       state.plan = Array.isArray(menu.plan) ? [...menu.plan] : Object.values(menu.plan || {}).filter(Boolean);
       state.lockedSlots = [];
       state.portions = menu.portions || state.portions;
+      state.mealPortions = sanitizeMealPortions(menu.mealPortions);
       if (menu.staples && Array.isArray(menu.staples)) state.staples = [...menu.staples];
       saveToLocalStorage();
       renderAll();
@@ -1249,7 +1315,7 @@ function renderNotesRow() {
 // Stock dégressif : ce que la recette consomme est retiré des quantités du placard ; un article épuisé repasse dans les courses
 function consumeStockForRecipe(recipe) {
   if (!recipe || !Object.keys(state.pantryStock || {}).length) return [];
-  const ratio = state.portions / (recipe.basePortions || 4);
+  const ratio = mealPortionsFor(recipe.id) / (recipe.basePortions || 4);
   const used = (recipe.ingredients || []).map(ing => {
     const n = normalizeIngredient(ing);
     const u = canonicalUnit(ing.unit), q = (Number(ing.quantity) || 0) * ratio;
@@ -1816,10 +1882,10 @@ function renderAll() {
   // Idem pour le mode cuisine
   const cookingModal = document.getElementById('cooking-modal');
   if (cookingModal && !cookingModal.classList.contains('hidden') && state.cookingRecipe) {
-    const cookSig = `${state.cookingRecipe.id}|${state.cookingStepIndex}|${state.portions}`;
+    const cookSig = `${state.cookingRecipe.id}|${state.cookingStepIndex}|${detailPortionsFor(state.cookingRecipe.id)}`;
     if (cookSig !== state._cookingSig) {
       state._cookingSig = cookSig;
-      document.getElementById('cooking-recipe-portions').textContent = `🥘 ${state.portions} portions`;
+      document.getElementById('cooking-recipe-portions').textContent = `🥘 ${detailPortionsFor(state.cookingRecipe.id)} portions`;
       renderCookingStep();
     }
   }
@@ -2555,7 +2621,7 @@ function updateDetailFavIcon() {
 function detailSignature(recipeId) {
   const r = state.recipes.find(x => x.id === recipeId);
   if (!r) return '';
-  return JSON.stringify([recipeId, state.portions, r.title, r.image, r.tag, r.timeMinutes, r.season, r.isBudget, r.basePortions, r.ingredients, r.steps]);
+  return JSON.stringify([recipeId, detailPortionsFor(recipeId), r.title, r.image, r.tag, r.timeMinutes, r.season, r.isBudget, r.basePortions, r.ingredients, r.steps]);
 }
 
 function openRecipeDetail(recipeId) {
@@ -2563,6 +2629,7 @@ function openRecipeDetail(recipeId) {
   const recipe = state.recipes.find(r => r.id === recipeId);
   if (!recipe) return;
 
+  if (!state.detailPortions || state.detailPortions.id !== recipeId) state.detailPortions = null;
   state.activeDetailRecipeId = recipeId;
   updateDetailFavIcon();
   const modal = document.getElementById('recipe-detail-modal');
@@ -2593,10 +2660,11 @@ function openRecipeDetail(recipeId) {
     budgetBadge.classList.add('hidden');
   }
 
-  document.getElementById('detail-recipe-portions').textContent = `${state.portions} portion${state.portions > 1 ? 's' : ''}`;
+  const dp = detailPortionsFor(recipeId);
+  document.getElementById('detail-recipe-portions').textContent = `${dp} portion${dp > 1 ? 's' : ''}`;
 
   // Rendu des ingrédients par rayon Grand Frais
-  const ratio = state.portions / (recipe.basePortions || 4);
+  const ratio = dp / (recipe.basePortions || 4);
   const ingsList = document.getElementById('detail-ingredients-list');
   ingsList.innerHTML = '';
   document.getElementById('detail-ingredients-count').textContent = `${recipe.ingredients.length} articles`;
@@ -2828,9 +2896,11 @@ function setupEventListeners() {
   });
 
   // Réglage des portions (+ / -) dans l'en-tête (pas de 1 portion, de 1 à 12)
+  // Le nombre de l'en-tête s'applique à TOUS les plats : les réglages par plat sont effacés (v80)
   document.getElementById('btn-portion-minus').addEventListener('click', () => {
     if (state.portions > 1) {
       state.portions -= 1;
+      state.mealPortions = {};
       saveToLocalStorage();
       renderAll();
     }
@@ -2839,6 +2909,7 @@ function setupEventListeners() {
   document.getElementById('btn-portion-plus').addEventListener('click', () => {
     if (state.portions < 12) {
       state.portions += 1;
+      state.mealPortions = {};
       saveToLocalStorage();
       renderAll();
     }
@@ -2849,11 +2920,8 @@ function setupEventListeners() {
   if (btnDetailMinus) {
     btnDetailMinus.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (state.portions > 1) {
-        state.portions -= 1;
-        saveToLocalStorage();
-        renderAll();
-      }
+      const id = state.activeDetailRecipeId;
+      if (id) setDetailPortions(id, detailPortionsFor(id) - 1); // ce plat seulement (v80)
     });
   }
 
@@ -2861,11 +2929,8 @@ function setupEventListeners() {
   if (btnDetailPlus) {
     btnDetailPlus.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (state.portions < 12) {
-        state.portions += 1;
-        saveToLocalStorage();
-        renderAll();
-      }
+      const id = state.activeDetailRecipeId;
+      if (id) setDetailPortions(id, detailPortionsFor(id) + 1); // ce plat seulement (v80)
     });
   }
 
@@ -3010,6 +3075,7 @@ function setupEventListeners() {
   document.getElementById('btn-close-detail').addEventListener('click', () => {
     document.getElementById('recipe-detail-modal').classList.add('hidden');
   });
+  enableSwipeToClose('recipe-detail-modal', 'btn-close-detail');
 
   document.getElementById('btn-detail-add-to-plan').addEventListener('click', () => {
     if (state.activeDetailRecipeId) {

@@ -13,8 +13,13 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
 
 - **Minuteurs nommés d'après l'action** (« Cuisson du riz »), noms stockés dans le catalogue (`timerLabel`) plutôt que devinés à l'usage : fiabilité — 02/12/2026 (v75).
+- **Portions par plat (v80)** : la fiche d'un plat du menu ne change que ce plat (courses et coût suivent) ; le « N parts » de l'en-tête = défaut pour tous et efface les réglages par plat ; plat hors menu = affichage seulement — 06/12/2026.
+- **Lot 4 de recettes Jow (~50, v80)** : répartition équilibrée volaille / viande / végé, **un peu** de poisson autorisé (les lots 2-3 n'en avaient pas) — 06/12/2026.
 - **Photos détourées (v78)** : fond transparent dans les listes (option B, préférée au blanc/noir qui faisait un carré noir en sombre) ; en-têtes fiche + mode cuisine sur fond blanc (clair) / noir (sombre), photo zoomée conservée (l'assiette entière a été refusée) — 02/12/2026.
 - **Mode cuisine : en-tête photo (option A)** préférée à un en-tête clair ou compact ; compteur d'étapes dans « Précédent » ; plus de bouton « Écran allumé » (maintien automatique) — 02/12/2026 (v76).
+
+## Menu
+- **« 7 repas » génère toujours 7 nouveaux repas ; les repas gardés (déjà achetés) s'ajoutent**, restent intacts en tête du menu et ne comptent ni dans les 7 ni dans le budget — 06/12/2026 (v79). Raison : « gardé » = « déjà acheté » ; avec 2 gardés, l'ancien comportement ne donnait que 5 nouveaux repas.
 
 ## Technique
 - **Site statique sur GitHub Pages, sans serveur ni dépendance npm** : gratuit, sans maintenance — dès l'origine.

@@ -28,7 +28,7 @@ function startCookingMode(recipeId) {
   }
   document.getElementById('cooking-recipe-tag').textContent = recipe.tag;
   document.getElementById('cooking-recipe-time').textContent = `⏱️ ${recipe.timeMinutes} min`;
-  document.getElementById('cooking-recipe-portions').textContent = `🥘 ${state.portions} portions`;
+  document.getElementById('cooking-recipe-portions').textContent = `🥘 ${detailPortionsFor(recipe.id)} portions`;
 
   renderCookingStep();
   document.getElementById('cooking-modal').classList.remove('hidden');
@@ -53,7 +53,7 @@ function renderCookingStep() {
 
   if (step.ingredients && step.ingredients.length > 0) {
     ingBox.classList.remove('hidden');
-    const ratio = (state.portions || 4) / (recipe.basePortions || 4);
+    const ratio = (detailPortionsFor(recipe.id) || 4) / (recipe.basePortions || 4);
     step.ingredients.forEach(ingName => {
       const badge = document.createElement('span');
       badge.className = 'text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-lg';
