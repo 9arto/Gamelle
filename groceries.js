@@ -887,7 +887,7 @@ function computeGroceries() {
     const recipe = state.recipes.find(r => r.id === recipeId);
     if (!recipe) return;
 
-    const ratio = state.portions / (recipe.basePortions || 4);
+    const ratio = mealPortionsFor(recipeId) / (recipe.basePortions || 4);
 
     (recipe.ingredients || []).forEach(rawIng => {
       const norm = normalizeIngredient(rawIng);
@@ -977,4 +977,10 @@ function computeGroceries() {
     delete item.candidates;
     return item;
   });
+}
+
+// Portions d'un plat du menu : réglage propre au plat (fiche recette), sinon le nombre par défaut de l'en-tête (v80)
+function mealPortionsFor(recipeId) {
+  const n = state.mealPortions && state.mealPortions[recipeId];
+  return (Number.isInteger(n) && n >= 1 && n <= 12 && Array.isArray(state.plan) && state.plan.includes(recipeId)) ? n : state.portions;
 }

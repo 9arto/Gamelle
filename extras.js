@@ -14,16 +14,16 @@ function bumpCosts() { Object.keys(costCache).forEach(k => delete costCache[k]);
 // Coût d'une recette pour 4 portions, tous les ingrédients achetés (le placard n'est pas déduit : c'est le prix du repas)
 function recipeCost4(r) {
   if (costCache[r.id] != null) return costCache[r.id];
-  const keep = { plan: state.plan, locked: state.lockedSlots, portions: state.portions };
+  const keep = { plan: state.plan, locked: state.lockedSlots, portions: state.portions, meal: state.mealPortions };
   let items;
-  try { state.plan = [r.id]; state.lockedSlots = []; state.portions = 4; items = computeGroceries(); }
-  finally { state.plan = keep.plan; state.lockedSlots = keep.locked; state.portions = keep.portions; }
+  try { state.plan = [r.id]; state.lockedSlots = []; state.portions = 4; state.mealPortions = {}; items = computeGroceries(); }
+  finally { state.plan = keep.plan; state.lockedSlots = keep.locked; state.portions = keep.portions; state.mealPortions = keep.meal; }
   const factor = GL.priceFactor(state.trips);
   costCache[r.id] = GL.estimateBudget(items, factor, (i) => GR.learnedPrice(i, state.priceBook)).total;
   return costCache[r.id];
 }
 const recipePP = (r) => recipeCost4(r) / 4;
-const recipeMealCost = (r) => recipePP(r) * state.portions;
+const recipeMealCost = (r) => recipePP(r) * mealPortionsFor(r.id);
 
 let costJob = 0;
 // Calcule le coût de tout le catalogue par petits paquets (le téléphone reste fluide), puis met à jour « pas cher »
