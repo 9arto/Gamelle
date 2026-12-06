@@ -816,7 +816,8 @@ function generateBalancedWeek(forceAll = false, filtersArg) {
 
   // Repas gardés = déjà achetés : ils restent tels quels (à leur place) et NE comptent PAS dans les 7 nouveaux repas
   const kept = [];            // [index d'origine, id]
-  lockedIndices.forEach(idx => { if (state.plan[idx]) kept.push([idx, state.plan[idx]]); });
+  lockedIndices.forEach(idx => { if (state.plan[idx] && !kept.some(k => k[1] === state.plan[idx])) kept.push([idx, state.plan[idx]]); });
+  kept.sort((a, b) => a[0] - b[0]); // ordre du menu, quel que soit l'ordre où on les a gardés
   const keptIds = kept.map(k => k[1]);
 
   // Tirage proportionnel à la place de chaque type de plat dans le catalogue (filtré), sans doublon
@@ -839,7 +840,6 @@ function generateBalancedWeek(forceAll = false, filtersArg) {
   if (res.ids.length < targetCount) showToast(`Seulement ${res.ids.length} plat${res.ids.length > 1 ? 's' : ''} correspond${res.ids.length > 1 ? 'ent' : ''} à vos filtres`);
 
   // Nouveau menu : les repas gardés d'abord (leur ordre d'origine), puis les nouveaux repas
-  kept.sort((a, b) => a[0] - b[0]);
   state.plan = [...keptIds, ...res.ids];
   state.lockedSlots = keptIds.map((_, i) => i);
   state.checkedGroceries = {};
