@@ -32,3 +32,4 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Cache séparé pour le catalogue**, nommé d'après l'empreinte de `recipes.js` (vérifiée par un test) plutôt qu'un numéro à changer à la main : impossible d'oublier — 02/12/2026 (v77).
 - **Découpage de `app.js` progressif**, une zone à la fois quand on y touche (scripts classiques, sans outil de compilation) ; premier morceau : `cooking.js` — 02/12/2026 (v77).
 - **Mémoire du projet** : `CLAUDE.md` court + `docs/SUIVI|DECISIONS|REGLES|QUESTIONS.md` — 02/12/2026.
+- **Équilibre des repas sans les repas gardés (v81)** : comme pour le budget, seuls les nouveaux repas comptent — demandé le 06/12/2026.
