@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 06/12/2026 — v82 : nouveau son de fin de minuteur
+- Les 3 bips électroniques sont remplacés par une sonnerie **« marimba »** : 4 notes rondes qui montent (Sol-Si-Ré-Sol), plus agréable et toujours bien audible ; elle se répète toutes les 2 s comme avant, jusqu'à « C'est noté » (3 min max). Choisie parmi 3 propositions (carillon, sonnette, marimba).
+
 ## 06/12/2026 — v81 : équilibre sans les repas gardés
 - « Équilibre de vos N repas » ne compte plus que les repas **non gardés** (les nouveaux) : les repas gardés (déjà achetés) sont exclus des moyennes, de la répartition par type et des alertes, comme ils le sont déjà du budget. Le bloc s'affiche dès 2 repas non gardés.
 

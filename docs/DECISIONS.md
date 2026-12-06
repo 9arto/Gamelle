@@ -33,3 +33,4 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Découpage de `app.js` progressif**, une zone à la fois quand on y touche (scripts classiques, sans outil de compilation) ; premier morceau : `cooking.js` — 02/12/2026 (v77).
 - **Mémoire du projet** : `CLAUDE.md` court + `docs/SUIVI|DECISIONS|REGLES|QUESTIONS.md` — 02/12/2026.
 - **Équilibre des repas sans les repas gardés (v81)** : comme pour le budget, seuls les nouveaux repas comptent — demandé le 06/12/2026.
+- **Son de fin de minuteur = « marimba » (v82)** : choisi à l'écoute parmi carillon (trop doux en cuisine bruyante), sonnette et marimba — 06/12/2026.
