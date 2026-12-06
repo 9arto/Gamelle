@@ -828,7 +828,7 @@ test('« 7 repas » avec des repas gardés (déjà achetés) : ils restent, 7 NO
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
     const r = await page.evaluate(() => {
       state.plan = state.recipes.slice(0, 7).map((x) => x.id);
-      state.lockedSlots = [1, 4];
+      state.lockedSlots = [4, 1]; // gardés dans le désordre : ils reviennent dans l'ordre du menu
       const keptIds = [state.plan[1], state.plan[4]];
       const out = { runs: [] };
       for (let k = 0; k < 5; k++) {
