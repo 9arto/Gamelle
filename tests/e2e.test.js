@@ -931,3 +931,27 @@ test('fiche recette : glisser vers le bas la ferme, un petit glissé la remet en
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
+
+test('équilibre des repas : seuls les repas non gardés comptent (v81)', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => localStorage.setItem('gamelle_onboarded', '1'));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const title = () => page.evaluate(() => { const b = document.getElementById('week-balance'); return b.classList.contains('hidden') ? null : b.querySelector('h3').textContent; });
+    await page.evaluate(() => { state.plan = ['poulet-mafe-riz', 'curry-butternut-pois-chiches', 'paupiettes-de-dinde-pommes-de-terre-legumes']; state.lockedSlots = []; saveToLocalStorage(); renderAll(); });
+    assert.equal(await title(), 'Équilibre de vos 3 repas');
+    await page.evaluate(() => toggleLockSlot(0));
+    assert.equal(await title(), 'Équilibre de vos 2 repas', 'le repas gardé ne compte plus');
+    await page.evaluate(() => toggleLockSlot(1));
+    assert.equal(await title(), null, 'un seul repas non gardé : bloc masqué (2 repas minimum)');
+    await page.evaluate(() => { toggleLockSlot(0); toggleLockSlot(1); });
+    assert.equal(await title(), 'Équilibre de vos 3 repas');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
