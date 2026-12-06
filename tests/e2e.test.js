@@ -733,3 +733,34 @@ test('équilibre de la semaine : la barre se remplit et passe au vert quand le r
     assert.ok(bars.every((b) => b.w > 0), 'aucune barre vide');
   } finally { await browser.close(); srv.close(); }
 });
+
+test('« 7 repas » avec des repas gardés (déjà achetés) : ils restent, 7 NOUVEAUX repas sont générés en plus', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const r = await page.evaluate(() => {
+      state.plan = state.recipes.slice(0, 7).map((x) => x.id);
+      state.lockedSlots = [1, 4];
+      const keptIds = [state.plan[1], state.plan[4]];
+      const out = { runs: [] };
+      for (let k = 0; k < 5; k++) {
+        generateBalancedWeek(false, {});
+        out.runs.push({ n: state.plan.length, locked: state.lockedSlots.slice(), kept: keptIds.every((id, i) => state.plan[state.lockedSlots[i]] === id), unique: new Set(state.plan).size === state.plan.length });
+      }
+      // sans repas gardé : 7 repas ; tout gardé : 7 nouveaux en plus
+      state.lockedSlots = []; generateBalancedWeek(false, {}); out.none = state.plan.length;
+      state.lockedSlots = state.plan.map((_, i) => i); const before = state.plan.length; generateBalancedWeek(false, {}); out.all = [before, state.plan.length];
+      return out;
+    });
+    r.runs.forEach((x) => { assert.equal(x.n, 9, '2 gardés + 7 nouveaux'); assert.deepEqual(x.locked, [0, 1]); assert.ok(x.kept, 'repas gardés intacts'); assert.ok(x.unique, 'sans doublon'); });
+    assert.equal(r.none, 7);
+    assert.deepEqual(r.all, [7, 14], 'même si tout est gardé, 7 nouveaux repas');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
