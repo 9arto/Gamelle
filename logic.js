@@ -361,7 +361,7 @@
     'Menthe fraîche': { u: 0.9 }, 'Romarin frais': { u: 0.9 }, 'Oignons nouveaux (cébettes)': { u: 1.3 }, 'Bouquet garni': { u: 0.7 },
     // boucherie
     'Filets de poulet frais': { kg: 14 }, 'Lardons fumés pur porc': { kg: 12.5 }, 'Bœuf haché frais (pur bœuf)': { kg: 12 }, 'Bavette ou rumsteck de bœuf': { kg: 24 },
-    'Escalopes de dinde fraîches': { kg: 13 }, 'Jambon blanc supérieur': { u: 0.55 }, 'Chorizo en tranches': { kg: 24 }, 'Saucisses de Toulouse ou fumées': { u: 1.1 },
+    'Escalopes de dinde fraîches': { kg: 13 }, 'Paupiettes de dinde': { u: 1.6 }, 'Jambon blanc supérieur': { u: 0.55 }, 'Chorizo en tranches': { kg: 24 }, 'Saucisses de Toulouse ou fumées': { u: 1.1 },
     'Cuisses de poulet fraîches': { u: 1.5 }, 'Filet de porc français': { kg: 11 }, 'Cuisses de canard confites': { u: 3.5 }, 'Magrets de canard': { kg: 28 },
     'Poulet entier': { u: 9 }, 'Poulet pané': { u: 0.9 }, 'Veau français (sauté ou blanquette)': { kg: 20 }, 'Bœuf à mijoter (paleron ou gîte)': { kg: 15 },
     'Chair à saucisse': { kg: 10 }, 'Lard (tranches)': { u: 0.5 }, 'Jambon cru (prosciutto)': { u: 0.9 },

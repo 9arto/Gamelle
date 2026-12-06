@@ -43937,6 +43937,5423 @@ window.DEFAULT_RECIPES = [
     "styles": [
       "italien"
     ]
+  },
+  {
+    "id": "tagliatelle-cremeuses-au-saumon-citron",
+    "title": "Tagliatelle crémeuses au saumon & citron",
+    "description": "Tagliatelles enrobées de crème au citron, saumon fumé et parmesan : un plat de pâtes prêt en un éclair.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Poisson & Express",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/tagliatelle-cremeuses-au-saumon-citron.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (tagliatelles)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Saumon fumé",
+        "quantity": 8,
+        "unit": "tranche",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Parmesan",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème fraîche",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le saumon fumé en lamelles.",
+        "ingredients": [
+          "8 tranche de saumon fumé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson, puis égouttez-les.",
+        "ingredients": [
+          "400 g de pâtes (tagliatelles)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans la casserole avec les pâtes égouttées, ajoutez : la crème fraîche, le zeste et le jus de citron. Salez et poivrez.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche",
+          "1 pièce de citron jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le parmesan râpé et l'eau de cuisson réservée. Mélangez bien le tout.",
+        "ingredients": [
+          "80 g de parmesan"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le saumon et mélangez à nouveau.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les tagliatelles crémeuses au saumon dans une assiette creuse ou un bol. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "saumon-puree-de-brocolis",
+    "title": "Saumon & purée de brocolis",
+    "description": "Pavé de saumon doré à l'ail et purée de brocolis au beurre : un dîner léger, vert et rapide.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Poisson & Léger",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/saumon-puree-de-brocolis.webp",
+    "ingredients": [
+      {
+        "name": "Saumon",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Brocoli",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Si besoin, faites décongeler le saumon. Coupez le pied du brocoli puis détachez les fleurettes. Coupez-les en 2 ou en 4 selon leur taille.",
+        "ingredients": [
+          "800 g de brocoli"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les brocolis dans une casserole d'eau bouillante salée et faites cuire 8 minutes.",
+        "ingredients": [
+          "800 g de brocoli"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des brocolis"
+      },
+      {
+        "instruction": "Pendant ce temps, faites fondre la moitié du beurre dans une poêle (soit environ 10 g par personne).",
+        "ingredients": [
+          "40 g de beurre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le pavé de saumon côté peau et laissez saisir pendant 3 minutes à feu vif, salez, poivrez.",
+        "ingredients": [
+          "4 saumon"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Saisie du saumon"
+      },
+      {
+        "instruction": "Râpez une gousse d'ail finement au-dessus de la poêle. Arrosez votre saumon puis retournez-le. Faites cuire 5 minutes sur feu doux. Couvrez et gardez au chaud.",
+        "ingredients": [
+          "1 gousse d'ail"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du saumon"
+      },
+      {
+        "instruction": "Égouttez les brocolis. Écrasez-les en purée et ajoutez le reste du beurre (soit 10 g par personne), salez, poivrez.",
+        "ingredients": [
+          "40 g de beurre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez la purée de brocolis avec le saumon, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "rice-power-bowl",
+    "title": "Rice Power Bowl",
+    "description": "Riz parfumé à la sauce soja, avocat crémeux et œuf au plat : un bowl simple, complet et rassasiant.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Végétarien & Économique",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/rice-power-bowl.webp",
+    "ingredients": [
+      {
+        "name": "Riz basmati",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Avocat",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Ciboulette fraîche",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire le riz selon les instructions de préparation du paquet. Égouttez-le une fois cuit.",
+        "ingredients": [
+          "280 g de riz basmati"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, épluchez puis tranchez les avocats en fines lamelles. (Optionnel : émincez la ciboulette si vous en avez)",
+        "ingredients": [
+          "2 avocat",
+          "0,5 bouquet de ciboulette fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites cuire les œufs au plat dans une poêle en y ajoutant un filet d'huile d'olive ou de beurre pour qu'ils n'accrochent pas. Laissez cuire 2 à 3 minutes à feu doux.",
+        "ingredients": [
+          "4 œufs"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des œufs"
+      },
+      {
+        "instruction": "Une fois le riz cuit, ajoutez la sauce soja salée, (optionnel : la ciboulette ciselée), salez, poivrez.",
+        "ingredients": [
+          "4 c. à café de sauce soja salée"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez le riz avec l'avocat et l'œuf au plat ainsi que la ciboulette si vous en avez. C'est prêt !",
+        "ingredients": [
+          "2 avocat",
+          "4 œufs"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "frais",
+      "asiatique"
+    ]
+  },
+  {
+    "id": "bouillon-de-ravioles-legumes",
+    "title": "Bouillon de ravioles & légumes",
+    "description": "Bouillon de carottes et poireaux fondants avec des ravioles du Dauphiné : un bol chaud, sain et réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 35,
+    "tag": "Soupes & Veloutés",
+    "type": "vege",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/bouillon-de-ravioles-legumes.webp",
+    "ingredients": [
+      {
+        "name": "Ravioles du Dauphiné",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Poireaux",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouillon de légumes (cube)",
+        "quantity": 2,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez les carottes. Coupez-les en deux dans le sens de la longueur, puis en biseaux.",
+        "ingredients": [
+          "4 carottes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez les extrémités des poireaux pour ne garder que le blanc, puis coupez-le en tronçons de 3-4 cm. Placez-les dans une passoire et rincez abondamment pour retirer les impuretés.",
+        "ingredients": [
+          "3 poireaux"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole. Ajoutez les poireaux et les carottes, puis faites-les revenir, sur feu vif, pendant 7 à 8 minutes, en remuant. Salez et poivrez.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Poireaux et carottes"
+      },
+      {
+        "instruction": "Ajoutez ensuite les cubes de bouillon et versez 250 ml d'eau par personne. Portez à ébullition, couvrez, puis laissez mijoter 10 à 12 minutes.",
+        "ingredients": [
+          "2 cube de bouillon de légumes (cube)"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Mijotage du bouillon"
+      },
+      {
+        "instruction": "Pour séparer les plaquettes de ravioles sans les casser, mettez-les au congélateur 10 minutes. Il vous suffit ensuite de les « casser » comme des carrés de chocolat. Détachez les ravioles délicatement les unes des autres puis ajoutez-les dans le bouillon et poursuivez la cuisson 2 minutes.",
+        "ingredients": [
+          "400 g de ravioles du Dauphiné"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des ravioles"
+      },
+      {
+        "instruction": "Servez le bouillon de ravioles et légumes dans un bol ou une assiette creuse. Ajoutez un filet d'huile d'olive puis re-assaisonnez selon vos goûts. C'est prêt !",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "comfort-bowl",
+    "title": "Comfort Bowl",
+    "description": "Riz, purée de patate douce, roquette citronnée et œuf mollet : un bol douillet et complet pour les soirs frais.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Végétarien",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/comfort-bowl.webp",
+    "ingredients": [
+      {
+        "name": "Patates douces",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Salade (roquette)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Riz (mélange)",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire le riz selon les instructions du paquet.",
+        "ingredients": [
+          "280 g de riz (mélange)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis épluchez les patates douces. Coupez-les en petits cubes (1 à 2 cm).",
+        "ingredients": [
+          "2 patates douces"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une casserole, ajoutez une noisette de beurre ou un filet d'huile d'olive. Faites revenir les patates douces pendant 2 à 3 minutes.",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des patates"
+      },
+      {
+        "instruction": "Recouvrez les patates à niveau avec de l'eau. Faites mijoter à couvert pendant 10 minutes. Une fois cuites, salez, poivrez et écrasez le tout avec une fourchette ou un presse-purée. Ajoutez une noisette de beurre ou d'huile d'olive, puis mélangez.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Mijotage des patates"
+      },
+      {
+        "instruction": "Pendant ce temps, dans une casserole d'eau bouillante, faites cuire les œufs pendant 6 minutes. Plongez-les dans l'eau froide dès la fin de la cuisson. Écalez-les puis rincez-les à l'eau.",
+        "ingredients": [
+          "4 œufs"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des œufs"
+      },
+      {
+        "instruction": "Réalisez la vinaigrette. Dans un bol, mélangez : le jus de citron et 1 cuillère à soupe d'huile d'olive par personne. Salez et poivrez, puis mélangez à nouveau.",
+        "ingredients": [
+          "1 citron jaune",
+          "4 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette, servez le riz avec la purée de patate douce et la salade assaisonnée de vinaigrette. Ajoutez l'œuf mollet par-dessus, puis salez et poivrez. C'est prêt !",
+        "ingredients": [
+          "4 poignée de salade (roquette)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "frais"
+    ]
+  },
+  {
+    "id": "pizza-parma",
+    "title": "Pizza Parma",
+    "description": "Pizza maison à la sauce tomate basilic et mozzarella, finie avec du jambon de Parme et de la roquette.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Italien",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pizza-parma.webp",
+    "ingredients": [
+      {
+        "name": "Pâte à pizza",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce tomate au basilic",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 6,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Mozzarella",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Salade (roquette)",
+        "quantity": 2,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 220 °C. Égouttez puis coupez la mozzarella en tranches.",
+        "ingredients": [
+          "2 pièce de mozzarella"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déroulez la pâte à pizza sur une plaque allant au four. Étalez la sauce tomate par-dessus, en laissant 1 à 2 cm au bord.",
+        "ingredients": [
+          "2 pièce de pâte à pizza",
+          "120 g de sauce tomate au basilic"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez la mozzarella puis enfournez 8 à 10 minutes à 220 °C.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson de la pizza"
+      },
+      {
+        "instruction": "Une fois la pizza bien dorée, sortez-la du four. Ajoutez le jambon de Parme et la roquette.",
+        "ingredients": [
+          "2 poignée de salade (roquette)",
+          "6 tranche de jambon cru (prosciutto)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez la pizza parma avec une salade verte assaisonnée selon vos goûts. Dégustez aussitôt, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "tortellini-petits-pois-lardons",
+    "title": "Tortellini petits pois & lardons",
+    "description": "Tortellini au fromage, petits pois et lardons dorés dans une sauce crémeuse au parmesan : express et gourmand.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Pâtes Gourmandes",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/tortellini-petits-pois-lardons.webp",
+    "ingredients": [
+      {
+        "name": "Tortellini (fromage)",
+        "quantity": 500,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Petits pois surgelés",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Lardons fumés",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 30,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites décongeler les petits pois selon les instructions du paquet. Dans une casserole d'eau bouillante salée, faites cuire les tortellini selon les instructions du paquet. En fin de cuisson, égouttez-les et réservez.",
+        "ingredients": [
+          "500 g de tortellini (fromage)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, dans une poêle chaude, faites griller les lardons sur feu vif pendant 3 minutes. Réservez.",
+        "ingredients": [
+          "280 g de lardons fumés"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Grillage des lardons"
+      },
+      {
+        "instruction": "Dans la même poêle, sur feu moyen, ajoutez le beurre et la crème. Mélangez et laissez fondre le beurre, environ 1 minute.",
+        "ingredients": [
+          "30 g de beurre",
+          "200 ml de crème liquide"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Fonte du beurre"
+      },
+      {
+        "instruction": "Ajoutez les tortellini et le parmesan râpé dans la poêle. Mélangez, puis laissez cuire 3 à 4 minutes pour que la sauce épaississe.",
+        "ingredients": [
+          "40 g de parmesan râpé"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Sauce des tortellini"
+      },
+      {
+        "instruction": "Ajoutez les petits pois et la moitié des lardons dans la poêle. Mélangez bien, puis enlevez la poêle du feu.",
+        "ingredients": [
+          "320 g de petits pois surgelés"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les tortellini avec le reste des lardons et un peu de poivre. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "smashed-taco-feta-tomates-cerises",
+    "title": "Smashed taco, feta & tomates cerises",
+    "description": "Tortillas garnies de bœuf haché grillé, feta, tomates cerises et laitue croquante : des tacos écrasés et savoureux.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Street food",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/smashed-taco-feta-tomates-cerises.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf haché",
+        "quantity": 500,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Tortillas de blé",
+        "quantity": 8,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Laitue iceberg",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Feta",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Hachez finement la laitue.",
+        "ingredients": [
+          "4 poignée de laitue iceberg"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez les tomates cerises en deux.",
+        "ingredients": [
+          "280 g de tomates cerises"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un grand récipient, râpez l'oignon ou hachez-le finement et faites de même avec l'ail. Si vous en avez, ajoutez du persil finement haché. Ajoutez le bœuf haché, salez, poivrez puis mélangez à l'aide d'une fourchette.",
+        "ingredients": [
+          "2 gousse d'ail",
+          "1 oignon rouge",
+          "500 g de bœuf haché"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Formez des boules d'environ 60 g, à l'aide de vos mains.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Prenez une tortilla et disposez une boule au milieu. Écrasez-la avec une fourchette ou à l'aide de vos doigts, pour répartir la viande sur la surface de la tortilla en couche fine.",
+        "ingredients": [
+          "8 tortillas de blé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer une poêle anti-adhésive avec un petit filet d'huile d'olive, puis disposez-y la tortilla côté viande vers le bas. Faites-la cuire 2 à 3 minutes à feu vif. Retournez-la puis faites dorer la tortilla 30 secondes.",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des tortillas"
+      },
+      {
+        "instruction": "Hors du feu, ajoutez la laitue, les tomates cerises, quelques lamelles d'oignon rouge s'il vous en reste. Salez, poivrez et parsemez de feta émiettée. Ajoutez quelques brins de persil si vous en avez. C'est prêt !",
+        "ingredients": [
+          "120 g de feta"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street",
+      "mexicain"
+    ]
+  },
+  {
+    "id": "poelee-de-pommes-de-terre-courgettes-gesiers",
+    "title": "Poêlée de pommes de terre, courgettes & gésiers",
+    "description": "Poêlée de pommes de terre dorées, courgettes, oignon rouge et gésiers de volaille, relevée de ciboulette.",
+    "season": "toute_saison",
+    "timeMinutes": 40,
+    "tag": "Volaille & Économique",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poelee-de-pommes-de-terre-courgettes-gesiers.webp",
+    "ingredients": [
+      {
+        "name": "Gésiers de volaille",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Courgettes",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Ciboulette fraîche",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis coupez les pommes de terre en dés.",
+        "ingredients": [
+          "800 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis enlevez les extrémités des courgettes. Coupez les courgettes en deux dans le sens de la longueur puis en morceaux.",
+        "ingredients": [
+          "4 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Épluchez et coupez l'oignon rouge en fines lamelles.",
+        "ingredients": [
+          "1 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez un filet d'huile d'olive et les pommes de terre puis faites-les revenir 10 minutes à couvert sur feu moyen, en remuant de temps en temps. Salez et poivrez.",
+        "ingredients": [
+          "2 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Pommes de terre poêlées"
+      },
+      {
+        "instruction": "Pendant ce temps, dans une seconde poêle, faites revenir l'oignon rouge et la courgette. Laissez cuire 5 minutes sur feu moyen.",
+        "ingredients": [],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des courgettes"
+      },
+      {
+        "instruction": "Mélangez de temps en temps les pommes de terre pour qu'elles cuisent uniformément.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Au bout de 5 minutes de cuisson, ajoutez les gésiers au mélange de courgettes et d'oignons et poursuivez la cuisson 5 minutes sur feu moyen.",
+        "ingredients": [
+          "400 g de gésiers de volaille"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des gésiers"
+      },
+      {
+        "instruction": "Une fois les pommes de terre cuites, ajoutez-les à la poêlée de légumes et gésiers, puis faites cuire le tout 10 minutes sur feu moyen. Salez et poivrez.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson de la poêlée"
+      },
+      {
+        "instruction": "Servez la poêlée dans une assiette creuse, ajoutez la ciboulette finement ciselée. C'est prêt !",
+        "ingredients": [
+          "0,5 bouquet de ciboulette fraîche"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "poulet-aux-olives-puree-express-a-la-feta",
+    "title": "Poulet aux olives & purée express à la feta",
+    "description": "Cuisses de poulet mijotées au citron et aux olives vertes, servies avec une purée express à la feta.",
+    "season": "toute_saison",
+    "timeMinutes": 50,
+    "tag": "Volaille & Équilibré",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-aux-olives-puree-express-a-la-feta.webp",
+    "ingredients": [
+      {
+        "name": "Cuisses de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Olives vertes dénoyautées",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignon jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Purée de pommes de terre (en flocons)",
+        "quantity": 1,
+        "unit": "sachet",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Lait demi-écrémé",
+        "quantity": 400,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Feta",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis émincez l'oignon.",
+        "ingredients": [
+          "1 oignon jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle. Ajoutez l'oignon et faites-le revenir 3 minutes, sur feu moyen.",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des oignons"
+      },
+      {
+        "instruction": "Ajoutez les cuisses de poulet. Salez, poivrez et faites-les dorer 3 minutes de chaque côté.",
+        "ingredients": [
+          "4 cuisses de poulet"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Coloration du poulet"
+      },
+      {
+        "instruction": "Ajoutez 70 ml d'eau par personne dans la poêle avec le zeste et le jus du citron. Vous pouvez également ajouter des rondelles de citron dans la poêle. Couvrez, puis laissez mijoter 25 à 30 minutes, sur feu doux.",
+        "ingredients": [
+          "1 citron jaune"
+        ],
+        "timerMinutes": 30,
+        "timerLabel": "Mijotage du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, préparez la purée. Dans une casserole, ajoutez 85 ml d'eau par personne et le lait. Salez et portez à ébullition.",
+        "ingredients": [
+          "400 ml de lait demi-écrémé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Hors du feu, laissez le mélange tiédir 2 minutes, puis ajoutez le sachet de flocons de purée, en remuant. Laissez reposer quelques instants dans la casserole.",
+        "ingredients": [
+          "1 sachet de purée de pommes de terre (en flocons)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Repos de la purée"
+      },
+      {
+        "instruction": "Ajoutez une noisette de beurre et mélangez. Ajoutez ensuite la feta émiettée et mélangez à nouveau.",
+        "ingredients": [
+          "120 g de feta"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois le poulet cuit, ajoutez les olives et poursuivez la cuisson 1 minute.",
+        "ingredients": [
+          "120 g d'olives vertes dénoyautées"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson des olives"
+      },
+      {
+        "instruction": "Servez la purée à la feta avec le poulet et sa sauce citronnée aux olives. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "paupiettes-de-dinde-pommes-de-terre-legumes",
+    "title": "Paupiettes de dinde, pommes de terre & légumes",
+    "description": "Paupiettes de dinde rôties au four avec pommes de terre, courgettes, tomates et oignons parfumés aux herbes.",
+    "season": "toute_saison",
+    "timeMinutes": 70,
+    "tag": "Tradition & Four",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/paupiettes-de-dinde-pommes-de-terre-legumes.webp",
+    "ingredients": [
+      {
+        "name": "Paupiettes de dinde",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Courgettes",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates fraîches",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Herbes de Provence",
+        "quantity": 4,
+        "unit": "pincée",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de volaille (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 180 °C. Lavez puis coupez les pommes de terre en petits dés.",
+        "ingredients": [
+          "600 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Épluchez puis coupez les oignons rouges en quartiers fins.",
+        "ingredients": [
+          "2 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez les courgettes en demi-lunes.",
+        "ingredients": [
+          "2 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez les tomates en quartiers.",
+        "ingredients": [
+          "4 tomates fraîches"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Diluez le cube de bouillon dans 80 ml d'eau bouillante par personne.",
+        "ingredients": [
+          "1 cube de bouillon de volaille"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les pommes de terre dans un plat allant au four, puis versez le bouillon dans le fond du plat. Poivrez, puis enfournez 15 minutes à 180 °C.",
+        "ingredients": [],
+        "timerMinutes": 15,
+        "timerLabel": "Pommes de terre au four"
+      },
+      {
+        "instruction": "Pendant ce temps, faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez les paupiettes de dinde et assaisonnez-les d'herbes de Provence. Faites-les dorer 3 à 4 minutes, sur chaque face.",
+        "ingredients": [
+          "4 paupiettes de dinde",
+          "4 pincée d'herbes de Provence",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Coloration des paupiettes"
+      },
+      {
+        "instruction": "Sortez le plat du four et ajoutez-y les tomates, les courgettes et les oignons. Ajoutez un filet d'huile d'olive, salez, poivrez et parsemez d'herbes de Provence. Mélangez le tout.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les paupiettes dans le plat avec les légumes et badigeonnez-les d'un filet d'huile d'olive. Remettez au four 35 à 40 minutes à 180 °C.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 40,
+        "timerLabel": "Cuisson des paupiettes"
+      },
+      {
+        "instruction": "Une fois les légumes rôtis et les paupiettes cuites à cœur, sortez le plat du four. Dans une assiette, servez les paupiettes accompagnées de leurs légumes rôtis. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "rosti-saumon-fume",
+    "title": "Rösti & saumon fumé",
+    "description": "Galettes de pommes de terre bien dorées, crème fraîche et saumon fumé : un plat croustillant et gourmand.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Poisson & Express",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/rosti-saumon-fume.webp",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œuf",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Farine de blé",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignon jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Saumon fumé",
+        "quantity": 6,
+        "unit": "tranche",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Crème fraîche",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Lavez les pommes de terre et épluchez-les.",
+        "ingredients": [
+          "1000 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Épluchez l'oignon.",
+        "ingredients": [
+          "1 oignon jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Râpez les pommes de terre et l'oignon.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pressez les légumes râpés dans un torchon pour retirer l'eau.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les légumes râpés, la farine et les œufs dans un bol. Salez, poivrez et mélangez.",
+        "ingredients": [
+          "4 c. à café de farine de blé",
+          "2 œufs"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Versez un filet d'huile d'olive dans une poêle à feu vif et ajoutez 2 c. à soupe de la préparation. (Vous pouvez faire plusieurs galettes en même temps dans une grande poêle).",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Aplatissez les galettes et laissez cuire 5-6 minutes avant de les retourner.",
+        "ingredients": [],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des galettes"
+      },
+      {
+        "instruction": "Retournez les galettes et faites-les cuire 5-6 minutes de l'autre côté.",
+        "ingredients": [],
+        "timerMinutes": 6,
+        "timerLabel": "Dorage des galettes"
+      },
+      {
+        "instruction": "Les galettes doivent être bien dorées.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez avec une cuillère de crème fraîche et une tranche de saumon fumé par personne. Ajoutez des herbes fraîches si vous en avez. C'est prêt !",
+        "ingredients": [
+          "6 tranches de saumon fumé",
+          "4 c. à soupe de crème fraîche"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "farfalle-fondue-de-poireaux",
+    "title": "Farfalle & fondue de poireaux",
+    "description": "Farfalle enrobées d'une fondue de poireaux à la crème fraîche et de parmesan : un plat de pâtes doux et réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 21,
+    "tag": "Pâtes Gourmandes",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/farfalle-fondue-de-poireaux.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (farfalle)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Poireaux",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème fraîche",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 60,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez les extrémités des poireaux pour ne garder que le blanc. Émincez-les finement, puis placez-les dans une passoire et rincez abondamment pour retirer les impuretés.",
+        "ingredients": [
+          "4 poireaux"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites fondre une noisette de beurre dans une poêle, sur feu vif. Ajoutez les poireaux et faites-les revenir 2 minutes, en mélangeant. Baissez le feu sur moyen, puis couvrez et poursuivez la cuisson 5 minutes.",
+        "ingredients": [],
+        "timerMinutes": 7,
+        "timerLabel": "Cuisson des poireaux"
+      },
+      {
+        "instruction": "En parallèle, dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet.",
+        "ingredients": [
+          "400 g de pâtes (farfalle)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Vérifiez la cuisson des poireaux, puis ajoutez la crème fraîche. Salez, poivrez et mélangez. Poursuivez la cuisson 4 à 5 minutes.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Fondue de poireaux"
+      },
+      {
+        "instruction": "Une fois cuites, égouttez les pâtes.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les pâtes et le parmesan râpé dans la poêle avec la fondue de poireaux. Re-assaisonnez selon vos goûts et mélangez bien.",
+        "ingredients": [
+          "60 g de parmesan râpé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les pâtes et la fondue de poireaux dans une assiette avec la protéine de votre choix, par exemple du poulet, du saumon ou un œuf au plat. Parsemez de parmesan râpé et re-assaisonnez selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "gnocchi-au-pesto-rouge-chevre-pignons",
+    "title": "Gnocchi au pesto rouge, chèvre & pignons",
+    "description": "Gnocchi poêlés au pesto rouge, chèvre frais et pignons croquants : une assiette gourmande prête en 10 minutes.",
+    "season": "toute_saison",
+    "timeMinutes": 10,
+    "tag": "Hit Jow & Express",
+    "type": "vege",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/gnocchi-au-pesto-rouge-chevre-pignons.webp",
+    "ingredients": [
+      {
+        "name": "Gnocchi à poêler",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce pesto rouge",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Chèvre frais",
+        "quantity": 160,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Pignons de pin",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Dans une grande poêle, ajoutez une noisette de beurre et faites revenir les gnocchi 3 minutes à feu vif.",
+        "ingredients": [
+          "800 g de gnocchi à poêler"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des gnocchi"
+      },
+      {
+        "instruction": "Ajoutez le pesto rouge, 1 cuillère à soupe d'eau par personne et mélangez. Baissez le feu, couvrez la poêle et laissez cuire 2 minutes à feu doux.",
+        "ingredients": [
+          "8 c. à soupe de sauce pesto rouge"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des gnocchi"
+      },
+      {
+        "instruction": "Versez les gnocchi dans une assiette, ajoutez le chèvre frais et les pignons sur le dessus. Assaisonnez selon votre goût, c'est prêt !",
+        "ingredients": [
+          "160 g de chèvre frais",
+          "4 c. à soupe de pignons de pin"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "pizza-margherita",
+    "title": "Pizza Margherita",
+    "description": "La pizza classique : sauce tomate, mozzarella fondante et basilic frais sur une pâte bien dorée.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Hit Jow & Italien",
+    "type": "vege",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pizza-margherita.webp",
+    "ingredients": [
+      {
+        "name": "Pâte à pizza",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Purée de tomates",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Mozzarella",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Basilic frais",
+        "quantity": 1,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 240°C. Déroulez la pâte à pizza sur une plaque allant au four.",
+        "ingredients": [
+          "2 pâtes à pizza"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Étalez la sauce tomate en couche fine sur toute la surface de la pâte, en laissant 1 cm de bordure.",
+        "ingredients": [
+          "120 g de purée de tomates"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez ensuite la mozzarella coupée en rondelles, puis enfournez 10 à 15 minutes à 240°C.",
+        "ingredients": [
+          "2 mozzarella"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson de la pizza"
+      },
+      {
+        "instruction": "Une fois la pizza bien dorée, sortez-la du four. Ajoutez les feuilles de basilic, un filet d'huile d'olive et du poivre. C'est prêt !",
+        "ingredients": [
+          "1 botte de basilic frais",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "omelette-jambon-comte",
+    "title": "Omelette jambon comté",
+    "description": "Omelette moelleuse au jambon blanc et au comté fondant, servie avec une salade de jeunes pousses.",
+    "season": "toute_saison",
+    "timeMinutes": 9,
+    "tag": "Classique Bistrot",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/omelette-jambon-comte.webp",
+    "ingredients": [
+      {
+        "name": "Œuf",
+        "quantity": 8,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Salade verte (mélange)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Comté AOP",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Jambon blanc",
+        "quantity": 4,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le comté en fines lamelles.",
+        "ingredients": [
+          "80 g de comté AOP"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un bol, cassez les œufs. Salez, poivrez. Fouettez-les à l'aide d'une fourchette.",
+        "ingredients": [
+          "8 œufs"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites fondre une noisette de beurre dans une poêle, sur feu moyen. Versez les œufs dans la poêle, puis laissez-les cuire 1 à 2 minutes.",
+        "ingredients": [],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de l'omelette"
+      },
+      {
+        "instruction": "Une fois le dessous de l'omelette bien doré, ajoutez le jambon déchiré en morceaux et le comté. Laissez cuire sur feu doux 2 à 3 minutes en décollant le fond de l'omelette avec une spatule, puis pliez-la en deux.",
+        "ingredients": [
+          "4 tranches de jambon blanc",
+          "80 g de comté AOP"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Fonte du comté"
+      },
+      {
+        "instruction": "Servez l'omelette jambon comté dans une assiette avec la salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [
+          "4 poignées de salade verte (mélange)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "semoule-kefta-sauce-yaourt",
+    "title": "Semoule & kefta sauce yaourt",
+    "description": "Kefta de bœuf épicés au cumin et à la menthe, semoule moelleuse et sauce au yaourt bien fraîche.",
+    "season": "toute_saison",
+    "timeMinutes": 24,
+    "tag": "Plats du Soir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/semoule-kefta-sauce-yaourt.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf haché",
+        "quantity": 500,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Semoule",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Yaourt grec",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Échalotes",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Cumin (moulu)",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Piment d'Espelette",
+        "quantity": 4,
+        "unit": "pincée",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis émincez finement les échalotes.",
+        "ingredients": [
+          "2 échalotes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis ciselez finement la menthe.",
+        "ingredients": [
+          "0,5 bouquet de menthe fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Préparez les kefta. Dans un grand saladier, ajoutez : le bœuf haché, le cumin, le piment, l'ail râpé, la moitié de la menthe et les trois quarts des échalotes. Salez, poivrez et malaxez le tout à l'aide de vos mains.",
+        "ingredients": [
+          "500 g de bœuf haché",
+          "1 c. à café de cumin (moulu)",
+          "4 pincées de piment d'Espelette",
+          "1 gousse d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Formez des boulettes légèrement allongées avec la farce. Si vous en avez, piquez-les sur des brochettes.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez les kefta et faites-les dorer 1 à 2 minutes sur chacune de leurs 4 faces, jusqu'à ce qu'elles soient bien colorées.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Coloration des kefta"
+      },
+      {
+        "instruction": "Pendant ce temps, faites bouillir de l'eau. Dans un bol, ajoutez la semoule, puis versez par-dessus le même volume d'eau chaude. Couvrez et laissez gonfler 5 minutes, puis égrainez la semoule à l'aide d'une fourchette.",
+        "ingredients": [
+          "280 g de semoule"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Gonflement de la semoule"
+      },
+      {
+        "instruction": "Préparez la sauce au yaourt. Dans un bol, mélangez le yaourt grec, le reste de la menthe et des échalotes. Salez et poivrez.",
+        "ingredients": [
+          "8 c. à soupe de yaourt grec"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les kefta accompagnés de la semoule et de la sauce au yaourt. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "hiver"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "quiche-aux-courgettes-saucisse-comte",
+    "title": "Quiche aux courgettes, saucisse & comté",
+    "description": "Quiche fondante aux courgettes, rondelles de saucisse et comté, sur une pâte précuite bien dorée.",
+    "season": "toute_saison",
+    "timeMinutes": 52,
+    "tag": "Tradition & Four",
+    "type": "viande",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/quiche-aux-courgettes-saucisse-comte.webp",
+    "ingredients": [
+      {
+        "name": "Pâte brisée",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Comté AOP",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Saucisse de Strasbourg",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Lait",
+        "quantity": 150,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 150,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez votre four à 180°C. Placez la pâte brisée dans un moule à tarte (le nôtre fait 25 cm de diamètre) et piquez-la avec une fourchette. Faites-la précuire pendant 7 minutes à 180°C.",
+        "ingredients": [
+          "1 pâte brisée"
+        ],
+        "timerMinutes": 7,
+        "timerLabel": "Précuisson de la pâte"
+      },
+      {
+        "instruction": "Pendant ce temps, coupez les saucisses en rondelles.",
+        "ingredients": [
+          "4 saucisses de Strasbourg"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis découpez la courgette en lamelles à l'aide d'un économe. Si vous le souhaitez, faites-les précuire quelques minutes à la poêle avant la cuisson au four, pour les faire dégorger.",
+        "ingredients": [
+          "1 courgette"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un saladier, ajoutez les œufs. Salez et poivrez puis fouettez le tout. Ajoutez ensuite le lait et la crème, puis fouettez à nouveau. Assaisonnez d'herbes de Provence, si vous en avez.",
+        "ingredients": [
+          "150 ml de lait",
+          "150 ml de crème liquide",
+          "3 œufs"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois la pâte précuite, sortez-la du four.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Répartissez les lamelles de courgette dans le fond de pâte. Versez-y l'appareil à quiche, puis ajoutez les rondelles de saucisse. Parsemez de comté, poivrez et enfournez pendant 40-45 minutes à 180°C. C'est prêt !",
+        "ingredients": [
+          "80 g de comté AOP"
+        ],
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "bouillon-coco-poulet",
+    "title": "Bouillon coco poulet",
+    "description": "Bouillon parfumé au lait de coco, poulet effiloché, champignons tendres et zeste de citron vert.",
+    "season": "toute_saison",
+    "timeMinutes": 26,
+    "tag": "Soupes & Veloutés",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/bouillon-coco-poulet.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Champignons de Paris",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Concentré de tomate",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de volaille (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Lait de coco",
+        "quantity": 400,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Citron vert",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis coupez l'oignon en fines lamelles.",
+        "ingredients": [
+          "1 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et faites-les revenir 2 à 3 minutes, en remuant.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson des oignons"
+      },
+      {
+        "instruction": "Ajoutez le concentré de tomate et mélangez 1 minute.",
+        "ingredients": [
+          "2 c. à soupe de concentré de tomate"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson du concentré"
+      },
+      {
+        "instruction": "Ajoutez ensuite 200 ml d'eau par personne, le poulet et le bouillon cube. Poivrez et portez à ébullition. Couvrez et laissez mijoter 15 minutes, sur feu moyen.",
+        "ingredients": [
+          "600 g d'escalopes de poulet",
+          "1 cube de bouillon de volaille"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, lavez puis coupez les champignons en fines lamelles.",
+        "ingredients": [
+          "400 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Au bout de 15 minutes, sortez le poulet de la casserole et effilochez-le à l'aide de deux fourchettes.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Remettez le poulet effiloché dans la casserole avec les champignons et le lait de coco. Mélangez et laissez cuire 2 à 3 minutes supplémentaires.",
+        "ingredients": [
+          "400 ml de lait de coco"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson du bouillon"
+      },
+      {
+        "instruction": "Servez le bouillon coco poulet dans une assiette creuse ou un bol. Ajoutez quelques lamelles d'oignon rouge et le zeste de citron vert. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [
+          "1 citron vert"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "poulet-pane-au-parmesan",
+    "title": "Poulet pané au parmesan",
+    "description": "Escalopes de poulet croustillantes en croûte de parmesan, chapelure et ail, servies avec du riz.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Réconfort",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-pane-au-parmesan.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Chapelure",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Riz",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Dans une casserole d'eau salée, faites cuire le riz selon les instructions du paquet. Égouttez-le et réservez-le pour plus tard.",
+        "ingredients": [
+          "280 g de riz"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, sortez le poulet du frigo et faites fondre le beurre dans une casserole ou au micro-ondes. Réservez.",
+        "ingredients": [
+          "80 g de beurre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette creuse, mélangez le parmesan, l'ail râpé et la chapelure.",
+        "ingredients": [
+          "8 c. à soupe de parmesan râpé",
+          "2 gousses d'ail",
+          "8 c. à soupe de chapelure"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ouvrez les escalopes en deux de façon à obtenir une épaisseur plus fine.",
+        "ingredients": [
+          "600 g d'escalopes de poulet"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Trempez votre poulet dans le beurre fondu puis dans le mélange chapelure, parmesan et ail.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Sur une plaque recouverte de papier cuisson, déposez les filets de poulet panés. Ajoutez un filet d'huile d'olive puis faites cuire pendant 20 minutes à 200°C.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson du poulet pané"
+      },
+      {
+        "instruction": "Servez le poulet pané avec le riz. Ajoutez quelques herbes fraîches, si vous en avez, et re-assaisonnez selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "pates-au-poulet-pesto",
+    "title": "Pâtes au poulet & pesto",
+    "description": "Fusilli au poulet doré, pesto, petits pois et parmesan : un plat de pâtes simple et réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 22,
+    "tag": "Volaille & Express",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pates-au-poulet-pesto.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (fusilli)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Sauce pesto",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Petits pois surgelés",
+        "quantity": 240,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Ouvrez les escalopes de poulet en deux de façon à obtenir une épaisseur plus fine.",
+        "ingredients": [
+          "600 g d'escalopes de poulet"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez un filet d'huile d'olive et faites revenir le poulet 2-3 minutes sur chaque face à feu moyen, jusqu'à ce qu'il soit bien doré. Salez et poivrez. Réservez.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Coloration du poulet"
+      },
+      {
+        "instruction": "Faites cuire les pâtes selon les instructions de préparation du paquet. Égouttez-les en fin de cuisson.",
+        "ingredients": [
+          "400 g de pâtes (fusilli)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, coupez le poulet en lamelles.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans la même poêle, ajoutez les pâtes égouttées, le pesto et le parmesan râpé. Mélangez.",
+        "ingredients": [
+          "4 c. à soupe de sauce pesto",
+          "4 c. à soupe de parmesan râpé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les morceaux de poulet dans la poêle avec les petits pois. Mélangez et laissez cuire 2 minutes supplémentaires.",
+        "ingredients": [
+          "240 g de petits pois surgelés"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des petits pois"
+      },
+      {
+        "instruction": "Servez les pâtes au poulet dans une assiette. Parsemez de parmesan, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "brandade-de-thon",
+    "title": "Brandade de thon",
+    "description": "Purée de pommes de terre au thon et à l'ail, gratinée à la chapelure : un plat familial réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 43,
+    "tag": "Tradition & Four",
+    "type": "poisson",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/brandade-de-thon.webp",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Thon à l'huile",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Chapelure",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Persil",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Épluchez puis coupez les pommes de terre en petits cubes.",
+        "ingredients": [
+          "800 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une casserole d'eau bouillante, faites cuire les pommes de terre 15 minutes, jusqu'à ce qu'elles soient tendres.",
+        "ingredients": [],
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson pommes de terre"
+      },
+      {
+        "instruction": "Pendant ce temps, hachez finement le persil.",
+        "ingredients": [
+          "0,5 bouquet de persil"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un saladier, mélangez : le thon, l'ail râpé et le persil. Salez et poivrez.",
+        "ingredients": [
+          "200 g de thon à l'huile",
+          "1 gousse d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois les pommes de terre tendres, égouttez-les. Transvasez-les dans un saladier avec la crème et une noisette de beurre. À l'aide d'une fourchette ou d'un presse-purée, écrasez les pommes de terre, jusqu'à obtenir une consistance de purée.",
+        "ingredients": [
+          "200 ml de crème liquide"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le mélange au thon. Salez, poivrez et mélangez bien.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un plat allant au four (le nôtre fait 21 x 14 cm), étalez uniformément la purée. Recouvrez-la de chapelure et de quelques noisettes de beurre, si vous le souhaitez. Enfournez 20 minutes à 200°C.",
+        "ingredients": [
+          "8 c. à soupe de chapelure"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Gratin au four"
+      },
+      {
+        "instruction": "Une fois bien dorée sur le dessus, sortez la brandade du four et servez-la avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "quiche-au-comte-poireaux",
+    "title": "Quiche au comté & poireaux",
+    "description": "Quiche dorée au comté fondant et aux poireaux fondants, sur une pâte croustillante : un classique réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 73,
+    "tag": "Tradition & Four",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/quiche-au-comte-poireaux.webp",
+    "ingredients": [
+      {
+        "name": "Poireaux",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Lait",
+        "quantity": 100,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 100,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Pâte feuilletée",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Comté râpé",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 180°C. Placez la pâte dans votre moule à tarte (le nôtre fait 25 cm de diamètre) et piquez-la à l'aide d'une fourchette. Une fois le four chaud, faites pré-cuire votre pâte pendant 5 minutes.",
+        "ingredients": [
+          "1 pâte feuilletée"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
+      },
+      {
+        "instruction": "Retirez le vert des poireaux et lavez-les. Coupez-les en 2 dans le sens de la longueur puis en fines lamelles.",
+        "ingredients": [
+          "2 poireaux"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez une noisette de beurre (ou d'huile d'olive) et faites revenir les poireaux 2 minutes environ. Salez, poivrez puis ajoutez un filet d'eau. Couvrez la poêle. Laissez cuire 6 minutes supplémentaires.",
+        "ingredients": [],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des poireaux"
+      },
+      {
+        "instruction": "Sortez la pâte du four et réservez.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, dans un saladier, ajoutez les œufs, le lait et la crème. Salez, poivrez, et mélangez avec un fouet jusqu'à l'obtention d'une texture homogène.",
+        "ingredients": [
+          "3 œufs",
+          "100 ml de lait",
+          "100 ml de crème liquide"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois que les poireaux sont cuits, versez-les dans le moule à tarte.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le comté râpé. Versez ensuite votre préparation à base d'œufs, salez et poivrez selon vos préférences. Enfournez pendant 45 minutes à 180°C. Sortez du four, c'est prêt !",
+        "ingredients": [
+          "120 g de comté râpé"
+        ],
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "risotto-de-coquillettes-poireaux-fromage-frais",
+    "title": "Risotto de coquillettes, poireaux & fromage frais",
+    "description": "Coquillettes cuites façon risotto, poireaux fondants et fromage frais onctueux : un plat crémeux qui change.",
+    "season": "toute_saison",
+    "timeMinutes": 26,
+    "tag": "Pâtes Gourmandes",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/risotto-de-coquillettes-poireaux-fromage-frais.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (coquillettes)",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Poireaux",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Échalote",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Fromage frais",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Vin blanc",
+        "quantity": 80,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de légumes (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis émincez finement les échalotes.",
+        "ingredients": [
+          "2 échalotes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez les extrémités du poireau pour ne garder que le blanc, puis coupez-le en deux dans le sens de la longueur. Émincez-le finement, puis placez-le dans une passoire et rincez abondamment pour retirer les impuretés.",
+        "ingredients": [
+          "3 poireaux"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les échalotes et faites-les revenir 2 minutes.",
+        "ingredients": [],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des échalotes"
+      },
+      {
+        "instruction": "Ajoutez les coquillettes et laissez-les dorer 2 minutes.",
+        "ingredients": [
+          "320 g de pâtes (coquillettes)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Dorage des coquillettes"
+      },
+      {
+        "instruction": "Ajoutez le vin blanc et mélangez jusqu'à absorption.",
+        "ingredients": [
+          "80 ml de vin blanc"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les poireaux émincés et laissez cuire 8 minutes, en mélangeant.",
+        "ingredients": [],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des poireaux"
+      },
+      {
+        "instruction": "Faites bouillir 250 ml d'eau par personne et dissolvez-y le bouillon. Ajoutez l'équivalent d'une louche de bouillon et mélangez jusqu'à absorption, recommencez l'opération pendant 10 minutes. Continuez la cuisson quelques minutes si elles sont trop fermes.",
+        "ingredients": [
+          "1 cube de bouillon de légumes"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du risotto"
+      },
+      {
+        "instruction": "Une fois les coquillettes cuites, re-assaisonnez selon vos goûts, puis ajoutez le fromage frais et mélangez bien. Servez aussitôt, c'est prêt !",
+        "ingredients": [
+          "120 g de fromage frais"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "chakchouka-feta-pois-chiches",
+    "title": "Chakchouka feta & pois chiches",
+    "description": "Œufs pochés dans une sauce tomate relevée, pois chiches fondants et feta émiettée : un plat express plein de goût.",
+    "season": "toute_saison",
+    "timeMinutes": 14,
+    "tag": "Hit Jow & Végétarien",
+    "type": "vege",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/chakchouka-feta-pois-chiches.webp",
+    "ingredients": [
+      {
+        "name": "Œufs",
+        "quantity": 8,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Pois chiches (bocal)",
+        "quantity": 440,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce tomate au basilic",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Feta",
+        "quantity": 160,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis coupez l'oignon rouge en fines lamelles.",
+        "ingredients": [
+          "1 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu vif. Ajoutez les oignons et faites-les revenir 2 minutes, en remuant.",
+        "ingredients": [],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des oignons"
+      },
+      {
+        "instruction": "Ajoutez les pois chiches. Salez, poivrez et poursuivez la cuisson 3 à 4 minutes, en remuant régulièrement.",
+        "ingredients": [
+          "440 g de pois chiches (bocal)"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des pois chiches"
+      },
+      {
+        "instruction": "Ajoutez ensuite la sauce tomate et mélangez bien.",
+        "ingredients": [
+          "600 g de sauce tomate au basilic"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Creusez des puits dans la préparation et cassez-y délicatement les œufs. Salez et poivrez-les. Couvrez puis laissez cuire 3 à 4 minutes, sur feu doux.",
+        "ingredients": [
+          "8 œufs"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des œufs"
+      },
+      {
+        "instruction": "Servez la chakchouka avec la feta émiettée, quelques tranches d'oignon rouge s'il vous en reste et du persil, si vous en avez. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [
+          "160 g de feta"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "galette-forestiere",
+    "title": "Galette forestière",
+    "description": "Galette de sarrasin garnie de jambon, fromage, champignons poêlés et œuf coulant : la forestière gagnante.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Classique Bistrot",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/galette-forestiere.webp",
+    "ingredients": [
+      {
+        "name": "Galettes de sarrasin (blé noir)",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Jambon blanc",
+        "quantity": 4,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Fromage râpé",
+        "quantity": 100,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Champignons de Paris",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Échalote",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Si vous en avez, épluchez puis émincez finement l'échalote.",
+        "ingredients": [
+          "1 échalote"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez les champignons en fines lamelles.",
+        "ingredients": [
+          "320 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites fondre une noisette de beurre dans une poêle, sur feu vif. Ajoutez l'échalote et faites-la revenir 2 à 3 minutes, en remuant.",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson de l'échalote"
+      },
+      {
+        "instruction": "Ajoutez les champignons et poursuivez la cuisson 5 à 6 minutes, jusqu'à ce que l'eau rendue par les champignons s'évapore totalement. Salez et poivrez. Réservez hors du feu.",
+        "ingredients": [],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des champignons"
+      },
+      {
+        "instruction": "Dans la même poêle, faites fondre une seconde noisette de beurre. Ajoutez une galette de sarrasin.",
+        "ingredients": [
+          "4 galettes de sarrasin (blé noir)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Cassez un œuf au centre de la galette, en faisant attention de ne pas casser le jaune. Parsemez de fromage râpé, puis ajoutez le jambon déchiré en morceaux et les champignons. Répétez avec les autres galettes.",
+        "ingredients": [
+          "4 œufs",
+          "100 g de fromage râpé",
+          "4 tranches de jambon blanc"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Laissez cuire 3 minutes, sur feu moyen, puis repliez la galette en carré ou en demi-lune. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson de la galette"
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "gratin-de-penne-petit-pois-lard",
+    "title": "Gratin de penne, petit pois & lard",
+    "description": "Penne gratinées aux petits pois, lard grillé et chèvre frais : un gratin de pâtes bien loin d'être ennuyeux.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Pâtes Gourmandes",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/gratin-de-penne-petit-pois-lard.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (penne)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Petits pois (frais)",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Chèvre frais",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Lard (tranches)",
+        "quantity": 8,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 150,
+        "unit": "ml",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet.",
+        "ingredients": [
+          "400 g de pâtes (penne)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Au bout de 2 minutes, ajoutez les petits pois dans la casserole avec les pâtes et poursuivez la cuisson.",
+        "ingredients": [
+          "320 g de petits pois (frais)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des petits pois"
+      },
+      {
+        "instruction": "Préchauffez le four en mode grill. Faites chauffer une poêle et ajoutez-y les tranches de lard. Faites-les griller 2 minutes de chaque côté.",
+        "ingredients": [
+          "8 tranches de lard"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Grillade du lard"
+      },
+      {
+        "instruction": "En fin de cuisson des pâtes, égouttez-les avec les petits pois.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les pâtes et les petits pois dans un plat allant au four (le nôtre fait 24 x 18 cm). Versez la crème par-dessus. Salez, poivrez et mélangez.",
+        "ingredients": [
+          "150 ml de crème liquide"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les tranches de lard et le chèvre frais en morceaux, puis enfournez 10 minutes en mode grill.",
+        "ingredients": [
+          "120 g de chèvre frais"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Gratin au grill"
+      },
+      {
+        "instruction": "Sortez le gratin du four et servez-le avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "hiver"
+    ],
+    "styles": [
+      "italien",
+      "terroir"
+    ]
+  },
+  {
+    "id": "piadina-facon-tarte",
+    "title": "Piadina façon tarte",
+    "description": "Tortillas dorées à la poêle, ricotta, tomates, mozzarella, jambon cru et basilic : une piadina fraîche aux couleurs d'Italie.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Hit Jow & Italien",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/piadina-facon-tarte.webp",
+    "ingredients": [
+      {
+        "name": "Mozzarella",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Tomates multicolores",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tortillas de blé",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 8,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Basilic (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Ricotta",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Lavez puis coupez les tomates en fines rondelles.",
+        "ingredients": [
+          "600 g de tomates multicolores"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, faites revenir les tortillas une à une jusqu'à ce qu'elles dorent légèrement, 1 à 2 minutes sur chaque face.",
+        "ingredients": [
+          "4 tortillas de blé"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Dorage des tortillas"
+      },
+      {
+        "instruction": "Une fois les tortillas légèrement dorées, tartinez-les de ricotta. Ajoutez les tomates, la mozzarella, le jambon déchiré en morceaux et le basilic, salez, poivrez puis ajoutez un filet d'huile d'olive. Pliez-les en deux pour déguster, c'est prêt !",
+        "ingredients": [
+          "600 g de tomates multicolores",
+          "8 tranches de jambon cru (prosciutto)",
+          "0,5 bouquet de basilic",
+          "4 c. à soupe de ricotta",
+          "2 mozzarellas"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir",
+      "italien"
+    ]
+  },
+  {
+    "id": "escalope-a-la-normande-express",
+    "title": "Escalope à la normande express",
+    "description": "Escalopes de dinde dorées, champignons poêlés et sauce à la crème, servies avec du riz : une normande express.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Volaille & Express",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/escalope-a-la-normande-express.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de dinde",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Champignons de Paris",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 6,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Ciboulette fraîche",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire le riz selon les instructions de préparation. Égouttez en fin de cuisson.",
+        "ingredients": [
+          "280 g de riz basmati"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez les champignons en tranches.",
+        "ingredients": [
+          "400 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez un filet d'huile et faites cuire les champignons pendant 5 minutes.",
+        "ingredients": [],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des champignons"
+      },
+      {
+        "instruction": "Après 5 minutes de cuisson, ajoutez les escalopes et faites-les cuire 2 minutes de chaque côté.",
+        "ingredients": [
+          "4 escalopes de dinde"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des escalopes"
+      },
+      {
+        "instruction": "Ajoutez la crème dans la poêle et mélangez grossièrement.",
+        "ingredients": [
+          "6 c. à soupe de crème fraîche épaisse"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les escalopes avec le riz. Assaisonnez selon vos goûts et ajoutez quelques fines herbes si vous en avez. C'est prêt !",
+        "ingredients": [
+          "0,5 botte de ciboulette fraîche"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "automne"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "crousti-fajitas",
+    "title": "Crousti fajitas",
+    "description": "Poulet pané croustillant, crème fraîche, mâche et tomates séchées dans des tortillas moelleuses : difficile de résister.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Street food",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/crousti-fajitas.webp",
+    "ingredients": [
+      {
+        "name": "Kit fajitas",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Salade verte (mâche)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Tomates séchées",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 205°C. Sortez les tortillas de leur emballage. Vous devez avoir à disposition un sachet de chapelure, une sauce à napper et les tortillas.",
+        "ingredients": [
+          "1 kit fajitas"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Découpez le poulet en tranches.",
+        "ingredients": [
+          "4 escalopes de poulet"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un grand bol, ajoutez le poulet, une cuillère à soupe d'huile d'olive et la chapelure du kit. Mélangez bien pour enrober le poulet.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Placez les morceaux de poulet sur un plat recouvert de papier sulfurisé. Enfournez pour 15 minutes à 205°C.",
+        "ingredients": [],
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, épluchez et coupez l'oignon en deux puis faites de fines lamelles.",
+        "ingredients": [
+          "1 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Après 15 minutes, sortez le poulet du four.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Réchauffez les tortillas au micro-ondes ou à la poêle.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Garnissez-les ensuite avec la crème fraîche, le poulet pané, la mâche, quelques tomates séchées et les oignons rouges.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche épaisse",
+          "4 poignées de salade (mâche)",
+          "80 g de tomates séchées"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez la sauce à napper. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street",
+      "mexicain"
+    ]
+  },
+  {
+    "id": "pates-cremeuses-au-poulet-artichauts-epinards",
+    "title": "Pâtes crémeuses au poulet, artichauts & épinards",
+    "description": "Penne enrobées d'une crème aux artichauts et aux épinards, garnies de poulet grillé : un plat de pâtes gourmand.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Pâtes Gourmandes",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pates-cremeuses-au-poulet-artichauts-epinards.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (penne)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Artichauts marinés",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Épinards surgelés",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Fromage frais",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez et coupez l'ail en fines lamelles.",
+        "ingredients": [
+          "2 gousses d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les pâtes selon les instructions du paquet. En fin de cuisson, prélevez une petite louche d'eau de cuisson par personne. Égouttez les pâtes, puis réservez-les.",
+        "ingredients": [
+          "400 g de pâtes (penne)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, dans une poêle chaude, ajoutez un filet d'huile d'olive. Assaisonnez le poulet de sel et de poivre, puis faites-le cuire 5 minutes sur chaque face, sur feu moyen jusqu'à ce qu'il soit bien doré. Réservez.",
+        "ingredients": [
+          "4 escalopes de poulet",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Ajoutez l'ail dans la poêle avec un filet d'huile d'olive supplémentaire si besoin. Faites-le revenir jusqu'à ce qu'il soit bien doré, en remuant régulièrement pour ne pas qu'il brûle, 2 minutes environ.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de l'ail"
+      },
+      {
+        "instruction": "Ajoutez les épinards. Salez et poivrez, puis faites revenir le tout pendant 2 minutes.",
+        "ingredients": [
+          "320 g d'épinards surgelés"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des épinards"
+      },
+      {
+        "instruction": "Ajoutez ensuite le fromage frais, les pâtes cuites, les artichauts, l'eau de cuisson des pâtes et le parmesan râpé. Mélangez et laissez cuire 3 minutes supplémentaires.",
+        "ingredients": [
+          "200 g de fromage frais",
+          "200 g d'artichauts marinés",
+          "40 g de parmesan râpé"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Mijotage des pâtes"
+      },
+      {
+        "instruction": "Coupez le poulet en tranches, si vous le souhaitez.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les pâtes dans une assiette avec le poulet. Parsemez de parmesan, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "saumon-bbq-haricots-patates-douces-rotis",
+    "title": "Saumon BBQ, haricots & patates douces rôtis",
+    "description": "Pavés de saumon laqués à la sauce barbecue, patates douces rôties et haricots verts : un plat au four savoureux.",
+    "season": "toute_saison",
+    "timeMinutes": 55,
+    "tag": "Hit Jow & Four",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/saumon-bbq-haricots-patates-douces-rotis.webp",
+    "ingredients": [
+      {
+        "name": "Pavés de saumon frais",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Patates douces",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Haricots verts surgelés",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Sauce barbecue",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 190°C. Épluchez puis coupez les patates douces en deux puis en frites.",
+        "ingredients": [
+          "3 patates douces"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déposez les patates douces et les haricots verts dans un plat qui va au four ou sur une plaque de cuisson. Ajoutez un filet d'huile d'olive, du sel, du poivre et le paprika.",
+        "ingredients": [
+          "3 patates douces",
+          "400 g de haricots verts surgelés",
+          "1 c. à soupe d'huile d'olive",
+          "2 c. à café de paprika"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Mélangez le tout et étalez-les sur toute la largeur du plat sans trop les superposer. Ajoutez un petit fond d'eau et enfournez 30 minutes à 190°C.",
+        "ingredients": [],
+        "timerMinutes": 30,
+        "timerLabel": "Cuisson des légumes"
+      },
+      {
+        "instruction": "Si vous utilisez du saumon surgelé, faites-le décongeler au préalable : placez le saumon dans un sac de congélation fermé et plongez-le dans un bol d'eau à température ambiante pendant 15 minutes.",
+        "ingredients": [
+          "4 pavés de saumon frais"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Décongélation du saumon"
+      },
+      {
+        "instruction": "Une fois les légumes tendres, sortez-les du four et déposez les pavés de saumon dans le plat. Badigeonnez-les de sauce barbecue, salez et poivrez, puis enfournez encore pendant 12 minutes à 190°C.",
+        "ingredients": [
+          "4 c. à soupe de sauce barbecue"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du saumon"
+      },
+      {
+        "instruction": "Sortez le plat du four, servez sur une assiette et ré-assaisonnez selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "gnocchi-gratines-au-gorgonzola",
+    "title": "Gnocchi gratinés au gorgonzola",
+    "description": "Gnocchi dorés à la poêle puis gratinés au four avec un gorgonzola fondant, de la crème et des noix croquantes.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Four",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/gnocchi-gratines-au-gorgonzola.webp",
+    "ingredients": [
+      {
+        "name": "Gnocchis à poêler",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gorgonzola AOP",
+        "quantity": 120,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Cerneaux de noix",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 80,
+        "unit": "ml",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Faites fondre une noisette de beurre dans une poêle, sur feu moyen. Ajoutez les gnocchi et faites-les revenir 3 à 4 minutes, jusqu'à ce qu'ils soient bien dorés.",
+        "ingredients": [
+          "600 g de gnocchis à poêler"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Dorage des gnocchi"
+      },
+      {
+        "instruction": "Une fois les gnocchi bien dorés, ajoutez un petit fond d'eau. Mélangez, couvrez et poursuivez la cuisson 1 minute.",
+        "ingredients": [],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson des gnocchi"
+      },
+      {
+        "instruction": "Dans un plat allant au four (le nôtre fait 20 cm de diamètre), ajoutez les gnocchi cuits. Salez et poivrez.",
+        "ingredients": [
+          "600 g de gnocchis à poêler"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez la crème et la moitié du gorgonzola émietté. Mélangez.",
+        "ingredients": [
+          "80 ml de crème liquide",
+          "120 g de gorgonzola AOP"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le reste du gorgonzola émietté sur le dessus et les noix grossièrement concassées, si vous en avez. Enfournez 10 minutes à 200°C.",
+        "ingredients": [
+          "40 g de cerneaux de noix"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Gratin au four"
+      },
+      {
+        "instruction": "Une fois les gnocchi dorés et le fromage fondu, sortez le plat du four. Servez le tout avec une salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien",
+      "terroir"
+    ]
+  },
+  {
+    "id": "galette-champignons-oeuf-miroir",
+    "title": "Galette champignons & œuf miroir",
+    "description": "Galette de sarrasin croustillante garnie de champignons dorés, de fromage fondu et d'un œuf miroir coulant.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Hit Jow & Express",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/galette-champignons-oeuf-miroir.webp",
+    "ingredients": [
+      {
+        "name": "Champignons de Paris",
+        "quantity": 360,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Galettes de sarrasin (blé noir)",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Fromage râpé",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Échalote",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Optionnel : si vous en avez, hachez l'échalote. Lavez les champignons, puis coupez-les en fines lamelles.",
+        "ingredients": [
+          "1 échalote",
+          "360 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle à feu vif, ajoutez une noisette de beurre, (optionnel : l'échalote), et les champignons. Faites-les revenir en remuant régulièrement, jusqu'à ce que l'eau rendue par les champignons s'évapore totalement.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois les champignons bien dorés, retirez-les de la poêle et mettez-les de côté.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez une noisette de beurre dans la poêle et une galette.",
+        "ingredients": [
+          "4 galettes de sarrasin (blé noir)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Cassez un œuf au centre, ajoutez un peu de fromage sur le dessus et répartissez un peu de la poêlée de champignons tout autour.",
+        "ingredients": [
+          "4 œufs frais",
+          "80 g de fromage râpé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Laissez cuire à feu moyen 3 minutes jusqu'à ce que l'œuf soit cuit convenablement. Refermez la galette en 2 ou en carré, servez, c'est prêt !",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson de l'œuf"
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "riz-a-la-parisienne",
+    "title": "Riz à la parisienne",
+    "description": "Riz moelleux, champignons de Paris dorés à l'ail et crème fraîche : un dîner simple et réconfortant.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Végétarien & Économique",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/riz-a-la-parisienne.webp",
+    "ingredients": [
+      {
+        "name": "Riz blanc (basmati ou jasmin)",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Champignons de Paris",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Persil plat frais",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire le riz dans une grande casserole d'eau bouillante salée, en suivant les instructions du paquet.",
+        "ingredients": [
+          "280 g de riz blanc (basmati ou jasmin)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, coupez les champignons en tranches.",
+        "ingredients": [
+          "400 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Émincez l'ail.",
+        "ingredients": [
+          "1 gousse d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez une noisette de beurre, les champignons et l'ail. Faites-les revenir à feu moyen pendant 10 minutes.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des champignons"
+      },
+      {
+        "instruction": "Ajoutez la crème fraîche dans les champignons, mélangez.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche épaisse"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez le riz dans la poêle. Salez, poivrez et mélangez.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez (optionnel : ajoutez du persil frais). C'est prêt !",
+        "ingredients": [
+          "0,5 bouquet de persil plat frais"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "galette-seguin",
+    "title": "Galette Seguin",
+    "description": "Galette de sarrasin au chèvre fondant, jambon et noix croquantes, nappée d'un filet de miel : douce et salée à la fois.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Hit Jow & Terroir",
+    "type": "viande",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/galette-seguin.webp",
+    "ingredients": [
+      {
+        "name": "Galettes de sarrasin (blé noir)",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Jambon blanc",
+        "quantity": 4,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Chèvre frais",
+        "quantity": 160,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Cerneaux de noix",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Miel liquide",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites fondre une noisette de beurre dans une crêpière ou une grande poêle, sur feu moyen. Déposez-y la galette au sarrasin.",
+        "ingredients": [
+          "4 galettes de sarrasin (blé noir)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Étalez la crème au centre de la galette. Poivrez puis ajoutez le chèvre frais en morceaux. Laissez cuire 1 à 2 minutes.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche épaisse",
+          "160 g de chèvre frais"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Fonte du chèvre"
+      },
+      {
+        "instruction": "Une fois le fromage fondu, ajoutez le jambon et les noix concassées. Repliez la galette en carré ou en demi-lune. Poursuivez la cuisson 1 minute supplémentaire.",
+        "ingredients": [
+          "4 tranches de jambon blanc",
+          "40 g de cerneaux de noix"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson de la galette"
+      },
+      {
+        "instruction": "Dans une assiette, servez la galette avec un filet de miel par-dessus. Accompagnez-la d'une salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [
+          "4 c. à café de miel liquide"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "quiche-bacon-tomate-mozza",
+    "title": "Quiche bacon tomate mozza",
+    "description": "Quiche généreuse au lard doré, tomates cerises et mozzarella fondante, sur une pâte brisée croustillante.",
+    "season": "toute_saison",
+    "timeMinutes": 70,
+    "tag": "Tradition & Four",
+    "type": "viande",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/quiche-bacon-tomate-mozza.webp",
+    "ingredients": [
+      {
+        "name": "Lard (tranches)",
+        "quantity": 8,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pâte brisée",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 270,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Lait demi-écrémé",
+        "quantity": 130,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 130,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Thym (feuilles)",
+        "quantity": 3,
+        "unit": "pincée",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Mozzarella",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 180°C. Placez la pâte dans votre moule à tarte (le nôtre fait 31 cm de diamètre) et piquez-la à l'aide d'une fourchette.",
+        "ingredients": [
+          "1 pâte brisée"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois le four chaud, faites pré-cuire votre pâte pendant 5 minutes.",
+        "ingredients": [],
+        "timerMinutes": 5,
+        "timerLabel": "Précuisson de la pâte"
+      },
+      {
+        "instruction": "Pendant ce temps, dans une poêle à feu vif, faites revenir votre lard jusqu'à ce qu'il soit bien doré.",
+        "ingredients": [
+          "8 tranches de lard (tranches)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un récipient, ajoutez : les œufs, le lait, la crème, sel, poivre et fouettez le tout énergiquement.",
+        "ingredients": [
+          "130 ml de lait demi-écrémé",
+          "4 œufs frais",
+          "130 ml de crème liquide"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois la pâte pré-cuite, sortez-la du four, répartissez le lard dans le fond avec les tomates cerises coupées en 2.",
+        "ingredients": [
+          "270 g de tomates cerises"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déchirez la mozzarella sur le dessus, puis versez l'appareil à quiche par-dessus.",
+        "ingredients": [
+          "1 mozzarella"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Optionnel : ajoutez quelques brins de thym ou d'origan.",
+        "ingredients": [
+          "3 pincées de thym (feuilles)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Salez, poivrez puis enfournez votre quiche pendant 45 minutes à 180°C.",
+        "ingredients": [],
+        "timerMinutes": 45,
+        "timerLabel": "Cuisson de la quiche"
+      },
+      {
+        "instruction": "Laissez reposer 10 minutes avant de déguster, c'est prêt ! À accompagner d'une salade verte.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Repos de la quiche"
+      }
+    ],
+    "seasons": [
+      "ete"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "nouilles-de-riz-porc-saute",
+    "title": "Nouilles de riz & porc sauté",
+    "description": "Nouilles de riz sautées à la viande de porc épicée, cacahuètes croquantes et concombre frais, prêtes en un éclair.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Asiatique & Wok",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/nouilles-de-riz-porc-saute.webp",
+    "ingredients": [
+      {
+        "name": "Nouilles de riz",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Chair à saucisse",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Concombre frais",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Cacahuètes grillées",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Piment d'Espelette",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire ou réhydratez les nouilles selon les indications de l'emballage.",
+        "ingredients": [
+          "320 g de nouilles de riz"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez en deux et enfin en lamelles le concombre. Réservez.",
+        "ingredients": [
+          "1 concombre frais"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez la chair à saucisse en la cassant avec une spatule. Faites revenir à feu vif pendant 4 minutes.",
+        "ingredients": [
+          "400 g de chair à saucisse"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson chair à saucisse"
+      },
+      {
+        "instruction": "Dans la poêle, ajoutez les cacahuètes, la sauce soja et mélangez. Laissez encore cuire 1 minute.",
+        "ingredients": [
+          "4 c. à soupe de sauce soja salée",
+          "80 g de cacahuètes grillées"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson des cacahuètes"
+      },
+      {
+        "instruction": "Égouttez les nouilles.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les nouilles dans la poêle puis mélangez. Ajoutez le piment et mélangez.",
+        "ingredients": [
+          "1 c. à café de piment d'Espelette"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette, servez les nouilles puis les lamelles de concombre, parsemez encore de cacahuètes. Ajoutez quelques feuilles de menthe si vous le souhaitez. C'est prêt !",
+        "ingredients": [
+          "0,5 botte de menthe fraîche"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "poulet-semoule-ratatouille",
+    "title": "Poulet, semoule & ratatouille",
+    "description": "Escalopes de poulet dorées, semoule gonflée à l'huile d'olive et ratatouille mijotée : un classique complet et rapide.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Volaille & Express",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-semoule-ratatouille.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Ratatouille cuisinée",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Semoule",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Dans une poêle avec un filet d'huile d'olive, ajoutez le poulet et faites-le dorer 2 minutes à feu vif sur une première face. Retournez-le et laissez-le cuire encore 8 minutes à feu moyen. Salez et poivrez.",
+        "ingredients": [
+          "4 escalopes de poulet",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, faites bouillir de l'eau. Dans un bol, mélangez la semoule avec du sel, du poivre et un filet d'huile d'olive. Versez ensuite par-dessus le même volume d'eau bouillante que de semoule, couvrez et laissez gonfler 5 minutes. Mélangez bien ensuite.",
+        "ingredients": [
+          "280 g de semoule",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Gonflement de la semoule"
+      },
+      {
+        "instruction": "En parallèle, faites réchauffer la ratatouille à la casserole ou au micro-ondes.",
+        "ingredients": [
+          "400 g de ratatouille cuisinée"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez la semoule, la ratatouille et le poulet dans une assiette. (Optionnel : ajoutez quelques feuilles de basilic si vous en avez). C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "poulet-roti-miel-moutarde-pommes-de-terre-hasselback",
+    "title": "Poulet rôti miel moutarde & pommes de terre hasselback",
+    "description": "Poulet rôti laqué au miel et à la moutarde, accompagné de pommes de terre hasselback dorées : le plat du dimanche.",
+    "season": "toute_saison",
+    "timeMinutes": 75,
+    "tag": "Tradition & Four",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-roti-miel-moutarde-pommes-de-terre-hasselback.webp",
+    "ingredients": [
+      {
+        "name": "Poulet (entier)",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Miel",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Moutarde",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Thym frais",
+        "quantity": 4,
+        "unit": "brin",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préparez la sauce miel/moutarde. Dans un bol, mélangez : la moutarde, le miel, un filet d'huile d'olive et l'ail râpé. Salez et poivrez.",
+        "ingredients": [
+          "4 c. à soupe de moutarde",
+          "4 c. à soupe de miel",
+          "2 gousses d'ail",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Préchauffez le four à 180°C. Lavez puis entaillez les pommes de terre dans le sens de la largeur à intervalle régulier. N'allez pas jusqu'au bout en les coupant, afin de conserver leur forme.",
+        "ingredients": [
+          "1000 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Huilez un plat allant au four, puis ajoutez-y le poulet et les pommes de terre.",
+        "ingredients": [
+          "1 poulet (entier)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Badigeonnez le tout de la sauce miel/moutarde. Parsemez de thym, si vous en avez, et d'un bon filet d'huile d'olive. Versez un petit fond d'eau dans le plat, puis enfournez 1 h à 180°C (en fonction de la taille du poulet, comptez environ une demi-heure par 500 g).",
+        "ingredients": [
+          "4 brins de thym frais",
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 60,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Une fois le poulet et les pommes de terre bien dorés, sortez le plat du four et servez avec une salade verte. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "poulet-croustillant-sauce-au-miel-epicee",
+    "title": "Poulet croustillant & sauce au miel épicée",
+    "description": "Hauts de cuisse de poulet panés aux corn flakes, brocoli vapeur et sauce au miel pimentée : croustillant et gourmand.",
+    "season": "toute_saison",
+    "timeMinutes": 45,
+    "tag": "Hit Jow & Four",
+    "type": "volaille",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-croustillant-sauce-au-miel-epicee.webp",
+    "ingredients": [
+      {
+        "name": "Cuisses de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Miel",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce piment (Sriracha)",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Corn flakes",
+        "quantity": 60,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Piment (doux)",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Brocoli",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 220°C. Placez les corn flakes dans un sac de congélation et concassez-les grossièrement. Videz le contenu dans un bol.",
+        "ingredients": [
+          "60 g de corn flakes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un second bol, ajoutez l'ail râpé, le piment, du sel et du poivre. Mélangez.",
+        "ingredients": [
+          "1 gousse d'ail",
+          "1 c. à café de piment (doux)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans un troisième bol, cassez les œufs et fouettez-les.",
+        "ingredients": [
+          "2 œufs frais"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Assaisonnez votre poulet du mélange ail/piment.",
+        "ingredients": [
+          "4 cuisses de poulet"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Enrobez le poulet dans l'œuf battu puis dans les corn flakes. Disposez-le sur une plaque recouverte de papier cuisson, puis enfournez 25 à 30 minutes à 220°C.",
+        "ingredients": [],
+        "timerMinutes": 30,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, lavez le brocoli, puis coupez-le en sommités.",
+        "ingredients": [
+          "600 g de brocoli"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites-le cuire dans un grand volume d'eau bouillante pendant 5 à 6 minutes. En fin de cuisson, égouttez-le.",
+        "ingredients": [],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson du brocoli"
+      },
+      {
+        "instruction": "Dans un bol, mélangez le miel et la sauce piment.",
+        "ingredients": [
+          "4 c. à soupe de miel",
+          "2 c. à café de sauce piment (Sriracha)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Sortez le poulet du four et coupez-le en lamelles. Servez-le avec le brocoli et nappez le tout de sauce au miel épicée. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps"
+    ],
+    "styles": [
+      "asiatique",
+      "orient"
+    ]
+  },
+  {
+    "id": "tarte-fine-courgettes-thon",
+    "title": "Tarte fine courgettes & thon",
+    "description": "Pâte feuilletée croustillante, courgettes en rosace, fromage frais et thon émietté : une tarte fine et légère.",
+    "season": "toute_saison",
+    "timeMinutes": 35,
+    "tag": "Poisson & Express",
+    "type": "poisson",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/tarte-fine-courgettes-thon.webp",
+    "ingredients": [
+      {
+        "name": "Pâte feuilletée",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Thon (conserve)",
+        "quantity": 130,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Fromage frais",
+        "quantity": 150,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Thym (feuilles)",
+        "quantity": 2,
+        "unit": "pincée",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Lavez les courgettes puis coupez-les en fines rondelles.",
+        "ingredients": [
+          "3 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déroulez la pâte feuilletée sur une plaque de cuisson. Piquez-la à l'aide d'une fourchette.",
+        "ingredients": [
+          "1 pâte feuilletée"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Étalez le fromage frais sur toute la surface en laissant 1 à 2 cm sur les bords.",
+        "ingredients": [
+          "150 g de fromage frais"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déposez les courgettes en rosace. Salez, poivrez et parsemez de thym. Versez un bon filet d'huile d'olive par-dessus. Enfournez pour 25 minutes de cuisson à 200°C.",
+        "ingredients": [
+          "3 courgettes",
+          "2 pincées de thym (feuilles)"
+        ],
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson de la tarte"
+      },
+      {
+        "instruction": "À la sortie du four, émiettez le thon sur la tarte et zestez un peu de citron par-dessus. Ajoutez quelques feuilles de basilic si vous en avez et un filet d'huile d'olive. C'est prêt !",
+        "ingredients": [
+          "130 g de thon (conserve)",
+          "1 citron jaune"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "omelette-aux-champignons",
+    "title": "Omelette aux champignons",
+    "description": "Omelette moelleuse aux champignons dorés et au comté fondant, servie avec une salade de jeunes pousses.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Végétarien & Protéiné",
+    "type": "vege",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/omelette-aux-champignons.webp",
+    "ingredients": [
+      {
+        "name": "Œufs frais",
+        "quantity": 8,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Champignons de Paris",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Salade verte (mélange)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Comté AOP",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Échalote",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Lavez puis coupez les champignons en lamelles.",
+        "ingredients": [
+          "400 g de champignons de Paris"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Optionnel : émincez les échalotes si vous en avez.",
+        "ingredients": [
+          "1 échalote"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle à feu vif, ajoutez un filet d'huile d'olive et faites revenir les champignons (et les échalotes) pendant 5 minutes en mélangeant régulièrement.",
+        "ingredients": [
+          "1 échalote",
+          "400 g de champignons de Paris"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des champignons"
+      },
+      {
+        "instruction": "Pendant ce temps, dans un bol : cassez les œufs, salez, poivrez et battez-les.",
+        "ingredients": [
+          "8 œufs frais"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois les champignons bien dorés, ajoutez les œufs battus et le comté coupé en petit morceaux dans la poêle.",
+        "ingredients": [
+          "8 œufs frais",
+          "80 g de comté AOP"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Laissez cuire à feu moyen 1 à 2 minutes en brisant le fond de l’omelette avec une spatule pour faciliter la cuisson.",
+        "ingredients": [],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson de l'omelette"
+      },
+      {
+        "instruction": "Repliez l'omelette en 2 une fois que le dessous est bien doré.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez l'omelette avec la salade assaisonnée selon vos goûts, salez, poivrez, c'est prêt !",
+        "ingredients": [
+          "4 poignées de salade verte (mélange)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "veloute-de-courgettes-au-kiri",
+    "title": "Velouté de courgettes au kiri",
+    "description": "Un velouté de courgettes tout doux, adouci par des portions de Kiri : réconfortant et prêt en moins de 20 minutes.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Soupes & Veloutés",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/veloute-de-courgettes-au-kiri.webp",
+    "ingredients": [
+      {
+        "name": "Courgette",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Kiri",
+        "quantity": 8,
+        "unit": "pièce",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Oignon jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouillon de légumes (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez puis émincez finement les oignons.",
+        "ingredients": [
+          "1 oignon jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis coupez les courgettes en cubes.",
+        "ingredients": [
+          "4 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une casserole, sur feu moyen. Ajoutez les oignons et l'ail râpé. Faites-les revenir 2 à 3 minutes, en mélangeant.",
+        "ingredients": [
+          "1 gousse d'ail"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Revenir des oignons"
+      },
+      {
+        "instruction": "Ajoutez les courgettes dans la casserole et faites revenir le tout 5 à 6 minutes, en remuant.",
+        "ingredients": [
+          "4 courgettes"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson des courgettes"
+      },
+      {
+        "instruction": "Ajoutez 125 ml d'eau par personne et le bouillon cube. Mélangez, couvrez et laissez mijoter 10 à 15 minutes, sur feu moyen.",
+        "ingredients": [
+          "1 cube de bouillon de légumes"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Mijotage du velouté"
+      },
+      {
+        "instruction": "Une fois les courgettes tendres, ajoutez les kiri. Mixez le tout pour obtenir un velouté onctueux. Si besoin, ajoutez un peu d’eau et mixez à nouveau.",
+        "ingredients": [
+          "8 kiri"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez le velouté de courgettes au kiri dans un bol ou une assiette creuse. Re-assaisonnez selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "pizza-maison-chevre-miel",
+    "title": "Pizza maison chèvre miel",
+    "description": "Pizza dorée au chèvre frais, crème et romarin, relevée d'un filet de miel : un mariage sucré-salé irrésistible.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Hit Jow & Italien",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/pizza-maison-chevre-miel.webp",
+    "ingredients": [
+      {
+        "name": "Pâte à pizza",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Chèvre frais",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Romarin (séché)",
+        "quantity": 6,
+        "unit": "pincée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Miel (liquide)",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Dans un bol, mélangez : la crème fraîche, le fromage de chèvre et la moitié du romarin séché.",
+        "ingredients": [
+          "4 c. à soupe de crème fraîche épaisse",
+          "200 g de chèvre frais",
+          "6 pincées de romarin (séché)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Déroulez la pâte à pizza sur une plaque de cuisson. Étalez le mélange chèvre /romarin sur la pâte à pizza, en laissant un rebord de 2 cm tout autour.",
+        "ingredients": [
+          "2 pâtes à pizza"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez un bon filet de miel. Parsemez du reste de romarin et poivrez. Enfournez 10 à 12 minutes à 200°C, jusqu'à ce que la pizza soit bien dorée et le fromage fondu.",
+        "ingredients": [
+          "4 c. à café de miel (liquide)"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson de la pizza"
+      },
+      {
+        "instruction": "Servez la pizza accompagnée d'une salade verte assaisonnée selon vos goûts. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "risotto-courgette-prosciutto",
+    "title": "Risotto courgette & prosciutto",
+    "description": "Risotto crémeux aux courgettes râpées, parmesan et prosciutto : un plat italien réconfortant, cuit en 20 minutes.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Italien",
+    "type": "viande",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/risotto-courgette-prosciutto.webp",
+    "ingredients": [
+      {
+        "name": "Riz à risotto",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouillon de légumes (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Parmesan râpé",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Vin blanc",
+        "quantity": 80,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Échalote",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 4,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites bouillir 20 cl d'eau par personne et dissolvez-y le bouillon de légumes.",
+        "ingredients": [
+          "1 cube de bouillon de légumes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez les courgettes et râpez-les.",
+        "ingredients": [
+          "2 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Épluchez et hachez les échalotes.",
+        "ingredients": [
+          "1 échalote"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une casserole, ajoutez les échalotes avec un filet d'huile d'olive. Faites-les revenir 1 minute avant d'ajouter le riz. Ajoutez le vin et laissez cuire jusqu'à absorption.",
+        "ingredients": [
+          "80 ml de vin blanc",
+          "1 échalote",
+          "280 g de riz à risotto"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Cuisson des échalotes"
+      },
+      {
+        "instruction": "Ajoutez les courgettes râpées et 1 louche de bouillon. Salez, poivrez et laissez le bouillon s'évaporer puis en rajouter ensuite une nouvelle louche.",
+        "ingredients": [
+          "1 cube de bouillon de légumes",
+          "2 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites de même jusqu'à ce qu'il n'y ait plus de bouillon de légumes. Au bout de 18 à 20 minutes, le riz doit être cuit. Goûtez-le avant de couper la cuisson.",
+        "ingredients": [],
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson du risotto"
+      },
+      {
+        "instruction": "Une fois le risotto cuit, ajoutez le parmesan, une noisette de beurre ou un filet d'huile d'olive et mélangez le tout.",
+        "ingredients": [
+          "40 g de parmesan râpé"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez le risotto dans les assiettes avec le prosciutto et du parmesan. Re-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [
+          "4 tranches de jambon cru (prosciutto)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete",
+      "automne"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "burger-tomme-tomates-sechees",
+    "title": "Burger tomme & tomates séchées",
+    "description": "Steak haché, tomme fondue, tomates séchées et sauce maison dans un pain burger toasté : un burger gourmand.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Street Food & Burgers",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/burger-tomme-tomates-sechees.webp",
+    "ingredients": [
+      {
+        "name": "Pains burger briochés",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Steaks hachés pur bœuf",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Mayonnaise",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Ketchup",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Tomates séchées",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Tomme",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Persil (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le fromage en tranches fines.",
+        "ingredients": [
+          "80 g de tomme"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites toaster la face intérieure de vos pains à burger dans une poêle bien chaude (15 à 30 secondes suffisent). Optionnel : beurrez ou huilez-les légèrement.",
+        "ingredients": [
+          "4 pains burger briochés"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les steaks dans la poêle et faites-les cuire 2 minutes sur une première face.",
+        "ingredients": [
+          "4 steaks hachés pur bœuf"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Cuisson des steaks"
+      },
+      {
+        "instruction": "Retournez-les, puis ajoutez le fromage par dessus. Laissez cuire à couvert pendant 2 minutes de plus.",
+        "ingredients": [
+          "80 g de tomme"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Fonte du fromage"
+      },
+      {
+        "instruction": "Pendant ce temps, réalisez la sauce en mélangeant la mayonnaise et le ketchup.",
+        "ingredients": [
+          "2 c. à soupe de mayonnaise",
+          "4 c. à café de ketchup"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Optionnel : si vous en avez chez vous, ajoutez une demi cuillère à café (par personne) de whisky ou cognac dans la sauce.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Placez le steak sur le pain et garnissez le haut des pains avec la sauce. Ajoutez les tomates et le persil. Refermez le burger, servez, c'est prêt !",
+        "ingredients": [
+          "0,5 bouquet de persil (frais)",
+          "80 g de tomates séchées"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "tortellini-cremeux-a-l-italienne",
+    "title": "Tortellini crémeux à l'italienne",
+    "description": "Tortellini ricotta-épinards nappés de pesto, tomates cerises poêlées, prosciutto et copeaux de parmesan.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Pâtes Gourmandes",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/tortellini-cremeux-a-l-italienne.webp",
+    "ingredients": [
+      {
+        "name": "Tortellini (fromage)",
+        "quantity": 500,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Sauce pesto",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 8,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Parmesan",
+        "quantity": 60,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Basilic (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Dans une casserole d'eau bouillante salée, faites cuire les tortellini selon les indications du paquet. En fin de cuisson, réservez une petite louche d'eau de cuisson, puis égouttez les tortellini.",
+        "ingredients": [
+          "500 g de tortellini au fromage"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "En parallèle, dans une poêle bien chaude, ajoutez un filet d'huile d'olive et les tomates cerises. Faites-les revenir 4 minutes, sur feu vif.",
+        "ingredients": [
+          "320 g de tomates cerises"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson des tomates"
+      },
+      {
+        "instruction": "Ajoutez le pesto dans la poêle, l'eau de cuisson réservée et les tortellini égouttés. Mélangez pour bien recouvrir les tortellini de sauce.",
+        "ingredients": [
+          "4 c. à soupe de sauce pesto"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette creuse, servez les tortellini avec le jambon déchiré en morceaux. Ajoutez quelques copeaux de parmesan sur le dessus et du basilic frais, si vous en avez. Ré-assaisonnez selon vos goûts, c'est prêt !",
+        "ingredients": [
+          "60 g de parmesan",
+          "0,5 bouquet de basilic (frais)",
+          "8 tranches de jambon cru (prosciutto)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "bowl-poulet-teriyaki-semoule-courgette",
+    "title": "Bowl poulet teriyaki, semoule & courgette",
+    "description": "Poulet laqué teriyaki, courgettes poêlées et semoule, avec une sauce fraîche au skyr et à l'ail : un bowl équilibré.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Volaille & Équilibré",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/bowl-poulet-teriyaki-semoule-courgette.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Skyr",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Semoule",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce Teriyaki",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Lavez puis coupez les courgettes en demi-lunes.",
+        "ingredients": [
+          "4 courgettes"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez le poulet en morceaux.",
+        "ingredients": [
+          "4 escalopes de poulet"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle, sur feu moyen. Ajoutez les cubes de poulet. Salez, poivrez et faites-les cuire 5 minutes, en les retournant pour qu'ils soient bien dorés sur chaque face.",
+        "ingredients": [
+          "4 escalopes de poulet"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Versez la sauce teriyaki sur le poulet, puis poursuivez la cuisson 2 minutes, en remuant.",
+        "ingredients": [
+          "4 c. à soupe de sauce teriyaki"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Laquage au teriyaki"
+      },
+      {
+        "instruction": "Dans une seconde poêle, faites chauffer un filet d'huile d'olive, sur feu moyen. Ajoutez les courgettes. Salez, poivrez et faites-les revenir 7 à 8 minutes.",
+        "ingredients": [
+          "4 courgettes"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des courgettes"
+      },
+      {
+        "instruction": "En parallèle, faites bouillir de l'eau chaude. Dans un bol, mélangez la semoule avec du sel, du poivre et un filet d'huile d'olive. Versez par-dessus le même volume de semoule en eau. Couvrez et laissez gonfler 5 minutes, puis égrainez la semoule à l'aide d'une fourchette.",
+        "ingredients": [
+          "280 g de semoule"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Gonflement de la semoule"
+      },
+      {
+        "instruction": "Préparez la sauce au yaourt. Dans un bol, mélangez : le skyr avec du sel, du poivre, de l'ail râpé et un filet d'huile d'olive.",
+        "ingredients": [
+          "4 c. à soupe de skyr",
+          "2 gousses d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Vérifiez la cuisson des courgettes.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette creuse ou un bol, servez la semoule avec le poulet, les courgettes poêlées et la sauce au yaourt. Parsemez le tout de graines de sésame, si vous en avez. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete",
+      "automne"
+    ],
+    "styles": [
+      "asiatique",
+      "orient",
+      "frais"
+    ]
+  },
+  {
+    "id": "pita-poulet-grille-tzatziki-frites",
+    "title": "Pita poulet grillé, tzatziki & frites",
+    "description": "Pain pita garni de poulet grillé, tzatziki frais et oignon rouge, avec des frites croustillantes au four.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Street food",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pita-poulet-grille-tzatziki-frites.webp",
+    "ingredients": [
+      {
+        "name": "Pains pita (galettes)",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Tzatziki",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Frites surgelées",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Persil (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Disposez les frites sur une plaque recouverte de papier cuisson et enfournez pour le temps de cuisson indiqué sur le paquet.",
+        "ingredients": [
+          "600 g de frites surgelées"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, faites chauffer une poêle avec un filet d'huile d'olive puis faites dorer le poulet 2 minutes à feu vif sur une première face. Salez et poivrez. Retournez-le et laissez-le cuire encore 8 minutes à feu moyen. Salez et poivrez.",
+        "ingredients": [
+          "4 escalopes de poulet"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "En parallèle, découpez l'oignon rouge en lamelles.",
+        "ingredients": [
+          "1 oignon rouge"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Une fois le poulet cuit, découpez-le en tranches.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez le pain pita en deux puis garnissez chaque moitié avec le tzatziki, le poulet grillé, les oignons rouges. Ajoutez du persil émincé si vous en avez.",
+        "ingredients": [
+          "200 g de tzatziki",
+          "0,5 bouquet de persil (frais)",
+          "4 pains pita (galettes)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Sortez les frites du four puis servez-les avec le pain pita. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street",
+      "frais"
+    ]
+  },
+  {
+    "id": "poulet-puree-de-carottes-tzatziki",
+    "title": "Poulet, purée de carottes & tzatziki",
+    "description": "Escalopes de poulet dorées, purée de carottes onctueuse et tzatziki frais : un repas simple et efficace.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Volaille & Express",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-puree-de-carottes-tzatziki.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Purée de carottes surgelée",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Salade verte (mélange)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tzatziki",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Ciboulette fraîche",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites chauffer un filet d'huile d'olive dans une poêle à feu moyen. Ajoutez-y le poulet. Salez, poivrez et faites revenir 4 à 5 minutes sur chaque face, à feu moyen, jusqu'à ce que le poulet soit bien doré.",
+        "ingredients": [
+          "4 escalopes de poulet"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Coloration du poulet"
+      },
+      {
+        "instruction": "En parallèle, dans une casserole, faites réchauffer la purée de carottes selon le temps indiqué sur le paquet.",
+        "ingredients": [
+          "400 g de purée de carottes surgelée"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Lavez puis ciselez la ciboulette, si vous en avez.",
+        "ingredients": [
+          "0,5 bouquet de ciboulette fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une assiette, ajoutez : la purée de carottes, le poulet, le tzatziki et la salade. Salez, poivrez, ajoutez un filet d'huile d'olive et la ciboulette ciselée (optionnel). C'est prêt !",
+        "ingredients": [
+          "4 poignées de salade verte (mélange)",
+          "200 g de tzatziki"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "frais"
+    ]
   }
 ];
 
