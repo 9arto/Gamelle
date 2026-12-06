@@ -392,16 +392,23 @@ function playTimerSound() {
     const ctx = timerAudioCtx;
     if (ctx.state === 'suspended') ctx.resume();
     const t0 = ctx.currentTime + 0.02;
-    [0, 0.28, 0.56].forEach((d, i) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'square';
-      osc.frequency.setValueAtTime(i === 2 ? 1175 : 880, t0 + d); // La, La, Ré aigu
-      gain.gain.setValueAtTime(0.0001, t0 + d);
-      gain.gain.exponentialRampToValueAtTime(0.35, t0 + d + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.22);
-      osc.connect(gain); gain.connect(ctx.destination);
-      osc.start(t0 + d); osc.stop(t0 + d + 0.24);
+    // « Marimba » (v82, choisi le 06/12/2026) : Sol-Si-Ré-Sol montant, notes rondes et courtes (< 1,2 s, rejoué toutes les 2 s)
+    const comp = ctx.createDynamicsCompressor(); // évite la saturation quand les notes se chevauchent
+    comp.connect(ctx.destination);
+    const PARTIALS = [[1, 1, 1], [4, 0.3, 0.25], [10, 0.08, 0.08]]; // [multiple, amplitude, part de la durée]
+    [[783.99, 0], [987.77, 0.13], [1174.66, 0.26], [1567.98, 0.42]].forEach(([f, d]) => {
+      const t = t0 + d, dur = 0.7;
+      PARTIALS.forEach(([mult, amp, decay]) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(f * mult, t);
+        gain.gain.setValueAtTime(0.0001, t);
+        gain.gain.exponentialRampToValueAtTime(0.55 * amp, t + 0.006);
+        gain.gain.exponentialRampToValueAtTime(0.0001, t + dur * decay);
+        osc.connect(gain); gain.connect(comp);
+        osc.start(t); osc.stop(t + dur * decay + 0.05);
+      });
     });
   } catch (e) {
     console.log("Audio not allowed", e);

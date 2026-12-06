@@ -955,3 +955,28 @@ test('équilibre des repas : seuls les repas non gardés comptent (v81)', { skip
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
+
+test('son de fin de minuteur « marimba » : 4 notes jouées sans erreur (v82)', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const logs = [];
+    page.on('pageerror', (e) => logs.push(e.message));
+    page.on('console', (m) => { if (/Audio not allowed/.test(m.text())) logs.push(m.text()); });
+    await page.addInitScript(() => {
+      // Compte les notes (fréquences de base) demandées au moteur audio
+      window.__freqs = [];
+      const orig = (window.AudioContext || window.webkitAudioContext).prototype.createOscillator;
+      AudioContext.prototype.createOscillator = function () { const o = orig.call(this); const set = o.frequency.setValueAtTime.bind(o.frequency); o.frequency.setValueAtTime = (v, t) => { window.__freqs.push(Math.round(v)); return set(v, t); }; return o; };
+      localStorage.setItem('gamelle_onboarded', '1');
+    });
+    await page.goto(url);
+    await page.waitForFunction(() => typeof playTimerSound === 'function');
+    const f = await page.evaluate(() => { playTimerSound(); return window.__freqs; });
+    assert.deepEqual(f.filter((x) => [784, 988, 1175, 1568].includes(x)), [784, 988, 1175, 1568], 'Sol-Si-Ré-Sol');
+    assert.equal(f.length, 12, '4 notes × 3 harmoniques');
+    assert.deepEqual(logs, []);
+  } finally { await browser.close(); srv.close(); }
+});
