@@ -163,6 +163,7 @@ function buildSyncPayload() {
     senderId: state.deviceId,
     by: state.memberName || '',   // prénom affiché sur l'autre téléphone (« Chloé a ajouté… »)
     portions: state.portions,
+    mealPortions: state.mealPortions || {},
     plan: state.plan,
     lockedSlots: state.lockedSlots || [],
     staples: state.staples || [],
@@ -190,6 +191,7 @@ function buildSyncPayload() {
 function applyPayload(payload) {
   if (Array.isArray(payload.plan)) state.plan = sanitizePlan(payload.plan).map(resolveAlias);
   if (payload.portions) state.portions = Math.round(cleanNum(payload.portions, 1, 12, state.portions));
+  if (payload.mealPortions && typeof payload.mealPortions === 'object') state.mealPortions = sanitizeMealPortions(payload.mealPortions);
   if (Array.isArray(payload.lockedSlots)) state.lockedSlots = sanitizeSlots(payload.lockedSlots);
   if (Array.isArray(payload.staples)) state.staples = sanitizeStaples(payload.staples);
   if (payload.checkedGroceries && typeof payload.checkedGroceries === 'object') state.checkedGroceries = sanitizeChecked(payload.checkedGroceries);

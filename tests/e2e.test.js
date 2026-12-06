@@ -845,3 +845,89 @@ test('« 7 repas » avec des repas gardés (déjà achetés) : ils restent, 7 NO
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
+
+test('portions par plat : la fiche d\'un plat du menu ne change que ce plat ; l\'en-tête s\'applique à tous (v80)', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => localStorage.setItem('gamelle_onboarded', '1'));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const ids = await page.evaluate(() => { state.plan = ['poulet-mafe-riz', 'curry-butternut-pois-chiches']; state.lockedSlots = []; state.portions = 4; state.mealPortions = {}; saveToLocalStorage(); renderAll(); return state.plan; });
+    const riz = () => page.evaluate(() => { const g = computeGroceries().find((x) => /^riz blanc/i.test(x.name)); return g ? g.quantity : null; });
+    const riz4 = await riz();
+    assert.ok(riz4 > 0, `riz basmati dans les courses (${riz4})`);
+    await page.evaluate((id) => openRecipeDetail(id), ids[0]);
+    await page.click('#btn-detail-portion-plus'); await page.click('#btn-detail-portion-plus');
+    assert.equal(await page.textContent('#detail-recipe-portions'), '6 portions');
+    assert.equal(await page.textContent('#current-portions-badge'), '4 parts', 'le nombre par défaut ne bouge pas');
+    const st = await page.evaluate(() => ({ meal: { ...state.mealPortions }, saved: JSON.parse(localStorage.getItem('gamelle_meal_portions')), other: mealPortionsFor('curry-butternut-pois-chiches'), cost: recipeMealCost(state.recipes.find((r) => r.id === 'poulet-mafe-riz')) / recipePP(state.recipes.find((r) => r.id === 'poulet-mafe-riz')) }));
+    assert.deepEqual(st.meal, { [ids[0]]: 6 }); assert.deepEqual(st.saved, { [ids[0]]: 6 });
+    assert.equal(st.other, 4, 'l\'autre plat reste à 4');
+    assert.ok(Math.abs(st.cost - 6) < 1e-9, 'coût du repas sur 6 portions');
+    assert.equal((await riz()) - riz4, 140, 'courses : seul le riz du mafé passe de 280 g à 420 g (le curry reste à 4 portions)');
+    // Plat hors menu : réglage d'affichage seulement
+    await page.evaluate(() => openRecipeDetail('pad-thai-crevettes-cacahuetes'));
+    assert.equal(await page.textContent('#detail-recipe-portions'), '4 portions');
+    await page.click('#btn-detail-portion-minus');
+    assert.equal(await page.textContent('#detail-recipe-portions'), '3 portions');
+    assert.deepEqual(await page.evaluate(() => state.mealPortions), { [ids[0]]: 6 }, 'rien d\'enregistré pour un plat hors menu');
+    // En-tête : s'applique à tous, efface les réglages par plat
+    await page.evaluate(() => document.getElementById('recipe-detail-modal').classList.add('hidden'));
+    await page.click('#btn-portion-plus');
+    assert.deepEqual(await page.evaluate(() => [state.portions, state.mealPortions, mealPortionsFor('poulet-mafe-riz')]), [5, {}, 5]);
+    // Plat retiré du menu : son réglage disparaît
+    await page.evaluate(() => { state.mealPortions = { 'poulet-mafe-riz': 2 }; state.plan = ['curry-butternut-pois-chiches']; saveToLocalStorage(); });
+    assert.deepEqual(await page.evaluate(() => state.mealPortions), {});
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
+
+test('fiche recette : glisser vers le bas la ferme, un petit glissé la remet en place (v80)', { skip: (!chromium && 'Playwright non installé') || (process.env.GAMELLE_BROWSER === 'webkit' && 'WebKit de bureau ne simule pas le toucher (new Touch interdit) : à vérifier sur l\'iPhone') }, async () => {
+  const srv = await serve();
+  const url = `http://localhost:${srv.address().port}/index.html`;
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', hasTouch: true, isMobile: true })).newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    await page.addInitScript(() => localStorage.setItem('gamelle_onboarded', '1'));
+    await page.goto(url);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    // Glissé simulé : touchstart → touchmove (par pas) → touchend, sur un élément de la fiche
+    const swipe = (sel, dist, steps = 8, ms = 25) => page.evaluate(async ([sel, dist, steps, ms]) => {
+      const el = document.querySelector(sel); const r = el.getBoundingClientRect();
+      const x = r.left + r.width / 2, y = r.top + 30;
+      const t = (yy) => new Touch({ identifier: 1, target: el, clientX: x, clientY: yy });
+      el.dispatchEvent(new TouchEvent('touchstart', { touches: [t(y)], changedTouches: [t(y)], bubbles: true, cancelable: true }));
+      for (let i = 1; i <= steps; i++) { await new Promise((r) => setTimeout(r, ms)); const yy = y + dist * i / steps; el.dispatchEvent(new TouchEvent('touchmove', { touches: [t(yy)], changedTouches: [t(yy)], bubbles: true, cancelable: true })); }
+      el.dispatchEvent(new TouchEvent('touchend', { touches: [], changedTouches: [t(y + dist)], bubbles: true, cancelable: true }));
+    }, [sel, dist, steps, ms]);
+    const hidden = () => page.$eval('#recipe-detail-modal', (m) => m.classList.contains('hidden'));
+    await page.evaluate(() => openRecipeDetail('poulet-mafe-riz'));
+    await swipe('.detail-head', 60, 8, 60); // petit glissé lent : reste ouverte
+    await page.waitForTimeout(300);
+    assert.equal(await hidden(), false, 'petit glissé : la fiche reste');
+    assert.equal(await page.$eval('#recipe-detail-modal > div', (d) => d.style.transform), '');
+    await swipe('.detail-head', 220); // grand glissé : fermée
+    await page.waitForTimeout(350);
+    assert.equal(await hidden(), true, 'grand glissé : la fiche se ferme');
+    // Contenu défilé : glisser vers le bas fait défiler, ne ferme pas
+    await page.evaluate(() => openRecipeDetail('poulet-mafe-riz'));
+    await page.waitForTimeout(300);
+    await page.$eval('#recipe-detail-modal .overflow-y-auto', (s) => { s.scrollTop = 200; });
+    await swipe('#detail-ingredients-list', 220);
+    await page.waitForTimeout(350);
+    assert.equal(await hidden(), false, 'contenu défilé : pas de fermeture');
+    // Revenue en haut du contenu : glisser ferme
+    await page.$eval('#recipe-detail-modal .overflow-y-auto', (s) => { s.scrollTop = 0; });
+    await swipe('#detail-ingredients-list', 220);
+    await page.waitForTimeout(350);
+    assert.equal(await hidden(), true, 'contenu en haut : fermeture');
+    assert.deepEqual(errors, []);
+  } finally { await browser.close(); srv.close(); }
+});
