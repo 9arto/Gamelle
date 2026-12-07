@@ -392,7 +392,7 @@
     'Épices mexicaines': { u: 0.25 }, 'Vinaigre balsamique': { u: 0.15 },
     // compléments (articles plus rares)
     'Feuilles de brick': { u: 0.15 }, 'Falafels prêts à dorer': { u: 0.45 }, 'Quenelle nature': { u: 0.9 }, 'Merguez': { u: 1.0 }, 'Côtes de porc': { u: 2.2 },
-    'Cordons bleus de volaille': { u: 1.25 }, 'Nems (surgelés)': { u: 0.5 }, 'Pains burger aux graines': { u: 0.5 }, 'Pains bagels': { u: 0.6 }, 'Galettes de sarrasin (blé noir)': { u: 0.4 },
+    'Cordons bleus de volaille': { u: 1.25 }, 'Nems (surgelés)': { u: 0.5 }, 'Purée de pommes de terre en flocons': { u: 0.65 }, 'Pains burger aux graines': { u: 0.5 }, 'Pains bagels': { u: 0.6 }, 'Galettes de sarrasin (blé noir)': { u: 0.4 },
     'Fromage triangle': { u: 0.2 }, 'Kit burrito': { u: 1.0 }, "Filets d'anchois à l'huile": { u: 0.2 }, 'Fromage à trous (tranches)': { u: 0.3 }, 'Ananas au sirop': { u: 0.2 },
     'Clémentine': { u: 0.4 }, 'Fenouil': { u: 1.2 }, 'Grenade': { u: 1.3 }, 'Pâte à pizza': { u: 1.8 }, 'Ananas frais ou au jus': { u: 1.4 }, 'Citrons confits': { u: 0.6 }, 'Aneth frais': { u: 1.0 },
     'Pilons de poulet': { kg: 7.5 }, "Sauté d'agneau en morceaux": { kg: 20 }, 'Échine de porc': { kg: 9 }, 'Endives': { kg: 3.5 }, 'Chou frisé': { kg: 4 }, 'Choux de Bruxelles': { kg: 4 },
