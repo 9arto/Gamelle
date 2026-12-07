@@ -34,3 +34,4 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Mémoire du projet** : `CLAUDE.md` court + `docs/SUIVI|DECISIONS|REGLES|QUESTIONS.md` — 02/12/2026.
 - **Équilibre des repas sans les repas gardés (v81)** : comme pour le budget, seuls les nouveaux repas comptent — demandé le 06/12/2026.
 - **Son de fin de minuteur = « marimba » (v82)** : choisi à l'écoute parmi carillon (trop doux en cuisine bruyante), sonnette et marimba — 06/12/2026.
+- **Nutrition = table Ciqual 2025 (ANSES) + contrôle par les valeurs publiées par Jow (v83)** : Kinetiks reprend ces valeurs, elles doivent être justes. Ciqual = référence officielle française ; Jow (Etiquettable) sert seulement de contrôle moyen, pas de vérité plat par plat (portions et choix d'aliments différents). Valeurs « telles qu'achetées » (cru, sec), partie mangée pour les morceaux avec os — 07/12/2026.
