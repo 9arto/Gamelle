@@ -49,8 +49,9 @@ test('calories par portion : toutes les recettes sont calculables et plausibles'
 test('calories : exemple de calcul vérifié à la main', () => {
   const r = { basePortions: 4, ingredients: [{ name: 'Riz basmati', quantity: 280, unit: 'g' }, { name: 'Filets de poulet', quantity: 600, unit: 'g' }, { name: 'Huile d\'olive', quantity: 2, unit: 'c. à soupe' }] };
   const n = N.recipeNutrition(r, api.ingredientGrams, nameOf);
-  // riz 280 g × 3,55 = 994 ; poulet 600 g × 1,30 = 780 ; huile 30 g × 9 = 270 → 2044 / 4 = 511
-  assert.equal(n.perPortion.kcal, 511);
+  // Ciqual 2025 : riz basmati cru 280 g × 3,50 = 980 ; filet de poulet cru 600 g × 1,10 = 660 ;
+  // huile d'olive 2 c. à soupe = 26 g × 8,99 = 234 → 1874 / 4 = 468
+  assert.equal(n.perPortion.kcal, 468);
   assert.equal(n.coverage, 1);
 });
 
@@ -109,4 +110,39 @@ test('Open Food Facts : valeur typique d\'un article (note la plus fréquente, a
 test('Open Food Facts : la recherche renvoie les marques sous forme de liste', () => {
   assert.equal(N.mapProduct({ product_name: 'x', brands: ['Marque A', 'B'] }).brand, 'Marque A');
   assert.equal(N.mapProduct({ product_name: 'x' }).brand, '');
+});
+
+// Contrôle de justesse : les valeurs publiées par Jow (calculées par Etiquettable, par portion) servent de référence
+// indépendante pour les recettes reprises de Jow à quantités comparables (poids total à ±15 %). Fichier figé le 07/12/2026.
+// Jow n'est pas la vérité (ses portions et ses choix d'aliments diffèrent parfois) : on contrôle la moyenne, pas chaque plat.
+test('justesse : écart moyen avec les valeurs nutritionnelles publiées par Jow', () => {
+  const ref = JSON.parse(fs.readFileSync(path.join(__dirname, 'fixtures', 'jow-nutrition.json'), 'utf8'));
+  const ids = Object.keys(ref).filter((id) => byId[id]);
+  assert.ok(ids.length >= 150, `${ids.length} recettes de référence`);
+  const sums = [0, 0, 0, 0];
+  for (const id of ids) {
+    const n = N.recipeNutrition(byId[id], api.ingredientGrams, nameOf).perPortion;
+    [n.kcal, n.protein, n.carbs, n.fat].forEach((v, k) => { sums[k] += Math.abs(v - ref[id][k]) / Math.max(ref[id][k], 5); });
+  }
+  const [kcal, prot, gluc, lip] = sums.map((s) => s / ids.length);
+  // Mesuré le 07/12/2026 avec Ciqual 2025 : 11 %, 12 %, 15 %, 26 % (avant Ciqual : 14 %, 15 %, 18 %, 36 %)
+  assert.ok(kcal < 0.14, `calories : ${(kcal * 100).toFixed(1)} %`);
+  assert.ok(prot < 0.15, `protéines : ${(prot * 100).toFixed(1)} %`);
+  assert.ok(gluc < 0.18, `glucides : ${(gluc * 100).toFixed(1)} %`);
+  assert.ok(lip < 0.30, `lipides : ${(lip * 100).toFixed(1)} %`);
+});
+
+test('chaque article du catalogue a une valeur Ciqual 2025 ou une étiquette type documentée', () => {
+  const bad = new Set();
+  RECIPES.forEach((r) => r.ingredients.forEach((i) => { const v = N.lookupNutrition(nameOf(i)); if (!v || !/^(ciqual:|etiquette)/.test(v.source)) bad.add(nameOf(i)); }));
+  assert.deepEqual(plain([...bad]), []);
+});
+
+test('poids réels : feuille de brick, camembert, cuisse de poulet (partie mangée), nouilles fraîches', () => {
+  const kcal = (ings) => N.recipeNutrition({ basePortions: 1, ingredients: ings }, api.ingredientGrams, nameOf).perPortion.kcal;
+  assert.equal(kcal([{ name: 'Feuilles de brick', quantity: 1, unit: 'pièce' }]), Math.round(283 * 0.12));
+  assert.ok(kcal([{ name: 'Camembert', quantity: 1, unit: 'pièce' }]) > 600, 'un camembert entier ≈ 250 g');
+  const seches = kcal([{ name: 'Nouilles asiatiques (blé ou soba)', quantity: 100, unit: 'g' }]);
+  const fraiches = kcal([{ name: 'Nouilles fraîches Udon', quantity: 100, unit: 'g' }]);
+  assert.ok(fraiches < seches * 0.5, `${fraiches} contre ${seches}`);
 });

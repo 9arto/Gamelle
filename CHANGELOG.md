@@ -2,6 +2,12 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 07/12/2026 — v83 : valeurs nutritionnelles plus justes (Ciqual 2025)
+- Les calories, protéines, glucides et lipides des recettes viennent maintenant de la **table officielle Ciqual 2025 (ANSES)** : chacun des 246 produits de courses est associé à son aliment Ciqual (cru / sec / tel qu'acheté) ; 18 produits sans équivalent (kits, sauces du commerce…) ont une étiquette type documentée (et 2 sans apport : bouquet garni, pics). Fibres, sucres et sel sont aussi calculés (pas encore affichés).
+- Poids corrigés : cuillère selon le produit (1 c. à soupe de chapelure ≈ 7 g, de miel ≈ 20 g), feuille de brick 12 g (était 60 g), camembert entier 250 g (était 60 g), portion de fromage fondu 17,5 g, partie mangée des cuisses de poulet et de canard (sans l'os), nouilles fraîches (udon) comptées comme fraîches.
+- Liste de courses : « Nouilles chinoises aux œufs » ne devient plus « Œufs frais » ; la purée en flocons a sa propre ligne (« Purée de pommes de terre en flocons », épicerie) au lieu de pommes de terre fraîches.
+- Contrôle : comparées aux valeurs publiées par Jow sur 200 recettes, l'écart moyen passe de 14 % à **11 %** (calories), 15 → 12 % (protéines), 18 → 15 % (glucides), 36 → 26 % (lipides). Un test vérifie que ça ne se dégrade pas.
+
 ## 06/12/2026 — v82 : nouveau son de fin de minuteur
 - Les 3 bips électroniques sont remplacés par une sonnerie **« marimba »** : 4 notes rondes qui montent (Sol-Si-Ré-Sol), plus agréable et toujours bien audible ; elle se répète toutes les 2 s comme avant, jusqu'à « C'est noté » (3 min max). Choisie parmi 3 propositions (carillon, sonnette, marimba).
 

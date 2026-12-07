@@ -1565,9 +1565,9 @@
   "unit": "g"
  },
  "Nouilles chinoises aux œufs": {
-  "name": "Œufs frais",
-  "rayon": "cremerie",
-  "unit": "oeuf"
+  "name": "Nouilles asiatiques (blé ou soba)",
+  "rayon": "epicerie",
+  "unit": "g"
  },
  "Nouilles de blé asiatiques": {
   "name": "Nouilles asiatiques (blé ou soba)",
@@ -2235,9 +2235,9 @@
   "unit": "g"
  },
  "Purée de pommes de terre (en flocons)": {
-  "name": "Pommes de terre fraîches",
-  "rayon": "fruits-legumes",
-  "unit": "g"
+  "name": "Purée de pommes de terre en flocons",
+  "rayon": "epicerie",
+  "unit": "sachet"
  },
  "Purée de sésame (Tahini)": {
   "name": "Purée de sésame (Tahini)",

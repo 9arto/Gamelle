@@ -257,6 +257,9 @@ const SPECIAL_PRODUCTS = [
   [/\b(ravioli|ravioles?|tortellini)\b/, null, "g", "cremerie"],
   [/\b(puree\s+de\s+tomates?|sauce\s+tomate|passata)\b/, "Tomates concassées / Coulis", "g", "epicerie"],
   [/\bpuree\s+de\s+carottes?\b/, "Purée de carottes surgelée", "g", "epicerie"],
+  // « Nouilles chinoises aux œufs » devenait « Œufs frais » ; la purée en flocons devenait des pommes de terre fraîches
+  [/\bnouilles?\b.*\boeufs?\b/, "Nouilles asiatiques (blé ou soba)", "g", "epicerie"],
+  [/\bpuree\b.*\bflocons?\b|\bflocons?\s+de\s+pommes?\s+de\s+terre\b/, "Purée de pommes de terre en flocons", "sachet", "epicerie"],
   [/\bthon\b/, "Thon au naturel (boîte)", "g", "epicerie"],
   [/\bepices?\b.*\bcouscous\b|\bras\s+el\s+hanout\b/, "Épices à couscous (ras el hanout)", "c. à café", "epicerie"]
 ];

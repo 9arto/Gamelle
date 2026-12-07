@@ -142,30 +142,332 @@
     'en:celery': 'celeri', 'en:sulphur-dioxide-and-sulphites': 'sulfites'
   };
 
+  // Valeurs officielles Ciqual 2025 (ANSES, Licence Ouverte Etalab 2.0) par article de courses, pour 100 g du produit tel qu'acheté.
+  // [code Ciqual ou null, kcal, protéines, glucides, lipides, fibres, sucres, sel, grammes dans 1 c. à soupe (ou null)]
+  // Bloc généré par tools/gen-ciqual.js à partir de tools/ciqual-map.json : ne pas modifier à la main.
+  // CIQUAL:DEBUT
+  const CIQUAL = {
+    "Abricots secs moelleux": ["13623",200,2.3,51.1,0.4,3.5,29.9,0,null], // Abricot, dénoyauté, sec, moelleux (réhydraté à 35-45%)
+    "Ananas au sirop": ["13718",65.8,0.2,15.3,0,1.6,15.3,0,null], // Ananas au sirop léger, appertisé, égoutté
+    "Ananas frais ou au jus": ["13716",56,0.2,12.9,0,1.4,12.8,0,null], // Ananas au jus d'ananas, appertisé, égoutté
+    "Aneth frais": ["11093",48.2,3.9,3.9,1.1,3.5,1.2,0.1,null], // Aneth, frais
+    "Artichauts marinés": [null,100,2.2,4,8,4,1,1.5,null],
+    "Aubergines fraîches": ["20053",22.9,1,2.7,0.2,3,2.7,0,null], // Aubergine, crue
+    "Avocats mûrs": ["13004",203,1.6,0,20.6,3.6,0.4,0,null], // Avocat, chair sans peau, sans noyau, cru
+    "Basilic frais": ["11033",35.2,3.1,3.4,0.6,1.6,0.3,0,null], // Basilic, frais
+    "Bavette ou rumsteck de bœuf": ["6212",133,20.4,0,5.7,0,0,0.1,null], // Boeuf, bavette d'aloyau crue
+    "Beaufort d'alpage AOP râpé": ["12105",406,26.7,0.7,33,0.1,0.1,1.1,null], // Beaufort
+    "Béchamel (brique)": ["11101",105,2.6,6.2,7.4,1.3,3.1,0.7,15], // Sauce béchamel, préemballée
+    "Beurre (doux ou demi-sel)": ["16400",753,0.6,0.7,83,0,0.7,0,null], // Beurre à 80% MG minimum, doux
+    "Beurre de cacahuète (pot)": ["15202",630,22.2,17.3,51.4,5,10.5,1.1,16], // Beurre de cacahuète ou pâte d'arachide
+    "Blancs de poireaux": ["20039",30.4,1.5,4.5,0.3,1.8,3.9,0.1,null], // Poireau, cru
+    "Blé (à cuire)": ["9080",355,13.7,67.7,1.8,6.7,0.8,0,null], // Blé dur complet, précuit, à cuire
+    "Bœuf à mijoter (paleron ou gîte)": ["6270",144,21.2,0,6.5,0,0,0.1,null], // Boeuf, paleron cru
+    "Bœuf haché frais (pur bœuf)": ["6254",215,20.2,0.5,14.8,0,0,0.1,null], // Boeuf, steak haché 15% MG cru
+    "Boisson amande": ["18107",35.8,1.1,0.7,3.2,0,0,0.1,null], // Boisson à l'amande, nature, sans sucres ajoutés, non enrichie, préemballée
+    "Boisson coco": ["18907",29.9,0.2,2.8,2.1,0,2.5,0.1,null], // Boisson à la noix de coco, nature, préemballée
+    "Bouillon (volaille ou légumes)": ["25947",7.2,1.2,0.3,0.1,0,0,0.5,null], // Bouillon de volaille, déshydraté reconstitué
+    "Boulettes végétales": ["25589",211,17.6,8,10.6,5.5,3.5,1.5,null], // Boulette végétale au soja et/ou blé, préemballée
+    "Bouquet garni": [null,0,0,0,0,0,0,0,null],
+    "Brie fondant": ["12020",347,17.6,0.7,30.4,0.1,0.1,1.4,null], // Brie, sans précision
+    "Brocoli frais": ["20057",31.9,2.9,2.1,0.4,2.6,1.7,0.1,null], // Brocoli, cru
+    "Bûche de chèvre frais": ["12812",287,18.8,0,23.3,0,0,1.6,null], // Fromage de chèvre bûche
+    "Burrata": ["12072",260,10.8,0.9,23.4,0,0.6,0.5,null], // Burrata
+    "Cacahuètes grillées": ["15053",630,23.5,14.4,51.9,5.7,6,0,null], // Cacahuète, grillée, sans sel ajouté
+    "Camembert": ["12006",269,20.7,0,20.3,0,0,1.4,null], // Camembert au lait cru ou thermisé
+    "Cannelle en poudre": ["11025",243,4,27.5,1.2,53.1,2.2,0,6], // Cannelle, poudre
+    "Câpres": [null,23,2.4,4.9,0.9,3.2,0.4,6,8],
+    "Carottes fraîches": ["20009",30.2,0.8,5.2,0,2.9,4.8,0.1,null], // Carotte, crue
+    "Cerneaux de noix": ["15005",700,13.3,6.9,67.3,6.7,3,0,null], // Noix, cerneau, séchée
+    "Chair à saucisse": ["30050",323,14.7,0.6,29.1,0,0,1.4,null], // Chair à saucisse crue
+    "Champignons de Paris frais": ["20056",21,2.1,1.8,0.4,1,1.6,0.1,null], // Champignon de Paris ou champignon de couche, cru
+    "Chapelure fine (ou panko)": ["7500",361,9.4,74.3,1.6,5.4,4.3,0.7,7], // Chapelure
+    "Cheddar râpé": ["12726",401,24.7,1.2,32.6,0,0.1,1.8,null], // Cheddar
+    "Chipolatas": ["30115",253,15.8,1,20.6,0.4,0.3,1.6,null], // Chipolata crue
+    "Chorizo en tranches": ["30317",320,22.6,1.5,23.9,0.3,1.5,4.3,null], // Chorizo supérieur, doux ou fort, type charcuterie en tranches
+    "Chou frisé": ["20218",49.5,4.3,4.2,0.9,3.6,2.3,0.1,null], // Chou frisé, cru
+    "Chou-fleur frais": ["20016",24.9,1.8,2.1,0.7,2.2,1.7,0,null], // Chou-fleur, cru
+    "Choux de Bruxelles": ["20058",43.9,3.4,4.6,0.3,3.8,2.2,0.1,null], // Chou de Bruxelles, cru
+    "Ciboulette fraîche": ["11003",30.8,2.5,2.9,0.5,2.5,2.1,0,null], // Ciboule ou ciboulette, fraîche
+    "Cidre brut": ["5006",35.9,0,2.6,0,0,2.2,0,null], // Cidre brut
+    "Citrons confits": [null,30,0.8,4,0.3,3,1,8,null],
+    "Citrons jaunes": ["13009",24.3,0.2,1.6,0,0,0.8,0,null], // Citron, chair sans peau, sans pépins, cru
+    "Citrons verts": ["13067",39.3,1.1,3.1,0,4.3,2.1,0,null], // Citron vert ou lime, chair sans peau, sans pépins, cru
+    "Clémentine": ["13024",45.5,0.8,9.2,0,1.7,8.6,0,null], // Clémentine ou mandarine, chair sans peau, sans pépins, crue
+    "Comté AOP râpé": ["12110",415,27.8,0,33.8,0,0,0.8,6], // Comté
+    "Concentré de tomate": ["20068",99.2,4.4,17.1,0.5,4.2,13.3,0.3,16], // Tomate, concentré, appertisé
+    "Concombre frais": ["20019",16.8,0.7,2.9,0.1,0.5,1.7,0,null], // Concombre, chair et peau, cru
+    "Confit d'oignons": [null,150,1,35,1,1.5,30,1,20],
+    "Cordons bleus de volaille": ["25089",226,14,14.6,12.2,0.8,2.2,1.7,null], // Cordon bleu de volaille, préemballé
+    "Coriandre fraîche": ["11094",22.3,2.1,0.9,0.5,2.8,0.9,0.1,null], // Coriandre, fraiche
+    "Corn flakes": [null,375,7,84,0.9,3,8,1.1,null],
+    "Côtes de porc": ["28100",164,19.8,0.4,9.3,0,0,0.1,null], // Porc, côte crue
+    "Courge Butternut": ["20138",30.5,1,5.4,0.1,2,2.2,0,null], // Courge butternut (doubeurre), chair sans peau, crue
+    "Courgettes fraîches": ["20020",16.7,1.2,1.8,0.3,1,1.7,0,null], // Courgette, chair et peau, crue
+    "Crème fraîche (épaisse ou liquide)": ["19417",294,2.2,3.7,30,0,2.9,0.1,15], // Crème 30% MG, fluide, UHT
+    "Crevettes cuites décortiquées": ["10061",97.5,22.1,0.1,0.9,0,0,1.8,null], // Crevette blanche ou crevette tropicale (rose), élevage, cuite
+    "Crozets de Savoie": ["9810",359,12,72.7,1.6,2.9,2.6,0,null], // Pâtes sèches, standard, crues
+    "Cuisses de canard confites": ["8110",273,25.7,0.1,18.8,0.4,0.1,1.4,null], // Confit de canard, appertisé
+    "Cuisses de poulet fraîches": ["36002",192,17.3,0,13.5,0,0,0.2,null], // Poulet, cuisse, viande et peau crue
+    "Cumin en poudre": ["11042",427,17.8,33.7,22.3,10.5,2.2,0.4,6], // Cumin, graine
+    "Curcuma en poudre": ["11089",291,9.7,44.4,3.2,22.7,3.2,0.1,6], // Curcuma, poudre
+    "Dés de fromage frais": ["12060",274,15.4,1.2,22.6,0,0.8,2.5,null], // Fromage type feta, au lait de vache 100%
+    "Dos de cabillaud / Poisson blanc frais": ["26043",77.4,18.1,0,0.6,0,0,0.2,null], // Cabillaud, cru
+    "Échalotes": ["20097",61.7,1.8,12.2,0,2.6,3.3,0,null], // Échalote, crue
+    "Échine de porc": ["28302",238,17.1,0.1,18.8,0,0,0.2,null], // Porc, échine crue
+    "Émincé végétal": ["25223",150,19.5,6.8,3.7,4.9,2.6,1.7,null], // Bouchées ou émincé végétal au soja et blé (convient aux véganes ou végétaliens), préemballé
+    "Emmental râpé": ["12118",370,27.6,0.6,28.2,0,0,0.7,null], // Emmental ou emmenthal, râpé
+    "Endives": ["20026",16.6,1.2,2.8,0,1.1,2.4,0,null], // Endive, crue
+    "Épices à couscous (ras el hanout)": [null,300,10,48,12,20,3,0.5,6],
+    "Épices mexicaines": [null,300,12,45,10,25,8,3,6],
+    "Épinards surgelés": ["20083",28,3.3,1,0.5,3,0.8,0.1,null], // Epinard, haché ou purée ou en branches, surgelé, cru
+    "Escalopes de dinde fraîches": ["36304",108,23.7,0,1.5,0,0,0.3,null], // Dinde, escalope crue
+    "Falafels prêts à dorer": ["25590",211,7.4,17.7,10.8,6,3.6,0.9,null], // Falafel ou boulette de pois-chiche et/ou fève, préemballé
+    "Farine de blé ou fécule": ["9435",342,10,71.5,1,3.5,1.5,0,8], // Farine de blé tendre ou froment T65
+    "Fenouil": ["20028",18.2,1,2.6,0,2.6,2.2,0.1,null], // Fenouil, cru
+    "Feta AOP": ["12066",285,15.1,0.5,24.3,0.2,0,2.3,null], // Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum
+    "Feuilles de brick": ["51550",283,7,59,1.5,2.5,2,3.2,null], // Feuille de brick ou khatfa, préemballée
+    "Filet de porc français": ["28204",123,21.2,0.4,4.1,0,0,0.1,null], // Porc, filet mignon cru
+    "Filets d'anchois à l'huile": ["26177",199,24.9,0,11,0,0,14.4,null], // Anchois, filets, salés, à l'huile, semi-conserve, égouttés
+    "Filets de poulet frais": ["36017",110,23.4,0,1.5,0,0,0.1,null], // Poulet, filet sans peau cru
+    "Fond de veau": ["11169",343,8.5,59.5,7.4,2.1,22.3,16.7,10], // Fond de veau pour sauces et cuisson, déshydraté
+    "Fourme d'Ambert": ["12522",340,20.6,0,28.4,0,0,2.2,null], // Fourme d'Ambert
+    "Frites surgelées": ["4044",142,2.4,21,4.7,2.8,0.4,0.4,null], // Frites de pommes de terre, surgelées, préfrites, pour cuisson au four
+    "Fromage à raclette": ["12749",343,23.4,0,27.5,0,0,1.7,null], // Raclette (fromage)
+    "Fromage à trous (tranches)": ["12115",375,27.9,0,28.8,0,0,0.6,null], // Emmental ou emmenthal
+    "Fromage bleu crémeux": ["12520",363,16.8,0.7,32.5,0.1,0.2,1.9,null], // Fromage bleu au lait de vache, non allégé en matière grasse
+    "Fromage frais": ["12068",226,6.2,3.3,20.7,0,3.3,0.9,null], // Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse
+    "Fromage frais à tartiner": ["12068",226,6.2,3.3,20.7,0,3.3,0.9,null], // Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse
+    "Fromage frais ail & fines herbes": ["12070",321,8,2.7,30.8,0,2.3,1.2,null], // Fromage frais ou spécialité fromagère non affinée, ail et fines herbes, à tartiner, non allégée en matière grasse
+    "Fromage râpé": ["12775",389,32,0.1,28.9,0,0,1.5,null], // Mélange de fromages râpés (ex : spécial gratins, spécial pâtes, spécial pizzas…)
+    "Fromage triangle": ["12303",239,11.2,8.5,17.6,0.1,5.8,1.8,null], // Fromage fondu en portion (triangle), non enrichi
+    "Galettes de sarrasin (blé noir)": ["23801",159,5.3,30.5,1.7,0,0,1.4,null], // Galette de sarrasin, nature, souple (à garnir) préemballée
+    "Garam masala": ["11005",301,14.5,2.6,14,53.2,2.6,0.1,6], // Curry, poudre
+    "Gésiers de volaille": ["40700",99.1,16.8,0,3.5,0,0,0.2,null], // Gésier, poulet, cru
+    "Gingembre frais": ["11074",33.3,1.1,3.4,1.1,2.7,1,0,6], // Gingembre, racine fraîche
+    "Gingembre moulu": ["11006",335,9,58.3,4.2,14.1,3.4,0.1,6], // Gingembre, poudre
+    "Gnocchis à poêler": ["26264",176,4.7,35,1.4,2.2,3.2,1.2,null], // Gnocchi à la pomme de terre, à cuire
+    "Gorgonzola AOP": ["12524",320,19.5,0,26.9,0,0,1.9,null], // Gorgonzola
+    "Gousses d'ail": ["11000",109,5.3,18.6,0,5.8,1.2,0,null], // Ail, cru
+    "Graines de courge": ["15064",593,29.5,5.4,49.1,6,1.4,0,null], // Courge, graine, séchée
+    "Graines de sésame": ["15010",593,17.7,12.8,49.7,11.8,0.3,0,9], // Sésame, graine
+    "Graines de tournesol": ["15011",637,21.3,10.1,55.5,6.4,2.6,0,null], // Tournesol, graine
+    "Grenade": ["13018",81,1.4,14.3,1.2,2.3,13.3,0,null], // Grenade, chair sans peau, avec pépins, crue
+    "Haricots blancs nature (cuits)": ["20511",85.5,5.9,10.9,0.5,7,0.8,0.7,null], // Haricot blanc, appertisé, égoutté
+    "Haricots noirs (bocal)": ["20524",108,8.3,13,1,7,1,0.7,null], // Haricot rouge, appertisé, égoutté
+    "Haricots rouges (bocal)": ["20524",108,8.3,13,1,7,1,0.7,null], // Haricot rouge, appertisé, égoutté
+    "Haricots verts en conserve": ["20062",23.2,1.3,2.1,0.3,3.4,0.8,0.7,null], // Haricot vert, appertisé, égoutté
+    "Haricots verts fins frais": ["20061",31.9,1.8,4.1,0.2,2.7,3.3,0,null], // Haricot vert, cru
+    "Haricots verts surgelés": ["20070",33.1,1.8,4.8,0.2,2.6,2.2,0,null], // Haricot vert, surgelé, cru
+    "Harissa (pâte)": ["11112",76.4,2.7,7.3,2.9,5.1,6.9,2.8,15], // Harissa (sauce au piment), préemballée
+    "Herbes de Provence sèches": ["11060",283,11.5,23.1,7.2,40.1,0,0.1,2], // Herbes de Provence, séchées
+    "Houmous classique": ["25621",258,8.1,9,19.9,5.2,1.7,1.1,null], // Houmous, préemballé
+    "Huile": ["17440",900,0.2,0,100,0,0,0,13], // Huile de tournesol
+    "Huile d'olive vierge extra": ["17270",899,0.2,0,99.9,0,0,0,13], // Huile d'olive vierge extra
+    "Huile de sésame": ["17400",900,0,0,100,0,0,0,13], // Huile de sésame
+    "Jambon blanc supérieur": ["28900",113,21,0.8,2.8,0,0.7,1.9,null], // Jambon cuit, supérieur
+    "Jambon cru (prosciutto)": ["28844",248,27.2,0.3,15.4,0,0.3,5.5,null], // Jambon sec de Parme
+    "Jus d'orange": ["2070",45.4,0.6,9.6,0.1,0.3,9.6,0,null], // Jus d'orange, pur jus
+    "Jus de citron": ["2028",29.4,0.4,6.1,0.3,0.4,2.4,0.1,15], // Jus de citron, pur jus
+    "Ketchup": ["11008",108,1.2,23.7,0.2,1.8,21.1,2.4,17], // Ketchup, préemballé
+    "Kiri": ["12068",226,6.2,3.3,20.7,0,3.3,0.9,null], // Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse
+    "Kit burrito": [null,300,8.5,50,7,3,3,1.8,null],
+    "Kit pour fajitas (galettes & épices)": [null,300,8.5,50,7,3,3,1.8,null],
+    "Lait (demi-écrémé ou entier)": ["19033",47.8,3.5,5,1.6,0,4.9,0.1,null], // Lait demi-écrémé (aliment moyen)
+    "Lait de coco": ["18041",199,1.9,4.3,19.2,0.8,2.5,0.1,null], // Lait de coco
+    "Laitue iceberg": ["20200",17.3,0.9,2.5,0.1,1.1,1.2,0,null], // Laitue iceberg, crue
+    "Lard (tranches)": ["28720",272,16.7,0.3,22.6,0.3,0.3,2.6,null], // Lardon fumé, cru
+    "Lardons fumés pur porc": ["28720",272,16.7,0.3,22.6,0.3,0.3,2.6,null], // Lardon fumé, cru
+    "Lentilles corail": ["20535",328,27.7,44.9,0.8,15.4,1.3,0,null], // Lentille corail, sèche
+    "Lentilles cuites (bocal)": ["20510",90.4,6.8,12.3,0.6,4,0.7,0.7,null], // Lentille, cuisinée, appertisée, égouttée
+    "Lentilles vertes françaises": ["20585",327,25.1,44.5,1.8,16.4,1.1,0,null], // Lentille verte, sèche
+    "Magrets de canard": ["36206",337,17.9,0.1,29.4,0,0.1,0.2,null], // Canard, magret cru
+    "Maïs doux en boîte": ["20066",105,2.7,18.3,1.7,3.1,2.4,0.6,null], // Maïs doux, appertisé, égoutté
+    "Marrons cuits": ["15039",144,2,28.8,1.4,4,3.9,0.1,null], // Châtaigne ou marron, appertisé
+    "Mayonnaise": ["11054",692,1.3,3.4,74.5,0.3,1.2,1.4,15], // Mayonnaise (70% MG min.), préemballée
+    "Mélange céréales": ["9612",349,13.7,59,4,11,4.5,1,null], // Mélange de céréales et légumes secs, cru
+    "Mélange d'épices (Fajitas / Chili)": [null,300,12,45,10,25,8,3,6],
+    "Menthe fraîche": ["11027",57.6,3.5,5.3,0.8,7.4,5.3,0.1,null], // Menthe, fraîche
+    "Merguez": ["30150",301,13.8,1.1,26.8,0,1.1,2,null], // Merguez crue
+    "Miel toutes fleurs": ["31008",331,0.7,82.1,0,0,81.1,0,20], // Miel
+    "Morbier": ["12743",356,22.8,0,29.2,0,0,1.4,null], // Morbier
+    "Moutarde à l'ancienne ou Dijon": ["11013",151,6.9,4.3,11.2,0,1.7,6.3,15], // Moutarde
+    "Mozzarella (boule ou râpée)": ["19590",228,16.5,0.7,17.7,0,0.7,0.6,null], // Mozzarella au lait de vache
+    "Nems (surgelés)": ["25583",237,6.9,22.6,12.7,2.4,1.9,1.1,null], // Nem ou pâté impérial, au porc, préemballé, cuit
+    "Noisettes ou amandes décortiquées": ["15004",622,14.4,7.2,56.9,11.6,4.9,0,null], // Noisette, sans sel ajouté
+    "Noix de cajou non salées": ["15054",606,17.4,21.3,48.1,8.4,6.6,0,null], // Noix de cajou, grillée, sans sel ajouté
+    "Noix de muscade râpée": ["11048",501,5.8,27.4,36.3,20.8,3,0,6], // Noix de muscade
+    "Noix de Saint-Jacques fraîches": ["10045",83.6,17.9,1.1,0.8,0,0,0.3,null], // Coquille Saint-Jacques, noix, crue
+    "Nouilles asiatiques (blé ou soba)": ["9863",366,11.9,71,3,4,0.5,1,null], // Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues
+    "Nouilles de riz": ["9900",363,7.4,80.5,1,1.2,0,0,null], // Vermicelles de riz sèches, crues
+    "Nouilles instantanées": [null,450,9,60,19,3,2,4,null],
+    "Œufs frais": ["22000",140,12.8,0.1,9.8,0,0.1,0.3,null], // Oeuf cru
+    "Oignons jaunes": ["20239",35.9,1.2,6.4,0,2.6,0.2,0,null], // Oignon jaune, cru
+    "Oignons nouveaux (cébettes)": ["20323",28,1.1,3.6,0.3,3.1,2.8,0,null], // Oignon nouveau ou oignon frais ou cébette, sauté/poêlé sans matière grasse
+    "Oignons rouges": ["20238",35,1.3,5.6,0.4,2.5,5.2,0,null], // Oignon rouge, cru
+    "Olives (noires ou vertes)": ["13186",182,1.4,0.3,18,6.5,0,2.1,null], // Olive noire (aliment moyen)
+    "Oranges": ["13034",42,0.8,8,0,2.7,7.6,0,null], // Orange, chair sans peau, sans pépins, crue
+    "Pain de campagne (ou pain de mie)": ["7100",250,7.5,50,1.3,4.3,2.5,1.2,null], // Pain de campagne
+    "Pains bagels": ["7258",298,9.8,53,4.6,2.7,6.5,1,null], // Pain bagel
+    "Pains burger aux graines": ["7259",280,8.2,47.2,4.9,3.5,6.5,1.1,null], // Pain pour burger ou hot dog (bun), préemballé
+    "Pains burger briochés": ["7259",280,8.2,47.2,4.9,3.5,6.5,1.1,null], // Pain pour burger ou hot dog (bun), préemballé
+    "Pains pita (galettes)": ["7180",246,7.5,48.8,1.5,3.7,2.5,1.2,null], // Pain pita
+    "Paprika doux (ou fumé)": ["11049",318,14.1,18.8,12.9,34.9,10.3,0.2,6], // Paprika, poudre
+    "Parmesan AOP râpé": ["12120",413,31.1,1.1,31,0,0,1.6,6], // Parmesan
+    "Patates douces": ["4101",81.2,1.6,17.1,0.1,3,4.2,0.1,null], // Patate douce, crue
+    "Pâte à pizza": ["37001",240,7,44.2,3.5,2.2,1.4,1.3,null], // Pâte à pizza, préemballée, crue
+    "Pâte à tarte (feuilletée ou brisée)": ["23414",388,5.9,45,20,2,2.5,1.7,null], // Pâte brisée, pur beurre, préemballée, crue
+    "Pâte ou poudre de curry doux": ["11005",301,14.5,2.6,14,53.2,2.6,0.1,6], // Curry, poudre
+    "Pâtes de blé (penne, fusilli ou coquillettes)": ["9810",359,12,72.7,1.6,2.9,2.6,0,null], // Pâtes sèches, standard, crues
+    "Paupiettes de dinde": ["25126",163,17.4,8.8,6.2,1.2,0,0.8,null], // Paupiette de volaille
+    "Pavés de saumon frais": ["26036",193,20.5,0,12.4,0,0,0.2,null], // Saumon, élevage, cru
+    "Persil plat frais": ["11014",42.5,3,4.1,0.6,4.3,0.8,0.6,null], // Persil, frais
+    "Pesto alla genovese (pot)": ["11179",370,3.9,6.6,35.4,2.5,3.2,2.6,15], // Sauce pesto, préemballée
+    "Petits chèvres Cabécous": ["12820",290,19,0,23.8,0,0,0.8,null], // Fromage de chèvre à pâte molle et croûte fleurie (type camembert, cabécou)
+    "Petits pois frais (ou surgelés)": ["20084",77.9,5.9,9.5,0.4,6.5,3.8,0.2,null], // Petits pois, surgelés, crus
+    "Pics à brochette": [null,0,0,0,0,0,0,0,null],
+    "Pignons de pin": ["15025",702,13.7,2.9,68.4,10,1.8,0,10], // Pignon de pin
+    "Pilons de poulet": ["36022",155,18.1,0,9.2,0,0,0.3,null], // Poulet, pilon cru
+    "Piment (doux)": ["11049",318,14.1,18.8,12.9,34.9,10.3,0.2,7], // Paprika, poudre
+    "Piment d'Espelette": ["11088",376,12,29.4,17.3,27.2,10.3,0.1,5], // Poivre de Cayenne ou piment de Cayenne, poudre
+    "Plaques de lasagne aux œufs": ["9821",377,14,68,4.7,3.1,2.2,0.1,null], // Pâtes sèches, aux oeufs, crues
+    "Pois chiches (bocal)": ["20532",122,6.7,15,2.7,5.5,0.5,0.5,null], // Pois chiche, appertisé, égoutté
+    "Pois gourmands": ["20173",43,2.8,6.2,0.2,2.6,4,0,null], // Pois mange-tout ou pois gourmand, cru
+    "Poivrons (rouges ou tricolores)": ["20041",22.6,0.8,3.5,0.3,1.5,1.5,0,null], // Poivron, vert, jaune ou rouge, cru
+    "Polenta": ["9614",350,7.9,74,1.8,3.2,0,0,null], // Polenta ou semoule de maïs, précuite, à cuire
+    "Pommes de terre fraîches": ["4008",80,2,16.2,0.1,2.2,0.8,0,null], // Pomme de terre, sans peau, crue
+    "Potatoes surgelées": ["4044",142,2.4,21,4.7,2.8,0.4,0.4,null], // Frites de pommes de terre, surgelées, préfrites, pour cuisson au four
+    "Potimarron frais": ["20132",22.1,0.9,3.1,0.3,1.7,1.7,0.1,null], // Potimarron, chair sans peau, cru
+    "Poulet entier": ["36007",122,20.8,0,4.3,0,0,0.2,null], // Poulet blanc, viande et peau crues
+    "Poulet pané": ["36027",250,15.6,19.4,11.6,2.4,1.3,1.4,null], // Nuggets ou croquette panée de poulet, préemballé
+    "Pousses d'épinards frais": ["20270",17,2.1,0,0.4,2.4,0,0.1,null], // Épinard, jeunes pousses pour salades, cru
+    "Pousses de soja": ["20183",27.3,2.6,3.4,0,1.7,3.4,0,null], // Graine germée de haricot mungo ou pousse de "soja", crue
+    "Purée de carottes surgelée": ["20261",30.1,0.9,5.1,0,3.1,4.8,0.1,null], // Carotte, purée
+    "Purée de pommes de terre en flocons": ["4022",346,8,73.5,0.4,8.1,2.4,0.6,null], // Flocons de pomme de terre, nature, déshydratés
+    "Purée de sésame (Tahini)": ["15203",621,17.7,13.8,53.4,7,0.5,0.2,15], // Tahin ou purée de sésame
+    "Quenelle nature": ["8910",189,9.4,14.7,10.1,1.1,1.2,0.7,null], // Quenelle de volaille, à cuire
+    "Quinoa ou semoule complète": ["9610",345,11.8,69.8,1.3,3.7,1,0,null], // Semoule de blé dur, crue
+    "Ratatouille cuisinée": ["25018",57.1,1.2,5,3.1,2,3.9,0.9,null], // Ratatouille cuisinée, préemballée
+    "Ravioles du Dauphiné": ["25181",268,11.3,37.3,7.7,2.2,3.8,1.1,null], // Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles du Dauphiné), au fromage, préemballées, crues
+    "Ravioli frais aux champignons": ["25182",262,10,41.4,5.7,2.9,3.5,1.1,null], // Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues
+    "Ravioli frais ricotta-épinards": ["25182",262,10,41.4,5.7,2.9,3.5,1.1,null], // Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues
+    "Reblochon de Savoie AOP": ["12045",323,20.3,0,26.9,0,0,1.4,null], // Reblochon
+    "Ricotta fraîche": ["12071",142,9.4,4.8,9.4,0,4.8,0.8,15], // Brousse (fromage de brebis frais au lactosérum)
+    "Riz à risotto (Arborio ou Carnaroli)": ["9100",348,7,77.5,0.8,1.5,0.1,0,null], // Riz blanc, cru
+    "Riz blanc (basmati ou jasmin)": ["9119",350,7.1,78.4,0.6,1.1,0,0,null], // Riz thaï ou basmati, cru
+    "Romarin frais": ["11036",328,4.9,21.5,15.2,42.6,0,0.1,2], // Romarin, séché
+    "Roquefort": ["12500",386,19.5,0,33.9,0,0,3.2,null], // Roquefort (fromage de brebis)
+    "Salade verte (mâche ou roquette)": ["20099",15,2,0.5,0,2.3,0,0,null], // Mâche, crue
+    "Sauce Arrabbiata": ["25525",41.5,2,4.7,0.8,2.8,4.6,1,null], // Sauce tomate cuisinée pour pizza
+    "Sauce barbecue": ["11100",136,0.6,30.3,0.6,1.2,27.5,1.8,17], // Sauce barbecue, préemballée
+    "Sauce César": [null,430,2,4,45,0,2,2.5,15],
+    "Sauce d'huitre": ["11223",50.7,1.4,10.6,0.2,0.3,0,6.8,18], // Sauce d'huître, préemballée
+    "Sauce deluxe": ["11196",427,1.3,13.2,40.4,0.6,10.3,2,15], // Sauce burger, préemballée
+    "Sauce piment (Sriracha)": [null,93,2,19,1,2,15,4,16],
+    "Sauce soja salée": ["11104",39.9,7.2,1.7,0,0.9,0,13.1,16], // Sauce soja, préemballée
+    "Sauce soja sucrée": ["11216",171,2.9,39.5,0,0,39.5,6.9,18], // Sauce soja sucrée, préemballée
+    "Sauce teriyaki": ["11301",88.1,5.9,16,0,0.1,14.1,9.6,16], // Sauce teriyaki, préemballée
+    "Sauce tikka masala": ["11202",86.7,2.6,14.3,1.7,1.9,12.3,2.4,null], // Sauce indienne type tandoori ou tikka masala, préemballée
+    "Saucisses de Toulouse ou fumées": ["30102",336,15.6,0,30.4,0,0,2,null], // Saucisse fumée à cuire
+    "Saumon fumé de qualité": ["26037",184,22.2,0.1,10.5,0.3,0.1,2.9,null], // Saumon fumé
+    "Sauté d'agneau en morceaux": ["21504",170,18.3,0.5,10.6,0,0,0.2,null], // Agneau, épaule crue
+    "Skyr": [null,63,11,4,0.2,0,4,0.1,20],
+    "Sucre (en poudre)": ["31016",399,0,99.7,0,0,99.7,0,12], // Sucre blanc
+    "Tabasco": [null,12,0.5,1,0.3,0.5,0.5,3.5,15],
+    "Thon au naturel (boîte)": ["26181",127,24.8,3.7,1.5,0,0,0.8,null], // Thon albacore, au naturel, appertisé, égoutté
+    "Thym frais": ["11070",107,5.6,10.5,1.7,14,0,0,null], // Thym, frais
+    "Tomates concassées / Coulis": ["20137",21.8,0.8,3.1,0.2,1.9,2.5,0,null], // Tomate, pelée, appertisée, au jus, non égouttée
+    "Tomates fraîches": ["20385",19.2,0.6,3.7,0,1,3.2,0,null], // Tomate sans précision, crue (aliment moyen)
+    "Tomates séchées": [null,258,14,43,3,12,38,2.5,null],
+    "Tomme": ["12771",363,23.5,1,29.2,0,0.1,1.3,null], // Tomme ou tome de Savoie
+    "Tortellini (fromage)": ["25182",262,10,41.4,5.7,2.9,3.5,1.1,null], // Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues
+    "Tortillas de blé": ["7815",317,8,53,7.5,2.9,2.1,1.4,null], // Tortilla souple (à garnir), à base de blé
+    "Tranches de cheddar affiné": ["12726",401,24.7,1.2,32.6,0,0.1,1.8,null], // Cheddar
+    "Tzatziki": ["19863",138,6.2,3.8,10.9,0,2.7,0.9,null], // Tzatziki à base de yaourt, préemballé
+    "Veau français (sauté ou blanquette)": ["6560",124,20.7,0,4.6,0,0,0.1,null], // Veau, épaule crue
+    "Vermicelles de riz": [null,360,6,80,0.6,1.5,0,0,null],
+    "Vin blanc sec de cuisine": ["5215",55.3,0.2,0.2,0,0,0.2,0,null], // Vin blanc sec
+    "Vin rouge de cuisine": ["5214",75.7,0.2,0,0,0,0,0,null], // Vin rouge
+    "Vinaigre balsamique": ["11091",91.7,0.7,18,0,0.8,18,0.1,15], // Vinaigre balsamique
+    "Vinaigre de cidre (ou vin)": ["11018",22.5,0,0.9,0.1,0,0,0,15], // Vinaigre
+    "Vodka": ["1008",250,0,0,0,0,0,0,14], // Vodka
+    "Wasabi": [null,110,3,18,3,3,8,4,5],
+    "Yaourts (nature ou aux fruits)": ["19624",73.1,3.7,8,2.6,0.2,7.5,0.1,15], // Yaourt ou lait fermenté, nature ou aux fruits (aliment moyen)
+  };
+  // CIQUAL:FIN
+
+  // Poids réels pour le calcul nutritionnel (prioritaires sur les poids génériques), par article et par unité de compte.
+  // Fonction (quantité) -> grammes par unité quand le sens de l'unité dépend de la quantité.
+  const PORTION_G = {
+    'Feuilles de brick': { piece: 12 },
+    'Camembert': { piece: 250 },
+    'Fromage triangle': { portion: 17.5, piece: 17.5 },
+    'Kiri': { piece: 18, portion: 18 },
+    'Ananas au sirop': { tranche: 40, piece: 40 },
+    'Kit burrito': { portion: 80, piece: 480 }, // « 4 portions » = 4 galettes garnies de leurs épices et sauce
+    // 1 kit (≈ 8 galettes + épices + sauce) ≈ 480 g ; « 4 pièces » pour 4 personnes = des galettes, ≈ 40 g chacune
+    'Kit pour fajitas (galettes & épices)': { piece: (q) => (q <= 2 ? 480 : 40) },
+    'Purée de pommes de terre en flocons': { sachet: 125, piece: 125 },
+    // Morceaux avec os : partie mangée seulement (les valeurs Ciqual sont pour la partie comestible)
+    'Cuisses de poulet fraîches': { piece: 170 },
+    'Cuisses de canard confites': { piece: 170 },
+    'Poulet entier': { piece: 800 },
+    'Côtes de porc': { piece: 120 }
+  };
+  // Ingrédient vendu sous une autre forme que l'article de courses : [article, motif du nom dans la recette, facteur sur les grammes]
+  const FORM_FACTOR = [
+    ['Nouilles asiatiques (blé ou soba)', /fraiche|udon|precuite/, 0.4] // nouilles fraîches ≈ 2,5 fois moins caloriques que sèches
+  ];
+  const COUNT_RE = /^(piece|pieces|portion|portions|tranche|tranches|sachet|sachets)$/;
+  function portionGrams(articleName, ing) {
+    const t = PORTION_G[articleName];
+    if (!t) return null;
+    let u = norm(ing.unit).replace(/s$/, '');
+    if (!COUNT_RE.test(u)) return null;
+    const w = t[u];
+    if (w == null) return null;
+    const q = Number(ing.quantity) || 1;
+    return q * (typeof w === 'function' ? w(q) : w);
+  }
+
   function lookupNutrition(articleName) {
     const n = norm(articleName);
+    let base = null;
     for (const r of RULES) {
-      if (r[0].test(n)) return { kcal: r[1], protein: r[2], carbs: r[3], fat: r[4], allergens: r[5] || [], pieceG: r[6] };
+      if (r[0].test(n)) { base = { kcal: r[1], protein: r[2], carbs: r[3], fat: r[4], fiber: null, sugars: null, salt: null, allergens: r[5] || [], pieceG: r[6], spoonG: null, source: 'estimation' }; break; }
     }
-    return null;
+    const c = CIQUAL[articleName];
+    if (!c) return base;
+    // Ciqual prioritaire pour les valeurs ; les allergènes et le poids d'une pièce restent ceux des règles
+    return { kcal: c[1], protein: c[2], carbs: c[3], fat: c[4], fiber: c[5], sugars: c[6], salt: c[7], spoonG: c[8],
+      allergens: base ? base.allergens : [], pieceG: base ? base.pieceG : undefined, source: c[0] ? 'ciqual:' + c[0] : 'etiquette' };
   }
 
   // gramsOf(ingredient) -> grammes (ou null) ; name(ingredient) -> nom d'article de courses. Fournis par l'application.
   function recipeNutrition(recipe, gramsOf, nameOf, portions) {
     const base = portions || recipe.basePortions || 4;
-    let kcal = 0, p = 0, c = 0, f = 0, known = 0;
+    let kcal = 0, p = 0, c = 0, f = 0, fib = 0, sug = 0, salt = 0, known = 0;
     const lines = recipe.ingredients || [];
     for (const ing of lines) {
       const nut = lookupNutrition(nameOf(ing));
-      let g = gramsOf(ing);
+      let g = portionGrams(nameOf(ing), ing);
+      if (g == null) g = gramsOf(ing);
+      if (g != null) for (const [art, re, k] of FORM_FACTOR) if (art === nameOf(ing) && re.test(norm(ing.name))) g *= k;
+      // Cuillères : poids réel du produit (1 c. à soupe de chapelure ≈ 7 g, de miel ≈ 20 g) au lieu de 15 g pour tout
+      const u = norm(ing.unit);
+      if (nut && nut.spoonG && /soupe|^c\.? ?a\.? ?s$|^cs$/.test(u)) g = (Number(ing.quantity) || 0) * nut.spoonG;
+      else if (nut && nut.spoonG && /cafe|^c\.? ?a\.? ?c$|^cc$/.test(u)) g = (Number(ing.quantity) || 0) * nut.spoonG / 3;
       if ((g == null) && nut && nut.pieceG != null) g = (Number(ing.quantity) || 1) * nut.pieceG;
       if (!nut || g == null) continue;
       known++;
       if (/huile/.test(norm(nameOf(ing))) && nut.kcal >= 800) g = Math.min(g, 15 * base); // huile de cuisson : seule une partie est consommée
       kcal += (nut.kcal * g) / 100; p += (nut.protein * g) / 100; c += (nut.carbs * g) / 100; f += (nut.fat * g) / 100;
+      fib += ((nut.fiber || 0) * g) / 100; sug += ((nut.sugars || 0) * g) / 100; salt += ((nut.salt || 0) * g) / 100;
     }
+    const r1 = (v) => Math.round(v * 10) / 10;
     return {
-      perPortion: { kcal: Math.round(kcal / base), protein: Math.round(p / base), carbs: Math.round(c / base), fat: Math.round(f / base) },
+      perPortion: { kcal: Math.round(kcal / base), protein: Math.round(p / base), carbs: Math.round(c / base), fat: Math.round(f / base),
+        fiber: r1(fib / base), sugars: r1(sug / base), salt: r1(salt / base) },
       coverage: lines.length ? known / lines.length : 0
     };
   }

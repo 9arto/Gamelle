@@ -1456,7 +1456,7 @@ function renderNutritionCard(recipe) {
     </div>
     <div class="grid grid-cols-3 gap-1.5">${cell('protéines', p.protein)}${cell('glucides', p.carbs)}${cell('lipides', p.fat)}</div>
     ${n.allergens.length ? `<p class="text-[11px] text-slate-600">Allergènes : ${n.allergens.map(a => esc(GN.allergenLabel(a))).join(', ')}</p>` : '<p class="text-[11px] text-slate-400">Aucun allergène majeur repéré.</p>'}
-    <p class="text-[10px] text-slate-400">Estimation à partir de valeurs moyennes par ingrédient (type Ciqual / Open Food Facts) : à titre indicatif.</p>`;
+    <p class="text-[10px] text-slate-400">Estimation d'après la table Ciqual 2025 (ANSES), ingrédient par ingrédient : à titre indicatif.</p>`;
 }
 
 const NUTRI_COLORS = { a: '#038141', b: '#85bb2f', c: '#fecb02', d: '#ee8100', e: '#e63e11' };

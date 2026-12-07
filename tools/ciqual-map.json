@@ -1,0 +1,1299 @@
+{
+ "Gousses d'ail": {
+  "code": "11000",
+  "ciqual": "Ail, cru"
+ },
+ "Crème fraîche (épaisse ou liquide)": {
+  "code": "19417",
+  "ciqual": "Crème 30% MG, fluide, UHT",
+  "cs": 15,
+  "note": "Surtout en ml (liquide); 30% MG, proche de l'épaisse (285 kcal)"
+ },
+ "Oignons jaunes": {
+  "code": "20239",
+  "ciqual": "Oignon jaune, cru",
+  "note": "1 pièce ≈ 100-150 g"
+ },
+ "Filets de poulet frais": {
+  "code": "36017",
+  "ciqual": "Poulet, filet sans peau cru"
+ },
+ "Riz blanc (basmati ou jasmin)": {
+  "code": "9119",
+  "ciqual": "Riz thaï ou basmati, cru"
+ },
+ "Parmesan AOP râpé": {
+  "code": "12120",
+  "ciqual": "Parmesan",
+  "cs": 6
+ },
+ "Œufs frais": {
+  "code": "22000",
+  "ciqual": "Oeuf cru"
+ },
+ "Pâtes de blé (penne, fusilli ou coquillettes)": {
+  "code": "9810",
+  "ciqual": "Pâtes sèches, standard, crues"
+ },
+ "Salade verte (mâche ou roquette)": {
+  "code": "20099",
+  "ciqual": "Mâche, crue",
+  "note": "Mâche choisie ; roquette 28 kcal, sucrine proche"
+ },
+ "Beurre (doux ou demi-sel)": {
+  "code": "16400",
+  "ciqual": "Beurre à 80% MG minimum, doux"
+ },
+ "Tomates concassées / Coulis": {
+  "code": "20137",
+  "ciqual": "Tomate, pelée, appertisée, au jus, non égouttée",
+  "note": "Tomate pelée appertisée au jus (concassée); coulis serait 45 kcal"
+ },
+ "Pommes de terre fraîches": {
+  "code": "4008",
+  "ciqual": "Pomme de terre, sans peau, crue"
+ },
+ "Carottes fraîches": {
+  "code": "20009",
+  "ciqual": "Carotte, crue"
+ },
+ "Huile d'olive vierge extra": {
+  "code": "17270",
+  "ciqual": "Huile d'olive vierge extra",
+  "cs": 13
+ },
+ "Bouillon (volaille ou légumes)": {
+  "code": "25947",
+  "ciqual": "Bouillon de volaille, déshydraté reconstitué",
+  "note": "Reconstitué (liquide); cube sec seul = 11174, négligeable"
+ },
+ "Champignons de Paris frais": {
+  "code": "20056",
+  "ciqual": "Champignon de Paris ou champignon de couche, cru"
+ },
+ "Courgettes fraîches": {
+  "code": "20020",
+  "ciqual": "Courgette, chair et peau, crue"
+ },
+ "Échalotes": {
+  "code": "20097",
+  "ciqual": "Échalote, crue"
+ },
+ "Sauce soja salée": {
+  "code": "11104",
+  "ciqual": "Sauce soja, préemballée",
+  "cs": 16
+ },
+ "Pâte ou poudre de curry doux": {
+  "code": "11005",
+  "ciqual": "Curry, poudre",
+  "cs": 6,
+  "note": "cs 6 pour poudre ; une pâte pèse ~15 g/c. à soupe"
+ },
+ "Lait (demi-écrémé ou entier)": {
+  "code": "19033",
+  "ciqual": "Lait demi-écrémé (aliment moyen)",
+  "note": "Demi-écrémé majoritaire"
+ },
+ "Lait de coco": {
+  "code": "18041",
+  "ciqual": "Lait de coco"
+ },
+ "Citrons jaunes": {
+  "code": "13009",
+  "ciqual": "Citron, chair sans peau, sans pépins, cru",
+  "note": "Chair sans peau; pas de fruit entier dans Ciqual"
+ },
+ "Persil plat frais": {
+  "code": "11014",
+  "ciqual": "Persil, frais"
+ },
+ "Coriandre fraîche": {
+  "code": "11094",
+  "ciqual": "Coriandre, fraiche"
+ },
+ "Oignons rouges": {
+  "code": "20238",
+  "ciqual": "Oignon rouge, cru"
+ },
+ "Miel toutes fleurs": {
+  "code": "31008",
+  "ciqual": "Miel",
+  "cs": 20
+ },
+ "Herbes de Provence sèches": {
+  "code": "11060",
+  "ciqual": "Herbes de Provence, séchées",
+  "cs": 2
+ },
+ "Blancs de poireaux": {
+  "code": "20039",
+  "ciqual": "Poireau, cru"
+ },
+ "Tomates fraîches": {
+  "code": "20385",
+  "ciqual": "Tomate sans précision, crue (aliment moyen)"
+ },
+ "Citrons verts": {
+  "code": "13067",
+  "ciqual": "Citron vert ou lime, chair sans peau, sans pépins, cru"
+ },
+ "Bœuf haché frais (pur bœuf)": {
+  "code": "6254",
+  "ciqual": "Boeuf, steak haché 15% MG cru",
+  "note": "15% MG, le plus courant ; 5% MG (6250) dans certaines recettes"
+ },
+ "Farine de blé ou fécule": {
+  "code": "9435",
+  "ciqual": "Farine de blé tendre ou froment T65",
+  "cs": 8,
+  "note": "Farine de blé majoritaire ; fécule ~10 g/c.s."
+ },
+ "Lardons fumés pur porc": {
+  "code": "28720",
+  "ciqual": "Lardon fumé, cru"
+ },
+ "Pâte à tarte (feuilletée ou brisée)": {
+  "code": "23414",
+  "ciqual": "Pâte brisée, pur beurre, préemballée, crue",
+  "note": "Brisée pur beurre crue (la feuilletée pur beurre 23424 = 368 kcal, proche)"
+ },
+ "Poivrons (rouges ou tricolores)": {
+  "code": "20041",
+  "ciqual": "Poivron, vert, jaune ou rouge, cru"
+ },
+ "Feta AOP": {
+  "code": "12066",
+  "ciqual": "Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum"
+ },
+ "Moutarde à l'ancienne ou Dijon": {
+  "code": "11013",
+  "ciqual": "Moutarde",
+  "cs": 15,
+  "note": "Dijon retenue (la plus courante)"
+ },
+ "Pousses d'épinards frais": {
+  "code": "20270",
+  "ciqual": "Épinard, jeunes pousses pour salades, cru"
+ },
+ "Gnocchis à poêler": {
+  "code": "26264",
+  "ciqual": "Gnocchi à la pomme de terre, à cuire"
+ },
+ "Chapelure fine (ou panko)": {
+  "code": "7500",
+  "ciqual": "Chapelure",
+  "cs": 7
+ },
+ "Petits pois frais (ou surgelés)": {
+  "code": "20084",
+  "ciqual": "Petits pois, surgelés, crus",
+  "note": "Surgelé retenu; frais très proche (81 kcal)"
+ },
+ "Jambon blanc supérieur": {
+  "code": "28900",
+  "ciqual": "Jambon cuit, supérieur"
+ },
+ "Basilic frais": {
+  "code": "11033",
+  "ciqual": "Basilic, frais"
+ },
+ "Brocoli frais": {
+  "code": "20057",
+  "ciqual": "Brocoli, cru"
+ },
+ "Graines de sésame": {
+  "code": "15010",
+  "ciqual": "Sésame, graine",
+  "cs": 9
+ },
+ "Gingembre frais": {
+  "code": "11074",
+  "ciqual": "Gingembre, racine fraîche",
+  "cs": 6,
+  "note": "cs = gingembre râpé"
+ },
+ "Ciboulette fraîche": {
+  "code": "11003",
+  "ciqual": "Ciboule ou ciboulette, fraîche"
+ },
+ "Bavette ou rumsteck de bœuf": {
+  "code": "6212",
+  "ciqual": "Boeuf, bavette d'aloyau crue",
+  "note": "Bavette ; rumsteck cru 118 kcal"
+ },
+ "Patates douces": {
+  "code": "4101",
+  "ciqual": "Patate douce, crue"
+ },
+ "Bûche de chèvre frais": {
+  "code": "12812",
+  "ciqual": "Fromage de chèvre bûche",
+  "note": "Bûche; le chèvre frais type palet/crottin = 12805 (195 kcal)"
+ },
+ "Vin blanc sec de cuisine": {
+  "code": "5215",
+  "ciqual": "Vin blanc sec"
+ },
+ "Paprika doux (ou fumé)": {
+  "code": "11049",
+  "ciqual": "Paprika, poudre",
+  "cs": 6
+ },
+ "Emmental râpé": {
+  "code": "12118",
+  "ciqual": "Emmental ou emmenthal, râpé"
+ },
+ "Comté AOP râpé": {
+  "code": "12110",
+  "ciqual": "Comté",
+  "cs": 6
+ },
+ "Ricotta fraîche": {
+  "code": "12071",
+  "ciqual": "Brousse (fromage de brebis frais au lactosérum)",
+  "cs": 15,
+  "note": "Pas de ricotta dans Ciqual ; brousse = équivalent le plus proche (ricotta réelle ~174 kcal, un peu plus grasse)"
+ },
+ "Quinoa ou semoule complète": {
+  "code": "9610",
+  "ciqual": "Semoule de blé dur, crue",
+  "note": "Exemples dominés par semoule/couscous ; quinoa cru 354 kcal (9340), très proche"
+ },
+ "Riz à risotto (Arborio ou Carnaroli)": {
+  "code": "9100",
+  "ciqual": "Riz blanc, cru",
+  "note": "Pas de riz rond spécifique dans Ciqual"
+ },
+ "Thym frais": {
+  "code": "11070",
+  "ciqual": "Thym, frais",
+  "note": "Pincée = quantité négligeable"
+ },
+ "Cumin en poudre": {
+  "code": "11042",
+  "ciqual": "Cumin, graine",
+  "cs": 6
+ },
+ "Escalopes de dinde fraîches": {
+  "code": "36304",
+  "ciqual": "Dinde, escalope crue"
+ },
+ "Crevettes cuites décortiquées": {
+  "code": "10061",
+  "ciqual": "Crevette blanche ou crevette tropicale (rose), élevage, cuite"
+ },
+ "Mozzarella (boule ou râpée)": {
+  "code": "19590",
+  "ciqual": "Mozzarella au lait de vache",
+  "note": "Mozzarella lait de vache"
+ },
+ "Tortillas de blé": {
+  "code": "7815",
+  "ciqual": "Tortilla souple (à garnir), à base de blé"
+ },
+ "Menthe fraîche": {
+  "code": "11027",
+  "ciqual": "Menthe, fraîche"
+ },
+ "Fromage râpé": {
+  "code": "12775",
+  "ciqual": "Mélange de fromages râpés (ex : spécial gratins, spécial pâtes, spécial pizzas…)"
+ },
+ "Pain de campagne (ou pain de mie)": {
+  "code": "7100",
+  "ciqual": "Pain de campagne",
+  "note": "Pain de campagne choisi (cité en premier)"
+ },
+ "Avocats mûrs": {
+  "code": "13004",
+  "ciqual": "Avocat, chair sans peau, sans noyau, cru",
+  "note": "chair seule ; poids pièce à compter hors peau et noyau (~150 g de chair)"
+ },
+ "Noix de muscade râpée": {
+  "code": "11048",
+  "ciqual": "Noix de muscade",
+  "cs": 6
+ },
+ "Concentré de tomate": {
+  "code": "20068",
+  "ciqual": "Tomate, concentré, appertisé",
+  "cs": 16
+ },
+ "Pavés de saumon frais": {
+  "code": "26036",
+  "ciqual": "Saumon, élevage, cru",
+  "note": "Saumon d'élevage cru"
+ },
+ "Lentilles corail": {
+  "code": "20535",
+  "ciqual": "Lentille corail, sèche"
+ },
+ "Nouilles asiatiques (blé ou soba)": {
+  "code": "9863",
+  "ciqual": "Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues"
+ },
+ "Olives (noires ou vertes)": {
+  "code": "13186",
+  "ciqual": "Olive noire (aliment moyen)",
+  "note": "Noires retenues; vertes très proches (164 kcal)"
+ },
+ "Saucisses de Toulouse ou fumées": {
+  "code": "30102",
+  "ciqual": "Saucisse fumée à cuire",
+  "note": "Saucisse fumée à cuire (3 exemples sur 4 fumées); Toulouse crue = 30110, 321 kcal"
+ },
+ "Cuisses de poulet fraîches": {
+  "code": "36002",
+  "ciqual": "Poulet, cuisse, viande et peau crue",
+  "note": "avec peau et os non déduit ; os ~25% du poids de la pièce"
+ },
+ "Chorizo en tranches": {
+  "code": "30317",
+  "ciqual": "Chorizo supérieur, doux ou fort, type charcuterie en tranches"
+ },
+ "Noisettes ou amandes décortiquées": {
+  "code": "15004",
+  "ciqual": "Noisette, sans sel ajouté",
+  "note": "Noisette retenue; amande 600-613 kcal, écart faible"
+ },
+ "Aubergines fraîches": {
+  "code": "20053",
+  "ciqual": "Aubergine, crue"
+ },
+ "Yaourts (nature ou aux fruits)": {
+  "code": "19624",
+  "ciqual": "Yaourt ou lait fermenté, nature ou aux fruits (aliment moyen)",
+  "cs": 15,
+  "note": "aliment moyen ; yaourt grec nature = 19860 (103 kcal)"
+ },
+ "Haricots rouges (bocal)": {
+  "code": "20524",
+  "ciqual": "Haricot rouge, appertisé, égoutté"
+ },
+ "Concombre frais": {
+  "code": "20019",
+  "ciqual": "Concombre, chair et peau, cru"
+ },
+ "Dos de cabillaud / Poisson blanc frais": {
+  "code": "26043",
+  "ciqual": "Cabillaud, cru"
+ },
+ "Haricots verts fins frais": {
+  "code": "20061",
+  "ciqual": "Haricot vert, cru"
+ },
+ "Cerneaux de noix": {
+  "code": "15005",
+  "ciqual": "Noix, cerneau, séchée",
+  "note": "Noix choisie (pignons non retenus)"
+ },
+ "Plaques de lasagne aux œufs": {
+  "code": "9821",
+  "ciqual": "Pâtes sèches, aux oeufs, crues",
+  "note": "Plaques sèches supposées; fraîches: 9815 (279 kcal)"
+ },
+ "Pesto alla genovese (pot)": {
+  "code": "11179",
+  "ciqual": "Sauce pesto, préemballée",
+  "cs": 15,
+  "note": "Pesto vert"
+ },
+ "Courge Butternut": {
+  "code": "20138",
+  "ciqual": "Courge butternut (doubeurre), chair sans peau, crue"
+ },
+ "Pois chiches (bocal)": {
+  "code": "20532",
+  "ciqual": "Pois chiche, appertisé, égoutté"
+ },
+ "Oignons nouveaux (cébettes)": {
+  "code": "20323",
+  "ciqual": "Oignon nouveau ou oignon frais ou cébette, sauté/poêlé sans matière grasse",
+  "note": "Seule entrée cébette; cru absent, valeurs proches"
+ },
+ "Huile de sésame": {
+  "code": "17400",
+  "ciqual": "Huile de sésame",
+  "cs": 13
+ },
+ "Cacahuètes grillées": {
+  "code": "15053",
+  "ciqual": "Cacahuète, grillée, sans sel ajouté"
+ },
+ "Thon au naturel (boîte)": {
+  "code": "26181",
+  "ciqual": "Thon albacore, au naturel, appertisé, égoutté",
+  "note": "Version à l'huile (192-206 kcal) dans certaines recettes"
+ },
+ "Potimarron frais": {
+  "code": "20132",
+  "ciqual": "Potimarron, chair sans peau, cru",
+  "note": "Poids en pièce/kg: chair sans peau, prévoir pertes d'épluchage"
+ },
+ "Nouilles de riz": {
+  "code": "9900",
+  "ciqual": "Vermicelles de riz sèches, crues",
+  "note": "Vermicelles de riz secs crus"
+ },
+ "Jambon cru (prosciutto)": {
+  "code": "28844",
+  "ciqual": "Jambon sec de Parme"
+ },
+ "Vinaigre de cidre (ou vin)": {
+  "code": "11018",
+  "ciqual": "Vinaigre",
+  "cs": 15
+ },
+ "Chou-fleur frais": {
+  "code": "20016",
+  "ciqual": "Chou-fleur, cru"
+ },
+ "Noix de cajou non salées": {
+  "code": "15054",
+  "ciqual": "Noix de cajou, grillée, sans sel ajouté",
+  "note": "Grillée sans sel ajouté"
+ },
+ "Romarin frais": {
+  "code": "11036",
+  "ciqual": "Romarin, séché",
+  "cs": 2,
+  "note": "recettes en pincée/c. à café, donc séché (frais = 11068)"
+ },
+ "Curcuma en poudre": {
+  "code": "11089",
+  "ciqual": "Curcuma, poudre",
+  "cs": 6
+ },
+ "Beurre de cacahuète (pot)": {
+  "code": "15202",
+  "ciqual": "Beurre de cacahuète ou pâte d'arachide",
+  "cs": 16
+ },
+ "Sauce soja sucrée": {
+  "code": "11216",
+  "ciqual": "Sauce soja sucrée, préemballée",
+  "cs": 18,
+  "note": "Type ketjap/teriyaki, plus épaisse"
+ },
+ "Épinards surgelés": {
+  "code": "20083",
+  "ciqual": "Epinard, haché ou purée ou en branches, surgelé, cru"
+ },
+ "Mélange d'épices (Fajitas / Chili)": {
+  "code": null,
+  "manuel": [
+   300,
+   12,
+   45,
+   10,
+   25,
+   8,
+   3
+  ],
+  "cs": 6,
+  "note": "Mélange type chili/fajitas (paprika, cumin, ail, piment), sel ~ 3 g ; ordre de grandeur étiquette"
+ },
+ "Saumon fumé de qualité": {
+  "code": "26037",
+  "ciqual": "Saumon fumé"
+ },
+ "Maïs doux en boîte": {
+  "code": "20066",
+  "ciqual": "Maïs doux, appertisé, égoutté"
+ },
+ "Filet de porc français": {
+  "code": "28204",
+  "ciqual": "Porc, filet mignon cru"
+ },
+ "Pains burger briochés": {
+  "code": "7259",
+  "ciqual": "Pain pour burger ou hot dog (bun), préemballé",
+  "note": "Pas de burger brioché dans Ciqual ; bun standard (brioché ~ 300-330 kcal)"
+ },
+ "Gingembre moulu": {
+  "code": "11006",
+  "ciqual": "Gingembre, poudre",
+  "cs": 6
+ },
+ "Piment d'Espelette": {
+  "code": "11088",
+  "ciqual": "Poivre de Cayenne ou piment de Cayenne, poudre",
+  "cs": 5,
+  "note": "Proxy: piment de Cayenne poudre (pas d'Espelette dans Ciqual)"
+ },
+ "Lard (tranches)": {
+  "code": "28720",
+  "ciqual": "Lardon fumé, cru",
+  "note": "proxy poitrine fumée en tranches ; lard gras pur (16530) = 810 kcal, trop"
+ },
+ "Vin rouge de cuisine": {
+  "code": "5214",
+  "ciqual": "Vin rouge"
+ },
+ "Cuisses de canard confites": {
+  "code": "8110",
+  "ciqual": "Confit de canard, appertisé",
+  "note": "Avec graisse; viande seule 8109 (195 kcal)"
+ },
+ "Kit pour fajitas (galettes & épices)": {
+  "code": null,
+  "manuel": [
+   300,
+   8.5,
+   50,
+   7,
+   3,
+   3,
+   1.8
+  ],
+  "note": "Kit = tortillas de blé + sachet d'épices; valeurs type tortilla de blé du commerce. Ciqual 25460 est un plat cuisiné, non adapté"
+ },
+ "Galettes de sarrasin (blé noir)": {
+  "code": "23801",
+  "ciqual": "Galette de sarrasin, nature, souple (à garnir) préemballée"
+ },
+ "Cheddar râpé": {
+  "code": "12726",
+  "ciqual": "Cheddar"
+ },
+ "Magrets de canard": {
+  "code": "36206",
+  "ciqual": "Canard, magret cru"
+ },
+ "Pâte à pizza": {
+  "code": "37001",
+  "ciqual": "Pâte à pizza, préemballée, crue"
+ },
+ "Fromage bleu crémeux": {
+  "code": "12520",
+  "ciqual": "Fromage bleu au lait de vache, non allégé en matière grasse"
+ },
+ "Pics à brochette": {
+  "code": null,
+  "manuel": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "Sans apport"
+ },
+ "Reblochon de Savoie AOP": {
+  "code": "12045",
+  "ciqual": "Reblochon"
+ },
+ "Chair à saucisse": {
+  "code": "30050",
+  "ciqual": "Chair à saucisse crue"
+ },
+ "Tomates séchées": {
+  "code": null,
+  "manuel": [
+   258,
+   14,
+   43,
+   3,
+   12,
+   38,
+   2.5
+  ],
+  "note": "Pas de tomate séchée dans Ciqual ; valeurs type tomates séchées sèches (non à l'huile)"
+ },
+ "Fromage frais": {
+  "code": "12068",
+  "ciqual": "Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse",
+  "note": "Type St Môret/Philadelphia nature"
+ },
+ "Graines de courge": {
+  "code": "15064",
+  "ciqual": "Courge, graine, séchée"
+ },
+ "Haricots noirs (bocal)": {
+  "code": "20524",
+  "ciqual": "Haricot rouge, appertisé, égoutté",
+  "note": "Proxy: haricot rouge appertisé égoutté (pas de haricot noir)"
+ },
+ "Vermicelles de riz": {
+  "code": null,
+  "manuel": [
+   360,
+   6,
+   80,
+   0.6,
+   1.5,
+   0,
+   0
+  ],
+  "note": "Ciqual n'a que la version cuite (9901) ; valeurs type étiquette vermicelles de riz secs"
+ },
+ "Bouquet garni": {
+  "code": null,
+  "manuel": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "Sans apport"
+ },
+ "Sauce teriyaki": {
+  "code": "11301",
+  "ciqual": "Sauce teriyaki, préemballée",
+  "cs": 16
+ },
+ "Oranges": {
+  "code": "13034",
+  "ciqual": "Orange, chair sans peau, sans pépins, crue",
+  "note": "Chair sans peau"
+ },
+ "Poulet entier": {
+  "code": "36007",
+  "ciqual": "Poulet blanc, viande et peau crues",
+  "note": "os non déduits (~30% du poids)"
+ },
+ "Sauce piment (Sriracha)": {
+  "code": null,
+  "manuel": [
+   93,
+   2,
+   19,
+   1,
+   2,
+   15,
+   4
+  ],
+  "cs": 16,
+  "note": "Sriracha étiquette type ~ 90 kcal, 19 g glucides (sucre), sel ~ 4 g"
+ },
+ "Laitue iceberg": {
+  "code": "20200",
+  "ciqual": "Laitue iceberg, crue"
+ },
+ "Mélange céréales": {
+  "code": "9612",
+  "ciqual": "Mélange de céréales et légumes secs, cru",
+  "note": "Mélange céréales et légumes secs, cru (incertain: cité 'Mélange céréales' seul)"
+ },
+ "Tranches de cheddar affiné": {
+  "code": "12726",
+  "ciqual": "Cheddar"
+ },
+ "Ratatouille cuisinée": {
+  "code": "25018",
+  "ciqual": "Ratatouille cuisinée, préemballée"
+ },
+ "Burrata": {
+  "code": "12072",
+  "ciqual": "Burrata"
+ },
+ "Polenta": {
+  "code": "9614",
+  "ciqual": "Polenta ou semoule de maïs, précuite, à cuire",
+  "note": "Précuite à cuire (sèche)"
+ },
+ "Pignons de pin": {
+  "code": "15025",
+  "ciqual": "Pignon de pin",
+  "cs": 10
+ },
+ "Veau français (sauté ou blanquette)": {
+  "code": "6560",
+  "ciqual": "Veau, épaule crue",
+  "note": "Sauté/blanquette choisi ; escalope crue 114 kcal (6521)"
+ },
+ "Bœuf à mijoter (paleron ou gîte)": {
+  "code": "6270",
+  "ciqual": "Boeuf, paleron cru"
+ },
+ "Gorgonzola AOP": {
+  "code": "12524",
+  "ciqual": "Gorgonzola"
+ },
+ "Fromage frais à tartiner": {
+  "code": "12068",
+  "ciqual": "Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse"
+ },
+ "Épices mexicaines": {
+  "code": null,
+  "manuel": [
+   300,
+   12,
+   45,
+   10,
+   25,
+   8,
+   3
+  ],
+  "cs": 6,
+  "note": "Mélange type chili/cumin/paprika ; ordre de grandeur étiquette"
+ },
+ "Piment (doux)": {
+  "code": "11049",
+  "ciqual": "Paprika, poudre",
+  "cs": 7,
+  "note": "Piment doux = paprika"
+ },
+ "Huile": {
+  "code": "17440",
+  "ciqual": "Huile de tournesol",
+  "cs": 13,
+  "note": "Huile de tournesol, générique"
+ },
+ "Vinaigre balsamique": {
+  "code": "11091",
+  "ciqual": "Vinaigre balsamique",
+  "cs": 15
+ },
+ "Marrons cuits": {
+  "code": "15039",
+  "ciqual": "Châtaigne ou marron, appertisé"
+ },
+ "Poulet pané": {
+  "code": "36027",
+  "ciqual": "Nuggets ou croquette panée de poulet, préemballé"
+ },
+ "Sauce barbecue": {
+  "code": "11100",
+  "ciqual": "Sauce barbecue, préemballée",
+  "cs": 17
+ },
+ "Blé (à cuire)": {
+  "code": "9080",
+  "ciqual": "Blé dur complet, précuit, à cuire",
+  "note": "type blé précuit à cuire"
+ },
+ "Camembert": {
+  "code": "12006",
+  "ciqual": "Camembert au lait cru ou thermisé"
+ },
+ "Noix de Saint-Jacques fraîches": {
+  "code": "10045",
+  "ciqual": "Coquille Saint-Jacques, noix, crue"
+ },
+ "Câpres": {
+  "code": null,
+  "manuel": [
+   23,
+   2.4,
+   4.9,
+   0.9,
+   3.2,
+   0.4,
+   6
+  ],
+  "cs": 8,
+  "note": "Pas de câpres dans Ciqual; valeurs type câpres au vinaigre égouttées (USDA)"
+ },
+ "Mayonnaise": {
+  "code": "11054",
+  "ciqual": "Mayonnaise (70% MG min.), préemballée",
+  "cs": 15
+ },
+ "Nouilles instantanées": {
+  "code": null,
+  "manuel": [
+   450,
+   9,
+   60,
+   19,
+   3,
+   2,
+   4
+  ],
+  "note": "Nouilles instantanées sèches (bloc ~85 g) avec sachet ; Ciqual n'a que la version cuite (25243, 164 kcal)"
+ },
+ "Pousses de soja": {
+  "code": "20183",
+  "ciqual": "Graine germée de haricot mungo ou pousse de \"soja\", crue"
+ },
+ "Petits chèvres Cabécous": {
+  "code": "12820",
+  "ciqual": "Fromage de chèvre à pâte molle et croûte fleurie (type camembert, cabécou)",
+  "note": "Chèvre pâte molle croûte fleurie type cabécou"
+ },
+ "Corn flakes": {
+  "code": null,
+  "manuel": [
+   375,
+   7,
+   84,
+   0.9,
+   3,
+   8,
+   1.1
+  ],
+  "note": "Ciqual : seulement céréales petit-déj sucrées (aliment moyen 32003 = 402 kcal) ; valeurs étiquette type corn flakes nature"
+ },
+ "Tabasco": {
+  "code": null,
+  "manuel": [
+   12,
+   0.5,
+   1,
+   0.3,
+   0.5,
+   0.5,
+   3.5
+  ],
+  "cs": 15,
+  "note": "Tabasco étiquette ~ 12 kcal/100 g, sel ~ 3,5 g"
+ },
+ "Sucre (en poudre)": {
+  "code": "31016",
+  "ciqual": "Sucre blanc",
+  "cs": 12
+ },
+ "Fromage frais ail & fines herbes": {
+  "code": "12070",
+  "ciqual": "Fromage frais ou spécialité fromagère non affinée, ail et fines herbes, à tartiner, non allégée en matière grasse"
+ },
+ "Béchamel (brique)": {
+  "code": "11101",
+  "ciqual": "Sauce béchamel, préemballée",
+  "cs": 15
+ },
+ "Ravioles du Dauphiné": {
+  "code": "25181",
+  "ciqual": "Pâtes fraîches farcies (ex : raviolis, tortellinis, ravioles du Dauphiné), au fromage, préemballées, crues"
+ },
+ "Feuilles de brick": {
+  "code": "51550",
+  "ciqual": "Feuille de brick ou khatfa, préemballée"
+ },
+ "Roquefort": {
+  "code": "12500",
+  "ciqual": "Roquefort (fromage de brebis)"
+ },
+ "Pilons de poulet": {
+  "code": "36022",
+  "ciqual": "Poulet, pilon cru",
+  "note": "os non déduits"
+ },
+ "Haricots verts surgelés": {
+  "code": "20070",
+  "ciqual": "Haricot vert, surgelé, cru"
+ },
+ "Ketchup": {
+  "code": "11008",
+  "ciqual": "Ketchup, préemballé",
+  "cs": 17
+ },
+ "Haricots verts en conserve": {
+  "code": "20062",
+  "ciqual": "Haricot vert, appertisé, égoutté"
+ },
+ "Choux de Bruxelles": {
+  "code": "20058",
+  "ciqual": "Chou de Bruxelles, cru"
+ },
+ "Tortellini (fromage)": {
+  "code": "25182",
+  "ciqual": "Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues"
+ },
+ "Tzatziki": {
+  "code": "19863",
+  "ciqual": "Tzatziki à base de yaourt, préemballé"
+ },
+ "Purée de sésame (Tahini)": {
+  "code": "15203",
+  "ciqual": "Tahin ou purée de sésame",
+  "cs": 15
+ },
+ "Falafels prêts à dorer": {
+  "code": "25590",
+  "ciqual": "Falafel ou boulette de pois-chiche et/ou fève, préemballé"
+ },
+ "Houmous classique": {
+  "code": "25621",
+  "ciqual": "Houmous, préemballé"
+ },
+ "Lentilles vertes françaises": {
+  "code": "20585",
+  "ciqual": "Lentille verte, sèche"
+ },
+ "Sauce César": {
+  "code": null,
+  "manuel": [
+   430,
+   2,
+   4,
+   45,
+   0,
+   2,
+   2.5
+  ],
+  "cs": 15,
+  "note": "Sauce César en bouteille type supermarché, ~40-45% MG; pas de sauce seule dans Ciqual"
+ },
+ "Jus de citron": {
+  "code": "2028",
+  "ciqual": "Jus de citron, pur jus",
+  "cs": 15
+ },
+ "Citrons confits": {
+  "code": null,
+  "manuel": [
+   30,
+   0.8,
+   4,
+   0.3,
+   3,
+   1,
+   8
+  ],
+  "note": "Citron confit au sel ; absent de Ciqual, valeurs estimées (sel élevé)"
+ },
+ "Aneth frais": {
+  "code": "11093",
+  "ciqual": "Aneth, frais"
+ },
+ "Sauté d'agneau en morceaux": {
+  "code": "21504",
+  "ciqual": "Agneau, épaule crue",
+  "note": "Épaule crue"
+ },
+ "Abricots secs moelleux": {
+  "code": "13623",
+  "ciqual": "Abricot, dénoyauté, sec, moelleux (réhydraté à 35-45%)"
+ },
+ "Cannelle en poudre": {
+  "code": "11025",
+  "ciqual": "Cannelle, poudre",
+  "cs": 6
+ },
+ "Confit d'oignons": {
+  "code": null,
+  "manuel": [
+   150,
+   1,
+   35,
+   1,
+   1.5,
+   30,
+   1
+  ],
+  "cs": 20,
+  "note": "Étiquette type confit d'oignons (très sucré), aucun équivalent Ciqual"
+ },
+ "Fromage triangle": {
+  "code": "12303",
+  "ciqual": "Fromage fondu en portion (triangle), non enrichi",
+  "note": "Type Vache qui rit non enrichi"
+ },
+ "Harissa (pâte)": {
+  "code": "11112",
+  "ciqual": "Harissa (sauce au piment), préemballée",
+  "cs": 15
+ },
+ "Garam masala": {
+  "code": "11005",
+  "ciqual": "Curry, poudre",
+  "cs": 6,
+  "note": "Pas de garam masala dans Ciqual ; curry en poudre proche"
+ },
+ "Fond de veau": {
+  "code": "11169",
+  "ciqual": "Fond de veau pour sauces et cuisson, déshydraté",
+  "cs": 10,
+  "note": "Utilisé en c. à café: version déshydratée (granulés)"
+ },
+ "Kit burrito": {
+  "code": null,
+  "manuel": [
+   300,
+   8.5,
+   50,
+   7,
+   3,
+   3,
+   1.8
+  ],
+  "note": "Idem kit fajitas (tortillas + épices)"
+ },
+ "Graines de tournesol": {
+  "code": "15011",
+  "ciqual": "Tournesol, graine"
+ },
+ "Crozets de Savoie": {
+  "code": "9810",
+  "ciqual": "Pâtes sèches, standard, crues",
+  "note": "Crozets (pâtes de blé) ~ pâtes sèches"
+ },
+ "Émincé végétal": {
+  "code": "25223",
+  "ciqual": "Bouchées ou émincé végétal au soja et blé (convient aux véganes ou végétaliens), préemballé"
+ },
+ "Pois gourmands": {
+  "code": "20173",
+  "ciqual": "Pois mange-tout ou pois gourmand, cru"
+ },
+ "Sauce d'huitre": {
+  "code": "11223",
+  "ciqual": "Sauce d'huître, préemballée",
+  "cs": 18
+ },
+ "Pains burger aux graines": {
+  "code": "7259",
+  "ciqual": "Pain pour burger ou hot dog (bun), préemballé",
+  "note": "Bun standard ; complet 7262 = 293 kcal"
+ },
+ "Grenade": {
+  "code": "13018",
+  "ciqual": "Grenade, chair sans peau, avec pépins, crue",
+  "note": "Poids de la chair/graines, pas du fruit entier"
+ },
+ "Clémentine": {
+  "code": "13024",
+  "ciqual": "Clémentine ou mandarine, chair sans peau, sans pépins, crue",
+  "note": "Chair sans peau"
+ },
+ "Haricots blancs nature (cuits)": {
+  "code": "20511",
+  "ciqual": "Haricot blanc, appertisé, égoutté"
+ },
+ "Jus d'orange": {
+  "code": "2070",
+  "ciqual": "Jus d'orange, pur jus"
+ },
+ "Wasabi": {
+  "code": null,
+  "manuel": [
+   110,
+   3,
+   18,
+   3,
+   3,
+   8,
+   4
+  ],
+  "cs": 5,
+  "note": "Pâte de wasabi en tube type (raifort+moutarde), raisonnement étiquette; Ciqual n'a que le raifort"
+ },
+ "Fenouil": {
+  "code": "20028",
+  "ciqual": "Fenouil, cru"
+ },
+ "Fromage à raclette": {
+  "code": "12749",
+  "ciqual": "Raclette (fromage)"
+ },
+ "Quenelle nature": {
+  "code": "8910",
+  "ciqual": "Quenelle de volaille, à cuire",
+  "note": "Quenelle à cuire ; poisson 8933 = 245 kcal"
+ },
+ "Sauce Arrabbiata": {
+  "code": "25525",
+  "ciqual": "Sauce tomate cuisinée pour pizza",
+  "note": "Pas d'arrabbiata dans Ciqual; sauce tomate la plus proche (un peu d'huile en plus en vrai)"
+ },
+ "Dés de fromage frais": {
+  "code": "12060",
+  "ciqual": "Fromage type feta, au lait de vache 100%",
+  "note": "Interprété comme dés type feta (vache); incertain"
+ },
+ "Sauce deluxe": {
+  "code": "11196",
+  "ciqual": "Sauce burger, préemballée",
+  "cs": 15,
+  "note": "proxy sauce burger/mayo-ketchup"
+ },
+ "Fromage à trous (tranches)": {
+  "code": "12115",
+  "ciqual": "Emmental ou emmenthal"
+ },
+ "Ananas frais ou au jus": {
+  "code": "13716",
+  "ciqual": "Ananas au jus d'ananas, appertisé, égoutté",
+  "note": "Unité boîte: version conserve; frais 13002 (52 kcal) très proche"
+ },
+ "Boisson coco": {
+  "code": "18907",
+  "ciqual": "Boisson à la noix de coco, nature, préemballée"
+ },
+ "Échine de porc": {
+  "code": "28302",
+  "ciqual": "Porc, échine crue"
+ },
+ "Cordons bleus de volaille": {
+  "code": "25089",
+  "ciqual": "Cordon bleu de volaille, préemballé"
+ },
+ "Beaufort d'alpage AOP râpé": {
+  "code": "12105",
+  "ciqual": "Beaufort"
+ },
+ "Pains bagels": {
+  "code": "7258",
+  "ciqual": "Pain bagel"
+ },
+ "Ravioli frais ricotta-épinards": {
+  "code": "25182",
+  "ciqual": "Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues"
+ },
+ "Ravioli frais aux champignons": {
+  "code": "25182",
+  "ciqual": "Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, crues",
+  "note": "Pas de version champignons dans Ciqual"
+ },
+ "Filets d'anchois à l'huile": {
+  "code": "26177",
+  "ciqual": "Anchois, filets, salés, à l'huile, semi-conserve, égouttés"
+ },
+ "Brie fondant": {
+  "code": "12020",
+  "ciqual": "Brie, sans précision"
+ },
+ "Endives": {
+  "code": "20026",
+  "ciqual": "Endive, crue"
+ },
+ "Morbier": {
+  "code": "12743",
+  "ciqual": "Morbier"
+ },
+ "Merguez": {
+  "code": "30150",
+  "ciqual": "Merguez crue"
+ },
+ "Épices à couscous (ras el hanout)": {
+  "code": null,
+  "manuel": [
+   300,
+   10,
+   48,
+   12,
+   20,
+   3,
+   0.5
+  ],
+  "cs": 6,
+  "note": "Mélange d'épices en poudre; estimation type"
+ },
+ "Côtes de porc": {
+  "code": "28100",
+  "ciqual": "Porc, côte crue",
+  "note": "avec os"
+ },
+ "Nems (surgelés)": {
+  "code": "25583",
+  "ciqual": "Nem ou pâté impérial, au porc, préemballé, cuit",
+  "note": "Seule version porc disponible (cuit)"
+ },
+ "Lentilles cuites (bocal)": {
+  "code": "20510",
+  "ciqual": "Lentille, cuisinée, appertisée, égouttée"
+ },
+ "Cidre brut": {
+  "code": "5006",
+  "ciqual": "Cidre brut"
+ },
+ "Chou frisé": {
+  "code": "20218",
+  "ciqual": "Chou frisé, cru"
+ },
+ "Ananas au sirop": {
+  "code": "13718",
+  "ciqual": "Ananas au sirop léger, appertisé, égoutté"
+ },
+ "Vodka": {
+  "code": "1008",
+  "ciqual": "Vodka",
+  "cs": 14
+ },
+ "Sauce tikka masala": {
+  "code": "11202",
+  "ciqual": "Sauce indienne type tandoori ou tikka masala, préemballée"
+ },
+ "Fourme d'Ambert": {
+  "code": "12522",
+  "ciqual": "Fourme d'Ambert"
+ },
+ "Boisson amande": {
+  "code": "18107",
+  "ciqual": "Boisson à l'amande, nature, sans sucres ajoutés, non enrichie, préemballée"
+ },
+ "Boulettes végétales": {
+  "code": "25589",
+  "ciqual": "Boulette végétale au soja et/ou blé, préemballée"
+ },
+ "Potatoes surgelées": {
+  "code": "4044",
+  "ciqual": "Frites de pommes de terre, surgelées, préfrites, pour cuisson au four",
+  "note": "Préfrites pour cuisson au four"
+ },
+ "Chipolatas": {
+  "code": "30115",
+  "ciqual": "Chipolata crue"
+ },
+ "Gésiers de volaille": {
+  "code": "40700",
+  "ciqual": "Gésier, poulet, cru"
+ },
+ "Paupiettes de dinde": {
+  "code": "25126",
+  "ciqual": "Paupiette de volaille",
+  "note": "Pas de paupiette de dinde dans Ciqual"
+ },
+ "Artichauts marinés": {
+  "code": null,
+  "manuel": [
+   100,
+   2.2,
+   4,
+   8,
+   4,
+   1,
+   1.5
+  ],
+  "note": "Cœurs d'artichaut à l'huile; Ciqual n'a que l'appertisé nature (20155, 24 kcal)"
+ },
+ "Kiri": {
+  "code": "12068",
+  "ciqual": "Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse",
+  "note": "proxy ; Kiri réel ~240 kcal/100 g"
+ },
+ "Tomme": {
+  "code": "12771",
+  "ciqual": "Tomme ou tome de Savoie"
+ },
+ "Skyr": {
+  "code": null,
+  "manuel": [
+   63,
+   11,
+   4,
+   0.2,
+   0,
+   4,
+   0.1
+  ],
+  "cs": 20,
+  "note": "Skyr nature type (étiquette courante), absent de Ciqual"
+ },
+ "Pains pita (galettes)": {
+  "code": "7180",
+  "ciqual": "Pain pita"
+ },
+ "Frites surgelées": {
+  "code": "4044",
+  "ciqual": "Frites de pommes de terre, surgelées, préfrites, pour cuisson au four",
+  "note": "version four ; friteuse = 4046 (244 kcal)"
+ },
+ "Purée de carottes surgelée": {
+  "code": "20261",
+  "ciqual": "Carotte, purée"
+ },
+ "Purée de pommes de terre en flocons": {
+  "code": "4022",
+  "ciqual": "Flocons de pomme de terre, nature, déshydratés",
+  "note": "sachet ≈ 125 g (poids dans nutrition.js PORTION_G)"
+ }
+}

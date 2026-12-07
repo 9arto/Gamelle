@@ -16,6 +16,7 @@
 - 06/12/2026 : **v80** — portions par plat, fiche recette fermée en glissant vers le bas, **lot 4 : 51 recettes Jow** (443 au total). En ligne le 06/12/2026 (PR #18).
 - 06/12/2026 : **v81** — « Équilibre de vos N repas » calculé sur les repas non gardés seulement. En ligne (PR #19).
 - 06/12/2026 : **v82** — son de fin de minuteur « marimba » (choisi parmi carillon / sonnette / marimba). En ligne (PR #20).
+- 07/12/2026 : **v83** — nutrition d'après **Ciqual 2025** (246 produits associés), poids réels corrigés, nouilles aux œufs / purée en flocons bien rangées en courses, test de contrôle contre les valeurs Jow (écart moyen calories 14 → 11 %). Sur la branche, à fusionner.
 - 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
 
 ## En attente d'une décision de l'utilisateur
@@ -26,4 +27,5 @@
 - Sur l'iPhone (v82) : volume du son « marimba » en fin de minuteur, y compris bouton silencieux activé.
 - Sur l'iPhone (v80) : fermer une fiche en la glissant vers le bas ; portions d'un seul plat (ex. 6 au lieu de 4) puis liste de courses.
 - Sur un vrai iPhone après fusion : son de l'alarme (y compris bouton silencieux), caméra du scanner, ticket papier photographié.
-- Calories officielles Ciqual (base Anses injoignable depuis l'environnement de dev ; valeurs actuelles = estimations).
+- Après fusion de la v83 : régénérer les plats de Kinetiks (`node tools/build_gamelle.js` dans `~/Documents/CLAUDE/Kinetiks`).
+- Nutrition, reste possible : afficher fibres/sucres/sel sur la fiche (maquette d'abord) ; « Sauce curry korma » comptée comme poudre de curry (faible impact).
