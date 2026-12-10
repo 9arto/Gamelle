@@ -171,9 +171,7 @@ function buildSyncPayload() {
     customRecipes: customList,
     savedMenus: state.savedMenus || [],
     favorites: state.favorites || [],
-    pantry: state.pantry || [],
     pantryNeeded: state.pantryNeeded || [],
-    pantryStock: state.pantryStock || {},
     spices: state.spices || [],
     leftovers: state.leftovers || [],
     stockBasics: !!state.stockBasics,
@@ -182,7 +180,6 @@ function buildSyncPayload() {
     stapleHistory: state.stapleHistory || {},
     trips: state.trips || [],
     priceBook: state.priceBook || {},
-    pantryExpiry: state.pantryExpiry || {},
     weeklyPack: state.weeklyPack || []
   };
 }
@@ -197,9 +194,7 @@ function applyPayload(payload) {
   if (payload.checkedGroceries && typeof payload.checkedGroceries === 'object') state.checkedGroceries = sanitizeChecked(payload.checkedGroceries);
   if (Array.isArray(payload.savedMenus)) state.savedMenus = sanitizeSavedMenus(payload.savedMenus);
   if (Array.isArray(payload.favorites)) state.favorites = resolveAliasList(sanitizeStringList(payload.favorites));
-  if (Array.isArray(payload.pantry)) state.pantry = sanitizeStringList(payload.pantry, 400, 120);
   if (Array.isArray(payload.pantryNeeded)) state.pantryNeeded = sanitizeStringList(payload.pantryNeeded, 400, 120);
-  if (payload.pantryStock) state.pantryStock = sanitizeStock(payload.pantryStock);
   if (Array.isArray(payload.leftovers)) state.leftovers = sanitizeStringList(payload.leftovers, 30, 60);
   if (Array.isArray(payload.spices)) state.spices = sanitizeSpices(payload.spices);
   else if (payload.spiceLevel !== undefined) { const l = Math.round(cleanNum(payload.spiceLevel, 0, 2, 0)); state.spices = l >= 2 ? [...GL.SPICES_FULL] : l === 1 ? [...GL.SPICES_BASIC] : []; }
@@ -209,7 +204,6 @@ function applyPayload(payload) {
   if (Array.isArray(payload.trips)) state.trips = sanitizeTrips(payload.trips);
   if (payload.priceBook && typeof payload.priceBook === 'object') state.priceBook = sanitizePriceBook(payload.priceBook);
   if (typeof bumpCosts === 'function' && payload.priceBook) bumpCosts();
-  if (payload.pantryExpiry && typeof payload.pantryExpiry === 'object') state.pantryExpiry = sanitizeExpiry(payload.pantryExpiry);
   if (Array.isArray(payload.weeklyPack)) { state.weeklyPack = sanitizePack(payload.weeklyPack); if (typeof updatePackButton === 'function') updatePackButton(); }
   // Avis / historique : fusion recette par recette (le plus récent gagne), rien n'est écrasé en bloc
   if (payload.notes && typeof payload.notes === 'object') {

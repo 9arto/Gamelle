@@ -1,5 +1,5 @@
 // Logique « pure » de Gamelle & Panier (sans accès au DOM) : saisons, styles, régimes, génération du menu,
-// placard / épices, budget estimé. Chargée avant app.js ; testée dans tests/logic.test.js.
+// épices, budget estimé. Chargée avant app.js ; testée dans tests/logic.test.js.
 (function (root) {
   'use strict';
 
@@ -192,12 +192,11 @@
   const BASICS = ["Huile d'olive vierge extra", 'Huile', 'Farine de blé ou fécule', 'Sucre (en poudre)', 'Vinaigre balsamique', 'Vinaigre de cidre (ou vin)',
     "Moutarde à l'ancienne ou Dijon", 'Chapelure fine (ou panko)'];
   function splitGroceries(list, opts) {
-    const { pantry = [], needed = [], spices = [], stockBasics = false } = opts || {};
+    const { needed = [], spices = [], stockBasics = false } = opts || {};
     const toBuy = [];
     const atHome = [];
     for (const item of list) {
       if (needed.includes(item.id)) { toBuy.push(item); continue; }
-      if (pantry.includes(item.id)) { atHome.push({ item, reason: 'placard' }); continue; }
       if (spices.includes(item.name)) { atHome.push({ item, reason: 'épices' }); continue; }
       if (stockBasics && BASICS.includes(item.name)) { atHome.push({ item, reason: 'base' }); continue; }
       toBuy.push(item);
@@ -234,9 +233,9 @@
   const stem = (w) => w.replace(/(s|x)$/, '');
   const tokens = (t) => norm(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length >= 3).map(stem);
   // `have` : libellés saisis ("poulet", "restes de riz", "pommes de terre") ; articleOf(ingredient) → nom d'article de courses
-  // opts : { articleOf, pantry: [id d'articles], spices: [noms], stockBasics, limit }
+  // opts : { articleOf, spices: [noms], limit }
   function rankByLeftovers(recipes, have, opts) {
-    const { articleOf, pantry = [], spices = [], limit = 12 } = opts || {};
+    const { articleOf, spices = [], limit = 12 } = opts || {};
     const labels = (have || []).map((h) => ({ label: h, tok: tokens(h) })).filter((x) => x.tok.length);
     if (!labels.length) return [];
     const minor = new Set([...BASICS, ...SPICES.map((x) => x.name)]);
@@ -252,7 +251,7 @@
         if (hit) { used.add(hit.label); main++; covered++; continue; }
         if (minor.has(article)) continue; // huile, farine, épices courantes… : jamais bloquants
         main++;
-        if (pantry.includes(article.toLowerCase()) || spices.includes(article)) { covered++; continue; }
+        if (spices.includes(article)) { covered++; continue; }
         missing.push(article);
       }
       if (!used.size) continue;
@@ -450,23 +449,6 @@
     };
   }
 
-  // ---------------------------------------------------------------- Dates limites (reste à consommer)
-  function shelfDays(name, rayon) {
-    const n = norm(name);
-    if (/herbe|coriandre|persil|basilic|ciboulette|menthe|aneth|salade|mache|roquette|epinard|champignon|framboise|fraise|myrtille/.test(n)) return 4;
-    if (/pomme de terre|oignon|ail\b|echalote|carotte|courge|potimarron|butternut|patate|citron|orange|pomme|clementine|banane/.test(n)) return /banane|clementine/.test(n) ? 6 : 21;
-    if (/poisson|saumon|cabillaud|crevette|thon frais|saint.?jacques/.test(n)) return 2;
-    if (/poulet|boeuf|porc|dinde|veau|agneau|canard|steak|hache|saucisse|merguez|chipolata|cordon|escalope|filet|pilon|cuisse|bavette/.test(n)) return 3;
-    if (/lardon|jambon|chorizo|bacon/.test(n)) return 6;
-    if (/yaourt|kefir/.test(n)) return 15;
-    if (/oeuf/.test(n)) return 25;
-    if (/lait|creme/.test(n)) return 7;
-    if (/fromage|comte|emmental|parmesan|cheddar|feta|mozzarella|brie|camembert|chevre|ricotta|burrata|reblochon/.test(n)) return /ricotta|burrata|mozzarella|chevre frais|feta/.test(n) ? 7 : 14;
-    if (/beurre/.test(n)) return 30;
-    if (/pain|brioche|wrap|tortilla|bun/.test(n)) return 5;
-    return { 'fruits-legumes': 6, boucherie: 3, poissonnerie: 2, cremerie: 10, epicerie: 120 }[rayon] || 14;
-  }
-
   // Dépenses : moyenne par ticket et par semaine (la période couvre un intervalle de plus que le premier-dernier ticket)
   function budgetStats(trips) {
     const t = (trips || []).filter((x) => x && x.total > 0 && Number.isFinite(x.t)).sort((a, b) => a.t - b.t);
@@ -479,31 +461,6 @@
       if (span >= 5 * 86400000 && weeks > 0) perWeek = sum / weeks;
     }
     return { count: t.length, avgTicket: sum / t.length, perWeek, last: t.slice(-12) };
-  }
-  // Stock dégressif : retire ce qu'une recette consomme ; renvoie les articles épuisés (à racheter)
-  function consumeStock(stock, used) {
-    const out = {}; Object.keys(stock || {}).forEach((k) => { out[k] = { ...stock[k] }; });
-    const depleted = [];
-    (used || []).forEach((u) => {
-      const e = out[u.id];
-      if (!e || e.unit !== u.unit || !(u.qty > 0)) return;
-      e.qty = Math.round((e.qty - u.qty) * 10) / 10;
-      if (e.qty <= 0) { delete out[u.id]; depleted.push(u.id); }
-    });
-    return { stock: out, depleted };
-  }
-  // « 800 g », « 1,5 kg », « 2 L », « 6 » → { qty, unit } (g, ml ou piece)
-  function parseStockInput(text) {
-    const m = String(text || '').trim().toLowerCase().replace(',', '.').match(/^(\d+(?:\.\d+)?)\s*(kg|g|l|cl|ml)?$/);
-    if (!m) return null;
-    let q = parseFloat(m[1]); const u = m[2] || '';
-    if (!(q > 0)) return null;
-    if (u === 'kg') return { qty: q * 1000, unit: 'g' };
-    if (u === 'g') return { qty: q, unit: 'g' };
-    if (u === 'l') return { qty: q * 1000, unit: 'ml' };
-    if (u === 'cl') return { qty: q * 10, unit: 'ml' };
-    if (u === 'ml') return { qty: q, unit: 'ml' };
-    return { qty: q, unit: 'piece' };
   }
   // Budget du panier : prix réels appris sur vos tickets quand on les connaît, estimation × coefficient sinon
   function estimateBudget(items, factor, learned) {
@@ -591,7 +548,7 @@
     recipeSeasons, recipeStyles, currentSeason,
     containsPork, containsLactose, isOnePan, matchesFridge, parseFridge,
     recipeMatchesFilters, pickMenu, RECENT_DAYS,
-    SPICES, SPICES_BASIC, SPICES_FULL, BASICS, splitGroceries, suggestStaples, STAPLE_SUGGESTIONS, rankByLeftovers, estimateItemPrice, refPrice, REF_PRICES, estimateCost, estimateBudget, priceFactor, budgetStats, weekSummary, shelfDays, ingredientGroup, consumeStock, parseStockInput,
+    SPICES, SPICES_BASIC, SPICES_FULL, BASICS, splitGroceries, suggestStaples, STAPLE_SUGGESTIONS, rankByLeftovers, estimateItemPrice, refPrice, REF_PRICES, estimateCost, estimateBudget, priceFactor, budgetStats, weekSummary, ingredientGroup,
     encryptPayload, decryptPayload, cryptoAvailable,
     weatherMood, weatherFit, fetchWeather, activityText, syncAgeText, timerLabelFor
   };

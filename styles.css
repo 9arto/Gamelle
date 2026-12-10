@@ -633,7 +633,7 @@ html:where(.dark) .cook-head { background-color: #000; }
 .cook-head.no-photo { background-color: #0f172a; }
 .cook-head::before {
   content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to top, rgba(2,6,23,.9), rgba(2,6,23,.35) 50%, transparent 75%);
+  background: linear-gradient(to top, rgba(2,6,23,.9), rgba(2,6,23,.6) 55%, rgba(2,6,23,.15) 100%);
 }
 .cook-head > * { position: relative; }
 .cook-head > .cook-close { position: absolute; background: rgba(15,23,42,.55); }
@@ -703,7 +703,7 @@ main button.bg-brand-600.w-full, [id$="-modal"] button.bg-brand-600.w-full { min
 main button:is(.bg-slate-100,.bg-white,.bg-slate-200,.bg-brand-50,.bg-emerald-50):is(.py-2,.py-2\.5,.py-3,.py-3\.5), [id$="-modal"] button:is(.bg-slate-100,.bg-white,.bg-slate-200,.bg-brand-50):is(.py-2,.py-2\.5,.py-3,.py-3\.5), .dlg-btn {
   border-radius: 999px !important; min-height: var(--h); font-size: 15px !important; font-weight: 600 !important; border: 0 !important; padding-left: 14px !important; padding-right: 14px !important; }
 /* 3. Pastille : 36 px visibles, zone de 44 px */
-main button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7), [id$="-modal"] button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7) {
+main button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7):not(.hidden), [id$="-modal"] button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7):not(.hidden) {
   border-radius: 999px !important; min-height: var(--h-chip); font-size: 14px !important; font-weight: 600 !important; padding-left: 14px !important; padding-right: 14px !important; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0 !important; }
 main button:is(.py-1,.py-1\.5):is(.relative)::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
 /* 4. Icône seule : rond 40 px, zone 44 px */
@@ -729,7 +729,7 @@ main button.bg-white.border, [id$="-modal"] button.bg-white.border { background:
 }
 #btn-edit-pack { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 15px; }
 /* Petites icônes touchables (placard d'une ligne de courses, monter/descendre un rayon) : zone de 44 px sans changer la mise en page */
-.btn-pantry, .aisle-move { min-width: 44px; min-height: 44px; margin: -13px -9px; display: inline-flex; align-items: center; justify-content: center; }
+.aisle-move { min-width: 44px; min-height: 44px; margin: -13px -9px; display: inline-flex; align-items: center; justify-content: center; }
 /* Sauvegarde : secondaires en capsule */
 #btn-export-json, #btn-import-backup { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 14px; }
 
@@ -739,3 +739,86 @@ main button.bg-white.border, [id$="-modal"] button.bg-white.border { background:
 :root { --safe-top: env(safe-area-inset-top, 0px); }
 @media (display-mode: standalone) { :root { --safe-top: calc(env(safe-area-inset-top, 0px) + 16px); } }
 main.safe-top { padding-top: calc(var(--safe-top) + 1rem); }
+
+/* ===== v87 : audit d'interface repris de Kinetiks (tools/audit) =====
+   Contraste 4,5:1 minimum, zones à toucher de 44 px, champs en 16 px, mêmes capsules partout. */
+/* Vert plein avec texte blanc : #047857 (5,5:1) au lieu de #059669 (3,8:1), comme l'onglet actif de la barre */
+button.bg-brand-600, button.bg-emerald-600, .dlg-primary, .filter-btn.active, .card-cheap-badge, #nav-badge-groceries { background-color: #047857 !important; }
+button.bg-brand-600:active, button.bg-emerald-600:active { background-color: #065f46 !important; }
+/* Thème clair : gris et verts de texte un cran plus foncés (lisibles sur fond gris clair) */
+html:not(.dark) button.text-slate-500, html:not(.dark) button.text-slate-400, html:not(.dark) .seg-btn:not(.active), html:not(.dark) .spice-chip { color: #475569 !important; }
+html:not(.dark) .text-brand-600 { color: #047857; }
+html:not(.dark) .text-slate-300 { color: #64748b; }
+/* Champs de saisie : 16 px (lisible, et l'iPhone ne zoome pas) */
+input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea { font-size: 16px !important; }
+/* Zones à toucher de 44 px sans changer le dessin : un calque invisible autour des petits boutons */
+main button:is(.py-1,.py-1\.5):not(.absolute):not(.w-8):not(.w-7), [id$="-modal"] button:is(.py-1,.py-1\.5):not(.absolute):not(.w-8):not(.w-7),
+main button:is(.w-8,.w-7,.w-10,.w-6):not(.absolute), [id$="-modal"] button:is(.w-8,.w-7,.w-10,.w-6):not(.absolute), header button:is(.w-7,.w-8,.w-10),
+button.underline, .spice-chip, .seg-btn, .btn-change-meal, .btn-lock-meal, .btn-remove-meal, .rayon-checkall, .btn-add-to-plan, .btn-toggle-fav, .staple-quick-btn, .filter-btn, .gen-chip, .gen-flag, .preset-photo-btn, #btn-reshuffle, #btn-clear-menu, #btn-generate-household-code { position: relative; }
+:is(main button:is(.py-1,.py-1\.5):not(.absolute):not(.w-8):not(.w-7), [id$="-modal"] button:is(.py-1,.py-1\.5):not(.absolute):not(.w-8):not(.w-7),
+main button:is(.w-8,.w-7,.w-10,.w-6), [id$="-modal"] button:is(.w-8,.w-7,.w-10,.w-6), header button:is(.w-7,.w-8,.w-10),
+button.underline, .spice-chip, .seg-btn, .btn-change-meal, .btn-lock-meal, .btn-remove-meal, .rayon-checkall, .btn-add-to-plan, .btn-toggle-fav, .staple-quick-btn, .filter-btn, .gen-chip, .gen-flag, .preset-photo-btn, #btn-reshuffle, #btn-clear-menu, #btn-generate-household-code, #btn-detail-fav, #btn-close-detail, .cook-close)::after {
+  content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: 44px; transform: translate(-50%, -50%); }
+/* Icônes seules : rond de 40 px partout (parts du bandeau, parts de la fiche, pack), symbole en 15 px */
+header button:is(.w-7,.w-8), [id$="-modal"] button.w-6.h-6 { width: 40px !important; height: 40px !important; border-radius: 50% !important; }
+main button:is(.w-8,.w-7,.w-10,.w-6), [id$="-modal"] button:is(.w-8,.w-7,.w-10,.w-6), header button:is(.w-7,.w-8) { font-size: 15px !important; }
+/* Fiche recette : favori et fermer séparés de 8 px */
+#btn-detail-fav { right: 64px !important; }
+/* Liens texte : 14 px */
+button.underline { font-size: 14px !important; }
+/* Pastille du compteur d'articles (barre du bas) : 11 px lisibles */
+#nav-badge-groceries { min-width: 18px; width: auto !important; height: 18px !important; padding: 0 5px; font-size: 11px !important; border-radius: 999px; }
+/* Recettes : « Trier » et « Ajouter une recette » à la même hauteur, sur une ligne */
+#recipe-sort-select { height: 44px; border-radius: 999px !important; padding: 0 34px 0 14px; font-weight: 600; -webkit-appearance: none; appearance: none; min-width: 0; flex: 1 1 auto;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2364748b' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center; box-shadow: none !important; }
+#btn-open-add-recipe { min-height: 44px !important; flex: 0 0 auto; white-space: nowrap; }
+/* Mode cuisine : « Précédent » en capsule comme « Étape suivante » */
+.cook-prev { border-radius: 999px !important; }
+.cook-prev-label, .cook-prev-step { font-size: 13px !important; }
+/* Accueil : boutons en capsule de 48 px */
+#onboarding-modal button:not(.ob-opt) { border-radius: 999px !important; min-height: var(--h); }
+/* Cases à cocher : la ligne entière fait 44 px de haut */
+label:has(> input[type="checkbox"]) { min-height: 44px; }
+
+/* v87 : dernières retouches de l'audit */
+#recipe-sort-select { font-size: 16px !important; }
+html:not(.dark) .text-emerald-600 { color: #047857; }
+#input-household-code { min-width: 0; }
+#btn-join-household { flex: none; }
+#current-portions-badge, .cook-prev-label { white-space: nowrap; }
+.cook-prev { font-size: 13px; }
+.cook-prev-step { font-size: 12px; }
+#add-grocery-form button[type="submit"], form button[aria-label="Ajouter à la liste"] { min-width: 48px; min-height: 44px; font-size: 18px; }
+.app-toast button { position: relative; }
+.app-toast button::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max(100%, 44px); height: 44px; }
+[id$="-modal"] select { min-height: 44px; }
+#detail-recipe-budget { background: #b45309 !important; }
+.cook-tag { text-shadow: 0 1px 3px rgba(0,0,0,.55); }
+.cook-tag { color: #d1fae5; }
+.head-btn, .cook-head > .cook-close { background: rgba(15,23,42,.72); }
+#detail-recipe-tag { background: #047857 !important; }
+#custom-type, #custom-season { height: 44px; min-height: 44px; -webkit-appearance: none; appearance: none; }
+.cook-prev.text-xs { font-size: 13px; }
+
+/* v87 : fiche recette, 3 tuiles égales (temps, prix par portion, prix du plat) + portions sur toute la largeur */
+.detail-meta { display: flex; flex-direction: column; gap: 12px; }
+.meta-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.meta-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; padding: 4px 6px; border-radius: 16px;
+  background: #f1f5f9; color: #0f172a; text-align: center; white-space: nowrap; line-height: 1.15; }
+.meta-val { font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.meta-lab { font-size: 11px; font-weight: 600; color: #475569; }
+.meta-tile.is-good { background: #d1fae5; color: #065f46; }
+.meta-tile.is-good .meta-lab { color: #047857; }
+html:where(.dark) .meta-tile { background: #2c2c2e; color: #f2f2f7; }
+html:where(.dark) .meta-lab { color: #aeaeb2; }
+html:where(.dark) .meta-tile.is-good { background: #064e3b; color: #6ee7b7; }
+html:where(.dark) .meta-tile.is-good .meta-lab { color: #a7f3d0; }
+.detail-stepper { display: flex; align-items: center; justify-content: space-between; padding: 4px; border-radius: 999px; background: #fff; border: 1px solid #e2e8f0; }
+html:where(.dark) .detail-stepper { background: #1c1c1e; border-color: #3a3a3c; }
+#detail-recipe-portions { font-size: 14px; font-weight: 700; white-space: nowrap; }
+.stepper-btn { position: relative; width: 36px; height: 36px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: #f1f5f9; color: #334155; font-size: 18px; font-weight: 700; line-height: 1; }
+.stepper-btn:active { transform: scale(.92); }
+html:where(.dark) .stepper-btn { background: #2c2c2e; color: #f2f2f7; }
+.stepper-btn::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; }

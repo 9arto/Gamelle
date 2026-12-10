@@ -1,5 +1,5 @@
 // Service worker Gamelle & Panier : fonctionne hors-ligne (magasin, sous-sol…)
-const VERSION = 'v86';
+const VERSION = 'v87';
 // Empreinte de recipes.js : le catalogue (1,3 Mo) n'est retéléchargé que s'il change.
 // Valeur imposée par tests/recipes.test.js (sinon le test donne la bonne valeur à recopier).
 const CATALOG_VERSION = 'b7d861146d';
@@ -8,7 +8,7 @@ const CATALOG_CACHE = `gamelle-catalog-${CATALOG_VERSION}`;
 const PHOTO_CACHE = 'gamelle-photos-v1'; // photos du catalogue hébergées sur le site (img/recettes/), noms immuables
 const IMG_CACHE = 'gamelle-images-v1';   // photos externes (recettes maison)
 const IMG_MAX = 250;
-const VENDOR_CACHE = 'gamelle-vendor-v1'; // lecteurs de codes-barres / tickets : gros fichiers, conservés d'une version à l'autre
+const VENDOR_CACHE = 'gamelle-vendor-v1'; // lecteurs de tickets : gros fichiers, conservés d'une version à l'autre
 const ASSETS = [
   './', './index.html', './styles.css', './tailwind.css', './app.js', './logic.js', './nutrition.js', './theme.js', './groceries.js', './sync.js', './receipt.js', './ticket.js', './extras.js', './cooking.js',
   './manifest.json', './logo.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'
