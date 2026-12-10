@@ -38,7 +38,7 @@ Principes de conception (à ne pas casser) :
 | Mise à jour | Changer `VERSION` dans `sw.js` (actuellement `v79`) à **chaque** modification de `app.js`, `recipes.js`, `index.html` ou des CSS, sinon les téléphones gardent l'ancienne version. Une carte « Mise à jour » (Réglages) permet de vérifier/installer. |
 | Tests | `npm test` (ou `node --test tests/`). Node ≥ 20, aucune dépendance. Voir §9. |
 
-Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Réglages** (id interne `tab-partager`). Le dernier onglet ouvert est mémorisé.
+Navigation : 4 onglets en bas — **Planning**, **Courses**, **Recettes**, **Réglages** (id interne `tab-partager`). Le dernier onglet ouvert est mémorisé. Depuis v84 : capsule en verre flottante (`#bottom-nav.glass`, mêmes réglages de verre que Kinetiks : `--glass`, `--sheen`, `--rim-hi/lo`, `--glass-sel`), pastille `.nav-lens` placée par `placeNavLens()` sous l'onglet actif, hauteur 64 px à `--nav-bottom` du bas ; opaque si « Réduire la transparence ». Depuis v85 : boutons en 4 modèles (principal, secondaire, pastille, icône) appliqués par `styles.css` d'après les classes existantes, jetons `--h-big/--h/--h-sm/--h-chip`, durées `--d1/--d2/--d3` et courbe `--ease` reprises de Kinetiks.
 
 ---
 

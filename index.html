@@ -880,9 +880,11 @@
   <!-- ============================================================ -->
   <!-- BARRE DE NAVIGATION INFÉRIEURE STYLE IOS (FIXÉE AU BAS)      -->
   <!-- ============================================================ -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 safe-bottom">
-    <div class="max-w-xl mx-auto flex items-center justify-around py-2 px-2">
-      
+  <!-- Barre d'onglets : capsule en verre flottante (même style que Kinetiks) ; .nav-lens glisse sous l'onglet choisi -->
+  <nav id="bottom-nav" class="gnav glass z-40" aria-label="Onglets">
+    <div class="gnav-row">
+      <span class="nav-lens" aria-hidden="true"></span>
+
       <!-- Onglet 1 : Planning -->
       <button class="nav-tab-btn active flex flex-col items-center gap-0.5 text-brand-600 font-bold transition-all" data-tab="tab-planning">
         <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
