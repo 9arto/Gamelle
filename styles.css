@@ -822,3 +822,52 @@ html:where(.dark) .detail-stepper { background: #1c1c1e; border-color: #3a3a3c; 
 .stepper-btn:active { transform: scale(.92); }
 html:where(.dark) .stepper-btn { background: #2c2c2e; color: #f2f2f7; }
 .stepper-btn::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; }
+/* v88 : rangées de pastilles qui défilent : seulement à l'horizontale (la zone de 44 px des pastilles créait un défilement vertical) */
+.overflow-x-auto:not(.meal-strip) { overflow-y: hidden; overscroll-behavior-x: contain; }
+/* v88 : cartes repliables des Réglages (Partager, Budget) */
+.fold-card { overflow: hidden; }
+.fold-sum { display: flex; align-items: center; gap: 12px; padding: 16px; min-height: 72px; cursor: pointer; list-style: none; }
+.fold-sum::-webkit-details-marker { display: none; }
+.fold-chev { width: 20px; height: 20px; flex: none; color: #94a3b8; transition: transform var(--dur-fast, .2s) ease; }
+.fold-card[open] .fold-chev { transform: rotate(180deg); }
+.fold-badge { flex: none; font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: #f1f5f9; color: #475569; white-space: nowrap; }
+.fold-badge.is-on { background: #d1fae5; color: #065f46; }
+html:where(.dark) .fold-badge { background: #2c2c2e; color: #d1d1d6; }
+html:where(.dark) .fold-badge.is-on { background: #064e3b; color: #6ee7b7; }
+.fold-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+.fold-h { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #64748b; margin-top: 6px; }
+html:where(.dark) .fold-h { color: #aeaeb2; }
+/* Budget : une barre par ticket */
+.bud-chart { display: flex; align-items: flex-end; gap: 6px; height: 132px; padding: 0 2px; }
+.bud-col { flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; }
+.bud-bar { width: 100%; max-width: 40px; border-radius: 8px 8px 4px 4px; background: #a7f3d0; }
+.bud-col.is-last .bud-bar { background: #047857; }
+.bud-amt { font-size: 12px; font-weight: 700; color: #0f172a; font-variant-numeric: tabular-nums; }
+.bud-day { font-size: 11px; font-weight: 600; color: #64748b; white-space: nowrap; }
+html:where(.dark) .bud-bar { background: #065f46; }
+html:where(.dark) .bud-col.is-last .bud-bar { background: #34d399; }
+html:where(.dark) .bud-amt { color: #f2f2f7; }
+html:where(.dark) .bud-day { color: #aeaeb2; }
+/* Budget : rayons et achats fréquents */
+.bud-rows { display: flex; flex-direction: column; gap: 10px; }
+.bud-row-top { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; color: #334155; margin-bottom: 4px; }
+.bud-row-val { font-weight: 700; color: #0f172a; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bud-pct { font-weight: 600; color: #64748b; margin-left: 4px; }
+.bud-track { display: block; height: 6px; border-radius: 999px; background: #f1f5f9; overflow: hidden; }
+.bud-track > span { display: block; height: 100%; border-radius: 999px; background: #047857; }
+.bud-list { display: flex; flex-direction: column; }
+.bud-item { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; font-size: 14px; color: #334155; border-top: 1px solid #f1f5f9; }
+.bud-item:first-child { border-top: 0; }
+.bud-item-val { font-weight: 700; color: #0f172a; white-space: nowrap; font-variant-numeric: tabular-nums; }
+html:where(.dark) .bud-row-top, html:where(.dark) .bud-item { color: #d1d1d6; }
+html:where(.dark) .bud-row-val, html:where(.dark) .bud-item-val { color: #f2f2f7; }
+html:where(.dark) .bud-pct { color: #aeaeb2; }
+html:where(.dark) .bud-track { background: #2c2c2e; }
+html:where(.dark) .bud-track > span { background: #34d399; }
+html:where(.dark) .bud-item { border-color: #2c2c2e; }
+.backup-btn { min-height: 48px; font-size: 15px; }
+.fold-title { font-size: 16px; font-weight: 700; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fold-sub { font-size: 13px; color: #64748b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html:where(.dark) .fold-title { color: #f2f2f7; }
+html:where(.dark) .fold-sub { color: #aeaeb2; }
+#share-card #sync-status-badge { display: none !important; } /* l'état est déjà dans l'en-tête de la carte */

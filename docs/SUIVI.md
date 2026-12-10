@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v86 (fusionnée le 10/12/2026, PR #23) · **Branche de travail** : v87 en attente de « fusionne » · Tests : `npm test` (123, dont 22 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v88 (fusionnée le 10/12/2026) · **Branche de travail** : à jour avec main · Tests : `npm test` (123, dont 22 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -20,13 +20,14 @@
 - 10/12/2026 : **v84** — barre d'onglets en capsule de verre (style Kinetiks, option A choisie sur planche), noms sous les icônes. Tests 126 + 22 WebKit OK, audit de la barre (contraste, 84×56 px) OK en clair et en sombre. En ligne (PR #22).
 - 07/12/2026 : **v83** — nutrition d'après **Ciqual 2025** (246 produits associés), poids réels corrigés, nouilles aux œufs / purée en flocons bien rangées en courses, test de contrôle contre les valeurs Jow (écart moyen calories 14 → 11 %). En ligne (PR #21) ; plats de Kinetiks régénérés et publiés le même jour.
 - 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
-- 10/12/2026 : **v87** — placard, stock, dates limites et scanner supprimés (demande de l'utilisateur) ; audit d'interface de Kinetiks porté dans `tools/audit/` (179 défauts → 0 réel ; restent 5 fausses alertes de texte sur photo et la case native de « Nouvelle recette ») ; fiche recette en 3 tuiles (temps, €/portion, prix du plat). Tests 123 + WebKit OK. Sur la branche, pas encore en ligne.
+- 10/12/2026 : **v87** — placard, stock, dates limites et scanner supprimés (demande de l'utilisateur) ; audit d'interface de Kinetiks porté dans `tools/audit/` (179 défauts → 0 réel ; restent 5 fausses alertes de texte sur photo et la case native de « Nouvelle recette ») ; fiche recette en 3 tuiles (temps, €/portion, prix du plat). Tests 123 + WebKit OK. En ligne (PR #24).
+- 10/12/2026 : **v88** — Réglages : Partage du foyer et Budget repliables, budget en tuiles + barres par ticket, Exporter/Restaurer sur une ligne ; rangée « Vos habituels » sans défilement vertical. Tests 123 + 21 WebKit OK. En ligne.
 
 ## En attente d'une décision de l'utilisateur
-- v87 : fusion (« fusionne »).
 - Dette restante (voir `docs/DETTE_TECHNIQUE.md`) : test « version CHANGELOG = VERSION », revue des `innerHTML`, suite du découpage de `app.js`.
 
 ## À faire / à vérifier
+- Sur l'iPhone (v88) : ouvrir/fermer Partage et Budget ; barres du budget lisibles ; « Vos habituels » glisse seulement de côté.
 - Sur l'iPhone (v87) : ancien placard bien vidé ; tuiles de la fiche recette à 375 px ; « Mélanger » masqué hors tri « Au hasard » ; ✕ et étiquettes lisibles sur les photos claires.
 - Sur l'iPhone (v84) : la capsule ne scintille pas quand la liste défile ou que la pastille « En direct » bouge (l'ancienne barre floutée scintillait, d'où le passage en opaque) ; lisibilité des noms sur des photos et en sombre ; réglage « Réduire la transparence ».
 - Suite possible : un peu de verre ailleurs (barre du haut, ♡/✕ sur les photos, fiche recette) → maquettes d'abord.
