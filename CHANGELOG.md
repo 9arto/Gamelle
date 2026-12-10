@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 10/12/2026 — v86 : haut des onglets Courses, Recettes, Réglages
+- Le haut de ces 3 onglets n'est plus caché sous l'heure de l'iPhone : la marge prévue pour l'encoche était écrasée par une autre règle d'affichage, le contenu commençait à 16 px du bord. Il commence maintenant sous la bande de l'heure (+16 px en appli installée, bande floutée d'iOS 26), comme Kinetiks. Planning n'était pas touché (son en-tête porte sa propre marge). Avant/après : `docs/haut-ecran-v86.png`.
+
 ## 10/12/2026 — v85 : boutons et effets comme Kinetiks
 - **4 modèles de boutons seulement**, tous en capsule : principal vert (48 px, 56 px en pleine largeur), secondaire gris (48 px), pastille (36 px : Garder, Changer, filtres, À refaire / Bof / Cuisiné…), icône seule (rond de 40 px : ✕, ♡, +). Les boutons blancs à bordure deviennent gris plein. Plus aucun texte de bouton sous 12 px. Choisi sur planche (`docs/boutons-harmonises-propositions.png`).
 - **Effets** : un seul appui partout (le bouton rétrécit à 97 %), mêmes durées et même courbe que Kinetiks ; passage d'un onglet à l'autre en simple fondu court (0,15 s) ; fiches qui montent du bas en 0,35 s. Tout est coupé si l'iPhone réduit les animations.

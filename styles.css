@@ -732,3 +732,10 @@ main button.bg-white.border, [id$="-modal"] button.bg-white.border { background:
 .btn-pantry, .aisle-move { min-width: 44px; min-height: 44px; margin: -13px -9px; display: inline-flex; align-items: center; justify-content: center; }
 /* Sauvegarde : secondaires en capsule */
 #btn-export-json, #btn-import-backup { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 14px; }
+
+/* v86 : haut des onglets Courses, Recettes, Réglages. La règle .py-4 (chargée après) écrasait la marge de
+   l'encoche : le contenu commençait sous l'heure. --safe-top = zone sûre, +16 px en appli installée
+   (bande floutée d'iOS 26, WebKit 301994). */
+:root { --safe-top: env(safe-area-inset-top, 0px); }
+@media (display-mode: standalone) { :root { --safe-top: calc(env(safe-area-inset-top, 0px) + 16px); } }
+main.safe-top { padding-top: calc(var(--safe-top) + 1rem); }
