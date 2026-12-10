@@ -58,7 +58,7 @@ function updatePackButton() {
   const b = document.getElementById('btn-add-pack');
   if (!b) return;
   const n = (state.weeklyPack || []).length;
-  b.textContent = n ? `+ Mon pack de la semaine (${n} produit${n > 1 ? 's' : ''})` : '+ Créer mon pack de la semaine';
+  b.textContent = n ? `+ Mon pack (${n} produit${n > 1 ? 's' : ''})` : '+ Créer mon pack';
 }
 function addPackToList() {
   if (!(state.weeklyPack || []).length) { openPackModal(); return; }
