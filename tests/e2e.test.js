@@ -298,7 +298,11 @@ test('navigateur : planning vide accueillant, pastilles, rayon « tout cocher »
 
     // Budget : deux tickets → moyenne affichée
     await page.evaluate(() => { const D = 86400000; state.trips = [{ t: Date.now() - 14 * D, total: 60, est: 50, items: 20 }, { t: Date.now() - 7 * D, total: 70, est: 55, items: 22 }, { t: Date.now(), total: 65, est: 52, items: 21 }]; saveToLocalStorage(); renderGroceries(); });
-    assert.match(await page.innerText('#budget-card-body'), /Ticket moyen 65 €.*par semaine/s);
+    assert.match(await page.textContent('#budget-card-body'), /65 €\s*ticket moyen.*par semaine/s);
+    // v88 : carte repliée par défaut, résumé visible ; 3 barres (une par ticket)
+    assert.equal(await page.evaluate(() => document.getElementById('budget-card').open), false);
+    assert.match(await page.textContent('#budget-summary'), /≈ \d+ € par semaine/);
+    assert.equal(await page.$$eval('#budget-card-body .bud-col', (e) => e.length), 3);
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
@@ -341,7 +345,7 @@ test('navigateur : photo d\'un ticket → lecture OCR → relecture → prix ré
     assert.ok(Object.keys(saved.book).length >= 3, 'prix retenus : ' + Object.keys(saved.book).join(', '));
     assert.ok(!(await page.isVisible('#ticket-modal')), 'fenêtre fermée');
     await page.evaluate(() => { const D = 86400000; state.trips.unshift({ t: Date.now() - 8 * D, total: 50, est: 40, items: 10, r: {} }); saveToLocalStorage(); renderGroceries(); });
-    const card = await page.innerText('#budget-card-body');
+    const card = await page.textContent('#budget-card-body');
     assert.match(card, /Dépenses par rayon/);
     assert.match(card, /achats fréquents/i);
     assert.deepEqual(errors, []);
@@ -376,7 +380,7 @@ test('navigateur : ticket PDF (texte lu directement) → vrai ticket Grand Frais
     assert.equal(saved.book['tomates fraîches'].kg, 2.99);
     assert.equal(saved.book['cheddar râpé'].kg, 17.07);
     assert.ok(Object.keys(saved.book).length >= 15, 'prix appris : ' + Object.keys(saved.book).length);
-    assert.match(await page.innerText('#budget-card-body'), /Dépenses par rayon/);
+    assert.match(await page.textContent('#budget-card-body'), /Dépenses par rayon/);
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
@@ -618,6 +622,7 @@ test('navigateur : « Chloé a ajouté Lait… » à la réception d\'une synchr
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
     // prénom (réglages) : mémorisé et envoyé avec la synchro
     await page.evaluate(() => switchTab('tab-partager'));
+    await page.click('#share-card > summary'); // v88 : carte repliée par défaut
     await page.fill('#member-name', 'Chloé'); await page.dispatchEvent('#member-name', 'change');
     assert.equal(await page.evaluate(() => [localStorage.getItem('gamelle_member_name'), buildSyncPayload().by]).then((r) => r.join()), 'Chloé,Chloé');
     // synchro reçue de l'autre téléphone : 1er échange = silencieux, ensuite = annonce

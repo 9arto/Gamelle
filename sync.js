@@ -57,6 +57,8 @@ function updateSyncStatusUI() {
   const activeBox = document.getElementById('sync-active-box');
   const codeLabel = document.getElementById('active-household-code-label');
   const headerPill = document.getElementById('header-sync-pill');
+  const sumBadge = document.getElementById('sync-summary-badge'); // v88 : état visible carte repliée
+  if (sumBadge) { sumBadge.textContent = state.householdCode ? 'En direct' : 'Inactif'; sumBadge.classList.toggle('is-on', !!state.householdCode); }
 
   if (state.householdCode) {
     if (syncBadge) {
