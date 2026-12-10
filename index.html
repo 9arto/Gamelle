@@ -115,9 +115,8 @@
             <div id="groceries-more-menu" role="menu" class="more-menu hidden absolute right-0 top-full mt-2 w-60 bg-white rounded-2xl shadow-xl border border-slate-100 overflow-hidden z-30 divide-y divide-slate-100">
               <button id="btn-copy-groceries" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Copier la liste (WhatsApp, Notes)</button>
               <button id="btn-clear-checked" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Décocher tous les articles</button>
-              <button id="btn-menu-scan" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Scanner un produit (placard)</button>
               <button id="btn-record-ticket" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Ticket de caisse (photo ou total)</button>
-              <button id="btn-open-pantry" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Placard &amp; réglages</button>
+              <button id="btn-open-pantry" role="menuitem" class="more-item w-full text-left px-4 py-3 text-sm font-medium text-slate-800 active:bg-slate-100">Épices &amp; ordre des rayons</button>
             </div>
           </div>
         </div>
@@ -148,9 +147,9 @@
         </div>
       </div>
 
-      <!-- PLACARD & RÉGLAGES DES COURSES -->
+      <!-- ÉPICES & ORDRE DES RAYONS -->
       <details id="pantry-card" class="ios-card overflow-hidden">
-        <summary class="p-3 text-xs font-bold text-slate-700 cursor-pointer flex items-center gap-2"><svg class="w-[18px] h-[18px] text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 7.5L12 12.5l8.7-5"/><path d="M12 12.5V22"/></svg> Placard &amp; réglages <span id="pantry-summary" class="ml-auto text-[10px] font-semibold text-slate-400"></span></summary>
+        <summary class="p-3 text-xs font-bold text-slate-700 cursor-pointer flex items-center gap-2"><svg class="w-[18px] h-[18px] text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 7.5L12 12.5l8.7-5"/><path d="M12 12.5V22"/></svg> Épices &amp; rayons <span id="pantry-summary" class="ml-auto text-[10px] font-semibold text-slate-400"></span></summary>
         <div id="pantry-body" class="p-3 pt-0 space-y-3 text-xs"></div>
       </details>
 
@@ -217,9 +216,9 @@
 
       <!-- Barre d'outils du catalogue : Tri et ajout -->
       <div class="flex justify-between items-center px-1 gap-2 flex-wrap">
-        <span class="flex items-center gap-2"><span id="recipes-count-label" class="text-xs font-semibold text-slate-500">36 plats disponibles</span>
-        <button id="btn-reshuffle" type="button" class="text-xs font-bold text-brand-700 underline">Mélanger</button></span>
-        <div class="flex items-center gap-2">
+        <span class="flex items-center gap-2 w-full justify-between"><span id="recipes-count-label" class="text-xs font-semibold text-slate-500">36 plats disponibles</span>
+        <button id="btn-reshuffle" type="button" class="px-3 py-1.5 rounded-full bg-slate-100 text-slate-700 font-semibold">Mélanger</button></span>
+        <div class="flex items-center gap-2 w-full">
           <select id="recipe-sort-select" aria-label="Trier les recettes" class="bg-white text-[11px] font-bold text-slate-700 rounded-xl px-2.5 py-1 border border-slate-200 shadow-sm outline-none">
             <option value="random">Trier : Au hasard</option>
             <option value="default">Ordre du catalogue</option>
@@ -227,7 +226,7 @@
             <option value="fastest">Plus rapide</option>
           </select>
           <button id="btn-open-add-recipe" class="text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 flex items-center gap-1.5 px-3 py-1.5 rounded-xl shadow-xs active:scale-95 transition-all">
-            <span>➕</span> Ajouter une recette
+            <span aria-hidden="true">+</span> Ajouter une recette
           </button>
         </div>
       </div>
@@ -453,7 +452,7 @@
       <div class="detail-head relative h-44 w-full flex-shrink-0">
         <img id="detail-recipe-image" src="" alt="" data-fallback="icon-512.png" class="w-full h-full object-cover">
         <div class="detail-head-shade absolute inset-0"></div>
-        <button id="btn-detail-fav" class="head-btn absolute top-4 right-14 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95 transition-transform" title="Favori">
+        <button id="btn-detail-fav" aria-label="Mettre en favori" class="head-btn absolute top-4 right-14 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95 transition-transform" title="Favori">
           <span id="detail-fav-icon" class="flex items-center justify-center"></span>
         </button>
         <button id="btn-close-detail" class="head-btn absolute top-4 right-4 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95">
@@ -472,18 +471,17 @@
       <!-- Corps défilant : Ingrédients par rayon & Étapes -->
       <div class="flex-1 overflow-y-auto p-4 space-y-4">
         
-        <!-- Méta temps et portions -->
-        <div class="bg-slate-50 p-3 rounded-2xl border border-slate-100 flex items-center justify-between">
-          <div class="card-chips" style="margin-top:0">
-            <span id="detail-recipe-time" class="card-chip">25 min</span>
-            <span id="detail-recipe-cost" class="card-chip"></span>
+        <!-- Méta : temps, prix par portion, prix du plat (3 tuiles égales), puis portions sur toute la largeur -->
+        <div class="detail-meta bg-slate-50 p-3 rounded-2xl border border-slate-100">
+          <div class="meta-tiles">
+            <div id="detail-tile-time" class="meta-tile"><span id="detail-recipe-time" class="meta-val">25 min</span><span class="meta-lab">temps</span></div>
+            <div id="detail-tile-cost" class="meta-tile"><span id="detail-recipe-cost" class="meta-val"></span><span class="meta-lab">la portion</span></div>
+            <div id="detail-tile-total" class="meta-tile"><span id="detail-recipe-total" class="meta-val"></span><span class="meta-lab">le plat</span></div>
           </div>
-          <div class="flex items-center gap-1.5">
-            <div class="flex items-center bg-white rounded-xl border border-slate-200 shadow-xs p-0.5">
-              <button id="btn-detail-portion-minus" aria-label="Une part de moins" class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs hover:bg-slate-200 active:scale-90 transition-all" title="Moins de portions">-</button>
-              <span id="detail-recipe-portions" class="px-2 text-xs font-bold text-brand-700 min-w-[5.5rem] text-center">4 portions</span>
-              <button id="btn-detail-portion-plus" aria-label="Une part de plus" class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center font-bold text-xs hover:bg-slate-200 active:scale-90 transition-all" title="Plus de portions">+</button>
-            </div>
+          <div class="detail-stepper">
+            <button id="btn-detail-portion-minus" aria-label="Une part de moins" class="stepper-btn" title="Moins de portions">−</button>
+            <span id="detail-recipe-portions" class="text-brand-700">4 portions</span>
+            <button id="btn-detail-portion-plus" aria-label="Une part de plus" class="stepper-btn" title="Plus de portions">+</button>
           </div>
         </div>
 
@@ -693,32 +691,6 @@
         <div id="leftovers-chips" class="flex flex-wrap gap-1.5"></div>
       </div>
       <div id="leftovers-results" style="min-height:0" class="flex-1 overflow-y-auto px-4 pb-4 space-y-2.5"></div>
-    </div>
-  </div>
-
-  <!-- ============================================================ -->
-  <!-- MODAL : SCANNER UN PRODUIT (Open Food Facts)                 -->
-  <!-- ============================================================ -->
-  <div id="scan-modal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div class="bg-white w-full max-w-md max-h-[90vh] rounded-t-3xl sm:rounded-3xl flex flex-col shadow-2xl overflow-hidden">
-      <div class="p-4 border-b border-slate-100 flex items-center justify-between">
-        <div>
-          <h3 class="font-bold text-slate-800 text-sm">Scanner un produit</h3>
-          <p class="text-xs text-slate-400">Données Open Food Facts</p>
-        </div>
-        <button id="btn-close-scan" class="w-8 h-8 rounded-full bg-slate-100 text-slate-500 flex items-center justify-center font-bold text-xs" aria-label="Fermer">✕</button>
-      </div>
-      <div class="flex-1 overflow-y-auto p-4 space-y-3 text-xs">
-        <video id="scan-video" class="hidden w-full rounded-2xl bg-slate-900" playsinline muted></video>
-        <p id="scan-camera-note" class="text-[11px] text-slate-400"></p>
-        <button type="button" id="btn-scan-photo" class="w-full bg-slate-100 text-slate-700 font-bold py-2.5 rounded-xl active:scale-95">Prendre le code-barres en photo</button>
-        <input type="file" id="scan-file" accept="image/*" capture="environment" class="hidden">
-        <form id="scan-form" class="flex gap-2">
-          <input type="text" id="scan-code" inputmode="numeric" autocomplete="off" placeholder="Code-barres (ex : 3017620422003)" class="flex-1 border border-slate-200 rounded-xl px-3 py-2 text-xs" aria-label="Code-barres">
-          <button type="submit" class="px-3 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white active:scale-95">Chercher</button>
-        </form>
-        <div id="scan-result"></div>
-      </div>
     </div>
   </div>
 
