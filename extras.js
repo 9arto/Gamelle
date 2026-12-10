@@ -1,4 +1,4 @@
-// Fonctions « confort » : coût des repas, pack hebdomadaire, restes à consommer, équilibre de la semaine,
+// Fonctions « confort » : coût des repas, pack hebdomadaire, équilibre de la semaine,
 // retour sonore/vibration, accueil en 3 étapes. Script classique chargé avant app.js (portée globale partagée).
 
 const money = (v) => (Math.round(v * 100) / 100).toFixed(2).replace('.', ',');
@@ -118,68 +118,6 @@ function setupPackModal() {
   document.getElementById('btn-add-pack').addEventListener('click', addPackToList);
   document.getElementById('btn-edit-pack').addEventListener('click', openPackModal);
   updatePackButton();
-}
-
-// ---------------------------------------------------------------------------
-// Reste à consommer : ce qu'on vient d'acheter entre au placard avec une date limite
-// ---------------------------------------------------------------------------
-const DAY_MS = 86400000;
-function ticketDateToTs(str) {
-  const m = String(str || '').match(/^(\d{2})\/(\d{2})\/(\d{2,4})$/);
-  if (!m) return Date.now();
-  const y = m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]);
-  const t = new Date(y, Number(m[2]) - 1, Number(m[1]), 12).getTime();
-  return Number.isFinite(t) && t < Date.now() + DAY_MS ? t : Date.now();
-}
-function dayLabel(ts) {
-  const d0 = new Date(); d0.setHours(0, 0, 0, 0);
-  const d = new Date(ts); d.setHours(0, 0, 0, 0);
-  const diff = Math.round((d - d0) / DAY_MS);
-  if (diff < 0) return diff === -1 ? 'hier' : `il y a ${-diff} j`;
-  if (diff === 0) return "aujourd'hui";
-  if (diff === 1) return 'demain';
-  if (diff < 7) return d.toLocaleDateString('fr-FR', { weekday: 'long' });
-  return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
-}
-const prettyName = (id) => id.charAt(0).toUpperCase() + id.slice(1);
-
-// lines : lignes retenues du ticket ({ name, rayon, kg, pack, qty }) ; purchasedAt : date du ticket
-function addPurchasesToPantry(lines, purchasedAt) {
-  let n = 0;
-  lines.forEach(l => {
-    const id = articleId(l.name);
-    if (!id) return;
-    if (!state.pantry.includes(id)) state.pantry.push(id);
-    state.pantryNeeded = state.pantryNeeded.filter(x => x !== id);
-    const grams = l.kg ? l.kg * 1000 : (l.pack ? l.pack * l.qty : 0);
-    if (grams) state.pantryStock[id] = { qty: Math.round(grams), unit: 'g' };
-    else if (l.qty) state.pantryStock[id] = { qty: l.qty, unit: 'piece' };
-    state.pantryExpiry[id] = purchasedAt + GL.shelfDays(l.name, l.rayon) * DAY_MS;
-    n++;
-  });
-  return n;
-}
-// Un article acheté sur ticket dont la date limite est passée depuis plus d'une semaine n'est plus « au placard »
-function purgeOldPantry() {
-  const limit = Date.now() - 7 * DAY_MS;
-  const gone = Object.keys(state.pantryExpiry).filter(id => state.pantryExpiry[id] < limit);
-  if (!gone.length) return;
-  gone.forEach(id => { delete state.pantryExpiry[id]; delete state.pantryStock[id]; state.pantry = state.pantry.filter(x => x !== id); });
-  persistLocal();
-}
-// Date limite d'un article du placard : saisie « jj/mm » (vide = aucune)
-async function editExpiry(id) {
-  const cur = state.pantryExpiry[id];
-  const v = await promptDialog({ title: 'À consommer avant', message: `Date limite de « ${id} » (jj/mm), vide = aucune.`, value: cur ? new Date(cur).toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit' }) : '' });
-  if (v === null || v === false) return;
-  const m = String(v).trim().match(/^(\d{1,2})[\/.\-](\d{1,2})$/);
-  if (String(v).trim() === '') delete state.pantryExpiry[id];
-  else if (m) {
-    const now = new Date(); let t = new Date(now.getFullYear(), Number(m[2]) - 1, Number(m[1]), 12);
-    if (t.getTime() < now.getTime() - 30 * DAY_MS) t = new Date(now.getFullYear() + 1, Number(m[2]) - 1, Number(m[1]), 12);
-    state.pantryExpiry[id] = t.getTime();
-  } else { showToast('Date non reconnue (ex. 28/11)'); return; }
-  saveToLocalStorage(); renderGroceries();
 }
 
 // ---------------------------------------------------------------------------

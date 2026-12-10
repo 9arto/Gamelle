@@ -196,19 +196,6 @@ function sanitizeSpices(list) {
   const known = new Set(GL.SPICES_FULL);
   return sanitizeStringList(list, 40, 80).filter(n => known.has(n));
 }
-function sanitizeStock(map) {
-  const out = {};
-  if (map && typeof map === 'object' && !Array.isArray(map)) {
-    Object.keys(map).slice(0, 300).forEach(k => {
-      const v = map[k];
-      if (!v || typeof v !== 'object') return;
-      const qty = cleanNum(v.qty, 0, 100000, NaN);
-      const unit = cleanStr(v.unit, 12);
-      if (Number.isFinite(qty) && ['g', 'ml', 'piece'].includes(unit)) out[cleanStr(k, 120)] = { qty, unit };
-    });
-  }
-  return out;
-}
 function sanitizeStapleHistory(map) {
   const out = {};
   if (map && typeof map === 'object' && !Array.isArray(map)) {
@@ -216,13 +203,6 @@ function sanitizeStapleHistory(map) {
       const v = map[k];
       if (v && typeof v === 'object' && Number.isFinite(v.n) && v.n > 0) out[cleanStr(k, 80)] = { n: Math.min(999, Math.round(v.n)), last: Number.isFinite(v.last) ? v.last : 0 };
     });
-  }
-  return out;
-}
-function sanitizeExpiry(map) {
-  const out = {};
-  if (map && typeof map === 'object' && !Array.isArray(map)) {
-    Object.keys(map).slice(0, 400).forEach(k => { const t = map[k]; if (Number.isFinite(t) && t > 946684800000 && t < 4102444800000) out[cleanStr(k, 120)] = t; });
   }
   return out;
 }
@@ -465,7 +445,7 @@ function promptDialog(opts) {
 }
 
 // --- Blocage du défilement derrière les fenêtres ouvertes ---
-const MODAL_IDS = ['recipe-detail-modal', 'cooking-modal', 'select-meal-modal', 'custom-recipe-modal', 'saved-menus-modal', 'generate-modal', 'scan-modal', 'leftovers-modal', 'ticket-modal', 'pack-modal', 'onboarding-modal'];
+const MODAL_IDS = ['recipe-detail-modal', 'cooking-modal', 'select-meal-modal', 'custom-recipe-modal', 'saved-menus-modal', 'generate-modal', 'leftovers-modal', 'ticket-modal', 'pack-modal', 'onboarding-modal'];
 function updateScrollLock() {
   const anyOpen = MODAL_IDS.some(id => {
     const el = document.getElementById(id);
@@ -523,7 +503,6 @@ function initModalBehaviour() {
     'cooking-modal': 'btn-close-cooking',
     'recipe-detail-modal': 'btn-close-detail',
     'generate-modal': 'btn-close-generate',
-    'scan-modal': 'btn-close-scan',
     'ticket-modal': 'btn-close-ticket',
     'pack-modal': 'btn-close-pack',
     'leftovers-modal': 'btn-close-leftovers'
@@ -563,7 +542,6 @@ function takeSnapshot() {
     mealPortions: state.mealPortions,
     checkedGroceries: state.checkedGroceries,
     staples: state.staples,
-    pantry: state.pantry,
     pantryNeeded: state.pantryNeeded
   });
 }
@@ -575,7 +553,6 @@ function restoreSnapshot(snapshot) {
     state.mealPortions = sanitizeMealPortions(s.mealPortions);
     state.checkedGroceries = sanitizeChecked(s.checkedGroceries);
     state.staples = sanitizeStaples(s.staples);
-    state.pantry = sanitizeStringList(s.pantry, 400, 120);
     state.pantryNeeded = sanitizeStringList(s.pantryNeeded, 400, 120);
   } catch (e) { return; }
   saveToLocalStorage();
@@ -626,8 +603,7 @@ let state = {
   syncEventSource: null,
   syncDebounceTimer: null,
   favorites: [], // IDs des recettes favorites
-  pantry: [],          // articles « déjà à la maison » mémorisés (identifiants d'articles de courses)
-  pantryNeeded: [],    // articles qu'on veut quand même acheter (prioritaire sur placard / épices / base)
+  pantryNeeded: [],    // articles qu'on veut quand même acheter (prioritaire sur épices / base)
   spices: [],          // noms d'épices qu'on a à la maison
   stockBasics: false,  // ne pas lister huile, farine, sucre, vinaigre, moutarde…
   aisleOrder: [],      // ordre des rayons dans le magasin
@@ -636,12 +612,10 @@ let state = {
   off: {},             // cache Open Food Facts { article: { t, d } }
   leftovers: [],       // produits qu'on a à la maison (« Finir mes restes »)
   weatherMood: null,   // météo de la semaine (jamais affichée : elle oriente seulement le tirage des repas)
-  pantryStock: {},     // quantités en stock au placard { articleId: { qty, unit } } (facultatif)
   stapleHistory: {},   // produits courants ajoutés { nom: { n, last } } → « vos habituels »
   trips: [],           // dernières courses { t, total, est, items, r } → budget réaliste et stats par rayon
   memberName: '',      // prénom (facultatif) affiché sur l'autre téléphone
   priceBook: {},       // prix réels appris sur les tickets { article: { kg, u, n, t } }
-  pantryExpiry: {},    // dates limites des articles du placard { article: timestamp }
   weeklyPack: [],      // « pack de la semaine » : produits achetés chaque semaine [{ name, qty }]
   sync: { lastOk: 0, pending: false, fail: false }
 };
@@ -689,7 +663,6 @@ function init() {
   if (nameInput) { nameInput.value = state.memberName; nameInput.addEventListener('change', () => { state.memberName = cleanStr(nameInput.value, 30); safeSetItem('gamelle_member_name', state.memberName); }); }
   const actClose = document.getElementById('btn-banner-activity');
   if (actClose) actClose.addEventListener('click', () => document.getElementById('banner-activity').classList.add('hidden'));
-  purgeOldPantry();
   renderAll();
   renderThemeControl();
   initModalBehaviour();
@@ -742,7 +715,8 @@ function loadFromLocalStorage() {
   state.favorites = resolveAliasList(sanitizeStringList(readJSON('gamelle_favorites', [])));
   state.notes = sanitizeNotes(readJSON('gamelle_notes', {}));
   state.genFilters = sanitizeGenFilters(readJSON('gamelle_gen_filters', {}));
-  state.pantry = sanitizeStringList(readJSON('gamelle_pantry', []), 400, 120);
+  // v87 : le placard est supprimé ; on efface ce qu'il contenait (demande de l'utilisateur, 10/12/2026)
+  ['gamelle_pantry', 'gamelle_pantry_stock', 'gamelle_pantry_expiry'].forEach(k => { try { localStorage.removeItem(k); } catch (e) { /* stockage indisponible */ } });
   state.pantryNeeded = sanitizeStringList(readJSON('gamelle_pantry_needed', []), 400, 120);
   {
     const saved = readJSON('gamelle_spices', null);
@@ -756,12 +730,10 @@ function loadFromLocalStorage() {
   state.aisleOrder = sanitizeStringList(readJSON('gamelle_aisle_order', []), 10, 30);
   state.off = sanitizeOffCache(readJSON('gamelle_off_cache', {}));
   state.leftovers = sanitizeStringList(readJSON('gamelle_leftovers', []), 30, 60);
-  state.pantryStock = sanitizeStock(readJSON('gamelle_pantry_stock', {}));
   state.stapleHistory = sanitizeStapleHistory(readJSON('gamelle_staple_history', {}));
   state.trips = sanitizeTrips(readJSON('gamelle_trips', []));
   state.priceBook = sanitizePriceBook(readJSON('gamelle_price_book', {}));
   state.memberName = cleanStr(safeGetItem('gamelle_member_name') || '', 30);
-  state.pantryExpiry = sanitizeExpiry(readJSON('gamelle_pantry_expiry', {}));
   state.weeklyPack = sanitizePack(readJSON('gamelle_weekly_pack', []));
   state.sync.lastOk = parseInt(safeGetItem('gamelle_sync_ok') || '0', 10) || 0;
   { const w = readJSON('gamelle_weather', null); if (w && Number.isFinite(w.t) && w.w) state.weatherMood = GL.weatherMood(w.w); }
@@ -792,13 +764,10 @@ function persistLocal() {
   safeSetItem('gamelle_favorites', JSON.stringify(state.favorites || []));
   safeSetItem('gamelle_notes', JSON.stringify(state.notes || {}));
   safeSetItem('gamelle_gen_filters', JSON.stringify(state.genFilters || {}));
-  safeSetItem('gamelle_pantry', JSON.stringify(state.pantry || []));
   safeSetItem('gamelle_pantry_needed', JSON.stringify(state.pantryNeeded || []));
-  safeSetItem('gamelle_pantry_stock', JSON.stringify(state.pantryStock || {}));
   safeSetItem('gamelle_staple_history', JSON.stringify(state.stapleHistory || {}));
   safeSetItem('gamelle_trips', JSON.stringify(state.trips || []));
   safeSetItem('gamelle_price_book', JSON.stringify(state.priceBook || {}));
-  safeSetItem('gamelle_pantry_expiry', JSON.stringify(state.pantryExpiry || {}));
   safeSetItem('gamelle_weekly_pack', JSON.stringify(state.weeklyPack || []));
   safeSetItem('gamelle_spices', JSON.stringify(state.spices || []));
   safeSetItem('gamelle_leftovers', JSON.stringify(state.leftovers || []));
@@ -1109,7 +1078,7 @@ function renderSavedMenusList() {
 // ==========================================
 function currentSplit() {
   return GL.splitGroceries(computeGroceries(), {
-    pantry: state.pantry, needed: state.pantryNeeded, spices: state.spices, stockBasics: state.stockBasics
+    needed: state.pantryNeeded, spices: state.spices, stockBasics: state.stockBasics
   });
 }
 
@@ -1122,7 +1091,7 @@ function orderedRayons() {
   });
 }
 
-const HOME_REASONS = { placard: 'placard', 'épices': 'épices', base: 'produits de base' };
+const HOME_REASONS = { 'épices': 'épices', base: 'produits de base' };
 function renderAtHomeSection(container, atHome) {
   if (!atHome.length) return;
   const det = document.createElement('details');
@@ -1146,8 +1115,6 @@ function renderAtHomeSection(container, atHome) {
   container.appendChild(det);
   det.querySelectorAll('.btn-need').forEach(btn => btn.addEventListener('click', (e) => {
     const id = e.currentTarget.dataset.id;
-    state.pantry = state.pantry.filter(x => x !== id);
-    delete state.pantryExpiry[id];
     if (!state.pantryNeeded.includes(id)) state.pantryNeeded.push(id);
     saveToLocalStorage();
     renderGroceries();
@@ -1212,7 +1179,7 @@ function renderPantryCard() {
   const body = document.getElementById('pantry-body');
   const summary = document.getElementById('pantry-summary');
   if (!body) return;
-  if (summary) summary.textContent = `${state.spices.length} épice${state.spices.length > 1 ? 's' : ''} · ${state.pantry.length} en placard`;
+  if (summary) summary.textContent = `${state.spices.length} épice${state.spices.length > 1 ? 's' : ''} cochée${state.spices.length > 1 ? 's' : ''}`;
   const chip = (on) => 'px-2.5 py-1 rounded-full font-semibold border ' + (on ? 'bg-emerald-50 text-emerald-800 border-emerald-300' : 'bg-white text-slate-500 border-slate-200');
   const rayons = orderedRayons();
   const h = 'text-[10px] font-bold uppercase tracking-wider text-slate-400';
@@ -1225,11 +1192,8 @@ function renderPantryCard() {
     </div>
     <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="chk-stock-basics" class="w-4 h-4 rounded" ${state.stockBasics ? 'checked' : ''}>
       <span class="text-slate-700 font-semibold">Huile, farine, sucre, vinaigres, moutarde à la maison</span></label>
-    ${state.pantry.length ? `<div class="space-y-1.5"><p class="${h}">Mon placard</p>
-      <div class="flex gap-1.5 flex-wrap">${state.pantry.map(id => { const st = state.pantryStock[id]; const q = st ? ' · ' + formatQuantityAndUnit(st.qty, st.unit) : ''; const ex = state.pantryExpiry[id]; const late = ex && ex <= Date.now() + 2 * 86400000; return `<span class="inline-flex items-center rounded-full border ${late ? 'bg-amber-50 border-amber-300 text-amber-900' : 'bg-emerald-50 border-emerald-200 text-emerald-800'}"><button type="button" class="pantry-qty pl-2.5 pr-1 py-1" data-id="${esc(id)}" aria-label="Quantité en stock : ${esc(id)}">${esc(id.charAt(0).toUpperCase() + id.slice(1))}${esc(q)} ✎</button>${ex ? `<button type="button" class="pantry-date px-1 py-1 text-[12px] font-semibold" data-id="${esc(id)}" aria-label="Date limite de ${esc(id)}">avant ${esc(dayLabel(ex))}</button>` : ''}<button type="button" class="pantry-remove pr-2.5 pl-1 py-1" data-id="${esc(id)}" aria-label="Retirer ${esc(id)} du placard">✕</button></span>`; }).join('')}</div></div>` : ''}
     <div class="flex gap-1.5 flex-wrap pt-1">
       <button type="button" class="off-load px-2.5 py-1.5 rounded-full font-semibold border border-slate-200 bg-white text-slate-600">Nutri-Score de ma liste</button>
-      <button type="button" class="off-scan px-2.5 py-1.5 rounded-full font-semibold border border-slate-200 bg-white text-slate-600">Scanner un produit</button>
     </div>
     <details class="pt-1"><summary class="${h} cursor-pointer">Ordre des rayons dans mon magasin</summary>
       <div class="space-y-1 mt-1.5">${rayons.map((r, i) => `<div class="flex items-center gap-2 bg-slate-50 rounded-lg px-2 py-1">${rayonIcon(r)}<span class="flex-1 text-slate-700">${esc(r.name)}</span>
@@ -1244,22 +1208,7 @@ function setupPantryCard() {
   body.addEventListener('click', (e) => {
     const t = e.target.closest('button');
     if (!t) return;
-    if (t.classList.contains('pantry-date')) { editExpiry(t.dataset.id); return; }
-    if (t.classList.contains('pantry-qty')) {
-      const id = t.dataset.id;
-      promptDialog({ title: 'Quantité en stock', message: `Combien de « ${id} » avez-vous ? (ex. 800 g, 1,5 L, 6). Elle diminue quand vous cuisinez une recette. Vide = ne pas suivre.`, value: state.pantryStock[id] ? formatQuantityAndUnit(state.pantryStock[id].qty, state.pantryStock[id].unit) : '' }).then(v => {
-        if (v === null || v === false) return;
-        const parsed = GL.parseStockInput(String(v).replace(/\s*(pièces?|pcs)$/i, ''));
-        if (String(v).trim() === '') delete state.pantryStock[id];
-        else if (parsed) state.pantryStock[id] = parsed;
-        else { showToast('Quantité non reconnue'); return; }
-        saveToLocalStorage(); renderGroceries();
-        if (!state.pantryExpiry[id]) editExpiry(id);
-      });
-      return;
-    }
     if (t.classList.contains('off-load')) { loadOffInfoForList(); return; }
-    if (t.classList.contains('off-scan')) { openScanModal(); return; }
     if (t.classList.contains('spice-chip')) {
       const n = t.dataset.name;
       state.spices = state.spices.includes(n) ? state.spices.filter(x => x !== n) : [...state.spices, n];
@@ -1273,9 +1222,6 @@ function setupPantryCard() {
       if (i < 0 || j < 0 || j >= ids.length) return;
       [ids[i], ids[j]] = [ids[j], ids[i]];
       state.aisleOrder = ids;
-    } else if (t.classList.contains('pantry-remove')) {
-      delete state.pantryExpiry[t.dataset.id];
-      state.pantry = state.pantry.filter(x => x !== t.dataset.id);
     } else return;
     saveToLocalStorage();
     renderGroceries();
@@ -1313,31 +1259,6 @@ function renderNotesRow() {
     info.textContent = days <= 0 ? 'Cuisiné aujourd\'hui' : `Cuisiné il y a ${days} j`;
   } else info.textContent = '';
 }
-// Stock dégressif : ce que la recette consomme est retiré des quantités du placard ; un article épuisé repasse dans les courses
-function consumeStockForRecipe(recipe) {
-  if (!recipe || !Object.keys(state.pantryStock || {}).length) return [];
-  const ratio = mealPortionsFor(recipe.id) / (recipe.basePortions || 4);
-  const used = (recipe.ingredients || []).map(ing => {
-    const n = normalizeIngredient(ing);
-    const u = canonicalUnit(ing.unit), q = (Number(ing.quantity) || 0) * ratio;
-    const id = n.name.toLowerCase().replace(/\s+/g, ' ').trim();
-    if (u === 'g') return { id, qty: q, unit: 'g' };
-    if (u === 'kg') return { id, qty: q * 1000, unit: 'g' };
-    if (u === 'ml') return { id, qty: q, unit: 'ml' };
-    if (u === 'cl') return { id, qty: q * 10, unit: 'ml' };
-    if (u === 'l') return { id, qty: q * 1000, unit: 'ml' };
-    return { id, qty: q, unit: 'piece' };
-  });
-  const r = GL.consumeStock(state.pantryStock, used);
-  state.pantryStock = r.stock;
-  r.depleted.forEach(id => {
-    state.pantry = state.pantry.filter(x => x !== id);
-    delete state.pantryExpiry[id];
-    if (!state.pantryNeeded.includes(id)) state.pantryNeeded.push(id);
-  });
-  saveToLocalStorage(); renderGroceries();
-  return r.depleted.map(id => id.charAt(0).toUpperCase() + id.slice(1));
-}
 function setupNotesRow() {
   const like = document.getElementById('btn-note-like');
   const dis = document.getElementById('btn-note-dislike');
@@ -1347,8 +1268,7 @@ function setupNotesRow() {
   dis.addEventListener('click', () => { const id = state.activeDetailRecipeId; setNote(id, { r: (state.notes[id] && state.notes[id].r === -1) ? 0 : -1 }); });
   cooked.addEventListener('click', () => {
     setNote(state.activeDetailRecipeId, { cooked: Date.now() });
-    const out = consumeStockForRecipe(state.recipes.find(r => r.id === state.activeDetailRecipeId));
-    showToast(out.length ? `Cuisiné. Il n'y a plus : ${out.join(', ')} (ajouté aux courses)` : 'Noté : cuisiné aujourd\'hui', { duration: out.length ? 6000 : undefined });
+    showToast('Noté : cuisiné aujourd\'hui');
   });
 }
 
@@ -1502,154 +1422,6 @@ async function loadOffInfoForList() {
   showToast(ok ? `Infos trouvées pour ${ok} produit${ok > 1 ? 's' : ''}` : 'Aucune info trouvée (réseau ?)');
 }
 
-// --- Scanner de code-barres (caméra en direct : BarcodeDetector si présent, sinon ZXing embarqué ; repli : photo ou saisie) ---
-let scanStream = null, scanTimer = null, scanBusy = false;
-function stopScan() {
-  clearInterval(scanTimer); scanTimer = null; scanBusy = false;
-  if (scanStream) { scanStream.getTracks().forEach(t => t.stop()); scanStream = null; }
-  const v = document.getElementById('scan-video');
-  if (v) { v.srcObject = null; v.classList.add('hidden'); }
-}
-function onScanned(code) {
-  stopScan();
-  document.getElementById('scan-code').value = code;
-  if (navigator.vibrate) navigator.vibrate(60);
-  lookupScannedProduct(code);
-}
-async function startScanning() {
-  const note = document.getElementById('scan-camera-note');
-  stopScan();
-  note.textContent = '';
-  if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
-    note.textContent = 'Caméra indisponible ici : prenez le code en photo ou saisissez son numéro.'; return;
-  }
-  try {
-    scanStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 } }, audio: false });
-    const v = document.getElementById('scan-video');
-    v.setAttribute('playsinline', ''); v.muted = true;
-    v.srcObject = scanStream; v.classList.remove('hidden'); await v.play();
-    let detect;
-    if ('BarcodeDetector' in window) {
-      const detector = new BarcodeDetector({ formats: ['ean_13', 'ean_8', 'upc_a', 'upc_e'] });
-      detect = async () => { const c = await detector.detect(v); return c.length ? c[0].rawValue : null; };
-    } else {
-      note.textContent = 'Préparation du lecteur…';
-      await getZxingReader();
-      const canvas = document.createElement('canvas');
-      detect = async () => {
-        const k = Math.min(1, 900 / (v.videoWidth || 900));
-        canvas.width = Math.round((v.videoWidth || 640) * k); canvas.height = Math.round((v.videoHeight || 480) * k);
-        canvas.getContext('2d', { willReadFrequently: true }).drawImage(v, 0, 0, canvas.width, canvas.height);
-        return decodeBarcodeCanvas(canvas);
-      };
-    }
-    note.textContent = 'Visez le code-barres (bien à plat, bien éclairé), ou prenez-le en photo ci-dessous.';
-    scanTimer = setInterval(async () => {
-      if (scanBusy || !scanStream) return;
-      scanBusy = true;
-      try { const code = await detect(); if (code && scanStream) onScanned(code); } catch (e) { /* image pas prête */ }
-      scanBusy = false;
-    }, 280);
-  } catch (e) {
-    stopScan();
-    note.textContent = /denied|permission|NotAllowed/i.test(String(e && (e.name || e.message))) ? 'Accès à la caméra refusé : autorisez-le dans les réglages du téléphone, ou prenez le code en photo.' : 'Caméra indisponible : prenez le code en photo ou saisissez son numéro.';
-  }
-}
-async function openScanModal() {
-  const modal = document.getElementById('scan-modal');
-  modal.classList.remove('hidden');
-  document.getElementById('scan-result').innerHTML = '';
-  document.getElementById('scan-code').value = '';
-  startScanning();
-}
-function closeScanModal() { stopScan(); document.getElementById('scan-modal').classList.add('hidden'); }
-
-function matchGroceryForProduct(name) {
-  const idx = getArticleIndex();
-  const hit = GR.matchArticle(String(name || ''), Object.keys(idx), (i) => normalizeIngredient(i));
-  return hit ? { id: articleId(hit), name: hit } : null;
-}
-// Quantité Open Food Facts (« 1 l », « 6 x 125 g », « 400 g ») → { qty, unit } ou null
-function parseOffQuantity(text) {
-  const t = String(text || '').toLowerCase().replace(',', '.').replace(/\s+/g, ' ');
-  const m = t.match(/^(?:(\d+)\s?[x×]\s?)?(\d+(?:\.\d+)?)\s?(kg|g|l|cl|ml)\b/);
-  if (!m) return null;
-  const r = GL.parseStockInput(`${m[2]} ${m[3]}`);
-  return r ? { qty: r.qty * (m[1] ? parseInt(m[1], 10) : 1), unit: r.unit } : null;
-}
-async function addScannedToPantry(p, suggestion) {
-  const v = await promptDialog({ title: 'Ajouter au placard', message: 'Nom de l\'ingrédient dans votre placard (il disparaît des courses quand une recette l\'utilise) :', value: suggestion, confirmLabel: 'Ajouter' });
-  if (v === null || v === false) return false;
-  const name = cleanStr(v, 80);
-  if (!name) return false;
-  const id = articleId(name);
-  if (!state.pantry.includes(id)) state.pantry.push(id);
-  state.pantryNeeded = state.pantryNeeded.filter(x => x !== id);
-  const q = p && parseOffQuantity(p.quantity);
-  if (q) state.pantryStock[id] = q;
-  saveToLocalStorage(); renderGroceries();
-  showToast(`« ${name} » ajouté au placard${q ? ' (' + formatQuantityAndUnit(q.qty, q.unit) + ')' : ''}`);
-  return true;
-}
-function cleanProductName(n) { return cleanStr(String(n || '').replace(/\s+/g, ' ').trim(), 60); }
-async function lookupScannedProduct(code) {
-  const out = document.getElementById('scan-result');
-  out.innerHTML = '<p class="text-slate-400">Recherche…</p>';
-  let p = null, failed = false;
-  try { p = await GN.offProduct(code, (u) => fetch(u)); } catch (e) { failed = true; }
-  const againBtn = '<button type="button" id="btn-scan-again" class="px-2.5 py-1.5 rounded-xl font-bold bg-slate-100 text-slate-700">Scanner un autre produit</button>';
-  const wire = () => { const b = document.getElementById('btn-scan-again'); if (b) b.addEventListener('click', () => { out.innerHTML = ''; document.getElementById('scan-code').value = ''; startScanning(); }); };
-  if (failed || !p) {
-    out.innerHTML = `<div class="ios-card p-3 space-y-2">
-      <p class="${failed ? 'text-rose-600' : 'text-slate-500'}">${failed ? 'Impossible de joindre Open Food Facts (réseau ?).' : 'Produit introuvable dans Open Food Facts.'}</p>
-      <div class="flex gap-2 flex-wrap"><button type="button" id="btn-scan-manual" class="px-2.5 py-1.5 rounded-xl font-bold bg-emerald-50 text-emerald-800 border border-emerald-200">Ajouter au placard (saisir le nom)</button>${againBtn}</div></div>`;
-    document.getElementById('btn-scan-manual').addEventListener('click', async () => { if (await addScannedToPantry(null, '')) { out.innerHTML = ''; startScanning(); } });
-    wire(); return;
-  }
-  const match = matchGroceryForProduct(p.name);
-  const suggestion = match ? match.name : cleanProductName(p.name);
-  const grade = p.grade ? nutriBadge(p.grade, 26, 'Nutri-Score') : '<span class="text-slate-400">Nutri-Score non disponible</span>';
-  out.innerHTML = `
-    <div class="ios-card p-3 space-y-2">
-      <div><p class="font-bold text-slate-800 text-sm">${esc(p.name || 'Produit sans nom')}</p><p class="text-slate-400">${esc(p.brand)}${p.quantity ? ' · ' + esc(p.quantity) : ''}</p></div>
-      <div class="flex items-center gap-2 flex-wrap">${grade}${p.nova ? `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 font-semibold">NOVA ${p.nova}</span>` : ''}</div>
-      <p class="text-slate-600">${p.kcal != null ? `<b>${p.kcal}</b> kcal` : ''}${p.protein != null ? ` · ${p.protein} g protéines` : ''}${p.carbs != null ? ` · ${p.carbs} g glucides` : ''}${p.fat != null ? ` · ${p.fat} g lipides` : ''} <span class="text-slate-400">pour 100 g</span></p>
-      ${p.allergens.length ? `<p class="text-amber-700">Allergènes : ${p.allergens.map(a => esc(GN.allergenLabel(a))).join(', ')}</p>` : ''}
-      <div class="flex gap-2 flex-wrap pt-1">
-        <button type="button" id="btn-scan-pantry" class="px-3 py-2 rounded-xl font-bold bg-brand-600 text-white active:scale-95">Ajouter au placard</button>
-        <button type="button" id="btn-scan-staple" data-name="${esc(cleanProductName(p.name))}" class="px-2.5 py-2 rounded-xl font-bold bg-white text-slate-700 border border-slate-200">À acheter (articles courants)</button>
-        ${againBtn}
-      </div>
-    </div>`;
-  document.getElementById('btn-scan-pantry').addEventListener('click', async () => { if (await addScannedToPantry(p, suggestion)) { out.innerHTML = ''; startScanning(); } });
-  document.getElementById('btn-scan-staple').addEventListener('click', (e) => { addStaple(e.currentTarget.dataset.name); showToast('Ajouté aux articles courants'); });
-  wire();
-}
-function setupScanModal() {
-  const modal = document.getElementById('scan-modal');
-  if (!modal) return;
-  document.getElementById('btn-close-scan').addEventListener('click', closeScanModal);
-  modal.addEventListener('click', (e) => { if (e.target === modal) closeScanModal(); });
-  const photo = document.getElementById('scan-file');
-  document.getElementById('btn-scan-photo').addEventListener('click', () => photo.click());
-  photo.addEventListener('change', async () => {
-    const f = photo.files && photo.files[0]; photo.value = '';
-    if (!f) return;
-    stopScan();
-    document.getElementById('scan-result').innerHTML = '<p class="text-slate-400">Lecture de la photo…</p>';
-    let code = null;
-    try { code = await decodeBarcodeFile(f); } catch (e) { /* lecteur indisponible */ }
-    if (code) { document.getElementById('scan-code').value = code; lookupScannedProduct(code); }
-    else document.getElementById('scan-result').innerHTML = '<p class="text-rose-600">Code-barres non lu : rapprochez-vous, évitez les reflets, ou saisissez le numéro.</p>';
-  });
-  document.getElementById('scan-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const v = document.getElementById('scan-code').value;
-    if (v.replace(/\D/g, '').length < 8) { showToast('Code-barres trop court'); return; }
-    lookupScannedProduct(v);
-  });
-}
-
 // --- Produits courants : suggestions pendant la saisie ---
 let staplePool = null;
 function getStaplePool() {
@@ -1745,7 +1517,7 @@ function renderLeftovers() {
     return;
   }
   const ranked = GL.rankByLeftovers(state.recipes, state.leftovers, {
-    articleOf: (ing) => normalizeIngredient(ing).name, pantry: state.pantry, spices: state.spices, limit: 12
+    articleOf: (ing) => normalizeIngredient(ing).name, spices: state.spices, limit: 12
   });
   if (!ranked.length) { box.innerHTML = '<p class="text-xs text-slate-500 pt-2">Aucune recette ne correspond. Essayez un mot plus simple (poulet, riz, courgette).</p>'; return; }
   box.innerHTML = ranked.map(({ recipe: r, used, missing }) => {
@@ -2126,9 +1898,9 @@ function setupGrocerySwipe() {
     } else {
       const snapshot = takeSnapshot();
       if (type === 'staple') state.staples = state.staples.filter(x => x.id !== id);
-      else { if (!state.pantry.includes(id)) state.pantry.push(id); state.pantryNeeded = state.pantryNeeded.filter(x => x !== id); }
+      else return; // ligne d'une recette : se coche, ne se retire pas
       saveToLocalStorage(); renderGroceries();
-      showToast(type === 'staple' ? 'Produit retiré' : 'Ajouté au placard', { action: 'Annuler', onAction: () => restoreSnapshot(snapshot) });
+      showToast('Produit retiré', { action: 'Annuler', onAction: () => restoreSnapshot(snapshot) });
     }
   });
 }
@@ -2304,10 +2076,7 @@ function renderGroceries() {
             <button class="btn-staple-plus text-slate-500 text-sm font-bold w-7 h-7 rounded-lg bg-slate-100" data-id="${esc(item.id)}" aria-label="Une unité de plus : ${esc(item.name)}">+</button>
             <button class="btn-delete-staple text-slate-400 hover:text-red-500 text-xs w-7 h-7" data-id="${esc(item.id)}" aria-label="Retirer ${esc(item.name)}">✕</button>
           </span>
-        ` : `
-          <button class="btn-pantry text-slate-300 hover:text-emerald-600 text-xs px-1" data-id="${esc(item.id)}" title="J'en ai déjà (placard)" aria-label="J'ai déjà ${esc(item.name)}">${ICONS.box}</button>
-        `}
-      `;
+        ` : ''}      `;
 
       listContainer.appendChild(itemRow);
     });
@@ -2328,19 +2097,6 @@ function renderGroceries() {
   renderAtHomeSection(container, atHome);
   renderPantryCard();
   renderBudgetCard();
-
-  // « J'en ai déjà » : mémorisé dans le placard
-  container.querySelectorAll('.btn-pantry').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const id = e.currentTarget.dataset.id;
-      const snapshot = takeSnapshot();
-      if (!state.pantry.includes(id)) state.pantry.push(id);
-      state.pantryNeeded = state.pantryNeeded.filter(x => x !== id);
-      saveToLocalStorage();
-      renderGroceries();
-      showToast('Ajouté au placard', { action: 'Annuler', onAction: () => restoreSnapshot(snapshot) });
-    });
-  });
 
   // Événements pour cocher / décocher
   container.querySelectorAll('.grocery-check').forEach(input => {
@@ -2642,7 +2398,7 @@ function openRecipeDetail(recipeId) {
   document.getElementById('detail-recipe-title').textContent = recipe.title;
   document.getElementById('detail-recipe-tag').textContent = recipe.tag;
   document.getElementById('detail-recipe-time').textContent = `${recipe.timeMinutes} min`;
-  document.getElementById('detail-recipe-time').classList.toggle('is-cheap', recipe.timeMinutes <= 20);
+  document.getElementById('detail-tile-time').classList.toggle('is-good', recipe.timeMinutes <= 20);
   {
     const seasons = GL.recipeSeasons(recipe);
     document.getElementById('detail-recipe-season').textContent = seasons.length >= 4 ? 'Toute saison'
@@ -2652,8 +2408,8 @@ function openRecipeDetail(recipeId) {
   renderNutritionCard(recipe);
   
   const costEl = document.getElementById('detail-recipe-cost');
-  if (costEl) costEl.textContent = `${money(recipePP(recipe))} €/portion`;
-  if (costEl) costEl.classList.toggle('is-cheap', !!recipe.isBudget);
+  if (costEl) costEl.textContent = `${money(recipePP(recipe))} €`;
+  document.getElementById('detail-tile-cost').classList.toggle('is-good', !!recipe.isBudget);
   const budgetBadge = document.getElementById('detail-recipe-budget');
   if (recipe.isBudget) {
     budgetBadge.classList.remove('hidden');
@@ -2663,6 +2419,8 @@ function openRecipeDetail(recipeId) {
 
   const dp = detailPortionsFor(recipeId);
   document.getElementById('detail-recipe-portions').textContent = `${dp} portion${dp > 1 ? 's' : ''}`;
+  // v87 : prix du plat entier pour le nombre de portions choisi (calculé sur le prix exact, pas sur l'arrondi)
+  document.getElementById('detail-recipe-total').textContent = `${money(recipePP(recipe) * dp)} €`;
 
   // Rendu des ingrédients par rayon Grand Frais
   const ratio = dp / (recipe.basePortions || 4);
@@ -2954,7 +2712,6 @@ function setupEventListeners() {
   setupGenerateModal();
   setupPantryCard();
   setupNotesRow();
-  setupScanModal();
   setupStapleAutocomplete();
   setupMoreFilters();
   setupLeftoversModal();
@@ -2988,7 +2745,6 @@ function setupEventListeners() {
     document.querySelectorAll('.more-menu-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
   });
   document.getElementById('btn-record-ticket').addEventListener('click', openTicketModal);
-  document.getElementById('btn-menu-scan').addEventListener('click', openScanModal);
   document.getElementById('btn-open-pantry').addEventListener('click', () => {
     const d = document.getElementById('pantry-card'); d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
@@ -3610,7 +3366,7 @@ async function importBackupFile(file) {
   try { data = parseBackup(await file.text()); } catch (e) { showToast(e.message); return; }
   const ok = await confirmDialog({
     title: 'Restaurer cette sauvegarde ?',
-    message: `Les données de ce téléphone (menu, favoris, courses, placard, recettes maison) seront remplacées par celles du fichier${file.name ? ' « ' + file.name + ' »' : ''}.`,
+    message: `Les données de ce téléphone (menu, favoris, courses, recettes maison) seront remplacées par celles du fichier${file.name ? ' « ' + file.name + ' »' : ''}.`,
     confirmLabel: 'Restaurer', danger: true
   });
   if (!ok) return;

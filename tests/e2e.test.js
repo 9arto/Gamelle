@@ -58,6 +58,8 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
       localStorage.setItem('gamelle_checked', JSON.stringify({ 'riz blanc (basmati ou jasmin)': true }));
       localStorage.setItem('gamelle_staples', JSON.stringify([{ id: 's1', name: 'Bananes', checked: false }]));
       localStorage.setItem('gamelle_portions', '6');
+      localStorage.setItem('gamelle_pantry', JSON.stringify(['riz blanc (basmati ou jasmin)']));
+      localStorage.setItem('gamelle_pantry_expiry', JSON.stringify({ 'riz blanc (basmati ou jasmin)': 1 }));
     });
     await page.goto(url);
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
@@ -67,6 +69,7 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
     assert.equal(st.checked['riz blanc (basmati ou jasmin)'], true);
     assert.equal(st.staples, 1);
     assert.equal(st.portions, 6);
+    assert.deepEqual(await page.evaluate(() => [localStorage.getItem('gamelle_pantry'), localStorage.getItem('gamelle_pantry_expiry')]), [null, null], 'v87 : ancien placard effacé');
 
     assert.equal(await page.textContent('#planning-title'), 'Mes 2 repas', 'titre évolutif');
     assert.ok(await page.evaluate(() => [...document.querySelectorAll('#weekly-days-list img')].every((i) => /img\/recettes\/mini\/|304x304|data:|pexels|unsplash/.test(i.src))), 'vignettes légères');
@@ -82,12 +85,10 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
     assert.ok(plan.every((p) => p.s.includes('hiver') && !p.pork));
     assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('gamelle_gen_filters')).seasons), ['hiver'], 'filtres mémorisés');
 
-    // Courses : placard, niveau d'épices, budget
+    // Courses : plus de placard (v87), épices
     await page.evaluate(() => switchTab('tab-courses'));
-    const before = await page.evaluate(() => document.querySelectorAll('.grocery-check').length);
-    await page.click('.btn-pantry >> nth=0');
-    assert.equal(await page.evaluate(() => state.pantry.length), 1);
-    assert.equal(await page.evaluate(() => document.querySelectorAll('.grocery-check').length), before - 1);
+    assert.equal(await page.evaluate(() => document.querySelectorAll('.btn-pantry').length), 0, 'plus de bouton « J\'en ai déjà »');
+    assert.equal(await page.evaluate(() => 'pantry' in state || !!document.getElementById('scan-modal')), false, 'placard et scanner retirés');
     await page.click('#pantry-card summary');
     await page.click('.spice-chip >> nth=0');
     assert.equal(await page.evaluate(() => state.spices.length), 1, 'une épice cochée');
@@ -149,7 +150,7 @@ test('navigateur : parcours complet sans erreur et sans perte des données utili
   } finally { await browser.close(); srv.close(); }
 });
 
-test('navigateur : nutrition sur la fiche recette, infos Open Food Facts et scan (réseau simulé)', { skip: !chromium && 'Playwright non installé' }, async () => {
+test('navigateur : nutrition sur la fiche recette, infos Open Food Facts (réseau simulé)', { skip: !chromium && 'Playwright non installé' }, async () => {
   const srv = await serve();
   const url = `http://localhost:${srv.address().port}/index.html`;
   const browser = await chromium.launch();
@@ -178,15 +179,6 @@ test('navigateur : nutrition sur la fiche recette, infos Open Food Facts et scan
     await page.waitForFunction(() => Object.keys(state.off).length > 0);
     await page.waitForFunction(() => document.querySelectorAll('#grand-frais-aisles-container [title^="Nutri-Score"]').length > 0);
 
-    // Scan : saisie manuelle du code-barres
-    await page.click('.off-scan');
-    await page.fill('#scan-code', '3017620422003');
-    await page.click('#scan-form button[type="submit"]');
-    await page.waitForSelector('#btn-scan-staple');
-    assert.match(await page.textContent('#scan-result'), /Pâtes penne/);
-    assert.match(await page.textContent('#scan-result'), /gluten/);
-    await page.click('#btn-scan-staple');
-    assert.ok(await page.evaluate(() => state.staples.some((s) => s.name === 'Pâtes penne')));
     assert.deepEqual(errors, []);
   } finally { await browser.close(); srv.close(); }
 });
@@ -315,57 +307,6 @@ test('navigateur : planning vide accueillant, pastilles, rayon « tout cocher »
 // Scanner de codes-barres (ZXing embarqué) et lecture OCR d'un ticket, dans un vrai navigateur.
 // (La caméra en direct ne peut pas être testée ici ; on teste le décodage d'une image de code-barres.)
 // ------------------------------------------------------------------------------------------------
-const EAN_JS = `(code) => {
-  const L = ['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'];
-  const G = ['0100111','0110011','0011011','0100001','0011101','0111001','0000101','0010001','0001001','0010111'];
-  const R = ['1110010','1100110','1101100','1000010','1011100','1001110','1010000','1000100','1001000','1110100'];
-  const P = ['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'];
-  const d = code.split('').map(Number); const par = P[d[0]];
-  let bits = '101';
-  for (let i = 1; i <= 6; i++) bits += (par[i - 1] === 'L' ? L : G)[d[i]];
-  bits += '01010';
-  for (let i = 7; i <= 12; i++) bits += R[d[i]];
-  bits += '101';
-  const m = 3, quiet = 12, h = 160;
-  const c = document.createElement('canvas'); c.width = (bits.length + quiet * 2) * m; c.height = h;
-  const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, h); x.fillStyle = '#000';
-  for (let i = 0; i < bits.length; i++) if (bits[i] === '1') x.fillRect((quiet + i) * m, 10, m, h - 20);
-  return c;
-}`;
-
-test('navigateur : lecture d\'un code-barres EAN-13 (ZXing embarqué) et rejet d\'un faux code', { skip: !chromium && 'Playwright non installé' }, async () => {
-  const srv = await serve();
-  const url = `http://localhost:${srv.address().port}/index.html`;
-  const browser = await chromium.launch();
-  try {
-    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-    const errors = [];
-    page.on('pageerror', (e) => errors.push(e.message));
-    page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errors.push(m.text()); });
-    await page.goto(url);
-    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
-    const read = await page.evaluate(async (ean) => { const mk = eval(ean); return [await decodeBarcodeCanvas(mk('3017620422003')), await decodeBarcodeCanvas(mk('3560070048786'))]; }, EAN_JS);
-    assert.deepEqual(read, ['3017620422003', '3560070048786']);
-    assert.equal(await page.evaluate(() => [validBarcode('3017620422003'), validBarcode('3017620422004'), validBarcode('123')]).then((r) => r.join()), 'true,false,false');
-    // quantité Open Food Facts → stock du placard
-    assert.deepEqual(await page.evaluate(() => [parseOffQuantity('1 l'), parseOffQuantity('6 x 125 g'), parseOffQuantity('400 g'), parseOffQuantity('n/a')]), [{ qty: 1000, unit: 'ml' }, { qty: 750, unit: 'g' }, { qty: 400, unit: 'g' }, null]);
-
-    // Produit scanné → placard (Open Food Facts simulé), avec quantité
-    await page.route('**/world.openfoodfacts.org/**', (r) => r.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ status: 1, product: { product_name: 'Lait demi-écrémé UHT', brands: 'Marque', quantity: '1 l', nutriscore_grade: 'b', nova_group: 1, allergens_tags: ['en:milk'], nutriments: {} } }) }));
-    await page.evaluate(() => { switchTab('tab-courses'); openScanModal(); });
-    await page.fill('#scan-code', '3017620422003');
-    await page.click('#scan-form button[type="submit"]');
-    await page.click('#btn-scan-pantry');
-    await page.waitForSelector('.dlg-input');
-    assert.match(await page.inputValue('.dlg-input'), /Lait/i, 'nom proposé à partir du produit');
-    await page.click('.dlg-backdrop button.dlg-ok, .dlg-backdrop button:has-text("Ajouter")');
-    await page.waitForFunction(() => state.pantry.length >= 1);
-    const added = await page.evaluate(() => ({ pantry: state.pantry, stock: state.pantryStock }));
-    assert.ok(added.pantry.some((p) => /lait/.test(p)), 'dans le placard');
-    assert.deepEqual(Object.values(added.stock)[0], { qty: 1000, unit: 'ml' });
-    assert.deepEqual(errors, []);
-  } finally { await browser.close(); srv.close(); }
-});
 
 test('navigateur : photo d\'un ticket → lecture OCR → relecture → prix réels et statistiques', { skip: !chromium && 'Playwright non installé', timeout: 240000 }, async () => {
   const srv = await serve();
@@ -483,7 +424,7 @@ test('navigateur : prix par repas, « pas cher » réel, menu sous budget, équi
     await page.evaluate(() => { state.lockedSlots = []; renderPlanning(); });
     // prix par portion toujours dans la fiche et dans les résultats de recherche
     await page.evaluate(() => { state.lockedSlots = [0]; saveToLocalStorage(); openRecipeDetail(state.plan[0]); });
-    assert.match(await page.innerText('#detail-recipe-cost'), /€\/portion/);
+    assert.match(await page.innerText('#detail-tile-cost'), /\d,\d\d €\s+la portion/);
     await page.evaluate(() => { document.getElementById('recipe-detail-modal').classList.add('hidden'); state.lockedSlots = []; state.searchQuery = 'poulet'; switchTab('tab-recettes'); renderCatalog(true); });
     assert.ok((await page.innerText('#recipes-catalog-grid')).match(/€\/portion/g).length >= 5, 'prix par portion dans la recherche');
     await page.evaluate(() => { state.searchQuery = ''; });
@@ -528,22 +469,16 @@ test('navigateur : pack de la semaine, prix des produits courants (bananes…) e
     await page.goto(url);
     await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
 
-    // 1. Ticket PDF réel → carnet de prix + placard avec dates limites
+    // 1. Ticket PDF réel → carnet de prix (plus de placard depuis v87)
     const text = fs.readFileSync(path.join(ROOT, 'tests', 'fixtures', 'ticket-grand-frais.txt'), 'utf8');
     const pdf = await printPdf(`<pre style="font:12px monospace;margin:20px">${text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</pre>`, { width: '9cm', height: '40cm' });
     await page.evaluate(() => { switchTab('tab-courses'); openTicketModal(); });
     await page.setInputFiles('#ticket-file-lib', { name: 'ticket.pdf', mimeType: 'application/pdf', buffer: pdf });
     await page.waitForSelector('#ticket-total', { timeout: 60000 });
     await page.click('#btn-ticket-save');
-    const st = await page.evaluate(() => ({ pantry: state.pantry, expiry: state.pantryExpiry, book: Object.keys(state.priceBook), stock: state.pantryStock }));
-    assert.ok(st.pantry.length >= 30, `au placard : ${st.pantry.length}`);
-    const ex = st.expiry;
-    const d = (id) => Math.round((ex[id] - new Date(2026, 10, 25, 12).getTime()) / 86400000);
-    assert.equal(d('filets de poulet frais'), 3, 'poulet : 3 jours après le 25/11');
-    assert.equal(d('crème fraîche (épaisse ou liquide)'), 7);
-    assert.equal(d('pommes de terre fraîches'), 21);
+    const st = await page.evaluate(() => ({ pantry: localStorage.getItem('gamelle_pantry'), book: Object.keys(state.priceBook) }));
+    assert.equal(st.pantry, null, 'rien n\'entre au placard');
     assert.ok(st.book.includes('banane'), 'la banane (hors recettes) a un prix : ' + st.book.join(','));
-    assert.ok(!st.pantry.includes('sac exclusif app'), 'le sac offert n\'entre pas au placard');
 
     // 2. Plus de bandeau « À finir bientôt » sur l'accueil
     await page.evaluate(() => switchTab('tab-planning'));
@@ -647,11 +582,17 @@ test('navigateur : bandeau seulement dans Planning, fiche recette (pastilles, li
     await page.evaluate(() => switchTab('tab-partager'));
     const settings = await page.innerText('#tab-partager');
     assert.ok(!/Sons et vibrations/i.test(settings) && !/Recevoir ces notifications|app ntfy|Prévenir l'autre téléphone/i.test(settings), 'réglages épurés');
-    // Fiche recette : pastilles temps + prix par portion sur une ligne, liste d'ingrédients unique et triée
-    await page.evaluate(() => { switchTab('tab-planning'); openRecipeDetail('poulet-mafe-riz'); });
-    const chips = await page.$$eval('#detail-recipe-time, #detail-recipe-cost', (els) => els.map((e) => [e.textContent.trim(), Math.round(e.getBoundingClientRect().top)]));
-    assert.match(chips[0][0], /^\d+ min$/); assert.match(chips[1][0], /^\d+,\d\d €\/portion$/);
-    assert.equal(chips[0][1], chips[1][1], 'sur la même ligne');
+    // Fiche recette : 3 tuiles égales (temps, prix par portion, prix du plat), liste d'ingrédients unique et triée
+    await page.evaluate(() => { switchTab('tab-planning'); state.detailPortions = null; state.portions = 4; openRecipeDetail('poulet-mafe-riz'); });
+    const chips = await page.$$eval('#detail-recipe-time, #detail-recipe-cost, #detail-recipe-total', (els) => els.map((e) => [e.textContent.trim(), Math.round(e.closest('.meta-tile').getBoundingClientRect().top), Math.round(e.closest('.meta-tile').getBoundingClientRect().width)]));
+    assert.match(chips[0][0], /^\d+ min$/); assert.match(chips[1][0], /^\d+,\d\d €$/); assert.match(chips[2][0], /^\d+,\d\d €$/);
+    assert.ok(chips.every((c) => c[1] === chips[0][1] && Math.abs(c[2] - chips[0][2]) <= 1), 'tuiles alignées et de même largeur : ' + JSON.stringify(chips));
+    const tot0 = chips[2][0];
+    const n0 = await page.evaluate(() => detailPortionsFor('poulet-mafe-riz'));
+    await page.click('#btn-detail-portion-plus'); await page.click('#btn-detail-portion-plus');
+    const after = await page.evaluate((n) => [document.getElementById('detail-recipe-portions').textContent, document.getElementById('detail-recipe-total').textContent, money(recipePP(state.recipes.find((r) => r.id === 'poulet-mafe-riz')) * (n + 2)) + ' €'], n0);
+    assert.equal(after[0], (n0 + 2) + ' portions'); assert.equal(after[1], after[2], 'prix du plat recalculé : ' + tot0 + ' → ' + after[1]);
+    await page.evaluate((n) => setDetailPortions('poulet-mafe-riz', n), n0);
     assert.ok(!/pour \d/.test(await page.innerText('#detail-recipe-cost')), 'plus de « pour N »');
     const names = await page.$$eval('#detail-ingredients-list .font-medium', (els) => els.map((e) => e.textContent.trim()));
     assert.equal(await page.$$eval('#detail-ingredients-list > div', (e) => e.length), 1, 'une seule liste, sans titres de rayons');
