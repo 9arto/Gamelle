@@ -1,4 +1,4 @@
-// Ticket de caisse (photo → lecture OCR sur le téléphone → relecture → prix réels) et lecture des codes-barres.
+// Ticket de caisse (photo → lecture OCR sur le téléphone → relecture → prix réels) .
 // Script classique chargé avant app.js (portée globale partagée : state, GL, GR, esc, showToast… viennent de app.js).
 // Les bibliothèques lourdes (vendor/) ne sont téléchargées qu'à la première utilisation, puis gardées en cache.
 
@@ -12,54 +12,6 @@ function loadScriptOnce(src) {
     });
   }
   return loadedScripts[src];
-}
-
-// ---------------------------------------------------------------------------
-// Codes-barres (ZXing, car iOS/Safari n'a pas BarcodeDetector)
-// ---------------------------------------------------------------------------
-function validBarcode(code) {
-  const c = String(code || '').replace(/\D/g, '');
-  if (![8, 12, 13].includes(c.length)) return false;
-  const d = c.split('').map(Number);
-  const check = d.pop();
-  let sum = 0;
-  d.reverse().forEach((v, i) => { sum += v * (i % 2 === 0 ? 3 : 1); });
-  return (10 - (sum % 10)) % 10 === check;
-}
-
-let zxingReader = null;
-async function getZxingReader() {
-  if (zxingReader) return zxingReader;
-  await loadScriptOnce('vendor/zxing.min.js');
-  const hints = new Map();
-  hints.set(ZXing.DecodeHintType.POSSIBLE_FORMATS, [ZXing.BarcodeFormat.EAN_13, ZXing.BarcodeFormat.EAN_8, ZXing.BarcodeFormat.UPC_A, ZXing.BarcodeFormat.UPC_E]);
-  hints.set(ZXing.DecodeHintType.TRY_HARDER, true);
-  zxingReader = new ZXing.MultiFormatReader();
-  zxingReader.setHints(hints);
-  return zxingReader;
-}
-// Lit un code-barres sur un canvas (null si rien de valide)
-async function decodeBarcodeCanvas(canvas) {
-  const reader = await getZxingReader();
-  try {
-    const bmp = new ZXing.BinaryBitmap(new ZXing.HybridBinarizer(new ZXing.HTMLCanvasElementLuminanceSource(canvas)));
-    const res = reader.decode(bmp);
-    const text = res && res.getText ? res.getText() : '';
-    return validBarcode(text) ? text : null;
-  } catch (e) { return null; } // NotFoundException : pas de code dans cette image
-}
-// Photo d'un code-barres (repli quand la caméra en direct n'est pas disponible)
-async function decodeBarcodeFile(file) {
-  const bmp = await createImageBitmap(file);
-  for (const maxW of [1600, 1000, 700]) {
-    const k = Math.min(1, maxW / Math.max(bmp.width, bmp.height));
-    const c = document.createElement('canvas');
-    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
-    c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
-    const code = await decodeBarcodeCanvas(c);
-    if (code) return code;
-  }
-  return null;
 }
 
 // ---------------------------------------------------------------------------
@@ -171,7 +123,7 @@ function showTicketChoose() {
     <p class="text-slate-600 leading-relaxed">Photographiez votre ticket de caisse (ou ouvrez son <b>PDF</b>, par exemple l'e-ticket de l'application du magasin) : l'application lit le <b>total</b> et les <b>prix des articles</b> pour affiner le budget de votre panier et vos statistiques de courses. La lecture se fait <b>sur votre téléphone</b> : la photo n'est envoyée nulle part.</p>
     <button type="button" id="btn-ticket-camera" class="w-full bg-brand-600 text-white font-bold py-3 rounded-2xl text-sm active:scale-95">Photographier le ticket</button>
     <button type="button" id="btn-ticket-library" class="w-full bg-slate-100 text-slate-700 font-bold py-3 rounded-2xl text-sm active:scale-95">Choisir une photo ou un PDF</button>
-    <button type="button" id="btn-ticket-manual" class="w-full text-xs font-bold text-slate-500 py-2">Saisir seulement le total à la main</button>
+    <button type="button" id="btn-ticket-manual" class="w-full bg-slate-100 text-slate-700 font-bold py-3 rounded-xl">Saisir seulement le total à la main</button>
     <p class="text-[12px] text-slate-400 leading-relaxed">Conseils : ticket à plat, bien éclairé, en entier et bien droit. Au premier usage, ≈ 5 Mo de composants sont téléchargés (une seule fois, puis disponibles hors-ligne).</p>`;
   const cam = document.getElementById('ticket-file-cam'), lib = document.getElementById('ticket-file-lib');
   document.getElementById('btn-ticket-camera').addEventListener('click', () => cam.click());
@@ -227,7 +179,7 @@ function reviewTicketText(text) {
   const names = Object.keys(idx);
   const lines = parsed.lines.map((l) => {
     const article = GR.matchArticle(l.label, names, (i) => normalizeIngredient(i));
-    // produit sans équivalent dans les recettes (banane, jus…) : gardé sous son nom de caisse, pour le prix et le placard
+    // produit sans équivalent dans les recettes (banane, jus…) : gardé sous son nom de caisse, pour le prix
     const custom = article ? null : customProductName(l.label);
     const food = !NON_FOOD.test(GN.norm(l.label)) && l.section !== 'autres';
     return { ...l, article, custom, rayon: (article ? idx[article] : null) || l.section || null, use: food && !!(article || custom) };
@@ -249,7 +201,7 @@ function renderTicketReview() {
       ${mismatch ? `<p class="text-amber-700 mt-1">La somme des lignes lues (${money(sum)} €) diffère du total : certaines lignes ont pu être mal lues.</p>` : ''}
     </div>
     ${d.lines.length ? `<div>
-      <p class="font-bold text-slate-700 mb-1">${d.lines.length} ligne${d.lines.length > 1 ? 's' : ''} lue${d.lines.length > 1 ? 's' : ''} — les lignes cochées entrent au placard (avec une date limite) et leur prix est retenu</p>
+      <p class="font-bold text-slate-700 mb-1">${d.lines.length} ligne${d.lines.length > 1 ? 's' : ''} lue${d.lines.length > 1 ? 's' : ''} — le prix des lignes cochées est retenu</p>
       <div class="divide-y divide-slate-100 border border-slate-200 rounded-xl overflow-hidden">
         ${d.lines.map((l, i) => `<label class="flex items-center gap-2.5 p-2.5 ${l.use ? '' : 'opacity-60'}">
           <input type="checkbox" class="ticket-line w-5 h-5 rounded flex-shrink-0" data-i="${i}" ${l.use ? 'checked' : ''}>
@@ -289,14 +241,12 @@ function saveTicket() {
   state.trips = state.trips.slice(-30);
   const nameOf = (l) => l.article || l.custom;
   state.priceBook = GR.updatePriceBook(state.priceBook, used.map(l => ({ id: articleId(nameOf(l)), price: l.price, kg: l.kg, perKg: l.perKg, pack: l.pack, qty: l.qty })), now);
-  // Reste à consommer : les achats entrent au placard avec une date limite (d'après la date du ticket)
-  const stocked = addPurchasesToPantry(used.map(l => ({ name: nameOf(l), rayon: l.rayon, kg: l.kg, pack: l.pack, qty: l.qty })), ticketDateToTs(d.parsed.date));
   bumpCosts();
   saveToLocalStorage();
   renderGroceries();
   renderPlanning();
   closeTicketModal();
-  showToast(`Ticket de ${String(trip.total.toFixed(2)).replace('.', ',')} € enregistré${used.length ? ` · ${used.length} produit${used.length > 1 ? 's' : ''} au placard avec date limite` : ''}`);
+  showToast(`Ticket de ${String(trip.total.toFixed(2)).replace('.', ',')} € enregistré`);
 }
 
 function setupTicketModal() {

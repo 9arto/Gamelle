@@ -1,4 +1,4 @@
-// Tests de logic.js : saisons, styles, filtres, génération du menu, placard/épices, budget, chiffrement.
+// Tests de logic.js : saisons, styles, filtres, génération du menu, épices, budget, chiffrement.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -106,7 +106,7 @@ test('génération : plats verrouillés exclus du tirage, « bof » évités, pl
   assert.ok(hits >= 3, `plats avec courgettes/chorizo : ${hits}/7`);
 });
 
-test('placard, épices et produits de base ne sont plus listés (mais restent consultables)', () => {
+test('épices et produits de base ne sont plus listés (mais restent consultables)', () => {
   const list = [
     { id: 'cumin en poudre', name: 'Cumin en poudre' }, { id: 'garam masala', name: 'Garam masala' },
     { id: "huile d'olive vierge extra", name: "Huile d'olive vierge extra" }, { id: 'riz blanc', name: 'Riz blanc (basmati ou jasmin)' }
@@ -119,10 +119,10 @@ test('placard, épices et produits de base ne sont plus listés (mais restent co
   assert.deepEqual(names(L.splitGroceries(list, { spices: L.SPICES_FULL })), ["Huile d'olive vierge extra", 'Riz blanc (basmati ou jasmin)']);
   assert.deepEqual(names(L.splitGroceries(list, { spices: L.SPICES_FULL, stockBasics: true })), ['Riz blanc (basmati ou jasmin)']);
   const s = L.splitGroceries(list, { spices: L.SPICES_FULL, stockBasics: true, pantry: ['riz blanc'] });
-  assert.equal(s.toBuy.length, 0);
-  assert.deepEqual(plain(s.atHome.map((x) => x.reason)), ['épices', 'épices', 'base', 'placard']);
+  assert.equal(s.toBuy.length, 1, 'le placard n\'existe plus (v87) : le riz reste à acheter');
+  assert.deepEqual(plain(s.atHome.map((x) => x.reason)), ['épices', 'épices', 'base']);
   // « Il m'en faut » l'emporte sur tout
-  assert.equal(L.splitGroceries(list, { spices: L.SPICES_FULL, pantry: ['riz blanc'], needed: ['riz blanc', 'garam masala'] }).toBuy.length, 3);
+  assert.equal(L.splitGroceries(list, { spices: L.SPICES_FULL, needed: ['garam masala'] }).toBuy.length, 3);
 });
 
 test('épices : une puce par épice, noms uniques, libellés courts', () => {
@@ -203,14 +203,6 @@ test('restes : moins il manque de produits, mieux c\'est classé ; épices et pr
   for (const x of res) assert.ok(!x.missing.some((m) => L.BASICS.includes(m) || L.SPICES.some((s) => s.name === m)), 'huile / épices jamais listées comme manquantes');
 });
 
-test('restes : le placard et les épices comptent comme « déjà là »', () => {
-  const base = rank(['poulet']).find((x) => x.recipe.id === 'poulet-mafe-riz');
-  assert.ok(base.missing.includes('Riz blanc (basmati ou jasmin)'));
-  const withPantry = rank(['poulet'], { pantry: ['riz blanc (basmati ou jasmin)'] }).find((x) => x.recipe.id === 'poulet-mafe-riz');
-  assert.ok(!withPantry.missing.includes('Riz blanc (basmati ou jasmin)'));
-  assert.ok(withPantry.missing.length === base.missing.length - 1);
-});
-
 test('restes : mots simples, pluriels, accents et saisie vide', () => {
   assert.ok(rank(['Pommes de terre']).length > 10);
   assert.ok(rank(['CRÈME']).length > 10);
@@ -267,17 +259,6 @@ test('prix réels : le coefficient suit les tickets (médiane, borné, neutre sa
   assert.equal(L.priceFactor([{ total: 60, est: 40 }]), 1, 'un seul ticket ne suffit pas');
   assert.equal(L.priceFactor([{ total: 60, est: 40 }, { total: 66, est: 44 }, { total: 150, est: 50 }]), 1.5);
   assert.equal(L.priceFactor([{ total: 1, est: 100 }, { total: 1, est: 100 }]), 0.5, 'borné');
-});
-
-test('stock dégressif : la recette consomme le stock, l\'article épuisé est signalé', () => {
-  const r = L.consumeStock({ farine: { qty: 500, unit: 'g' }, lait: { qty: 1000, unit: 'ml' }, oeufs: { qty: 6, unit: 'piece' } },
-    [{ id: 'farine', qty: 600, unit: 'g' }, { id: 'lait', qty: 250, unit: 'ml' }, { id: 'oeufs', qty: 2, unit: 'ml' }, { id: 'sel', qty: 5, unit: 'g' }]);
-  assert.deepEqual(plain(r.depleted), ['farine']);
-  assert.deepEqual(plain(r.stock), { lait: { qty: 750, unit: 'ml' }, oeufs: { qty: 6, unit: 'piece' } }, 'unités différentes ignorées');
-  assert.deepEqual(plain(L.parseStockInput('1,5 kg')), { qty: 1500, unit: 'g' });
-  assert.deepEqual(plain(L.parseStockInput('2 L')), { qty: 2000, unit: 'ml' });
-  assert.deepEqual(plain(L.parseStockInput('6')), { qty: 6, unit: 'piece' });
-  assert.equal(L.parseStockInput('beaucoup'), null);
 });
 
 test('budget : moyenne par ticket et par semaine', () => {
@@ -345,16 +326,11 @@ test('menu selon un budget : remplace les plats chers, reste varié et respecte 
   assert.equal(L.pickMenu({ recipes, count: 7, rng }).cost, null, 'sans budget : pas de calcul');
 });
 
-test('équilibre de la semaine et dates limites', () => {
+test('équilibre de la semaine', () => {
   const s = L.weekSummary([{ kcal: 600, protein: 35, veg: 250, type: 'volaille' }, { kcal: 500, protein: 12, veg: 60, type: 'vegetarien' }, { kcal: 700, protein: 30, veg: 150, type: 'vege' }]);
   assert.equal(s.count, 3); assert.equal(s.kcal, 600); assert.equal(s.protein, 26); assert.equal(s.veg, 153);
   assert.equal(s.lowVeg, 1); assert.equal(s.lowProtein, 1); assert.equal(s.types.vege, 2, 'végétarien = vege');
   assert.equal(L.weekSummary([]).count, 0);
-  assert.equal(L.shelfDays('Filets de poulet frais', 'boucherie'), 3);
-  assert.equal(L.shelfDays('Yaourts (nature ou aux fruits)', 'cremerie'), 15);
-  assert.equal(L.shelfDays('Pommes de terre fraîches', 'fruits-legumes'), 21);
-  assert.equal(L.shelfDays('Riz blanc', 'epicerie'), 120);
-  assert.equal(L.shelfDays('Pavés de saumon frais', 'poissonnerie'), 2);
 });
 
 test('ingrédients d\'une recette : l\'essentiel en haut (féculents, viande, légumes), épices et huile en bas', () => {

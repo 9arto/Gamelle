@@ -18,6 +18,9 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Photos détourées (v78)** : fond transparent dans les listes (option B, préférée au blanc/noir qui faisait un carré noir en sombre) ; en-têtes fiche + mode cuisine sur fond blanc (clair) / noir (sombre), photo zoomée conservée (l'assiette entière a été refusée) — 02/12/2026.
 - **Mode cuisine : en-tête photo (option A)** préférée à un en-tête clair ou compact ; compteur d'étapes dans « Précédent » ; plus de bouton « Écran allumé » (maintien automatique) — 02/12/2026 (v76).
 
+- **Placard supprimé** (liste, remplissage par le ticket, dates limites, stock, « J'en ai déjà », scanner de codes-barres) : jugé inutile par l'utilisateur ; on garde ticket (prix/budget), épices, produits de base, « Il m'en faut » — 10/12/2026 (v87, option « A, tout enlever »).
+- **Fiche recette : 3 tuiles égales** (temps, prix par portion, prix du plat entier) + portions sur toute la largeur, préférées aux pastilles de longueur variable : toujours homogène, même pour un plat cher — 10/12/2026 (v87, option B).
+
 ## Menu
 - **« 7 repas » génère toujours 7 nouveaux repas ; les repas gardés (déjà achetés) s'ajoutent**, restent intacts en tête du menu et ne comptent ni dans les 7 ni dans le budget — 06/12/2026 (v79). Raison : « gardé » = « déjà acheté » ; avec 2 gardés, l'ancien comportement ne donnait que 5 nouveaux repas.
 
@@ -37,3 +40,4 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Nutrition = table Ciqual 2025 (ANSES) + contrôle par les valeurs publiées par Jow (v83)** : Kinetiks reprend ces valeurs, elles doivent être justes. Ciqual = référence officielle française ; Jow (Etiquettable) sert seulement de contrôle moyen, pas de vérité plat par plat (portions et choix d'aliments différents). Valeurs « telles qu'achetées » (cru, sec), partie mangée pour les morceaux avec os — 07/12/2026.
 - **Barre d'onglets = capsule en verre identique à Kinetiks, noms sous les icônes (v84)** : choisie sur planche le 10/12/2026 (A « verre Kinetiks » préféré à B « verre plus dense ») ; noms gardés car Gamelle n'a pas de grand titre d'onglet en haut. Risque connu : scintillement du flou sous Safari → à vérifier sur iPhone, repli = capsule opaque même forme.
 - **Boutons = 4 modèles capsules comme Kinetiks, effets et durées de Kinetiks (v85)** : choisi sur planche le 10/12/2026. Appliqué par des règles CSS sur les classes existantes plutôt qu'en réécrivant les 168 boutons (moins de risque, retour arrière facile : un seul bloc en fin de `styles.css`).
+- **Audit d'interface de Kinetiks repris tel quel** (`tools/audit/`) et vert des boutons pleins `#047857` (contraste 5,5 au lieu de 3,8) : mêmes exigences dans les deux applis — 10/12/2026 (v87).
