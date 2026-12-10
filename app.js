@@ -1134,21 +1134,30 @@ async function recordTicketManually() {
     showToast(`Ticket de ${total.toFixed(2).replace('.', ',')} € enregistré`);
 }
 
-// Budget : courbe des derniers tickets, moyenne par ticket et par semaine
+// Budget (v88) : 3 tuiles (ticket moyen, par semaine, dernier ticket), une barre par ticket, puis le détail
 function renderBudgetCard() {
   const box = document.getElementById('budget-card-body');
   if (!box) return;
+  const sum = document.getElementById('budget-summary');
   const st = GL.budgetStats(state.trips);
-  if (!st.count) { box.innerHTML = '<p class="text-xs text-slate-500">Notez le total de vos tickets (onglet Courses, menu « … » → « Noter le ticket de caisse ») : l\'application affichera ici vos dépenses.</p>'; return; }
-  const W = 280, H = 70, P = 8, vals = st.last.map(t => t.total);
-  const max = Math.max(...vals), min = Math.min(...vals), span = Math.max(1, max - min);
-  const pts = vals.map((v, i) => [vals.length === 1 ? W / 2 : P + i * (W - 2 * P) / (vals.length - 1), H - P - ((v - min) / span) * (H - 2 * P)]);
+  if (!st.count) {
+    if (sum) sum.textContent = "D'après vos tickets de caisse";
+    box.innerHTML = '<p class="text-xs text-slate-500">Notez le total de vos tickets (onglet Courses, menu « … » → « Noter le ticket de caisse ») : l\'application affichera ici vos dépenses.</p>';
+    return;
+  }
+  const last = st.last[st.last.length - 1].total;
+  if (sum) sum.textContent = st.perWeek ? `≈ ${Math.round(st.perWeek)} € par semaine` : `Dernier ticket ${Math.round(last)} €`;
+  const tile = (v, l) => `<div class="meta-tile"><span class="meta-val">${v}</span><span class="meta-lab">${l}</span></div>`;
+  const max = Math.max(...st.last.map(t => t.total));
+  const day = (t) => new Date(t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'numeric' });
+  const bars = st.last.map((t, i) => `<div class="bud-col${i === st.last.length - 1 ? ' is-last' : ''}">
+      <span class="bud-amt">${Math.round(t.total)}</span>
+      <span class="bud-bar" style="height:${Math.max(10, Math.round(t.total / max * 100))}%"></span>
+      <span class="bud-day">${day(t.t)}</span></div>`).join('');
   box.innerHTML = `
-    <svg viewBox="0 0 ${W} ${H}" class="w-full h-[70px]" role="img" aria-label="Évolution de vos derniers tickets de caisse">
-      ${pts.length > 1 ? `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>` : ''}
-      ${pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3.2" fill="currentColor"/>`).join('')}
-    </svg>
-    <p class="text-xs text-slate-600 mt-1.5">Ticket moyen <b>${Math.round(st.avgTicket)} €</b>${st.perWeek ? ` · environ <b>${Math.round(st.perWeek)} € par semaine</b>` : ''} · dernier ticket ${Math.round(vals[vals.length - 1])} €</p>
+    <div class="meta-tiles">${tile(Math.round(st.avgTicket) + ' €', 'ticket moyen')}${tile(st.perWeek ? Math.round(st.perWeek) + ' €' : '—', 'par semaine')}${tile(Math.round(last) + ' €', 'dernier ticket')}</div>
+    <p class="fold-h">Vos derniers tickets</p>
+    <div class="bud-chart" role="img" aria-label="Montant de vos ${st.last.length} derniers tickets de caisse, en euros">${bars}</div>
     ${budgetDetailsHTML(st)}`;
 }
 // Statistiques issues des tickets lus : dépenses par rayon et achats fréquents (prix réels appris)
@@ -1161,16 +1170,15 @@ function budgetDetailsHTML(st) {
   let html = '';
   if (rows.length) {
     const max = rows[0][1], sum = rows.reduce((s, r) => s + r[1], 0);
-    html += `<p class="text-[12px] font-bold uppercase tracking-wider text-slate-400 mt-3 mb-1">Dépenses par rayon (tickets lus)</p>` + rows.map(([k, v]) => `
-      <div class="flex items-center gap-2 text-xs py-0.5"><span class="w-28 truncate text-slate-600">${esc(names[k] || 'Autres')}</span>
-        <span class="flex-1 h-2 rounded-full bg-slate-100 overflow-hidden"><span class="block h-full rounded-full bg-brand-600" style="width:${Math.max(4, Math.round(v / max * 100))}%"></span></span>
-        <span class="w-20 text-right font-semibold text-slate-700">${money(v)} € <span class="text-slate-400 font-normal">${Math.round(v / sum * 100)} %</span></span></div>`).join('');
+    html += `<p class="fold-h">Dépenses par rayon</p><div class="bud-rows">` + rows.map(([k, v]) => `
+      <div class="bud-row"><div class="bud-row-top"><span class="truncate">${esc(names[k] || 'Autres')}</span><span class="bud-row-val">${money(v)} € <span class="bud-pct">${Math.round(v / sum * 100)} %</span></span></div>
+        <span class="bud-track"><span style="width:${Math.max(4, Math.round(v / max * 100))}%"></span></span></div>`).join('') + '</div>';
   }
   const book = Object.entries(state.priceBook || {}).sort((a, b) => b[1].n - a[1].n || b[1].t - a[1].t).slice(0, 5);
   if (book.length) {
-    html += `<p class="text-[12px] font-bold uppercase tracking-wider text-slate-400 mt-3 mb-1">Vos achats fréquents (prix réels)</p>` + book.map(([id, b]) => `
-      <div class="flex items-center justify-between text-xs py-0.5"><span class="text-slate-700 truncate">${esc(id.charAt(0).toUpperCase() + id.slice(1))}</span>
-        <span class="text-slate-500 whitespace-nowrap">${b.kg ? money(b.kg) + ' €/kg' : money(b.u) + ' €/pièce'} · ${b.n} ticket${b.n > 1 ? 's' : ''}</span></div>`).join('');
+    html += `<p class="fold-h">Vos achats fréquents · prix réels</p><div class="bud-list">` + book.map(([id, b]) => `
+      <div class="bud-item"><span class="truncate">${esc(id.charAt(0).toUpperCase() + id.slice(1))}</span>
+        <span class="bud-item-val">${b.kg ? money(b.kg) + ' €/kg' : money(b.u) + ' €/pièce'}</span></div>`).join('') + '</div>';
   }
   return html;
 }

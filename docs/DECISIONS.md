@@ -21,6 +21,8 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Placard supprimé** (liste, remplissage par le ticket, dates limites, stock, « J'en ai déjà », scanner de codes-barres) : jugé inutile par l'utilisateur ; on garde ticket (prix/budget), épices, produits de base, « Il m'en faut » — 10/12/2026 (v87, option « A, tout enlever »).
 - **Fiche recette : 3 tuiles égales** (temps, prix par portion, prix du plat entier) + portions sur toute la largeur, préférées aux pastilles de longueur variable : toujours homogène, même pour un plat cher — 10/12/2026 (v87, option B).
 
+- **Réglages : Partage du foyer et Budget repliables, fermés par défaut**, avec le chiffre utile visible fermé ; budget en tuiles + une barre par ticket au lieu de la courbe : lisibilité — 10/12/2026 (v88, validé sur planche).
+
 ## Menu
 - **« 7 repas » génère toujours 7 nouveaux repas ; les repas gardés (déjà achetés) s'ajoutent**, restent intacts en tête du menu et ne comptent ni dans les 7 ni dans le budget — 06/12/2026 (v79). Raison : « gardé » = « déjà acheté » ; avec 2 gardés, l'ancien comportement ne donnait que 5 nouveaux repas.
 

@@ -2,6 +2,12 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 10/12/2026 — v88 : Réglages plus propres
+- **Partage du foyer** et **Budget courses** se replient (fermés par défaut) : on voit l'état de la synchro (« Inactif » / « En direct ») et la dépense par semaine sans ouvrir.
+- **Budget** refait : 3 tuiles (ticket moyen, par semaine, dernier ticket), une barre par ticket avec montant et date, rayons sur deux lignes lisibles (plus de « % » coupés), achats fréquents espacés.
+- **Sauvegarde** : « Exporter » et « Restaurer » sur la même ligne.
+- **Courses** : la rangée « Vos habituels » (et les filtres de Recettes) ne défile plus qu'à l'horizontale (défaut de la v87). Planches : `docs/reglages-v88-clair.png`, `docs/reglages-v88-sombre.png`.
+
 ## 10/12/2026 — v87 : placard supprimé, interface auditée comme Kinetiks
 - **Placard supprimé** (jugé inutile) : plus de liste « Mon placard », plus de remplissage automatique par le ticket, plus de dates limites ni de stock, plus de bouton « J'en ai déjà », plus de **scanner de codes-barres** (et sa bibliothèque ZXing). Ce que contenait le placard est effacé du téléphone à l'ouverture et n'est plus synchronisé. On garde : le ticket (prix réels, budget), les épices, la case « Huile, farine, sucre… à la maison » et « Il m'en faut ». La carte devient « Épices & rayons ».
 - **Audit d'interface repris de Kinetiks** (`tools/audit/`, 30 écrans × clair/sombre × 2 tailles d'iPhone) : 179 défauts → 0 réel. Vert des boutons pleins plus foncé (`#047857`, texte blanc lisible), gris plus lisibles en clair, champs en 16 px (plus de zoom de l'iPhone), zones à toucher de 44 px sur toutes les pastilles et icônes sans changer leur dessin, boutons de l'accueil en capsule, ✕ et étiquettes sur photo plus contrastés, « Connecter » ne fait plus déborder Réglages. Planches : `docs/planche-v87-clair.png`, `docs/planche-v87-sombre.png`.

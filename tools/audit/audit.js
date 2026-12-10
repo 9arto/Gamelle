@@ -243,6 +243,9 @@ window.kRunAll = async function () {
   await go('Réglages (haut)', tab('tab-partager'));
   await go('Réglages (milieu)', async () => { switchTab('tab-partager'); window.scrollTo(0, 700); });
   await go('Réglages (bas)', async () => { switchTab('tab-partager'); window.scrollTo(0, document.body.scrollHeight); });
+  await go('Réglages (Partager ouvert)', async () => { switchTab('tab-partager'); const d = document.getElementById('share-card'); if (d) { d.open = true; d.scrollIntoView(); window.scrollBy(0, -60); } });
+  await go('Réglages (Budget ouvert)', async () => { switchTab('tab-partager'); document.getElementById('share-card') && (document.getElementById('share-card').open = false); const d = document.getElementById('budget-card'); if (d) { d.open = true; d.scrollIntoView(); window.scrollBy(0, -60); } });
+  await go('Réglages (Budget, bas)', async () => { switchTab('tab-partager'); const d = document.getElementById('budget-card'); if (d) { d.open = true; window.scrollTo(0, d.getBoundingClientRect().bottom + window.scrollY - window.innerHeight + 100); } });
   const modals = [
     ['Fiche recette', () => openRecipeDetail(id0)],
     ['Fiche recette (bas)', () => { openRecipeDetail(id0); const s = document.querySelector('#recipe-detail-modal .overflow-y-auto'); if (s) s.scrollTop = s.scrollHeight; }],
