@@ -2,6 +2,17 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 10/12/2026 — v85 : boutons et effets comme Kinetiks
+- **4 modèles de boutons seulement**, tous en capsule : principal vert (48 px, 56 px en pleine largeur), secondaire gris (48 px), pastille (36 px : Garder, Changer, filtres, À refaire / Bof / Cuisiné…), icône seule (rond de 40 px : ✕, ♡, +). Les boutons blancs à bordure deviennent gris plein. Plus aucun texte de bouton sous 12 px. Choisi sur planche (`docs/boutons-harmonises-propositions.png`).
+- **Effets** : un seul appui partout (le bouton rétrécit à 97 %), mêmes durées et même courbe que Kinetiks ; passage d'un onglet à l'autre en simple fondu court (0,15 s) ; fiches qui montent du bas en 0,35 s. Tout est coupé si l'iPhone réduit les animations.
+- Zones à toucher agrandies à 44 px : icône « J'en ai déjà » des lignes de courses, flèches pour réordonner les rayons.
+- Fiche recette : « + Au planning » et « Cuisiner pas-à-pas » tiennent sur une ligne. Courses : le bouton du pack devient « + Créer mon pack » / « + Mon pack (N produits) ».
+
+## 10/12/2026 — v84 : barre d'onglets en verre
+- La barre du bas devient une **capsule en verre flottante**, comme dans Kinetiks : flou, liseré lumineux, ombre douce, posée au-dessus de la barre d'accueil de l'iPhone. Une pastille glisse sous l'onglet choisi (petit rebond, désactivé si le téléphone réduit les animations). Icônes inchangées, noms gardés sous les icônes, compteur d'articles de Courses conservé. Choisie sur planche (avant / verre Kinetiks / verre plus dense : `docs/barre-du-bas-propositions.png`).
+- Si le réglage iPhone « Réduire la transparence » est activé, la capsule est opaque.
+- Les messages en bas d'écran et la fin des listes remontent pour ne pas passer sous la capsule.
+
 ## 07/12/2026 — v83 : valeurs nutritionnelles plus justes (Ciqual 2025)
 - Les calories, protéines, glucides et lipides des recettes viennent maintenant de la **table officielle Ciqual 2025 (ANSES)** : chacun des 246 produits de courses est associé à son aliment Ciqual (cru / sec / tel qu'acheté) ; 18 produits sans équivalent (kits, sauces du commerce…) ont une étiquette type documentée (et 2 sans apport : bouquet garni, pics). Fibres, sucres et sel sont aussi calculés (pas encore affichés).
 - Poids corrigés : cuillère selon le produit (1 c. à soupe de chapelure ≈ 7 g, de miel ≈ 20 g), feuille de brick 12 g (était 60 g), camembert entier 250 g (était 60 g), portion de fromage fondu 17,5 g, partie mangée des cuisses de poulet et de canard (sans l'os), nouilles fraîches (udon) comptées comme fraîches.

@@ -25,7 +25,7 @@ body {
   color: var(--text-main);
   margin: 0;
   padding: 0;
-  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+  padding-bottom: calc(var(--nav-bottom) + 88px);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -351,7 +351,7 @@ body.scroll-locked { overflow: hidden; }
 
 #toast-host {
   position: fixed; left: 0; right: 0;
-  bottom: calc(76px + env(safe-area-inset-bottom));
+  bottom: calc(var(--nav-bottom) + 76px);
   display: flex; justify-content: center; padding: 0 16px;
   z-index: 90; pointer-events: none;
 }
@@ -407,7 +407,7 @@ body.scroll-locked { overflow: hidden; }
 
 /* Fenêtres du bas : glissement */
 #recipe-detail-modal > div, #select-meal-modal > div, #saved-menus-modal > div, #custom-recipe-modal > div, #cooking-modal > div {
-  animation: sheet-in .25s ease backwards;
+  animation: sheet-in var(--d3, .35s) var(--ease, ease) backwards;
 }
 @keyframes sheet-in { from { transform: translateY(24px); opacity: .6; } to { transform: none; opacity: 1; } }
 
@@ -562,7 +562,9 @@ html:where(.dark) .rayon-done { background:#064e3b; color:#6ee7b7; }
 
 /* Transition douce entre les onglets */
 @keyframes tabIn { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
-.tab-content.active { animation: tabIn .24s ease-out; }
+/* v85 : comme Kinetiks, simple fondu court entre onglets */
+@keyframes tabFade { from { opacity: 0; } to { opacity: 1; } }
+.tab-content.active { animation: tabFade var(--d1, .15s) ease-out; }
 /* Cartes de recettes : la photo apparaît en fondu quand elle est chargée (squelette animé avant) */
 @keyframes imgIn { from { opacity: 0; } to { opacity: 1; } }
 img.img-loaded { animation: imgIn .35s ease-out; }
@@ -642,3 +644,91 @@ html:where(.dark) .cook-head { background-color: #000; }
 .cook-prev-label { line-height: 1.1; }
 .cook-prev-step { font-size: 11px; font-weight: 600; color: #64748b; line-height: 1.1; }
 html:where(.dark) .cook-prev-step { color: #94a3b8; }
+
+/* ===== v84 : barre d'onglets en verre (style Kinetiks) =====
+   Capsule flottante au-dessus de la barre d'accueil de l'iPhone, flou + liseré « spéculaire », pastille qui glisse
+   sous l'onglet choisi. Noms gardés sous les icônes. « Réduire la transparence » (iOS) : verre opaque. */
+:root {
+  --nav-bottom: max(12px, calc(env(safe-area-inset-bottom) - 6px));
+  --glass: rgba(255, 255, 255, 0.55); --glass-edge: rgba(255, 255, 255, 0.9);
+  --rim-hi: rgba(255, 255, 255, 0.95); --rim-lo: rgba(20, 22, 26, 0.10);
+  --sheen: rgba(255, 255, 255, 0.35); --glass-sel: rgba(20, 22, 26, 0.07);
+}
+html.dark {
+  --glass: rgba(38, 39, 44, 0.42); --glass-edge: rgba(255, 255, 255, 0.16);
+  --rim-hi: rgba(255, 255, 255, 0.42); --rim-lo: rgba(255, 255, 255, 0.10);
+  --sheen: rgba(255, 255, 255, 0.07); --glass-sel: rgba(255, 255, 255, 0.13);
+}
+.glass { background: linear-gradient(180deg, var(--sheen), transparent 55%), var(--glass);
+  -webkit-backdrop-filter: blur(22px) saturate(200%) brightness(1.04); backdrop-filter: blur(22px) saturate(200%) brightness(1.04);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16), 0 1px 3px rgba(0, 0, 0, 0.08); isolation: isolate; border: 0; }
+.glass::before { content: ''; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(150deg, var(--rim-hi), var(--rim-lo) 35%, transparent 55%, var(--rim-lo) 80%, var(--rim-hi));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+#bottom-nav { position: fixed; left: 16px; right: 16px; bottom: var(--nav-bottom); max-width: 520px; margin: 0 auto;
+  height: 64px; padding: 4px; border-radius: 32px; }
+#bottom-nav .gnav-row { position: relative; display: flex; height: 56px; }
+#bottom-nav .nav-tab-btn { flex: 1 1 0; min-width: 0; height: 56px; border-radius: 28px; gap: 2px; justify-content: center;
+  position: relative; z-index: 1; font-weight: 600; color: #1c1c1e; transition: color .25s; -webkit-tap-highlight-color: transparent; }
+html.dark #bottom-nav .nav-tab-btn { color: #f2f2f7; }
+#bottom-nav .nav-tab-btn svg { width: 24px; height: 24px; transition: transform .35s cubic-bezier(.3, 1.5, .5, 1); }
+#bottom-nav .nav-tab-btn span { letter-spacing: -0.01em; }
+#bottom-nav .nav-tab-btn.active { color: #047857; }
+#bottom-nav .nav-tab-btn.active svg { color: #059669; stroke-width: 2.1; transform: scale(1.08); }
+html.dark #bottom-nav .nav-tab-btn.active, html.dark #bottom-nav .nav-tab-btn.active svg { color: #34d399; }
+#bottom-nav .nav-tab-btn:active svg { transform: scale(0.92); }
+#bottom-nav #nav-badge-groceries { top: 5px; right: calc(50% - 22px); }
+.nav-lens { position: absolute; top: 0; left: 0; width: 0; height: 56px; border-radius: 28px; background: var(--glass-sel);
+  box-shadow: inset 0 0.5px 0 var(--glass-edge); z-index: 0; pointer-events: none; opacity: 0; }
+.nav-lens.ready { opacity: 1; transition: left .45s cubic-bezier(.3, 1.25, .5, 1), width .45s cubic-bezier(.3, 1.25, .5, 1), transform .45s, opacity .2s; }
+.nav-lens.moving { transform: scaleY(1.12); }
+@media (prefers-reduced-transparency: reduce) {
+  .glass { background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html.dark .glass { background: #1c1c1e; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-lens.ready, #bottom-nav .nav-tab-btn svg { transition: none; }
+}
+
+/* ===== v85 : boutons, effets et durées alignés sur Kinetiks =====
+   4 modèles seulement, appliqués d'après les classes déjà présentes (pas de réécriture des 168 boutons) :
+   principal (vert plein, 48 px / 56 px pleine largeur), secondaire (gris, 48 px), pastille (36 px), icône seule (rond 40 px).
+   Capsules partout ; textes de 12 px minimum ; un seul appui (scale .97) et une seule courbe. */
+:root { --ease: cubic-bezier(.2,.8,.2,1); --d1: .15s; --d2: .25s; --d3: .35s; --h-big: 56px; --h: 48px; --h-sm: 40px; --h-chip: 36px; }
+/* 1. Principal : capsule verte 48 px (56 px pleine largeur) */
+main button.bg-brand-600, main button.bg-emerald-600, main button.bg-brand-700, [id$="-modal"] button.bg-brand-600, [id$="-modal"] button.bg-emerald-600, .dlg-primary {
+  border-radius: 999px !important; min-height: var(--h); font-size: 15px !important; font-weight: 700 !important; padding-left: 16px !important; padding-right: 16px !important; }
+main button.bg-brand-600.w-full, [id$="-modal"] button.bg-brand-600.w-full { min-height: var(--h-big); font-size: 17px !important; }
+/* 2. Secondaire : capsule grise 44-48 px */
+main button:is(.bg-slate-100,.bg-white,.bg-slate-200,.bg-brand-50,.bg-emerald-50):is(.py-2,.py-2\.5,.py-3,.py-3\.5), [id$="-modal"] button:is(.bg-slate-100,.bg-white,.bg-slate-200,.bg-brand-50):is(.py-2,.py-2\.5,.py-3,.py-3\.5), .dlg-btn {
+  border-radius: 999px !important; min-height: var(--h); font-size: 15px !important; font-weight: 600 !important; border: 0 !important; padding-left: 14px !important; padding-right: 14px !important; }
+/* 3. Pastille : 36 px visibles, zone de 44 px */
+main button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7), [id$="-modal"] button:is(.py-1,.py-1\.5):not(.w-8):not(.w-7) {
+  border-radius: 999px !important; min-height: var(--h-chip); font-size: 14px !important; font-weight: 600 !important; padding-left: 14px !important; padding-right: 14px !important; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0 !important; }
+main button:is(.py-1,.py-1\.5):is(.relative)::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+/* 4. Icône seule : rond 40 px, zone 44 px */
+main button:is(.w-8,.w-7,.w-10):is(.h-8,.h-7,.h-10), [id$="-modal"] button:is(.w-8,.w-7,.w-10):is(.h-8,.h-7,.h-10) { width: 40px !important; height: 40px !important; border-radius: 50% !important; }
+/* Sélecteur Clair/Sombre/Système : comme Kinetiks */
+.seg-btn { border-radius: 999px !important; min-height: 36px; font-weight: 600; }
+/* Texte : 12 px minimum */
+main .text-\[10px\], main .text-\[11px\] { font-size: 12px !important; }
+/* Effets : un seul appui, une seule courbe */
+button { transition: transform var(--d1) var(--ease), background-color var(--d1) var(--ease), color var(--d1) var(--ease), opacity var(--d1) var(--ease); }
+button:not(.nav-tab-btn):active { transform: scale(.97); }
+/* Boutons blancs à bordure : remplis (comme Kinetiks), sans trait */
+:root { --fill: #eef1f5; } html.dark { --fill: #2c2c2e; }
+main button.bg-white.border, [id$="-modal"] button.bg-white.border { background: var(--fill) !important; }
+/* Pied de la fiche recette : deux boutons sur une ligne, sans retour à la ligne */
+#btn-detail-add-to-plan { flex: 1 1 0; white-space: nowrap; }
+#btn-detail-cook { width: auto; flex: 1.45 1 0; white-space: nowrap; }
+/* Fenêtres de dialogue : même capsule que les autres boutons */
+.dlg-btn { min-height: var(--h); }
+@media (prefers-reduced-motion: reduce) {
+  button { transition: none; }
+  button:active { transform: none !important; }
+}
+#btn-edit-pack { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 15px; }
+/* Petites icônes touchables (placard d'une ligne de courses, monter/descendre un rayon) : zone de 44 px sans changer la mise en page */
+.btn-pantry, .aisle-move { min-width: 44px; min-height: 44px; margin: -13px -9px; display: inline-flex; align-items: center; justify-content: center; }
+/* Sauvegarde : secondaires en capsule */
+#btn-export-json, #btn-import-backup { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 14px; }
