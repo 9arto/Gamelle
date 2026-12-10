@@ -1,5 +1,5 @@
 // Service worker Gamelle & Panier : fonctionne hors-ligne (magasin, sous-sol…)
-const VERSION = 'v83';
+const VERSION = 'v84';
 // Empreinte de recipes.js : le catalogue (1,3 Mo) n'est retéléchargé que s'il change.
 // Valeur imposée par tests/recipes.test.js (sinon le test donne la bonne valeur à recopier).
 const CATALOG_VERSION = 'b7d861146d';

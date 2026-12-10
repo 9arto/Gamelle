@@ -718,6 +718,7 @@ function init() {
 function restoreLastTab() {
   const last = safeGetItem('gamelle_tab');
   if (last && last !== 'tab-planning' && document.getElementById(last)) switchTab(last);
+  else placeNavLens();
 }
 
 function initConnectivityNotices() {
@@ -2877,9 +2878,23 @@ function switchTab(tabId) {
   if (header) header.classList.toggle('hidden', tabId !== 'tab-planning');
   const main = document.querySelector('main');
   if (main) main.classList.toggle('safe-top', tabId !== 'tab-planning');
+  placeNavLens();
   window.scrollTo(0, 0);
   safeSetItem('gamelle_tab', tabId);
 }
+
+// Pastille de la barre d'onglets : glisse sous l'onglet choisi (petit étirement pendant le trajet)
+function placeNavLens() {
+  const lens = document.querySelector('#bottom-nav .nav-lens');
+  const btn = document.querySelector('#bottom-nav .nav-tab-btn.active');
+  if (!lens || !btn || !btn.offsetWidth) return;
+  const moved = lens.classList.contains('ready') && lens.style.left !== btn.offsetLeft + 'px';
+  lens.style.left = btn.offsetLeft + 'px';
+  lens.style.width = btn.offsetWidth + 'px';
+  if (moved) { lens.classList.add('moving'); setTimeout(() => lens.classList.remove('moving'), 220); }
+  if (!lens.classList.contains('ready')) requestAnimationFrame(() => lens.classList.add('ready'));
+}
+window.addEventListener('resize', () => placeNavLens());
 
 function setupEventListeners() {
   // Navigation par onglets
