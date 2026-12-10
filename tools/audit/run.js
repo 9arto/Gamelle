@@ -57,7 +57,11 @@ async function pass(browser, base, P) {
     state.plan = ids; state.lockedSlots = [0, 1];
     ['Bananes', 'Lait', 'Yaourts nature'].forEach((n) => addStaple(n));
     state.weeklyPack = [{ name: 'Lait', qty: 1 }, { name: 'Bananes', qty: 6 }];
-    state.trips = [{ t: Date.now() - 8 * 864e5, total: 96.4, est: 90, items: 30 }, { t: Date.now() - 864e5, total: 119, est: 110, items: 34 }];
+    const R = GRAND_FRAIS_RAYONS.slice(0, 4).map((r) => r.id);
+    state.trips = [132.6, 96.4, 118.2, 87.9, 141.3, 119].map((total, i, all) => ({ t: Date.now() - (all.length - i) * 7 * 864e5, total, est: total * 0.95, items: 30,
+      r: { [R[0]]: total * 0.32, [R[1]]: total * 0.24, [R[2]]: total * 0.23, [R[3]]: total * 0.2 } }));
+    state.priceBook = { 'pâtes de blé (penne, fusilli ou coquillettes)': { kg: 2.58, n: 3, t: Date.now() }, 'crème fraîche (épaisse ou liquide)': { kg: 3.98, n: 2, t: Date.now() },
+      'cheddar râpé': { kg: 18.9, n: 2, t: Date.now() }, 'crevettes cuites décortiquées': { u: 4.99, n: 2, t: Date.now() }, 'champignons de paris frais': { u: 1.75, n: 2, t: Date.now() } };
     state.favorites = ids.slice(0, 2);
     saveToLocalStorage(); renderAll();
   });
