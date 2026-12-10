@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v85 (fusionnée le 10/12/2026, PR #22) · **Branche de travail** : v86 (haut des onglets sous l'heure corrigé), à fusionner · Tests : `npm test` (123, dont 22 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v86 (fusionnée le 10/12/2026, PR #23) · **Branche de travail** : à jour avec main · Tests : `npm test` (123, dont 22 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
