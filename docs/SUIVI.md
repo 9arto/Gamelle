@@ -16,6 +16,7 @@
 - 06/12/2026 : **v80** — portions par plat, fiche recette fermée en glissant vers le bas, **lot 4 : 51 recettes Jow** (443 au total). En ligne le 06/12/2026 (PR #18).
 - 06/12/2026 : **v81** — « Équilibre de vos N repas » calculé sur les repas non gardés seulement. En ligne (PR #19).
 - 06/12/2026 : **v82** — son de fin de minuteur « marimba » (choisi parmi carillon / sonnette / marimba). En ligne (PR #20).
+- 10/12/2026 : **v85** — boutons en 4 modèles capsules, effets et durées de Kinetiks, zones à toucher 44 px (placard, rayons). Tests 126 + 22 WebKit OK ; captures des 5 écrans clair/sombre relues. Sur la branche avec la v84, à fusionner.
 - 10/12/2026 : **v84** — barre d'onglets en capsule de verre (style Kinetiks, option A choisie sur planche), noms sous les icônes. Tests 126 + 22 WebKit OK, audit de la barre (contraste, 84×56 px) OK en clair et en sombre. Sur la branche, à fusionner.
 - 07/12/2026 : **v83** — nutrition d'après **Ciqual 2025** (246 produits associés), poids réels corrigés, nouilles aux œufs / purée en flocons bien rangées en courses, test de contrôle contre les valeurs Jow (écart moyen calories 14 → 11 %). En ligne (PR #21) ; plats de Kinetiks régénérés et publiés le même jour.
 - 02/12/2026 : **v78** — photos détourées : fond transparent dans les listes, fond blanc/noir derrière la photo de la fiche et du mode cuisine.
@@ -26,7 +27,8 @@
 
 ## À faire / à vérifier
 - Sur l'iPhone (v84) : la capsule ne scintille pas quand la liste défile ou que la pastille « En direct » bouge (l'ancienne barre floutée scintillait, d'où le passage en opaque) ; lisibilité des noms sur des photos et en sombre ; réglage « Réduire la transparence ».
-- Suite prévue : harmoniser les boutons (4 modèles, 44 px minimum) et un peu de verre ailleurs (barre du haut, ♡/✕ sur les photos, fiche recette) → maquettes d'abord.
+- Suite possible : un peu de verre ailleurs (barre du haut, ♡/✕ sur les photos, fiche recette) → maquettes d'abord.
+- Sur l'iPhone (v85) : écrans pas trop chargés avec les boutons plus grands (Planning : Garder/Changer) ; effet d'appui.
 - Sur l'iPhone (v82) : volume du son « marimba » en fin de minuteur, y compris bouton silencieux activé.
 - Sur l'iPhone (v80) : fermer une fiche en la glissant vers le bas ; portions d'un seul plat (ex. 6 au lieu de 4) puis liste de courses.
 - Sur un vrai iPhone après fusion : son de l'alarme (y compris bouton silencieux), caméra du scanner, ticket papier photographié.
