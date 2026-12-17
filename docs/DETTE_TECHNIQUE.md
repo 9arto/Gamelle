@@ -45,11 +45,9 @@ Conséquence : chaque modification oblige à relire beaucoup de code, et les bug
 → Découper **progressivement**, une zone à la fois quand on y touche (ex. `cooking.js` pour le mode cuisine + minuteurs,
 `catalog.js` pour les recettes), sans outil de compilation (scripts classiques, même ordre de chargement). Pas de « grand soir ».
 
-### 5. Synchro via ntfy.sh, service public gratuit — risque **moyen**, effort élevé
-Pas de garantie de service ni de conservation des messages ; limites d'usage possibles. Les messages sont chiffrés (AES-GCM),
-la sécurité repose sur la **longueur du code foyer** (non audité ici).
-→ Rien à faire tant que ça marche ; garder la sauvegarde mutuelle « chaque téléphone sauvegarde l'autre ». Audit de sécurité
-de la synchro recommandé séparément.
+### 5. Synchro via Firebase, offre gratuite — risque **faible**
+Ntfy.sh abandonné le 17/12/2026 (envoi bloqué depuis les sites web). Dépendance à Google ; pas d'authentification : l'accès repose sur
+la longueur du code foyer, et quelqu'un pourrait écrire dans d'autres cases pour épuiser le quota gratuit (sans lire ni modifier le foyer).
 
 ### 6. HTML construit par texte — risque **faible** (grâce à la CSP), effort moyen
 70 endroits assemblent du HTML avec des données ; la plupart passent par `esc()`. Un oubli permettrait d'injecter du HTML
