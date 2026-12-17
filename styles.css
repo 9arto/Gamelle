@@ -878,3 +878,17 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
 
 /* v89 : point du voyant de synchro « En pause » */
 .bg-amber-500 { background-color: #f59e0b; }
+
+/* v90 : liste de courses, nom et quantité en 15 px (choix A) ; les repas en dessous restent en 12 px */
+.grocery-row label .items-baseline > span.text-xs { font-size: 15px !important; line-height: 1.3 !important; }
+/* Rayons : titre un cran au-dessus de ses articles */
+#grand-frais-aisles-container .rayon-head .font-bold.text-xs.text-slate-800 { font-size: 16px !important; }
+/* Fiche recette (ingrédients, quantités, étapes) et mode cuisine (ingrédients de l'étape) */
+#detail-ingredients-list span, #cooking-step-ingredients-list .text-xs { font-size: 15px !important; line-height: 1.35 !important; }
+#detail-steps-list .text-xs.leading-relaxed { font-size: 15px !important; line-height: 1.5 !important; }
+/* Choisir un repas : nom sur deux lignes au lieu d'être coupé */
+#modal-meal-choices-list .font-bold.text-xs { font-size: 15px !important; line-height: 1.3 !important; white-space: normal !important;
+  display: -webkit-box !important; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+/* Fenêtres de confirmation */
+.dlg-backdrop .dlg-msg { font-size: 15px !important; line-height: 1.4 !important; }
+.dlg-backdrop .dlg-title { font-size: 17px; line-height: 1.3; }
