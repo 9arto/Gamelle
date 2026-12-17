@@ -1,5 +1,5 @@
 // Service worker Gamelle & Panier : fonctionne hors-ligne (magasin, sous-sol…)
-const VERSION = 'v88';
+const VERSION = 'v89';
 // Empreinte de recipes.js : le catalogue (1,3 Mo) n'est retéléchargé que s'il change.
 // Valeur imposée par tests/recipes.test.js (sinon le test donne la bonne valeur à recopier).
 const CATALOG_VERSION = 'b7d861146d';
@@ -76,7 +76,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  if (url.origin !== location.origin) return; // synchro ntfy, QR : réseau uniquement
+  if (url.origin !== location.origin) return; // synchro Firebase, QR : réseau uniquement
 
   // Catalogue de recettes : cache d'abord (le cache change de nom quand recipes.js change)
   if (url.pathname.endsWith('/recipes.js')) {

@@ -698,7 +698,6 @@ function initConnectivityNotices() {
   window.addEventListener('offline', () => showToast('Hors ligne : vos listes restent disponibles'));
   window.addEventListener('online', () => {
     showToast('Connexion rétablie');
-    pollLatestSync();
   });
 }
 
@@ -3054,10 +3053,12 @@ function setupEventListeners() {
 
   const btnForceSync = document.getElementById('btn-force-sync');
   if (btnForceSync) {
-    btnForceSync.addEventListener('click', () => {
-      broadcastSync();
-      pollLatestSync();
-      showSyncToast('Synchronisation effectuée');
+    btnForceSync.addEventListener('click', async () => {
+      state.sync.postponed = false;
+      const r = await pollLatestSync(); // on lit d'abord : rien de l'autre téléphone n'est écrasé
+      if (r === 'paused' || r === 'off') return;
+      if (r !== 'error') await broadcastSync(true);
+      showSyncToast(state.sync.fail ? 'Synchronisation impossible pour le moment' : 'Synchronisation effectuée');
     });
   }
 
@@ -3313,6 +3314,7 @@ function updateStatusBanner() {
   let msg = '';
   if (!navigator.onLine) msg = state.householdCode ? 'Hors connexion · vos modifications seront synchronisées dès le retour du réseau' : 'Hors connexion · vos données restent enregistrées sur ce téléphone';
   else if (state.householdCode && state.sync.fail) msg = 'Synchronisation impossible pour le moment · nouvel essai automatique';
+  else if (state.householdCode && state.sync.postponed) msg = 'Synchronisation en pause · Réglages, Partage du foyer, « Forcer la synchronisation »';
   text.textContent = msg;
   box.classList.toggle('hidden', !msg);
 }
@@ -3321,7 +3323,7 @@ function updateSyncStatusLine() {
   if (!el) return;
   const age = GL.syncAgeText(state.sync.lastOk, Date.now());
   const late = state.sync.lastOk && Date.now() - state.sync.lastOk > 3600000;
-  el.textContent = `Dernière synchro : ${age}` + (state.sync.fail ? ' · en attente de réseau' : '');
+  el.textContent = `Dernière synchro : ${age}` + (state.sync.fail ? ' · nouvel essai automatique' : '');
   el.classList.toggle('text-amber-700', !!(state.sync.fail || late));
   el.classList.toggle('text-emerald-800', !(state.sync.fail || late));
 }
@@ -3331,11 +3333,11 @@ function initSyncMonitoring() {
   window.addEventListener('offline', updateStatusBanner);
   window.addEventListener('online', () => {
     updateStatusBanner();
-    if (state.householdCode) { broadcastSync(true); pollLatestSync(); }
+    if (state.householdCode) retrySync();
   });
   setInterval(() => {
     updateSyncStatusLine();
-    if (state.householdCode && state.sync.fail && navigator.onLine) broadcastSync(true);
+    if (state.householdCode && state.sync.fail && navigator.onLine && Date.now() >= (state.sync.retryAt || 0)) retrySync();
   }, 60000);
 }
 

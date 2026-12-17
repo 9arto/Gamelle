@@ -2,6 +2,14 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 17/12/2026 — v89 : synchro du foyer réparée (Firebase)
+- **Panne** : le service ntfy.sh refuse désormais les envois venant d'un site web (403). La synchro passe par **Firebase Realtime Database** (Google, offre gratuite), en direct comme avant, contenu toujours chiffré.
+- **Votre code foyer est conservé.** Au premier lancement, chaque téléphone demande quelle liste garder ; rien n'est envoyé ni remplacé avant votre réponse.
+- **Voyant honnête** : « En pause » quand les échanges ne passent pas (avant : « En direct » restait affiché). Nouveaux essais de plus en plus espacés.
+- **Moins de risques d'écrasement** : un téléphone qui rejoint le foyer ou retrouve le réseau lit d'abord, et n'envoie que s'il a des changements en attente.
+- **Bandeaux lisibles** : dans Courses, Recettes et Réglages, les bandeaux du haut (synchro, activité, mise à jour) ne passent plus dans la zone floutée sous l'heure.
+- **Plus discret** : le code du foyer n'est plus envoyé au service, seulement une empreinte.
+
 ## 10/12/2026 — v88 : Réglages plus propres
 - **Partage du foyer** et **Budget courses** se replient (fermés par défaut) : on voit l'état de la synchro (« Inactif » / « En direct ») et la dépense par semaine sans ouvrir.
 - **Budget** refait : 3 tuiles (ticket moyen, par semaine, dernier ticket), une barre par ticket avec montant et date, rayons sur deux lignes lisibles (plus de « % » coupés), achats fréquents espacés.

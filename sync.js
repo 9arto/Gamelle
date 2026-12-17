@@ -1,13 +1,20 @@
-// Synchro du foyer en direct (ntfy), chiffrement, messages de contrôle, sauvegarde/restauration.
+// Synchro du foyer en direct (Firebase Realtime Database, par simple HTTP), chiffrement, messages de contrôle, sauvegarde/restauration.
 // Script classique chargé avant app.js (portée globale partagée).
 // ==========================================
 // MOTEUR DE SYNCHRONISATION FOYER EN DIRECT
 // ==========================================
 
-function getHouseholdTopic() {
-  if (!state.householdCode) return null;
-  return `gamelle_foyer_${state.householdCode.trim().toUpperCase()}`;
-}
+// Adresse de la base Firebase (publique par nature : ce n'est pas un secret, les règles d'accès sont dans docs/firebase-regles.json).
+// window.GAMELLE_SYNC_URL sert uniquement aux tests.
+const SYNC_URL = window.GAMELLE_SYNC_URL || 'https://gamelle-2ae7c-default-rtdb.europe-west1.firebasedatabase.app';
+
+// Un foyer = /foyers/<empreinte du code> avec deux cases chiffrées : « etat » (dernier état complet) et « ctrl » (dernier message de contrôle).
+// Le code lui-même n'est jamais envoyé : il sert à déchiffrer.
+async function syncNode(code) { return `${SYNC_URL}/foyers/${await GL.householdId(code)}`; }
+
+// Étape de connexion mémorisée : '1' = en service ; 'join' = vient de rejoindre, doit LIRE avant d'écrire ;
+// '' = foyer d'avant la v89 (ntfy) : on demande quelle liste garder avant tout échange.
+function syncPhase() { return safeGetItem('gamelle_sync_fb') || ''; }
 
 async function attemptJoinHousehold(raw) {
   const code = cleanStr(raw, 60).toUpperCase();
@@ -29,14 +36,12 @@ function setHouseholdCode(code, opts = {}) {
   state.lastSyncTimestamp = 0;
   safeSetItem('gamelle_last_sync', 0);
   state.joinReceived = false;
+  safeSetItem('gamelle_sync_fb', opts.keepState ? '1' : 'join');
+  state.sync.noPush = !!opts.noPush;
+  state.sync.postponed = false;
   updateSyncStatusUI();
-  initHouseholdSync();
+  initHouseholdSync(); // en rejoignant : lit d'abord l'état du foyer, n'envoie le sien que si le foyer est vide
   if (opts.keepState) broadcastSync(true);
-  else {
-    // Rejoindre un foyer : on DEMANDE d'abord l'état de l'autre téléphone (sans l'écraser avec un état vide)
-    sendControl('request-state');
-    setTimeout(() => { if (!state.joinReceived && state.householdCode === clean) broadcastSync(true); }, 8000);
-  }
   if (!opts.silent) showToast('Foyer connecté : synchronisation en direct');
 }
 
@@ -47,6 +52,11 @@ function disconnectHousehold() {
   }
   state.householdCode = '';
   safeRemoveItem('gamelle_household_code');
+  safeRemoveItem('gamelle_sync_fb');
+  clearTimeout(state.syncDebounceTimer);
+  state.sync.pending = false;
+  state.sync.fail = false;
+  updateStatusBanner();
   updateSyncStatusUI();
   showSyncToast('Déconnecté du foyer');
 }
@@ -57,11 +67,15 @@ function updateSyncStatusUI() {
   const activeBox = document.getElementById('sync-active-box');
   const codeLabel = document.getElementById('active-household-code-label');
   const headerPill = document.getElementById('header-sync-pill');
+  const live = !!state.householdCode && !state.sync.fail && !!syncPhase(); // « En direct » seulement si les échanges passent vraiment
   const sumBadge = document.getElementById('sync-summary-badge'); // v88 : état visible carte repliée
-  if (sumBadge) { sumBadge.textContent = state.householdCode ? 'En direct' : 'Inactif'; sumBadge.classList.toggle('is-on', !!state.householdCode); }
+  if (sumBadge) { sumBadge.textContent = !state.householdCode ? 'Inactif' : live ? 'En direct' : 'En pause'; sumBadge.classList.toggle('is-on', live); }
 
   if (state.householdCode) {
-    if (syncBadge) {
+    if (syncBadge && !live) {
+      syncBadge.className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800 flex items-center gap-1.5 flex-shrink-0';
+      syncBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-amber-500"></span> En pause';
+    } else if (syncBadge) {
       syncBadge.className = 'px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 flex items-center gap-1.5 flex-shrink-0';
       syncBadge.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> En direct';
     }
@@ -69,8 +83,8 @@ function updateSyncStatusUI() {
     if (activeBox) activeBox.classList.remove('hidden');
     if (codeLabel) codeLabel.textContent = state.householdCode;
     if (headerPill) {
-      headerPill.classList.remove('hidden');
-      headerPill.classList.add('flex');
+      headerPill.classList.toggle('hidden', !live);
+      headerPill.classList.toggle('flex', live);
     }
   } else {
     if (syncBadge) {
@@ -86,74 +100,111 @@ function updateSyncStatusUI() {
   }
 }
 
-function initHouseholdSync() {
-  const topic = getHouseholdTopic();
-  if (!topic) return;
-
+async function initHouseholdSync() {
+  const code = state.householdCode;
+  if (!code) return;
   if (state.syncEventSource) {
     try { state.syncEventSource.close(); } catch(e) {}
     state.syncEventSource = null;
   }
-
-  // 1. Écouteur temps réel via Server-Sent Events (SSE)
-  if (typeof EventSource !== 'undefined') {
-    try {
-      const sseUrl = `https://ntfy.sh/${topic}/sse`;
-      state.syncEventSource = new EventSource(sseUrl);
-
-      state.syncEventSource.onmessage = (event) => {
-        try {
-          const raw = JSON.parse(event.data);
-          if (raw.event === 'message') {
-            readNtfyPayload(raw).then(payload => { if (payload) handleIncomingSync(payload); });
-          }
-        } catch (err) {
-          console.warn('Sync parse error:', err);
-        }
-      };
-    } catch(e) {
-      console.warn('EventSource error:', e);
-    }
-  }
-
-  // 2. Récupérer l'état actuel
-  pollLatestSync();
-}
-
-function pollLatestSync() {
-  const topic = getHouseholdTopic();
-  if (!topic || typeof fetch === 'undefined') return;
-
-  fetch(`https://ntfy.sh/${topic}/json?poll=1`)
-    .then(res => res.text())
-    .then(async text => {
-      const lines = text.trim().split('\n').filter(Boolean);
-      for (let i = lines.length - 1; i >= 0; i--) {
-        try {
-          const entry = JSON.parse(lines[i]);
-          if (entry.event && entry.event !== 'message') continue;
-          const payload = await readNtfyPayload(entry);
-          if (!payload) continue;
-          // Seul le message le plus récent compte : on s'arrête dès qu'on l'a examiné
-          handleIncomingSync(payload);
-          break;
-        } catch(e) {}
-      }
-    })
-    .catch(err => console.warn('Erreur poll synchro:', err));
-}
-
-// ntfy.sh transforme automatiquement les messages de plus de 4 Ko en pièce jointe :
-// on lit alors le JSON depuis l'URL de la pièce jointe.
-function readNtfyPayload(entry) {
-  const decode = (raw) => GL.decryptPayload(state.householdCode, raw);
+  pollLatestSync(); // lecture immédiate, sans attendre le flux
+  if (typeof EventSource === 'undefined' || !GL.cryptoAvailable()) return;
   try {
-    if (entry.attachment && entry.attachment.url) {
-      return fetch(entry.attachment.url).then(r => r.text()).then(decode).catch(() => null);
+    const node = await syncNode(code);
+    if (code !== state.householdCode) return; // code changé entre-temps
+    if (state.syncEventSource) state.syncEventSource.close();
+    const es = state.syncEventSource = new EventSource(`${node}.json`);
+    es.addEventListener('put', (event) => {
+      if (code !== state.householdCode) return;
+      try {
+        const { path, data } = JSON.parse(event.data);
+        if (path === '/') receiveRemote(data, code);
+        else if (syncPhase() !== '1') pollLatestSync(); // état complet nécessaire pour décider
+        else if (path === '/etat') receiveRemote({ etat: data }, code);
+        else if (path === '/ctrl') receiveRemote({ ctrl: data }, code);
+      } catch (err) { console.warn('Synchro illisible :', err); }
+    });
+  } catch (e) { console.warn('Flux de synchro indisponible :', e); }
+}
+
+// Lit l'état du foyer. Renvoie 'applied' (nouveautés reprises), 'same', 'empty', 'paused', 'off' ou 'error'
+async function pollLatestSync() {
+  const code = state.householdCode;
+  if (!code || typeof fetch === 'undefined') return 'off';
+  try {
+    const res = await fetch(`${await syncNode(code)}.json`, { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const remote = await res.json();
+    if (code !== state.householdCode) return 'off';
+    // iOS coupe parfois le flux en arrière-plan : on le rouvre
+    if (state.syncEventSource && state.syncEventSource.readyState === 2) { state.syncEventSource = null; setTimeout(initHouseholdSync, 0); }
+    const result = await receiveRemote(remote, code);
+    if (!state.sync.pending && result !== 'paused') markSyncOk();
+    return result;
+  } catch (err) {
+    console.warn('Erreur lecture synchro :', err);
+    markSyncFailed();
+    return 'error';
+  }
+}
+
+async function receiveRemote(remote, code) {
+  const open = (raw) => (typeof raw === 'string' ? GL.decryptPayload(code, raw) : null);
+  const etat = await open(remote && remote.etat);
+  const ctrl = await open(remote && remote.ctrl);
+  if (code !== state.householdCode) return 'off';
+  const phase = syncPhase();
+  if (!phase) return askWhichList(etat, code);
+  const mine = !!etat && etat.senderId === state.deviceId;
+  const applied = etat ? handleIncomingSync(etat) : false;
+  if (phase === 'join') {
+    safeSetItem('gamelle_sync_fb', '1');
+    const push = (!etat || mine) && !state.sync.noPush;
+    state.sync.noPush = false;
+    if (push) broadcastSync(true); // foyer vide : ce téléphone est le premier
+  }
+  if (ctrl) handleIncomingSync(ctrl); // après l'état, pour ne jamais renvoyer une version dépassée
+  return applied ? 'applied' : etat ? 'same' : 'empty';
+}
+
+// Passage de l'ancien service au nouveau (v89) : les deux téléphones ont pu diverger, la personne choisit la liste à garder.
+async function askWhichList(etat, code) {
+  if (state.sync.asking || state.sync.postponed) return 'paused';
+  state.sync.asking = true;
+  try {
+    if (etat && etat.senderId !== state.deviceId) {
+      const take = await confirmDialog({
+        title: 'Reprendre la liste de l\'autre téléphone ?',
+        message: 'La synchronisation du foyer est réparée. Le menu et les courses de ce téléphone seront remplacés par ceux de l\'autre téléphone.',
+        confirmLabel: 'Reprendre', cancelLabel: 'Non'
+      });
+      if (code !== state.householdCode) return 'off';
+      if (take) {
+        safeSetItem('gamelle_sync_fb', '1');
+        state.lastSyncTimestamp = 0;
+        handleIncomingSync(etat);
+        pollLatestSync(); // l'autre téléphone a pu bouger pendant la question
+        updateSyncStatusUI();
+        return 'applied';
+      }
     }
-    if (entry.message) return decode(entry.message);
-  } catch (e) {}
-  return Promise.resolve(null);
+    const send = await confirmDialog({
+      title: 'Envoyer la liste de ce téléphone ?',
+      message: 'À faire sur le téléphone qui a la bonne liste : son menu et ses courses deviendront ceux du foyer. Sinon, choisissez « Plus tard » et commencez par l\'autre téléphone.',
+      confirmLabel: 'Envoyer', cancelLabel: 'Plus tard'
+    });
+    if (code !== state.householdCode) return 'off';
+    if (send) {
+      safeSetItem('gamelle_sync_fb', '1');
+      await broadcastSync(true);
+      updateSyncStatusUI();
+      return 'same';
+    }
+    state.sync.postponed = true; // redemandé au prochain lancement ou avec « Forcer la synchronisation »
+    updateSyncStatusUI();
+    updateStatusBanner();
+    return 'paused';
+  } finally { state.sync.asking = false; }
 }
 
 // Contenu échangé avec le foyer ET enregistré dans les fichiers de sauvegarde
@@ -229,9 +280,23 @@ function markSyncOk() {
   state.sync.lastOk = Date.now();
   state.sync.pending = false;
   state.sync.fail = false;
+  state.sync.tries = 0;
   safeSetItem('gamelle_sync_ok', state.sync.lastOk);
   updateSyncStatusLine();
+  updateSyncStatusUI();
+  updateStatusBanner();
 }
+// Échec : nouvel essai de plus en plus espacé (1, 2, 4… 30 min) pour ne pas harceler le service
+function markSyncFailed() {
+  state.sync.fail = true;
+  state.sync.tries = (state.sync.tries || 0) + 1;
+  state.sync.retryAt = Date.now() + Math.min(30, 2 ** (state.sync.tries - 1)) * 60000 - 5000;
+  updateSyncStatusLine();
+  updateSyncStatusUI();
+  updateStatusBanner();
+}
+// Renvoie d'abord ce qui n'est pas parti, sinon se contente de lire (n'écrase jamais l'autre téléphone pour rien)
+function retrySync() { return state.sync.pending ? broadcastSync(true) : pollLatestSync(); }
 
 function handleIncomingSync(payload) {
   if (!payload || typeof payload !== 'object' || typeof payload.timestamp !== 'number' || !isFinite(payload.timestamp)) return false;
@@ -261,17 +326,23 @@ function handleIncomingSync(payload) {
 }
 
 // ---- Messages de contrôle échangés entre les téléphones du foyer (chiffrés comme le reste)
-async function sendControl(op, extra = {}, codeOverride) {
-  const code = codeOverride || state.householdCode;
+async function sendControl(op, extra = {}) {
+  const code = state.householdCode;
   if (!code || typeof fetch === 'undefined') return false;
-  const msg = { op, timestamp: Date.now(), senderId: state.deviceId, ...extra };
-  const body = GL.cryptoAvailable() ? await GL.encryptPayload(code, msg) : JSON.stringify(msg);
+  return putSync(code, 'ctrl', { op, timestamp: Date.now(), senderId: state.deviceId, ...extra });
+}
+// Écrit une case du foyer, toujours chiffrée (sans chiffrement disponible, rien ne part)
+async function putSync(code, slot, obj) {
   try {
-    const res = await fetch(`https://ntfy.sh/gamelle_foyer_${code.trim().toUpperCase()}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Title: 'Gamelle Sync', Tags: 'arrows_counterclockwise' }, body });
+    const body = JSON.stringify(await GL.encryptPayload(code, obj));
+    const res = await fetch(`${await syncNode(code)}/${slot}.json?print=silent`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body });
     return res.ok;
   } catch (e) { return false; }
 }
 function handleControlMessage(msg) {
+  // La case « ctrl » garde le dernier message : chacun n'est traité qu'une fois
+  if (msg.timestamp <= parseInt(safeGetItem('gamelle_last_ctrl') || '0', 10)) return false;
+  safeSetItem('gamelle_last_ctrl', msg.timestamp);
   if (msg.op === 'request-state') {
     // un téléphone du foyer demande l'état complet (nouvelle installation, restauration)
     if (Date.now() - msg.timestamp < 10 * 60000) { state.syncDebounceTimer && clearTimeout(state.syncDebounceTimer); broadcastSync(true); }
@@ -280,7 +351,7 @@ function handleControlMessage(msg) {
   if (msg.op === 'rekey' && typeof msg.newCode === 'string') {
     const code = cleanStr(msg.newCode, 60).toUpperCase();
     if (isWeakHouseholdCode(code) || Date.now() - msg.timestamp > 6 * 3600000) return false;
-    setHouseholdCode(code, { silent: true });
+    setHouseholdCode(code, { silent: true, noPush: true });
     showToast('Le code du foyer a été changé par l\'autre téléphone');
     return true;
   }
@@ -288,32 +359,26 @@ function handleControlMessage(msg) {
 }
 
 function broadcastSync(immediate = false) {
-  const topic = getHouseholdTopic();
-  if (!topic || typeof fetch === 'undefined') return;
+  const code = state.householdCode;
+  if (!code || typeof fetch === 'undefined') return;
   state.sync.pending = true;
   updateStatusBanner();
   clearTimeout(state.syncDebounceTimer);
   const run = async () => {
+    if (code !== state.householdCode) return;
+    if (syncPhase() !== '1') { await pollLatestSync(); return; } // lire (ou choisir) avant d'écrire
     const payload = buildSyncPayload();
-    let body;
-    try { body = GL.cryptoAvailable() ? await GL.encryptPayload(state.householdCode, payload) : JSON.stringify(payload); }
-    catch (e) { body = JSON.stringify(payload); }
-    try {
-      const res = await fetch(`https://ntfy.sh/${topic}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Title': 'Gamelle Sync', 'Tags': 'arrows_counterclockwise' },
-        body
-      });
-      if (res.ok) {
-        state.lastSyncTimestamp = payload.timestamp;
-        safeSetItem('gamelle_last_sync', payload.timestamp);
-        markSyncOk();
-      } else state.sync.fail = true;
-    } catch (err) { state.sync.fail = true; }
-    updateStatusBanner();
-    updateSyncStatusLine();
+    const ok = await putSync(code, 'etat', payload);
+    if (code !== state.householdCode) return;
+    if (!ok) { markSyncFailed(); return; }
+    if (payload.timestamp > (state.lastSyncTimestamp || 0)) {
+      state.lastSyncTimestamp = payload.timestamp;
+      safeSetItem('gamelle_last_sync', payload.timestamp);
+    }
+    markSyncOk();
   };
-  if (immediate) run(); else state.syncDebounceTimer = setTimeout(run, 400);
+  if (immediate) return run();
+  state.syncDebounceTimer = setTimeout(run, 400);
 }
 
 // Bandeau « Chloé a ajouté Lait à la liste de courses » (s'efface seul au bout de 20 s ou d'un toucher)

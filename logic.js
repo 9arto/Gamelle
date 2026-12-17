@@ -494,6 +494,17 @@
       base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
     return keyCache[k];
   }
+  // Identifiant public du foyer : empreinte lente du code (autre sel que la clé), on ne peut pas en déduire le code
+  const idCache = {};
+  async function householdId(code) {
+    const k = String(code || '').trim().toUpperCase();
+    if (idCache[k]) return idCache[k];
+    const enc = new TextEncoder();
+    const base = await crypto.subtle.importKey('raw', enc.encode('gamelle:' + k), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: enc.encode('gamelle-foyer-id-v1'), iterations: 100000, hash: 'SHA-256' }, base, 256);
+    idCache[k] = Array.from(new Uint8Array(bits), (b) => b.toString(16).padStart(2, '0')).join('');
+    return idCache[k];
+  }
   async function encryptPayload(code, obj) {
     const key = await deriveKey(code);
     const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -549,7 +560,7 @@
     containsPork, containsLactose, isOnePan, matchesFridge, parseFridge,
     recipeMatchesFilters, pickMenu, RECENT_DAYS,
     SPICES, SPICES_BASIC, SPICES_FULL, BASICS, splitGroceries, suggestStaples, STAPLE_SUGGESTIONS, rankByLeftovers, estimateItemPrice, refPrice, REF_PRICES, estimateCost, estimateBudget, priceFactor, budgetStats, weekSummary, ingredientGroup,
-    encryptPayload, decryptPayload, cryptoAvailable,
+    householdId, encryptPayload, decryptPayload, cryptoAvailable,
     weatherMood, weatherFit, fetchWeather, activityText, syncAgeText, timerLabelFor
   };
 })(typeof window !== 'undefined' ? window : globalThis);
