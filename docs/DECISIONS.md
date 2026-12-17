@@ -28,7 +28,7 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 
 ## Technique
 - **Site statique sur GitHub Pages, sans serveur ni dépendance npm** : gratuit, sans maintenance — dès l'origine.
-- **Synchro du foyer via ntfy.sh, contenu chiffré AES-GCM** (topic `gamelle_foyer_<CODE>`) : pas de serveur à soi — 25/11/2026.
+- **Synchro du foyer via Firebase Realtime Database** (offre gratuite, contenu chiffré AES-GCM, accès par empreinte du code) : remplace ntfy.sh, qui bloque l'envoi depuis un site web. Écartés : Supabase (pause après une semaine d'inactivité), serveur à soi (entretien) — 17/12/2026, choisi par Jérémy.
 - **Bibliothèques embarquées dans `vendor/`** (ZXing, Tesseract FR, pdf.js), pas de CDN : hors-ligne et CSP stricte — 26/11/2026 (v62).
 - **`tailwind.css` pré-compilé** (pas de CDN) — 25/11/2026.
 - **Playwright installé hors `package.json`** (`npm i --no-save`) pour garder « aucune dépendance » ; **version 1.55.1** pour avoir WebKit sur macOS 13 — 02/12/2026.

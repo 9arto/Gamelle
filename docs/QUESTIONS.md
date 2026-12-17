@@ -14,3 +14,7 @@
 ## Idées proposées, non demandées
 - Comparaison de prix entre magasins d'après les tickets ; courses récurrentes automatiques ; mode cuisine à la voix ;
   alertes « sortir du congélateur » ; fusion fine de la synchro ; import de recette par lien (nécessite un serveur relais).
+
+## Synchro Firebase (v89), à vérifier
+- Synchro en direct entre les deux vrais iPhone (base et règles déjà vérifiées depuis le Mac).
+- Sur quel téléphone se trouve la bonne liste (à choisir au premier lancement de la v89).
