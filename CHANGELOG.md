@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 17/12/2026 — v91 : barre du bas qui se réduit
+- **Barre d'onglets** : elle se réduit en petite capsule, icônes seules, quand on descend dans la page ; les noms reviennent dès qu'on remonte, en haut de page ou en changeant d'onglet. Le compteur des courses reste visible. Sans animation si « Réduire les animations » est actif.
+
 ## 17/12/2026 — v90 : textes importants plus grands
 - **Courses** : nom et quantité de chaque article en 15 px (avant : 12 px) ; les repas en dessous ne changent pas. Noms des rayons en 16 px.
 - **Fiche recette** : ingrédients, quantités et étapes en 15 px. **Mode cuisine** : ingrédients de l'étape en 15 px.
