@@ -739,6 +739,10 @@ main button.bg-white.border, [id$="-modal"] button.bg-white.border { background:
 :root { --safe-top: env(safe-area-inset-top, 0px); }
 @media (display-mode: standalone) { :root { --safe-top: calc(env(safe-area-inset-top, 0px) + 16px); } }
 main.safe-top { padding-top: calc(var(--safe-top) + 1rem); }
+/* v89 : hors Planning l'en-tête est masqué, les bandeaux (synchro, activité, mise à jour) sont donc tout en haut :
+   ils prennent la marge de l'encoche à la place du contenu (sinon texte flouté sous l'heure). */
+header.hidden ~ #app-banners:has(> .app-banner:not(.hidden)) { padding-top: var(--safe-top); }
+header.hidden ~ #app-banners:has(> .app-banner:not(.hidden)) ~ main.safe-top { padding-top: 1rem; }
 
 /* ===== v87 : audit d'interface repris de Kinetiks (tools/audit) =====
    Contraste 4,5:1 minimum, zones à toucher de 44 px, champs en 16 px, mêmes capsules partout. */
@@ -871,3 +875,6 @@ html:where(.dark) .bud-item { border-color: #2c2c2e; }
 html:where(.dark) .fold-title { color: #f2f2f7; }
 html:where(.dark) .fold-sub { color: #aeaeb2; }
 #share-card #sync-status-badge { display: none !important; } /* l'état est déjà dans l'en-tête de la carte */
+
+/* v89 : point du voyant de synchro « En pause » */
+.bg-amber-500 { background-color: #f59e0b; }
