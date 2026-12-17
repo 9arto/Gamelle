@@ -2,6 +2,12 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 17/12/2026 — v90 : textes importants plus grands
+- **Courses** : nom et quantité de chaque article en 15 px (avant : 12 px) ; les repas en dessous ne changent pas. Noms des rayons en 16 px.
+- **Fiche recette** : ingrédients, quantités et étapes en 15 px. **Mode cuisine** : ingrédients de l'étape en 15 px.
+- **Choisir un repas** : noms des plats en 15 px, sur deux lignes au lieu d'être coupés.
+- **Fenêtres de confirmation** : message en 15 px, titre en 17 px. Les textes secondaires (durées, prix, étiquettes, aides) restent en 12 px.
+
 ## 17/12/2026 — v89 : synchro du foyer réparée (Firebase)
 - **Panne** : le service ntfy.sh refuse désormais les envois venant d'un site web (403). La synchro passe par **Firebase Realtime Database** (Google, offre gratuite), en direct comme avant, contenu toujours chiffré.
 - **Votre code foyer est conservé.** Au premier lancement, chaque téléphone demande quelle liste garder ; rien n'est envoyé ni remplacé avant votre réponse.
