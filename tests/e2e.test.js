@@ -16,7 +16,10 @@ if (chromium) {
   chromium.launch = async (...args) => {
     const b = await realLaunch(...args);
     const newContext = b.newContext.bind(b);
-    b.newContext = async (o) => { const c = await newContext(o); await c.addInitScript(() => { try { if (!localStorage.getItem('gamelle_onboarded')) localStorage.setItem('gamelle_onboarded', '1'); } catch (e) { /* stockage indisponible */ } }); return c; };
+    b.newContext = async (o) => { const c = await newContext(o);
+      // Jamais la vraie base du foyer depuis les tests : fausse base vide (un test peut la remplacer par la sienne)
+      await c.route('**/*.firebasedatabase.app/**', (r) => r.fulfill({ status: r.request().method() === 'PUT' ? 204 : 200, contentType: /event-stream/.test(r.request().headers().accept || '') ? 'text/event-stream' : 'application/json', headers: { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, PUT', 'access-control-allow-headers': 'content-type' }, body: r.request().method() === 'PUT' ? '' : 'null' }));
+      await c.addInitScript(() => { try { if (!localStorage.getItem('gamelle_onboarded')) localStorage.setItem('gamelle_onboarded', '1'); } catch (e) { /* stockage indisponible */ } }); return c; };
     return b;
   };
 }
@@ -923,5 +926,36 @@ test('son de fin de minuteur « marimba » : 4 notes jouées sans erreur (v82)',
     assert.deepEqual(f.filter((x) => [784, 988, 1175, 1568].includes(x)), [784, 988, 1175, 1568], 'Sol-Si-Ré-Sol');
     assert.equal(f.length, 12, '4 notes × 3 harmoniques');
     assert.deepEqual(logs, []);
+  } finally { await browser.close(); srv.close(); }
+});
+
+test('navigateur : la barre d\'onglets se réduit en descendant et revient en remontant', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 375, height: 667 }, serviceWorkers: 'block' })).newPage();
+    await page.goto(`http://localhost:${srv.address().port}/index.html`);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    await page.evaluate(() => switchTab('tab-recettes'));
+    const at = async (y) => {
+      await page.evaluate((v) => window.scrollTo(0, v), y);
+      await page.waitForTimeout(600);
+      return page.evaluate(() => {
+        const n = document.getElementById('bottom-nav'), r = n.getBoundingClientRect(), b = n.querySelector('.nav-tab-btn.active'), q = b.getBoundingClientRect(), l = n.querySelector('.nav-lens').getBoundingClientRect();
+        return { compact: n.classList.contains('is-compact'), w: Math.round(r.width), h: Math.round(r.height), centre: Math.abs(r.left + r.width / 2 - document.documentElement.clientWidth / 2), bh: q.height, bw: q.width, lens: Math.abs(l.left - q.left) + Math.abs(l.width - q.width) + Math.abs(l.height - q.height), nom: +getComputedStyle(b.querySelector('span')).opacity };
+      });
+    };
+    const top = await at(0);
+    assert.ok(!top.compact && top.nom === 1 && top.h === 64, JSON.stringify(top));
+    const down = await at(500);
+    assert.ok(down.compact && down.nom === 0 && down.w === 272 && down.h === 52, JSON.stringify(down));
+    assert.ok(down.bh >= 44 && down.bw >= 44, 'zones à toucher');
+    for (const s of [top, down]) { assert.ok(s.lens < 1.5, 'pastille sous l\'onglet actif ' + s.lens); assert.ok(s.centre < 1, 'centrée'); }
+    assert.ok((await at(490)).compact, 'un petit tremblement ne la fait pas bouger');
+    assert.ok(!(await at(420)).compact, 'revient en remontant');
+    await at(900);
+    await page.click('#bottom-nav [data-tab="tab-courses"]');
+    await page.waitForTimeout(600);
+    assert.deepEqual(await page.evaluate(() => [localStorage.getItem('gamelle_tab'), document.getElementById('bottom-nav').classList.contains('is-compact')]), ['tab-courses', false]);
   } finally { await browser.close(); srv.close(); }
 });

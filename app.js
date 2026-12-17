@@ -2653,15 +2653,38 @@ function placeNavLens() {
   const lens = document.querySelector('#bottom-nav .nav-lens');
   const btn = document.querySelector('#bottom-nav .nav-tab-btn.active');
   if (!lens || !btn || !btn.offsetWidth) return;
-  const moved = lens.classList.contains('ready') && lens.style.left !== btn.offsetLeft + 'px';
-  lens.style.left = btn.offsetLeft + 'px';
-  lens.style.width = btn.offsetWidth + 'px';
+  // En % (4 onglets de même largeur) : la pastille suit toute seule quand la barre change de taille
+  const tabs = [...document.querySelectorAll('#bottom-nav .nav-tab-btn')];
+  const left = (100 / tabs.length) * tabs.indexOf(btn) + '%';
+  const moved = lens.classList.contains('ready') && lens.style.left !== left;
+  lens.style.left = left;
+  lens.style.width = 100 / tabs.length + '%';
   if (moved) { lens.classList.add('moving'); setTimeout(() => lens.classList.remove('moving'), 220); }
   if (!lens.classList.contains('ready')) requestAnimationFrame(() => lens.classList.add('ready'));
 }
 window.addEventListener('resize', () => placeNavLens());
 
+// Barre d'onglets réduite (icônes seules) quand on descend, complète dès qu'on remonte ou en haut de page (v91)
+function setupNavCompact() {
+  const nav = document.getElementById('bottom-nav');
+  if (!nav) return;
+  let last = 0, travel = 0;
+  window.addEventListener('scroll', () => {
+    // Borné à la page : le rebond élastique d'iOS en haut et en bas ne compte pas
+    const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const y = Math.min(max, Math.max(0, window.scrollY));
+    const step = y - last;
+    last = y;
+    if (y <= 24) { travel = 0; nav.classList.remove('is-compact'); return; }
+    if (!step) return;
+    travel = Math.sign(step) === Math.sign(travel) ? travel + step : step; // distance dans le même sens
+    if (travel > 24) nav.classList.add('is-compact');
+    else if (travel < -24) nav.classList.remove('is-compact');
+  }, { passive: true });
+}
+
 function setupEventListeners() {
+  setupNavCompact();
   // Navigation par onglets
   document.querySelectorAll('.nav-tab-btn').forEach(btn => {
     btn.addEventListener('click', (e) => switchTab(e.currentTarget.dataset.tab));
