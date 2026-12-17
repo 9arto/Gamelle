@@ -892,3 +892,22 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
 /* Fenêtres de confirmation */
 .dlg-backdrop .dlg-msg { font-size: 15px !important; line-height: 1.4 !important; }
 .dlg-backdrop .dlg-title { font-size: 17px; line-height: 1.3; }
+
+/* ===== v91 : la barre d'onglets se réduit quand on descend dans la page (comme iOS 26) =====
+   Classe .is-compact posée par setupNavCompact (app.js) : capsule plus petite, icônes seules, zones de 44 px de haut.
+   Les noms restent dans la page (invisibles) : chaque bouton garde son nom. */
+#bottom-nav { --nav-ease: .35s cubic-bezier(.2, .8, .2, 1); max-width: min(520px, calc(100vw - 32px));
+  transition: max-width var(--nav-ease), height var(--nav-ease), border-radius var(--nav-ease); }
+#bottom-nav .gnav-row { transition: height var(--nav-ease); }
+#bottom-nav .nav-tab-btn { transition: color .25s, height var(--nav-ease), gap var(--nav-ease); }
+#bottom-nav .nav-tab-btn > span:not(#nav-badge-groceries) { max-height: 18px; overflow: hidden; transition: max-height var(--nav-ease), opacity .2s; }
+#bottom-nav #nav-badge-groceries { transition: top var(--nav-ease); }
+#bottom-nav.is-compact { max-width: 272px; height: 52px; border-radius: 26px; }
+#bottom-nav.is-compact .gnav-row, #bottom-nav.is-compact .nav-tab-btn, #bottom-nav.is-compact .nav-lens { height: 44px; }
+#bottom-nav.is-compact .nav-tab-btn { gap: 0; }
+#bottom-nav.is-compact .nav-tab-btn > span:not(#nav-badge-groceries) { max-height: 0; opacity: 0; }
+#bottom-nav.is-compact #nav-badge-groceries { top: 1px; }
+.nav-lens.ready { transition: left .45s cubic-bezier(.3, 1.25, .5, 1), height .35s cubic-bezier(.2, .8, .2, 1), transform .45s, opacity .2s; }
+@media (prefers-reduced-motion: reduce) {
+  #bottom-nav, #bottom-nav .gnav-row, #bottom-nav .nav-tab-btn, #bottom-nav .nav-tab-btn > span, #bottom-nav #nav-badge-groceries, .nav-lens.ready { transition: none !important; }
+}
