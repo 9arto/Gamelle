@@ -23,7 +23,8 @@
 - 10/12/2026 : **v87** — placard, stock, dates limites et scanner supprimés (demande de l'utilisateur) ; audit d'interface de Kinetiks porté dans `tools/audit/` (179 défauts → 0 réel ; restent 5 fausses alertes de texte sur photo et la case native de « Nouvelle recette ») ; fiche recette en 3 tuiles (temps, €/portion, prix du plat). Tests 123 + WebKit OK. En ligne (PR #24).
 - 10/12/2026 : **v88** — Réglages : Partage du foyer et Budget repliables, budget en tuiles + barres par ticket, Exporter/Restaurer sur une ligne ; rangée « Vos habituels » sans défilement vertical. Tests 123 + 21 WebKit OK. En ligne.
 - 17/12/2026 : **v89** — synchro du foyer passée de ntfy.sh (envoi bloqué) à Firebase. Base `gamelle-2ae7c` (Belgique) créée, règles vérifiées, synchro réelle testée entre téléphones simulés (~0,6 s). Bandeaux du haut sortis de la zone floutée. En ligne (PR #26), confirmée par Jérémy.
-- 17/12/2026 : **v90** (pas en ligne) — textes importants plus grands : courses (choix A) et rayons, fiche recette, mode cuisine, choix d'un repas, fenêtres de confirmation (planches validées : `../maquettes/courses-taille-*.png`, `tailles-autres-ecrans.png`). Reste : « fusionne », vérifier sur iPhone.
+- 17/12/2026 : **v90** — textes importants plus grands : courses (choix A) et rayons, fiche recette, mode cuisine, choix d'un repas, fenêtres de confirmation (planches validées : `../maquettes/courses-taille-*.png`, `tailles-autres-ecrans.png`). En ligne (PR #27). Reste : vérifier sur iPhone.
+- 17/12/2026 : **v91** (pas en ligne) — barre d'onglets réduite en descendant, icônes seules (`../maquettes/barre-reduite-v91.png`). Reste : « fusionne », vérifier la fluidité et le flou sur iPhone. Tests e2e coupés de la vraie base Firebase (fausse base par défaut).
 
 ## En attente d'une décision de l'utilisateur
 - Dette restante (voir `docs/DETTE_TECHNIQUE.md`) : test « version CHANGELOG = VERSION », revue des `innerHTML`, suite du découpage de `app.js`.
