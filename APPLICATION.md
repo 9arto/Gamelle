@@ -241,7 +241,7 @@ Pour les **lots récents** (1 à 3) : en plus, chaque ingrédient est **cité da
 
 ---
 
-- **Barre d'onglets** (v91) : capsule complète en haut de page, réduite aux icônes après ~24 px vers le bas, complète après ~24 px vers le haut ou au changement d'onglet (`setupNavCompact`, classe `.is-compact`).
+- **Barre d'onglets** (v91, v92) : capsule complète de 56 px en haut de page, réduite aux icônes après ~24 px vers le bas, complète après ~24 px vers le haut ou au changement d'onglet (`setupNavCompact`, classe `.is-compact`).
 
 ## 6. Données, synchronisation, partage
 
