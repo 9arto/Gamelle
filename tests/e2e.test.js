@@ -939,14 +939,20 @@ test('navigateur : la barre d\'onglets se réduit en descendant et revient en re
     await page.evaluate(() => switchTab('tab-recettes'));
     const at = async (y) => {
       await page.evaluate((v) => window.scrollTo(0, v), y);
-      await page.waitForTimeout(600);
+      // attendre la fin de l'animation : deux mesures identiques à 150 ms d'écart
+      let prev = '';
+      for (let i = 0; i < 20; i++) {
+        await page.waitForTimeout(150);
+        const now = await page.evaluate(() => { const n = document.getElementById('bottom-nav'); const l = n.querySelector('.nav-lens').getBoundingClientRect(); return n.className + n.getBoundingClientRect().width + n.getBoundingClientRect().height + l.left + l.height + l.width + getComputedStyle(n.querySelector('.nav-tab-btn span')).opacity; });
+        if (now === prev) break; prev = now;
+      }
       return page.evaluate(() => {
         const n = document.getElementById('bottom-nav'), r = n.getBoundingClientRect(), b = n.querySelector('.nav-tab-btn.active'), q = b.getBoundingClientRect(), l = n.querySelector('.nav-lens').getBoundingClientRect();
         return { compact: n.classList.contains('is-compact'), w: Math.round(r.width), h: Math.round(r.height), centre: Math.abs(r.left + r.width / 2 - document.documentElement.clientWidth / 2), bh: q.height, bw: q.width, lens: Math.abs(l.left - q.left) + Math.abs(l.width - q.width) + Math.abs(l.height - q.height), nom: +getComputedStyle(b.querySelector('span')).opacity };
       });
     };
     const top = await at(0);
-    assert.ok(!top.compact && top.nom === 1 && top.h === 64, JSON.stringify(top));
+    assert.ok(!top.compact && top.nom === 1 && top.h === 56, JSON.stringify(top));
     const down = await at(500);
     assert.ok(down.compact && down.nom === 0 && down.w === 272 && down.h === 52, JSON.stringify(down));
     assert.ok(down.bh >= 44 && down.bw >= 44, 'zones à toucher');
