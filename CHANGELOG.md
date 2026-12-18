@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 18/12/2026 — v92 : barre du bas plus petite
+- **Barre d'onglets complète** : 56 px de haut au lieu de 64, icônes et noms un peu plus petits (planche : `maquettes/barre-taille-v92.png`, option A). La version réduite au défilement ne change pas.
+
 ## 17/12/2026 — v91 : barre du bas qui se réduit
 - **Barre d'onglets** : elle se réduit en petite capsule, icônes seules, quand on descend dans la page ; les noms reviennent dès qu'on remonte, en haut de page ou en changeant d'onglet. Le compteur des courses reste visible. Sans animation si « Réduire les animations » est actif.
 
