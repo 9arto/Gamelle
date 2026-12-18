@@ -948,7 +948,7 @@ test('navigateur : la barre d\'onglets se réduit en descendant et revient en re
       }
       return page.evaluate(() => {
         const n = document.getElementById('bottom-nav'), r = n.getBoundingClientRect(), b = n.querySelector('.nav-tab-btn.active'), q = b.getBoundingClientRect(), l = n.querySelector('.nav-lens').getBoundingClientRect();
-        return { compact: n.classList.contains('is-compact'), w: Math.round(r.width), h: Math.round(r.height), centre: Math.abs(r.left + r.width / 2 - document.documentElement.clientWidth / 2), bh: q.height, bw: q.width, lens: Math.abs(l.left - q.left) + Math.abs(l.width - q.width) + Math.abs(l.height - q.height), nom: +getComputedStyle(b.querySelector('span')).opacity };
+        return { compact: n.classList.contains('is-compact'), w: Math.round(r.width), h: Math.round(r.height), centre: Math.abs(r.left + r.width / 2 - document.documentElement.clientWidth / 2), bh: q.height, bw: q.width, lens: Math.abs(l.left - q.left) + Math.abs(l.width - q.width) + Math.abs(l.height - q.height), haut: l.top - r.top, bas: r.bottom - l.bottom, nom: +getComputedStyle(b.querySelector('span')).opacity };
       });
     };
     const top = await at(0);
@@ -957,7 +957,7 @@ test('navigateur : la barre d\'onglets se réduit en descendant et revient en re
     assert.ok(down.compact && down.nom === 0 && Math.abs(down.w - 281) <= 6 && down.h === 48, JSON.stringify(down));
     for (const s of [top, down]) assert.ok(s.bh >= 44 && s.bw >= 44, 'zones à toucher');
     assert.ok(await page.evaluate(() => [...document.querySelectorAll('#bottom-nav .nav-tab-btn')].every(b => b.innerText.trim() || b.textContent.trim())), 'chaque onglet garde son nom pour VoiceOver');
-    for (const s of [top, down]) { assert.ok(s.lens < 1.5, 'pastille sous l\'onglet actif ' + s.lens); assert.ok(s.centre < 1, 'centrée'); }
+    for (const s of [top, down]) { assert.ok(s.lens < 1.5, 'pastille sous l\'onglet actif ' + s.lens); assert.ok(s.centre < 1, 'centrée'); assert.ok(Math.abs(s.haut - s.bas) < 0.6 && s.bas >= 1.5, 'bulle centrée en hauteur ' + s.haut + '/' + s.bas); }
     assert.ok((await at(490)).compact, 'un petit tremblement ne la fait pas bouger');
     assert.ok(!(await at(420)).compact, 'revient en remontant');
     await at(900);
