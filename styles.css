@@ -912,12 +912,13 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
   #bottom-nav, #bottom-nav .gnav-row, #bottom-nav .nav-tab-btn, #bottom-nav .nav-tab-btn > span, #bottom-nav #nav-badge-groceries, .nav-lens.ready { transition: none !important; }
 }
 
+/* v94 : bulle centrée en hauteur : 52 px = 4 + 44 + 4 ; réduite 48 px = 2 + 44 + 2. */
 /* v93 : barre façon Instagram (mesurée sur ses captures) : icônes seules en permanence.
    Déployée : toute la largeur (- 32 px), 52 px de haut. Réduite en descendant : 75 % de l'écran, 48 px.
    Les noms restent lisibles par VoiceOver (masqués visuellement seulement). */
 #bottom-nav:not(.is-compact) { height: 52px; border-radius: 26px; }
-#bottom-nav:not(.is-compact) .gnav-row, #bottom-nav:not(.is-compact) .nav-tab-btn, #bottom-nav:not(.is-compact) .nav-lens { height: 46px; }
-#bottom-nav.is-compact { max-width: min(300px, 75vw); height: 48px; border-radius: 24px; }
+#bottom-nav:not(.is-compact) .gnav-row, #bottom-nav:not(.is-compact) .nav-tab-btn, #bottom-nav:not(.is-compact) .nav-lens { height: 44px; }
+#bottom-nav.is-compact { max-width: min(300px, 75vw); height: 48px; border-radius: 24px; padding: 2px; }
 #bottom-nav.is-compact .gnav-row, #bottom-nav.is-compact .nav-tab-btn, #bottom-nav.is-compact .nav-lens { height: 44px; }
 #bottom-nav .nav-tab-btn { gap: 0; }
 #bottom-nav .nav-tab-btn svg { width: 23px; height: 23px; }
