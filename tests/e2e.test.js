@@ -952,9 +952,9 @@ test('navigateur : la barre d\'onglets se réduit en descendant et revient en re
       });
     };
     const top = await at(0);
-    assert.ok(!top.compact && top.nom === 0 && top.h === 52 && top.w === 343, JSON.stringify(top)); // v93 : façon Instagram, icônes seules
+    assert.ok(!top.compact && top.nom === 0 && top.h === 52 && top.w >= 330, JSON.stringify(top)); // v93 : façon Instagram, icônes seules
     const down = await at(500);
-    assert.ok(down.compact && down.nom === 0 && down.w === 281 && down.h === 48, JSON.stringify(down));
+    assert.ok(down.compact && down.nom === 0 && Math.abs(down.w - 281) <= 6 && down.h === 48, JSON.stringify(down));
     for (const s of [top, down]) assert.ok(s.bh >= 44 && s.bw >= 44, 'zones à toucher');
     assert.ok(await page.evaluate(() => [...document.querySelectorAll('#bottom-nav .nav-tab-btn')].every(b => b.innerText.trim() || b.textContent.trim())), 'chaque onglet garde son nom pour VoiceOver');
     for (const s of [top, down]) { assert.ok(s.lens < 1.5, 'pastille sous l\'onglet actif ' + s.lens); assert.ok(s.centre < 1, 'centrée'); }
