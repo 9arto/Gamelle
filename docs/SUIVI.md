@@ -25,7 +25,8 @@
 - 17/12/2026 : **v89** — synchro du foyer passée de ntfy.sh (envoi bloqué) à Firebase. Base `gamelle-2ae7c` (Belgique) créée, règles vérifiées, synchro réelle testée entre téléphones simulés (~0,6 s). Bandeaux du haut sortis de la zone floutée. En ligne (PR #26), confirmée par Jérémy.
 - 17/12/2026 : **v90** — textes importants plus grands : courses (choix A) et rayons, fiche recette, mode cuisine, choix d'un repas, fenêtres de confirmation (planches validées : `../maquettes/courses-taille-*.png`, `tailles-autres-ecrans.png`). En ligne (PR #27). Reste : vérifier sur iPhone.
 - 17/12/2026 : **v91** — barre d'onglets réduite en descendant, icônes seules (`../maquettes/barre-reduite-v91.png`). En ligne (PR #28). Reste : vérifier la fluidité et le flou sur iPhone. Tests e2e coupés de la vraie base Firebase (fausse base par défaut).
-- 18/12/2026 : **v92** (pas en ligne) — barre d'onglets complète plus petite (56 px, option A).
+- 18/12/2026 : **v93** — barre façon Instagram (icônes seules, 52 px puis 48 px / 75 % en descendant). Testé, pas encore fusionné.
+- 18/12/2026 : **v92** — barre d'onglets complète plus petite (56 px, option A). En ligne (PR #29).
 
 ## En attente d'une décision de l'utilisateur
 - Dette restante (voir `docs/DETTE_TECHNIQUE.md`) : test « version CHANGELOG = VERSION », revue des `innerHTML`, suite du découpage de `app.js`.

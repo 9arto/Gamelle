@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 18/12/2026 — v93 : barre du bas façon Instagram
+- **Barre d'onglets** : icônes seules en permanence, proportions relevées sur les captures d'Instagram : en haut de page toute la largeur et 52 px de haut ; en descendant elle se réduit à 75 % de l'écran et 48 px. Les noms restent lus par VoiceOver (planche : `maquettes/barre-insta-v93-proportions.png`).
+
 ## 18/12/2026 — v92 : barre du bas plus petite
 - **Barre d'onglets complète** : 56 px de haut au lieu de 64, icônes et noms un peu plus petits (planche : `maquettes/barre-taille-v92.png`, option A). La version réduite au défilement ne change pas.
 
