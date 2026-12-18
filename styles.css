@@ -912,10 +912,16 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
   #bottom-nav, #bottom-nav .gnav-row, #bottom-nav .nav-tab-btn, #bottom-nav .nav-tab-btn > span, #bottom-nav #nav-badge-groceries, .nav-lens.ready { transition: none !important; }
 }
 
-/* v92 : barre complète plus petite (choix A) : 56 px de haut au lieu de 64, icônes 22 px, noms 11 px.
-   Réduite au défilement : inchangée (52 px). */
-#bottom-nav:not(.is-compact) { height: 56px; border-radius: 28px; }
-#bottom-nav:not(.is-compact) .gnav-row, #bottom-nav:not(.is-compact) .nav-tab-btn, #bottom-nav:not(.is-compact) .nav-lens { height: 48px; }
-#bottom-nav .nav-tab-btn svg { width: 22px; height: 22px; }
-#bottom-nav:not(.is-compact) .nav-tab-btn > span:not(#nav-badge-groceries) { font-size: 11px !important; line-height: 1.1; }
-#bottom-nav:not(.is-compact) #nav-badge-groceries { top: 2px; }
+/* v93 : barre façon Instagram (mesurée sur ses captures) : icônes seules en permanence.
+   Déployée : toute la largeur (- 32 px), 52 px de haut. Réduite en descendant : 75 % de l'écran, 48 px.
+   Les noms restent lisibles par VoiceOver (masqués visuellement seulement). */
+#bottom-nav:not(.is-compact) { height: 52px; border-radius: 26px; }
+#bottom-nav:not(.is-compact) .gnav-row, #bottom-nav:not(.is-compact) .nav-tab-btn, #bottom-nav:not(.is-compact) .nav-lens { height: 46px; }
+#bottom-nav.is-compact { max-width: min(300px, 75vw); height: 48px; border-radius: 24px; }
+#bottom-nav.is-compact .gnav-row, #bottom-nav.is-compact .nav-tab-btn, #bottom-nav.is-compact .nav-lens { height: 44px; }
+#bottom-nav .nav-tab-btn { gap: 0; }
+#bottom-nav .nav-tab-btn svg { width: 23px; height: 23px; }
+#bottom-nav.is-compact .nav-tab-btn svg { width: 22px; height: 22px; }
+#bottom-nav .nav-tab-btn > span:not(#nav-badge-groceries) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; max-height: none; opacity: 0; }
+#bottom-nav #nav-badge-groceries { top: 3px; right: calc(50% - 21px); }
+#bottom-nav.is-compact #nav-badge-groceries { top: 2px; }
