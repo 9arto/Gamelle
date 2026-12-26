@@ -63,6 +63,16 @@ function unitToGrams(unit) {
 // Poids moyen d'une unité « comptable » pour chaque ingrédient harmonisé (en g, ou ml pour les liquides)
 // → permet d'additionner « 2 pièces de patate douce » et « 600 g de patate douce ».
 const UNIT_WEIGHTS = {
+  "Boudins noirs": { piece: 125 },
+  "Pommes (fruit)": { piece: 150 },
+  "Poisson pané (filets)": { piece: 100 },
+  "Filets de truite": { piece: 130 },
+  "Maquereau fumé (filets)": { piece: 80 },
+  "Bouillon de bœuf (cube)": { cube: 10 },
+  "Anis étoilé": { piece: 1 },
+  "Cannelle (bâtons)": { piece: 3 },
+  "Piment rouge frais": { piece: 10 },
+  "Gyozas aux crevettes": { piece: 20 },
   "Patates douces": { piece: 300 },
   "Pommes de terre fraîches": { piece: 150 },
   "Oignons jaunes": { piece: 120 },
@@ -261,7 +271,39 @@ const SPECIAL_PRODUCTS = [
   [/\bnouilles?\b.*\boeufs?\b/, "Nouilles asiatiques (blé ou soba)", "g", "epicerie"],
   [/\bpuree\b.*\bflocons?\b|\bflocons?\s+de\s+pommes?\s+de\s+terre\b/, "Purée de pommes de terre en flocons", "sachet", "epicerie"],
   [/\bthon\b/, "Thon au naturel (boîte)", "g", "epicerie"],
-  [/\bepices?\b.*\bcouscous\b|\bras\s+el\s+hanout\b/, "Épices à couscous (ras el hanout)", "c. à café", "epicerie"]
+  [/\bepices?\b.*\bcouscous\b|\bras\s+el\s+hanout\b/, "Épices à couscous (ras el hanout)", "c. à café", "epicerie"],
+  // Lot 5 (plats classiques, 26/12/2026)
+  [/\bamandes?\s*\(?\s*effilees?\b/, "Amandes effilées", "g", "epicerie"],
+  [/\bos\s+a\s+moelle\b/, "Os à moelle", "g", "boucherie"],
+  [/\baligot\b/, "Aligot", "g", "cremerie"],
+  [/\blaguiole\b/, "Laguiole", "g", "cremerie"],
+  [/\btome\s+fraiche\b/, "Tome fraîche", "g", "cremerie"],
+  [/\bboudins?\s+noirs?\b/, "Boudins noirs", "piece", "boucherie"],
+  [/^pommes?(\s*\(|$)/, "Pommes (fruit)", "piece", "fruits-legumes"],
+  [/\bbieres?\b/, "Bière blonde", "ml", "epicerie"],
+  [/\bsauce\s+tartare\b/, "Sauce tartare", "c. à soupe", "epicerie"],
+  [/\bpoissons?\s+panes?\b/, "Poisson pané (filets)", "piece", "epicerie"],
+  [/\bcornichons?\b/, "Cornichons", "g", "epicerie"],
+  [/^filets?\s+de\s+truite\b/, "Filets de truite", "piece", "poissonnerie"],
+  [/^coques\b/, "Coques fraîches", "g", "poissonnerie"],
+  [/\bmaquereaux?\s+fumes?\b/, "Maquereau fumé (filets)", "piece", "poissonnerie"],
+  [/\bbouillon\s+de\s+boeuf\b/, "Bouillon de bœuf (cube)", "cube", "epicerie"],
+  [/\banis\s+etoile\b/, "Anis étoilé", "piece", "epicerie"],
+  [/\bcannelle\s*\(?\s*batons?\b/, "Cannelle (bâtons)", "piece", "epicerie"],
+  [/\bnuoc[\s-]*mam\b/, "Sauce nuoc-mâm", "c. à café", "epicerie"],
+  [/\bpiments?\s+rouges?\s+frais\b/, "Piment rouge frais", "piece", "fruits-legumes"],
+  [/\bgyozas?\b/, "Gyozas aux crevettes", "piece", "epicerie"],
+  [/\bpoelee\s+de\s+legumes\b/, "Poêlée de légumes surgelée", "g", "epicerie"],
+  [/\briz\s+a\s+sushi\b/, "Riz à sushi", "g", "epicerie"],
+  [/\bvinaigre\s+de\s+riz\b/, "Vinaigre de riz", "c. à soupe", "epicerie"],
+  [/\braisins?\s+secs?\b/, "Raisins secs", "g", "epicerie"],
+  [/\bcardamome\b/, "Cardamome moulue", "c. à café", "epicerie"],
+  [/\bkebab\b/, "Viande à kebab (émincée)", "g", "boucherie"],
+  [/\bpecorino\b/, "Pecorino", "g", "cremerie"],
+  [/\bga[sz]pacho\b/, "Gaspacho", "ml", "fruits-legumes"],
+  [/\bboulettes?\s+de\s+boeuf\b/, "Boulettes de bœuf", "g", "boucherie"],
+  [/\bcarpaccio\s+de\s+boeuf\b/, "Carpaccio de bœuf", "g", "boucherie"],
+  [/\bpoivre\s+noir\b/, "Poivre noir en grains", "c. à café", "epicerie"]
 ];
 
 function normalizeIngredient(ing) {

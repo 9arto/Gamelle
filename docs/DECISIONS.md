@@ -9,6 +9,7 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Notifications ntfy et sons/vibrations de l'app supprimés**, remplacés par un bandeau dans l'app (« Chloé a ajouté Lait… ») : ntfy demandait d'installer une appli — 27/11/2026 (v69-v70).
 - **Recettes Jow en priorité ; toutes les photos = Jow** : qualité et homogénéité — 27/11/2026 (v71).
 - **Catalogue sans poisson ni fruits de mer pour les lots 2 et 3** : goûts du foyer — 25/11/2026.
+- **Lot 5 (v95) : plats classiques manquants, uniquement chez Jow** (recette et photo) ; un plat absent de Jow n'est pas ajouté, ou remplacé par l'équivalent Jow le plus proche sous son vrai nom. Demandé par Jérémy (« les photos sont cleans »). Poisson accepté dans ce lot (liste validée) ; pot-au-feu accepté malgré 153 min — 26/12/2026.
 - **Mode courses en magasin retiré** — 25/11/2026 (v53).
 - **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
 
@@ -47,3 +48,4 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Barre d'onglets réduite au défilement, icônes seules (v91)** : demandé par Jérémy le 17/12/2026, comme les applis iOS 26. Les 4 icônes restent accessibles (iOS n'en garde qu'une) ; noms visibles en haut de page et dès qu'on remonte.
 - **Barre d'onglets façon Instagram (v93, 18/12/2026)** : demandée par Jérémy (« les mêmes proportions » que la barre native d'Instagram, captures à l'appui). Mesures : déployée ≈ 91 % de la largeur × 52 pt, réduite ≈ 75 % × 46-48 pt, icônes seules dans les deux états. Retenu : 52 px puis 48 px (pas 46 : zones à toucher de 44 px). Remplace v92 (noms sous les icônes supprimés).
 - **Barre d'onglets complète en 56 px (v92)** *(remplacée par v93)* : option A de la planche du 18/12/2026 (B à 52 px écartée : noms en 10,5 px, et même hauteur que la barre réduite). Appliquée sur « fusionne » sans choix explicite entre A et B (A était la recommandation).
+- **Haut de la fiche recette centré (v96, 26/12/2026)** : option A de `maquettes/fiche-etiquettes-v96.png`, choisie par Jérémy. Cœur à gauche, photo entière de 128 px au milieu, croix à droite, titre en 20 px jamais coupé, infos en une ligne de texte. Un premier essai compact (petite photo à gauche + pastilles) a été refusé : pastilles mal alignées avec le titre et les boutons. Remplace la photo zoomée de v78 pour la fiche seulement ; le mode cuisine garde la sienne.

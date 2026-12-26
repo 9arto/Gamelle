@@ -2,6 +2,16 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## 26/12/2026 — v96 : haut de la fiche recette centré
+- **Fiche recette** : la grande photo zoomée et son voile laissent la place à la photo du plat entier (128 px) au centre, entre le cœur (à gauche) et la croix (à droite). Titre entier dessous, puis une seule ligne de texte à la place des pastilles : type de plat · saison · petit budget. Le mode cuisine ne change pas.
+- **Correction** : la photo du plat ouvert juste avant ne s'affiche plus pendant le chargement de la nouvelle.
+- **Prix corrigés** : 18 articles passaient par une estimation grossière par rayon (gyozas 16 € → 5,12 €, Kiri 12 € → 2,40 €, filets de truite 14 € → 11,44 €, maquereau fumé 14 € → 7,04 €…), une poignée de laitue était comptée au prix d'une laitue entière, et la crème passe de 10 à 6 €/kg. Produits comptés dans une autre unité que la liste (16 pièces de Saint-Jacques, cube de bouillon, pot de pesto…) chiffrés presque à 0 € : corrigé (risotto aux Saint-Jacques 1,43 → 6,85 € par portion). Médiane : 2,76 → 2,68 € par portion.
+
+## 26/12/2026 — v95 : 21 plats classiques de plus
+- **Catalogue** : 464 recettes (443 avant). Recettes et photos Jow, pour 4 portions : pot-au-feu, aligot-saucisse, truffade, boudin noir aux pommes, fish & chips, burger de poisson, brandade, truite aux amandes, maquereau laqué, phở, gyozas, chirashi, biryani de crevettes, kebab, cacio e pepe, coques curry-coco & frites, poulet façon katsu curry, niçoise aux penne, gaspacho-repas, taboulé & boulettes, bœuf façon loc lac.
+- **Courses** : 31 nouveaux produits rangés dans leur rayon, avec prix, poids et valeurs nutritionnelles. Les amandes effilées ont leur propre ligne (avant : « Noisettes ou amandes décortiquées »).
+- **Allergènes** : aligot, laguiole, tome, pecorino et tzatziki reconnus comme contenant du lactose.
+
 ## 18/12/2026 — v94 : bulle de l'onglet centrée
 - **Barre d'onglets** : la bulle de l'onglet choisi est de nouveau centrée en hauteur (v93 : collée en bas dans la barre réduite). Test ajouté.
 

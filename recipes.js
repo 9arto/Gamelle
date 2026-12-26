@@ -49354,6 +49354,2149 @@ window.DEFAULT_RECIPES = [
     "styles": [
       "frais"
     ]
+  },
+  {
+    "id": "pot-au-feu-legumes",
+    "title": "Pot-au-feu et ses légumes",
+    "description": "Le grand classique du dimanche : du bœuf fondant, des légumes d'hiver et un bouillon parfumé. Long, mais il cuit tout seul.",
+    "season": "hiver",
+    "timeMinutes": 153,
+    "tag": "Classique Français & Mijoté",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pot-au-feu-legumes.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf à mijoter (paleron ou gîte)",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Os à moelle",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Poireaux",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouquet garni",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Mettez la viande et les os à moelle dans une grande marmite. Couvrez largement d'eau froide et salez.",
+        "ingredients": [
+          "600 g de bœuf à mijoter",
+          "400 g d'os à moelle"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Portez à petits frémissements sur feu moyen, retirez l'écume qui remonte, puis laissez cuire 90 minutes à feu doux.",
+        "ingredients": [],
+        "timerMinutes": 90,
+        "timerLabel": "Cuisson du bœuf"
+      },
+      {
+        "instruction": "Pendant ce temps, épluchez les carottes, les pommes de terre et l'oignon. Lavez le poireau et coupez les légumes en gros tronçons.",
+        "ingredients": [
+          "4 carottes",
+          "600 g de pommes de terre",
+          "2 poireaux",
+          "1 oignon jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les légumes et le bouquet garni dans la marmite. Couvrez et poursuivez la cuisson 60 minutes à petits frémissements.",
+        "ingredients": [
+          "1 bouquet garni"
+        ],
+        "timerMinutes": 60,
+        "timerLabel": "Cuisson des légumes"
+      },
+      {
+        "instruction": "Retirez le bouquet garni, tranchez la viande et servez-la avec les légumes, la moelle et une louche de bouillon. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "aligot-saucisse-de-toulouse",
+    "title": "Aligot & saucisses de Toulouse",
+    "description": "L'aligot filant de l'Aubrac avec une saucisse bien dorée : un plat d'hiver prêt en un quart d'heure.",
+    "season": "hiver",
+    "timeMinutes": 15,
+    "tag": "Tradition & Terroir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/aligot-saucisse-de-toulouse.webp",
+    "ingredients": [
+      {
+        "name": "Aligot",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Saucisses de Toulouse",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Salade verte (mélange)",
+        "quantity": 4,
+        "unit": "poignées",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Piquez les saucisses et faites-les dorer à la poêle avec un filet d'huile, 10 à 12 minutes à feu moyen, en les retournant. Elles doivent être cuites à cœur.",
+        "ingredients": [
+          "4 saucisses de Toulouse"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des saucisses"
+      },
+      {
+        "instruction": "Pendant ce temps, réchauffez l'aligot 8 à 10 minutes dans une casserole à feu moyen. Remuez sans arrêt en l'étirant à la spatule, jusqu'à ce qu'il file.",
+        "ingredients": [
+          "800 g d'aligot"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Réchauffage de l'aligot"
+      },
+      {
+        "instruction": "Assaisonnez la salade d'un peu d'huile et de vinaigre, puis servez-la avec l'aligot et les saucisses. C'est prêt !",
+        "ingredients": [
+          "4 poignées de salade verte"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "truffade-aubrac-jambon-cru",
+    "title": "Truffade de l'Aubrac & jambon cru",
+    "description": "Des pommes de terre dorées liées de tome fraîche fondante, avec une salade verte et du jambon cru.",
+    "season": "hiver",
+    "timeMinutes": 30,
+    "tag": "Tradition & Terroir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/truffade-aubrac-jambon-cru.webp",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tome fraîche",
+        "quantity": 300,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Laguiole",
+        "quantity": 100,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 8,
+        "unit": "tranches",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Salade verte (mélange)",
+        "quantity": 4,
+        "unit": "poignées",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez les pommes de terre et coupez-les en rondelles fines, de 3 mm environ. Rincez-les et séchez-les bien.",
+        "ingredients": [
+          "1000 g de pommes de terre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites-les dorer dans une grande poêle avec un bon filet d'huile, 15 à 18 minutes à feu moyen-vif, en les retournant régulièrement. Elles doivent être tendres.",
+        "ingredients": [],
+        "timerMinutes": 18,
+        "timerLabel": "Cuisson pommes de terre"
+      },
+      {
+        "instruction": "Pendant ce temps, coupez la tome fraîche et le laguiole en petits morceaux.",
+        "ingredients": [
+          "300 g de tome fraîche",
+          "100 g de laguiole"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Baissez sur feu doux, ajoutez les fromages et mélangez 3 à 4 minutes, jusqu'à ce que la truffade file. Salez peu et poivrez.",
+        "ingredients": [],
+        "timerMinutes": 4,
+        "timerLabel": "Fonte du fromage"
+      },
+      {
+        "instruction": "Servez avec le jambon cru et la salade assaisonnée. C'est prêt !",
+        "ingredients": [
+          "8 tranches de jambon cru",
+          "4 poignées de salade verte"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "boudin-noir-pommes-puree",
+    "title": "Boudin noir aux pommes & purée maison",
+    "description": "Le boudin poêlé, des pommes fondantes au beurre et une vraie purée : le sucré-salé des bistrots.",
+    "season": "hiver",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Bistrot",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/boudin-noir-pommes-puree.webp",
+    "ingredients": [
+      {
+        "name": "Boudins noirs",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes (fruit)",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Lait",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez les pommes de terre, coupez-les en cubes et faites-les cuire 15 minutes à l'eau bouillante salée.",
+        "ingredients": [
+          "1000 g de pommes de terre"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson pommes de terre"
+      },
+      {
+        "instruction": "Pendant ce temps, épluchez les pommes et coupez-les en quartiers. Faites-les fondre 8 à 10 minutes à la poêle avec la moitié du beurre, à couvert et à feu moyen.",
+        "ingredients": [
+          "4 pommes",
+          "40 g de beurre"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des pommes"
+      },
+      {
+        "instruction": "Piquez les boudins et réchauffez-les 8 à 10 minutes dans une autre poêle à feu doux, en les retournant délicatement.",
+        "ingredients": [
+          "4 boudins noirs"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des boudins"
+      },
+      {
+        "instruction": "Égouttez les pommes de terre et écrasez-les avec le lait chaud et le reste du beurre. Salez et poivrez.",
+        "ingredients": [
+          "200 ml de lait",
+          "40 g de beurre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez les boudins avec la purée et les pommes fondantes. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "coques-curry-coco-frites",
+    "title": "Coques au curry coco & frites",
+    "description": "L'esprit moules-frites avec des coques, dans une sauce curry et lait de coco à saucer avec les frites.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Poisson & Express",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/coques-curry-coco-frites.webp",
+    "ingredients": [
+      {
+        "name": "Coques fraîches",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Frites surgelées",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Lait de coco",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Curry en poudre",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vin blanc",
+        "quantity": 40,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons nouveaux (cébettes)",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites tremper les coques dans un grand volume d'eau froide très salée pendant que vous préparez le reste, puis rincez-les plusieurs fois. Jetez celles qui sont cassées ou qui restent ouvertes quand on les touche.",
+        "ingredients": [
+          "1000 g de coques fraîches"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Préchauffez le four à 200°C. Étalez les frites sur une plaque et enfournez 20 à 25 minutes, en les remuant à mi-cuisson.",
+        "ingredients": [
+          "600 g de frites surgelées"
+        ],
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson des frites"
+      },
+      {
+        "instruction": "Pendant ce temps, faites revenir l'oignon émincé, l'ail haché et le curry 3 à 4 minutes dans une cocotte huilée, à feu moyen.",
+        "ingredients": [
+          "1 oignon jaune",
+          "2 gousses d'ail",
+          "1 c. à café de curry"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson de l'oignon"
+      },
+      {
+        "instruction": "Montez sur feu vif, ajoutez les coques et le vin blanc, puis couvrez 4 à 5 minutes, jusqu'à ce que les coquilles s'ouvrent. Jetez celles qui restent fermées.",
+        "ingredients": [
+          "40 ml de vin blanc"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Ouverture des coques"
+      },
+      {
+        "instruction": "Versez le lait de coco et réchauffez 2 minutes. Parsemez de cébettes émincées et servez avec les frites. C'est prêt !",
+        "ingredients": [
+          "200 ml de lait de coco",
+          "0,5 botte d'oignons nouveaux (cébettes)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Réchauffage de la sauce"
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "fish-and-chips-sauce-tartare",
+    "title": "Fish & chips, sauce tartare",
+    "description": "Le cabillaud en pâte à la bière, croustillant dehors et nacré dedans, avec ses frites au four et sa sauce tartare.",
+    "season": "toute_saison",
+    "timeMinutes": 35,
+    "tag": "Hit Jow & Street food",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/fish-and-chips-sauce-tartare.webp",
+    "ingredients": [
+      {
+        "name": "Dos de cabillaud / Poisson blanc",
+        "quantity": 560,
+        "unit": "g",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Frites surgelées",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Farine de blé",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Maïzena",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bière blonde",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce tartare",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 220°C. Étalez les frites sur une plaque et enfournez 20 à 25 minutes, en les remuant à mi-cuisson.",
+        "ingredients": [
+          "600 g de frites surgelées"
+        ],
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson des frites"
+      },
+      {
+        "instruction": "Pendant ce temps, mélangez la farine, la maïzena et une pincée de sel. Versez la bière froide en fouettant, jusqu'à obtenir une pâte lisse et épaisse.",
+        "ingredients": [
+          "200 g de farine",
+          "2 c. à soupe de maïzena",
+          "200 ml de bière blonde"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez le cabillaud en 4 morceaux, séchez-les bien avec du papier absorbant et enrobez-les de pâte.",
+        "ingredients": [
+          "560 g de dos de cabillaud"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Chauffez l'huile dans une poêle à bords hauts, sans la laisser fumer. Faites frire le poisson 3 à 4 minutes par face, puis égouttez-le sur du papier absorbant.",
+        "ingredients": [
+          "200 ml d'huile"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Friture du poisson"
+      },
+      {
+        "instruction": "Salez et servez avec les frites et la sauce tartare. C'est prêt !",
+        "ingredients": [
+          "4 c. à soupe de sauce tartare"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "burger-poisson-pane-frites",
+    "title": "Burger de poisson pané & frites",
+    "description": "Un burger de poisson croustillant, sauce fraîche au yaourt et cornichons, avec des frites au four.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Street food",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/burger-poisson-pane-frites.webp",
+    "ingredients": [
+      {
+        "name": "Poisson pané (filets)",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Pains burger briochés",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Frites surgelées",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Yaourt grec",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Échalotes",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Cornichons",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons rouges",
+        "quantity": 0.5,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Salade (cœur de laitue)",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Étalez les frites sur une plaque et enfournez 20 à 25 minutes, en les remuant à mi-cuisson.",
+        "ingredients": [
+          "600 g de frites surgelées"
+        ],
+        "timerMinutes": 25,
+        "timerLabel": "Cuisson des frites"
+      },
+      {
+        "instruction": "Pendant ce temps, hachez finement les échalotes et les cornichons, puis mélangez-les au yaourt grec. Salez et poivrez.",
+        "ingredients": [
+          "2 échalotes",
+          "40 g de cornichons",
+          "4 c. à soupe de yaourt grec"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Émincez l'oignon rouge et lavez la salade.",
+        "ingredients": [
+          "0,5 oignon rouge",
+          "40 g de salade (cœur de laitue)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites dorer le poisson pané dans une poêle huilée, 4 minutes par face à feu moyen. Il doit être bien chaud à cœur.",
+        "ingredients": [
+          "4 filets de poisson pané"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson du poisson"
+      },
+      {
+        "instruction": "Toastez les pains 2 minutes au four, garnissez-les de sauce, de salade, de poisson et d'oignon, puis servez avec les frites. C'est prêt !",
+        "ingredients": [
+          "4 pains burger"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Pains au four"
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "brandade-de-cabillaud-gratinee",
+    "title": "Brandade de cabillaud gratinée",
+    "description": "La brandade maison, douce et crémeuse, avec un dessus doré à la chapelure. Avec du cabillaud frais, donc sans dessalage.",
+    "season": "hiver",
+    "timeMinutes": 55,
+    "tag": "Poisson & Four",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/brandade-de-cabillaud-gratinee.webp",
+    "ingredients": [
+      {
+        "name": "Dos de cabillaud / Poisson blanc",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème liquide",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Chapelure",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Persil (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Épluchez les pommes de terre, coupez-les en cubes et faites-les cuire 15 minutes à l'eau bouillante salée.",
+        "ingredients": [
+          "800 g de pommes de terre"
+        ],
+        "timerMinutes": 15,
+        "timerLabel": "Cuisson pommes de terre"
+      },
+      {
+        "instruction": "Pendant ce temps, faites cuire le cabillaud 3 minutes par face dans une poêle huilée à feu moyen, puis émiettez-le en retirant les arêtes.",
+        "ingredients": [
+          "600 g de dos de cabillaud"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson du cabillaud"
+      },
+      {
+        "instruction": "Préchauffez le four à 200°C. Hachez l'ail et le persil.",
+        "ingredients": [
+          "1 gousse d'ail",
+          "0,5 bouquet de persil (frais)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Égouttez et écrasez les pommes de terre avec la crème, l'ail et le persil. Ajoutez le cabillaud, salez et poivrez.",
+        "ingredients": [
+          "200 ml de crème liquide"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Versez dans un plat à gratin, couvrez de chapelure et enfournez 20 à 25 minutes, jusqu'à ce que le dessus soit doré. C'est prêt !",
+        "ingredients": [
+          "8 c. à soupe de chapelure"
+        ],
+        "timerMinutes": 25,
+        "timerLabel": "Gratin au four"
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "truite-amandes-haricots-verts",
+    "title": "Truite aux amandes & haricots verts",
+    "description": "La truite meunière de nos grands-mères : peau dorée, beurre citronné et amandes grillées.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Poisson & Express",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/truite-amandes-haricots-verts.webp",
+    "ingredients": [
+      {
+        "name": "Filets de truite",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Haricots verts frais",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Amandes (effilées)",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 60,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Équeutez les haricots verts et faites-les cuire 10 à 12 minutes à l'eau bouillante salée.",
+        "ingredients": [
+          "800 g de haricots verts frais"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des haricots"
+      },
+      {
+        "instruction": "Pendant ce temps, faites dorer les amandes 2 minutes dans une grande poêle sèche, puis réservez-les.",
+        "ingredients": [
+          "80 g d'amandes (effilées)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Amandes à dorer"
+      },
+      {
+        "instruction": "Dans la même poêle, faites mousser le beurre et cuisez la truite 4 minutes côté peau à feu moyen. Retournez-la et poursuivez 2 minutes.",
+        "ingredients": [
+          "4 filets de truite",
+          "60 g de beurre"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Cuisson de la truite"
+      },
+      {
+        "instruction": "Hors du feu, ajoutez le jus du citron et arrosez le poisson de ce beurre.",
+        "ingredients": [
+          "1 citron jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez avec les haricots égouttés et parsemez d'amandes. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "maquereau-laque-soja-riz",
+    "title": "Maquereau laqué au soja & riz",
+    "description": "Un maquereau fumé caramélisé à la sauce soja sucrée : du goût, des oméga-3 et très peu de travail.",
+    "season": "toute_saison",
+    "timeMinutes": 20,
+    "tag": "Poisson & Asiatique",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/maquereau-laque-soja-riz.webp",
+    "ingredients": [
+      {
+        "name": "Maquereau fumé (filets)",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce soja sucrée",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Vinaigre de cidre",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Graines de sésame",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Ciboulette",
+        "quantity": 4,
+        "unit": "brins",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Mélangez la sauce soja sucrée et le vinaigre de cidre. Enrobez-en le maquereau et laissez mariner 10 minutes.",
+        "ingredients": [
+          "4 filets de maquereau fumé",
+          "4 c. à soupe de sauce soja sucrée",
+          "2 c. à café de vinaigre de cidre"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Marinade du maquereau"
+      },
+      {
+        "instruction": "Pendant ce temps, faites cuire le riz 10 à 12 minutes à l'eau bouillante salée, puis égouttez-le.",
+        "ingredients": [
+          "280 g de riz basmati"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Faites chauffer le maquereau 3 à 4 minutes à la poêle à feu moyen, en l'arrosant de marinade jusqu'à ce qu'elle nappe.",
+        "ingredients": [],
+        "timerMinutes": 4,
+        "timerLabel": "Laquage du maquereau"
+      },
+      {
+        "instruction": "Servez sur le riz avec les graines de sésame et la ciboulette ciselée. C'est prêt !",
+        "ingredients": [
+          "2 c. à café de graines de sésame",
+          "4 brins de ciboulette"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "pho-au-boeuf-maison",
+    "title": "Phô au bœuf",
+    "description": "La grande soupe vietnamienne : bouillon aux épices, nouilles de riz et bœuf très fin cuit par le bouillon brûlant.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Asiatique",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/pho-au-boeuf-maison.webp",
+    "ingredients": [
+      {
+        "name": "Carpaccio de bœuf",
+        "quantity": 300,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Nouilles de riz",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de bœuf (cube)",
+        "quantity": 2,
+        "unit": "cubes",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gingembre frais",
+        "quantity": 20,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Anis étoilé",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Cannelle (bâtons)",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce nuoc-mâm",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Citron vert",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Coriandre (frais)",
+        "quantity": 1,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Piment rouge frais",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites griller l'anis étoilé, la cannelle et le gingembre en lamelles 1 minute dans une grande casserole sèche, à feu moyen.",
+        "ingredients": [
+          "4 anis étoilés",
+          "2 bâtons de cannelle",
+          "20 g de gingembre frais"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Épices à griller"
+      },
+      {
+        "instruction": "Versez 1,6 litre d'eau, ajoutez les cubes de bouillon et le nuoc-mâm, puis laissez infuser 15 à 20 minutes à feu doux.",
+        "ingredients": [
+          "2 cubes de bouillon de bœuf",
+          "4 c. à café de sauce nuoc-mâm"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Infusion du bouillon"
+      },
+      {
+        "instruction": "Pendant ce temps, faites cuire les nouilles de riz selon le temps du paquet, rincez-les et répartissez-les dans 4 grands bols.",
+        "ingredients": [
+          "320 g de nouilles de riz"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Émincez le piment, effeuillez la coriandre et coupez le citron vert en quartiers.",
+        "ingredients": [
+          "1 piment rouge frais",
+          "1 bouquet de coriandre (frais)",
+          "1 citron vert"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Étalez le bœuf cru sur les nouilles. Filtrez le bouillon, portez-le à forte ébullition et versez-le aussitôt dessus pour cuire la viande.",
+        "ingredients": [
+          "300 g de carpaccio de bœuf"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez la coriandre, le piment et le citron vert à table, chacun à son goût. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "poulet-katsu-curry-riz",
+    "title": "Poulet croustillant façon katsu curry & riz",
+    "description": "L'escalope panée à la japonaise, cuite au four, avec une sauce curry épaisse aux carottes et du riz.",
+    "season": "toute_saison",
+    "timeMinutes": 40,
+    "tag": "Hit Jow & Curry",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/poulet-katsu-curry-riz.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de poulet",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Chapelure",
+        "quantity": 12,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Farine de blé",
+        "quantity": 8,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Curry en poudre",
+        "quantity": 3,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Préchauffez le four à 200°C. Passez les escalopes dans la moitié de la farine, puis dans les œufs battus et enfin dans la chapelure.",
+        "ingredients": [
+          "4 escalopes de poulet",
+          "4 c. à soupe de farine",
+          "2 œufs",
+          "12 c. à soupe de chapelure"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Posez-les sur une plaque huilée, arrosez d'un filet d'huile et enfournez 18 à 20 minutes, en les retournant à mi-cuisson.",
+        "ingredients": [],
+        "timerMinutes": 20,
+        "timerLabel": "Cuisson du poulet"
+      },
+      {
+        "instruction": "Pendant ce temps, émincez les oignons et coupez les carottes en fines rondelles. Faites-les revenir 3 minutes avec le curry dans une casserole huilée.",
+        "ingredients": [
+          "400 g de carottes",
+          "2 oignons jaunes",
+          "3 c. à café de curry"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Légumes à revenir"
+      },
+      {
+        "instruction": "Ajoutez le reste de la farine, mélangez, puis versez 500 ml d'eau en remuant. Salez et laissez mijoter 15 à 20 minutes à couvert, à feu doux.",
+        "ingredients": [
+          "4 c. à soupe de farine"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Sauce curry à mijoter"
+      },
+      {
+        "instruction": "En parallèle, faites cuire le riz 10 à 12 minutes à l'eau bouillante salée, puis égouttez-le.",
+        "ingredients": [
+          "280 g de riz basmati"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Tranchez le poulet et servez-le sur le riz, nappé de sauce curry. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "gyozas-crevettes-riz-saute",
+    "title": "Gyozas aux crevettes & riz sauté aux légumes",
+    "description": "Des gyozas grillés dessous et moelleux dessus, avec un riz sauté plein de légumes.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Asiatique",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/gyozas-crevettes-riz-saute.webp",
+    "ingredients": [
+      {
+        "name": "Gyozas aux crevettes",
+        "quantity": 16,
+        "unit": "pièces",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Poêlée de légumes surgelée",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 1,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Ciboulette",
+        "quantity": 8,
+        "unit": "brins",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire le riz 10 à 12 minutes à l'eau bouillante salée. Égouttez-le et étalez-le pour qu'il sèche un peu.",
+        "ingredients": [
+          "200 g de riz basmati"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Pendant ce temps, faites revenir l'ail haché 30 secondes dans une grande poêle huilée. Ajoutez les légumes et faites-les sauter 6 à 8 minutes à feu vif.",
+        "ingredients": [
+          "1 gousse d'ail",
+          "600 g de poêlée de légumes surgelée"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Légumes à sauter"
+      },
+      {
+        "instruction": "Ajoutez le riz et la sauce soja, puis faites sauter 2 minutes.",
+        "ingredients": [
+          "2 c. à soupe de sauce soja salée"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Riz à sauter"
+      },
+      {
+        "instruction": "En parallèle, dorez les gyozas 2 minutes dans une autre poêle huilée. Versez un fond d'eau, couvrez 4 minutes, puis laissez l'eau s'évaporer.",
+        "ingredients": [
+          "16 gyozas aux crevettes"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Vapeur des gyozas"
+      },
+      {
+        "instruction": "Servez le riz sauté avec les gyozas et la ciboulette ciselée. C'est prêt !",
+        "ingredients": [
+          "8 brins de ciboulette"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "chirashi-saumon-avocat",
+    "title": "Chirashi saumon & avocat",
+    "description": "Un bol japonais de riz vinaigré, saumon cru et avocat. Le saumon doit avoir été congelé 7 jours avant d'être mangé cru.",
+    "season": "toute_saison",
+    "timeMinutes": 35,
+    "tag": "Poisson & Fraîcheur",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/chirashi-saumon-avocat.webp",
+    "ingredients": [
+      {
+        "name": "Pavés de saumon frais",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Riz à sushi",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Avocats mûrs",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vinaigre de riz",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sucre (en poudre)",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Graines de sésame",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Ciboulette fraîche",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Utilisez un saumon vendu pour être mangé cru et déjà congelé, ou congelez-le vous-même 7 jours, puis décongelez-le une nuit au réfrigérateur. Gardez-le au froid jusqu'au dernier moment.",
+        "ingredients": [
+          "4 pavés de saumon"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Rincez le riz jusqu'à ce que l'eau soit claire. Faites-le cuire 12 minutes à couvert avec 350 ml d'eau, à feu doux, puis laissez-le reposer 10 minutes hors du feu.",
+        "ingredients": [
+          "280 g de riz à sushi"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Mélangez le vinaigre de riz, le sucre et une pincée de sel. Versez sur le riz, mélangez délicatement et laissez refroidir.",
+        "ingredients": [
+          "4 c. à soupe de vinaigre de riz",
+          "4 c. à café de sucre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Retirez la peau du saumon et coupez-le en tranches fines. Tranchez les avocats et ciselez la ciboulette.",
+        "ingredients": [
+          "2 avocats",
+          "0,5 bouquet de ciboulette fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Répartissez le riz dans 4 bols, ajoutez le saumon, l'avocat, le sésame et la ciboulette. Arrosez de sauce soja. C'est prêt !",
+        "ingredients": [
+          "4 c. à café de graines de sésame",
+          "4 c. à soupe de sauce soja salée"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "frais",
+      "asiatique"
+    ]
+  },
+  {
+    "id": "biryani-de-crevettes",
+    "title": "Biryani de crevettes",
+    "description": "Le riz parfumé à l'indienne, aux raisins et aux amandes, avec des crevettes au curry et au lait de coco.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Indien",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/biryani-de-crevettes.webp",
+    "ingredients": [
+      {
+        "name": "Crevettes cuites décortiquées",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Lait de coco",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Curry en poudre",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Cardamome moulue",
+        "quantity": 0.5,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Amandes (effilées)",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Raisins secs",
+        "quantity": 20,
+        "unit": "g",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Émincez l'oignon et faites-le dorer 5 minutes dans une cocotte huilée, à feu moyen.",
+        "ingredients": [
+          "1 oignon jaune"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson de l'oignon"
+      },
+      {
+        "instruction": "Ajoutez la cardamome, la moitié du curry et le riz rincé. Remuez 1 minute, versez 500 ml d'eau, salez et couvrez. Laissez cuire 12 minutes à feu très doux.",
+        "ingredients": [
+          "0,5 c. à café de cardamome moulue",
+          "1 c. à café de curry",
+          "320 g de riz basmati"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Pendant ce temps, faites dorer les amandes 2 minutes dans une poêle sèche, puis réservez-les.",
+        "ingredients": [
+          "40 g d'amandes (effilées)"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Amandes à dorer"
+      },
+      {
+        "instruction": "Dans la même poêle, chauffez le lait de coco avec le reste du curry 3 minutes. Ajoutez les crevettes et réchauffez-les 2 minutes, sans plus.",
+        "ingredients": [
+          "200 ml de lait de coco",
+          "1 c. à café de curry",
+          "400 g de crevettes cuites"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Sauce coco à chauffer"
+      },
+      {
+        "instruction": "Égrenez le riz, mêlez-y les raisins secs, puis ajoutez les crevettes en sauce et les amandes. C'est prêt !",
+        "ingredients": [
+          "20 g de raisins secs"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "orient"
+    ]
+  },
+  {
+    "id": "kebab-maison-en-wrap",
+    "title": "Kebab maison en wrap",
+    "description": "Le kebab du coin en version légère : viande grillée, crudités et sauce blanche au yaourt, roulés dans une tortilla.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Hit Jow & Street food",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/kebab-maison-en-wrap.webp",
+    "ingredients": [
+      {
+        "name": "Viande à kebab (émincée)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Tortillas de blé",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Yaourt grec",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Salade verte (sucrine)",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates fraîches",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons rouges",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 0.5,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Persil",
+        "quantity": 4,
+        "unit": "brins",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Mélangez le yaourt grec, le jus du citron et le persil ciselé. Salez et poivrez.",
+        "ingredients": [
+          "4 c. à soupe de yaourt grec",
+          "0,5 citron jaune",
+          "4 brins de persil"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Émincez la salade et l'oignon rouge, puis coupez la tomate en fines tranches.",
+        "ingredients": [
+          "2 salades vertes (sucrines)",
+          "1 oignon rouge",
+          "1 tomate fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites griller la viande à kebab 5 à 6 minutes dans une poêle bien chaude, en remuant, jusqu'à ce qu'elle soit dorée et cuite à cœur.",
+        "ingredients": [
+          "400 g de viande à kebab"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Cuisson de la viande"
+      },
+      {
+        "instruction": "Réchauffez les tortillas 30 secondes par face, garnissez-les de sauce, de crudités et de viande, puis roulez-les bien serré. C'est prêt !",
+        "ingredients": [
+          "4 tortillas de blé"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street"
+    ]
+  },
+  {
+    "id": "spaghetti-cacio-e-pepe",
+    "title": "Spaghetti cacio e pepe",
+    "description": "La recette romaine à trois ingrédients : pâtes, pecorino et poivre, liés par l'eau de cuisson.",
+    "season": "toute_saison",
+    "timeMinutes": 15,
+    "tag": "Hit Jow & Italien",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/spaghetti-cacio-e-pepe.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (spaghetti)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Pecorino",
+        "quantity": 160,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Poivre noir en grains",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire les spaghetti à l'eau peu salée, 1 minute de moins que le temps du paquet.",
+        "ingredients": [
+          "400 g de pâtes (spaghetti)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Pendant ce temps, râpez finement le pecorino et concassez le poivre. Faites griller le poivre 1 minute dans une grande poêle sèche, à feu moyen.",
+        "ingredients": [
+          "160 g de pecorino",
+          "1 c. à café de poivre noir en grains"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Poivre à griller"
+      },
+      {
+        "instruction": "Prélevez deux louches d'eau de cuisson. Versez-en une dans la poêle, ajoutez les pâtes égouttées et mélangez 1 minute.",
+        "ingredients": [],
+        "timerMinutes": 1,
+        "timerLabel": "Pâtes à mélanger"
+      },
+      {
+        "instruction": "Hors du feu, ajoutez le pecorino petit à petit en remuant vite. Allongez avec un peu d'eau de cuisson jusqu'à obtenir une sauce crémeuse. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "salade-nicoise-aux-penne",
+    "title": "Salade niçoise aux penne",
+    "description": "Les saveurs de la niçoise avec des pâtes, pour en faire un repas complet qui se transporte très bien en gamelle.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Hit Jow & Fraîcheur",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/salade-nicoise-aux-penne.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (penne)",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Thon au naturel (boîte)",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Haricots verts frais",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 4,
+        "unit": "pièces",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Vinaigre de cidre",
+        "quantity": 4,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Moutarde",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire les œufs 9 minutes à l'eau bouillante, puis passez-les sous l'eau froide et écalez-les.",
+        "ingredients": [
+          "4 œufs"
+        ],
+        "timerMinutes": 9,
+        "timerLabel": "Cuisson des œufs"
+      },
+      {
+        "instruction": "Pendant ce temps, faites cuire les haricots verts 10 à 12 minutes dans une grande casserole d'eau bouillante salée. Ajoutez-y les pâtes en respectant leur temps de cuisson.",
+        "ingredients": [
+          "400 g de haricots verts frais",
+          "320 g de pâtes (penne)"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des haricots"
+      },
+      {
+        "instruction": "Égouttez le tout et rincez à l'eau froide pour stopper la cuisson.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Fouettez la moutarde, le vinaigre et 4 cuillères à soupe d'huile d'olive. Salez et poivrez.",
+        "ingredients": [
+          "2 c. à café de moutarde",
+          "4 c. à café de vinaigre de cidre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez les tomates cerises en deux, émiettez le thon égoutté et mélangez tout avec la vinaigrette. Ajoutez les œufs en quartiers. C'est prêt !",
+        "ingredients": [
+          "400 g de tomates cerises",
+          "200 g de thon au naturel"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "italien",
+      "frais"
+    ]
+  },
+  {
+    "id": "gaspacho-repas-crevettes-avocat",
+    "title": "Gaspacho repas aux crevettes & avocat",
+    "description": "Un gaspacho bien frais transformé en vrai repas avec crevettes, avocat et pain grillé. Idéal les soirs de canicule.",
+    "season": "toute_saison",
+    "timeMinutes": 10,
+    "tag": "Hit Jow & Frais",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/gaspacho-repas-crevettes-avocat.webp",
+    "ingredients": [
+      {
+        "name": "Gaspacho",
+        "quantity": 1000,
+        "unit": "ml",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crevettes cuites décortiquées",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Avocats mûrs",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Pain de mie",
+        "quantity": 8,
+        "unit": "tranches",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Basilic (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites griller le pain de mie, puis coupez-le en triangles ou en gros croûtons.",
+        "ingredients": [
+          "8 tranches de pain de mie"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Coupez les avocats en dés et ciselez le basilic.",
+        "ingredients": [
+          "2 avocats",
+          "0,5 bouquet de basilic (frais)"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Versez le gaspacho bien froid dans 4 bols et ajoutez les crevettes et l'avocat.",
+        "ingredients": [
+          "1000 ml de gaspacho",
+          "400 g de crevettes cuites"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Parsemez de basilic, ajoutez un filet d'huile d'olive et servez avec le pain grillé. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete"
+    ],
+    "styles": [
+      "frais"
+    ]
+  },
+  {
+    "id": "taboule-maison-boulettes-de-boeuf",
+    "title": "Taboulé maison & boulettes de bœuf",
+    "description": "Un taboulé plein d'herbes et de citron, avec des boulettes dorées. Aussi bon froid le lendemain en gamelle.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Frais",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/taboule-maison-boulettes-de-boeuf.webp",
+    "ingredients": [
+      {
+        "name": "Boulettes de bœuf",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Semoule",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Persil",
+        "quantity": 8,
+        "unit": "brins",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 8,
+        "unit": "brins",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Versez 280 ml d'eau bouillante salée sur la semoule, couvrez 5 minutes, puis égrenez-la à la fourchette et laissez-la refroidir.",
+        "ingredients": [
+          "280 g de semoule"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Repos de la semoule"
+      },
+      {
+        "instruction": "Pendant ce temps, faites dorer les boulettes 3 minutes dans une poêle huilée à feu vif. Baissez le feu, couvrez et poursuivez 10 à 12 minutes, jusqu'à ce qu'elles soient cuites à cœur.",
+        "ingredients": [
+          "400 g de boulettes de bœuf"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des boulettes"
+      },
+      {
+        "instruction": "Coupez le concombre et les tomates en petits dés. Hachez finement l'oignon, le persil et la menthe.",
+        "ingredients": [
+          "400 g de concombre",
+          "400 g de tomates",
+          "1 oignon jaune",
+          "8 brins de persil",
+          "8 brins de menthe fraîche"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Mélangez la semoule, les légumes et les herbes avec le jus du citron et 3 cuillères à soupe d'huile d'olive. Salez et poivrez.",
+        "ingredients": [
+          "1 citron jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Servez le taboulé avec les boulettes chaudes ou froides. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete"
+    ],
+    "styles": [
+      "orient",
+      "frais"
+    ]
+  },
+  {
+    "id": "boeuf-facon-loc-lac-riz",
+    "title": "Bœuf façon loc lac & riz",
+    "description": "Des dés de bœuf saisis au soja et au poivre, poivrons fondants et riz : l'esprit du loc lac cambodgien.",
+    "season": "toute_saison",
+    "timeMinutes": 30,
+    "tag": "Hit Jow & Asiatique",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/boeuf-facon-loc-lac-riz.webp",
+    "ingredients": [
+      {
+        "name": "Steaks de bœuf",
+        "quantity": 560,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Riz basmati",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Poivron rouge",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gingembre frais",
+        "quantity": 4,
+        "unit": "cm",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sucre (en poudre)",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Coriandre (frais)",
+        "quantity": 0.5,
+        "unit": "bouquet",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le bœuf en dés de 2 cm. Mélangez-le avec la sauce soja, le sucre, l'ail et le gingembre râpés, et beaucoup de poivre.",
+        "ingredients": [
+          "560 g de steaks de bœuf",
+          "4 c. à soupe de sauce soja salée",
+          "2 c. à café de sucre",
+          "2 gousses d'ail",
+          "4 cm de gingembre frais"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites cuire le riz 10 à 12 minutes à l'eau bouillante salée, puis égouttez-le.",
+        "ingredients": [
+          "280 g de riz basmati"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Pendant ce temps, faites revenir l'oignon et les poivrons en lanières 5 minutes dans une grande poêle huilée. Ajoutez les tomates cerises et un fond d'eau, couvrez 5 minutes, puis réservez.",
+        "ingredients": [
+          "1 oignon jaune",
+          "2 poivrons rouges",
+          "320 g de tomates cerises"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des poivrons"
+      },
+      {
+        "instruction": "Dans la poêle très chaude, saisissez le bœuf 3 minutes à feu vif en remuant. Remettez les légumes pour les réchauffer.",
+        "ingredients": [],
+        "timerMinutes": 3,
+        "timerLabel": "Cuisson du bœuf"
+      },
+      {
+        "instruction": "Servez sur le riz avec la coriandre ciselée. C'est prêt !",
+        "ingredients": [
+          "0,5 bouquet de coriandre (frais)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
   }
 ];
 

@@ -217,6 +217,8 @@
     const b = book && book[item.id];
     if (!b) return null;
     const unit = item.baseUnit || item.unit;
+    // quantité en partie dans une autre unité (16 pièces alors que la liste est en grammes) : on laisse l'estimation, sinon 0 €
+    if (Object.keys(item.amounts || {}).some((u) => u !== unit && item.amounts[u] > 0)) return null;
     const q = Number(item.quantity) || 0;
     const r2 = (v) => Math.round(v * 100) / 100;
     if ((unit === 'g' || unit === 'ml') && b.kg) return r2((q / 1000) * b.kg);

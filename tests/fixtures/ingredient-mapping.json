@@ -14,14 +14,19 @@
   "rayon": "fruits-legumes",
   "unit": "gousse"
  },
+ "Aligot": {
+  "name": "Aligot",
+  "rayon": "cremerie",
+  "unit": "g"
+ },
  "Allumettes de jambon": {
   "name": "Jambon blanc supérieur",
   "rayon": "boucherie",
   "unit": "tranche"
  },
  "Amandes (effilées)": {
-  "name": "Noisettes ou amandes décortiquées",
-  "rayon": "fruits-legumes",
+  "name": "Amandes effilées",
+  "rayon": "epicerie",
   "unit": "g"
  },
  "Ananas au sirop": {
@@ -48,6 +53,11 @@
   "name": "Persil plat frais",
   "rayon": "fruits-legumes",
   "unit": "botte"
+ },
+ "Anis étoilé": {
+  "name": "Anis étoilé",
+  "rayon": "epicerie",
+  "unit": "piece"
  },
  "Artichauts marinés": {
   "name": "Artichauts marinés",
@@ -144,6 +154,11 @@
   "rayon": "cremerie",
   "unit": "g"
  },
+ "Bière blonde": {
+  "name": "Bière blonde",
+  "rayon": "epicerie",
+  "unit": "ml"
+ },
  "Blancs de poireaux": {
   "name": "Blancs de poireaux",
   "rayon": "fruits-legumes",
@@ -204,6 +219,11 @@
   "rayon": "epicerie",
   "unit": "ml"
  },
+ "Boudins noirs": {
+  "name": "Boudins noirs",
+  "rayon": "boucherie",
+  "unit": "piece"
+ },
  "Bouillon (légumes ou volaille)": {
   "name": "Bouillon (volaille ou légumes)",
   "rayon": "epicerie",
@@ -224,6 +244,11 @@
   "rayon": "epicerie",
   "unit": "ml"
  },
+ "Bouillon de bœuf (cube)": {
+  "name": "Bouillon de bœuf (cube)",
+  "rayon": "epicerie",
+  "unit": "cube"
+ },
  "Bouillon de légumes (cube)": {
   "name": "Bouillon (volaille ou légumes)",
   "rayon": "epicerie",
@@ -238,6 +263,11 @@
   "name": "Bouillon (volaille ou légumes)",
   "rayon": "epicerie",
   "unit": "ml"
+ },
+ "Boulettes de bœuf": {
+  "name": "Boulettes de bœuf",
+  "rayon": "boucherie",
+  "unit": "g"
  },
  "Boulettes végétales": {
   "name": "Boulettes végétales",
@@ -324,6 +354,11 @@
   "rayon": "cremerie",
   "unit": "piece"
  },
+ "Cannelle (bâtons)": {
+  "name": "Cannelle (bâtons)",
+  "rayon": "epicerie",
+  "unit": "piece"
+ },
  "Cannelle en poudre": {
   "name": "Cannelle en poudre",
   "rayon": "epicerie",
@@ -333,6 +368,11 @@
   "name": "Câpres",
   "rayon": "epicerie",
   "unit": "c. à soupe"
+ },
+ "Cardamome moulue": {
+  "name": "Cardamome moulue",
+  "rayon": "epicerie",
+  "unit": "c. à café"
  },
  "Carotte (frais)": {
   "name": "Carottes fraîches",
@@ -348,6 +388,11 @@
   "name": "Carottes fraîches",
   "rayon": "fruits-legumes",
   "unit": "piece"
+ },
+ "Carpaccio de bœuf": {
+  "name": "Carpaccio de bœuf",
+  "rayon": "boucherie",
+  "unit": "g"
  },
  "Cébette": {
   "name": "Oignons nouveaux (cébettes)",
@@ -569,6 +614,11 @@
   "rayon": "epicerie",
   "unit": "c. à soupe"
  },
+ "Coques fraîches": {
+  "name": "Coques fraîches",
+  "rayon": "poissonnerie",
+  "unit": "g"
+ },
  "Coquillettes d'Alsace": {
   "name": "Pâtes de blé (penne, fusilli ou coquillettes)",
   "rayon": "epicerie",
@@ -591,6 +641,11 @@
  },
  "Corn flakes": {
   "name": "Corn flakes",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Cornichons": {
+  "name": "Cornichons",
   "rayon": "epicerie",
   "unit": "g"
  },
@@ -934,6 +989,11 @@
   "rayon": "boucherie",
   "unit": "g"
  },
+ "Filets de truite": {
+  "name": "Filets de truite",
+  "rayon": "poissonnerie",
+  "unit": "piece"
+ },
  "Fleurettes de brocoli frais": {
   "name": "Brocoli frais",
   "rayon": "fruits-legumes",
@@ -1024,6 +1084,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Gaspacho": {
+  "name": "Gaspacho",
+  "rayon": "fruits-legumes",
+  "unit": "ml"
+ },
  "Gésiers de volaille": {
   "name": "Gésiers de volaille",
   "rayon": "boucherie",
@@ -1101,6 +1166,11 @@
  },
  "Grenade": {
   "name": "Grenade",
+  "rayon": "epicerie",
+  "unit": "piece"
+ },
+ "Gyozas aux crevettes": {
+  "name": "Gyozas aux crevettes",
   "rayon": "epicerie",
   "unit": "piece"
  },
@@ -1249,6 +1319,11 @@
   "rayon": "epicerie",
   "unit": "piece"
  },
+ "Laguiole": {
+  "name": "Laguiole",
+  "rayon": "cremerie",
+  "unit": "g"
+ },
  "Lait": {
   "name": "Lait (demi-écrémé ou entier)",
   "rayon": "cremerie",
@@ -1343,6 +1418,11 @@
   "name": "Farine de blé ou fécule",
   "rayon": "epicerie",
   "unit": "g"
+ },
+ "Maquereau fumé (filets)": {
+  "name": "Maquereau fumé (filets)",
+  "rayon": "poissonnerie",
+  "unit": "piece"
  },
  "Marrons (cuits en conserve)": {
   "name": "Marrons cuits",
@@ -1689,6 +1769,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Os à moelle": {
+  "name": "Os à moelle",
+  "rayon": "boucherie",
+  "unit": "g"
+ },
  "Pain au levain ou galettes": {
   "name": "Pain de campagne (ou pain de mie)",
   "rayon": "epicerie",
@@ -1954,6 +2039,11 @@
   "rayon": "poissonnerie",
   "unit": "pave"
  },
+ "Pecorino": {
+  "name": "Pecorino",
+  "rayon": "cremerie",
+  "unit": "g"
+ },
  "Persil": {
   "name": "Persil plat frais",
   "rayon": "fruits-legumes",
@@ -2054,6 +2144,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Piment rouge frais": {
+  "name": "Piment rouge frais",
+  "rayon": "fruits-legumes",
+  "unit": "piece"
+ },
  "Plaques de lasagne": {
   "name": "Plaques de lasagne aux œufs",
   "rayon": "epicerie",
@@ -2066,6 +2161,11 @@
  },
  "Plaques de lasagnes": {
   "name": "Plaques de lasagne aux œufs",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Poêlée de légumes surgelée": {
+  "name": "Poêlée de légumes surgelée",
   "rayon": "epicerie",
   "unit": "g"
  },
@@ -2088,6 +2188,16 @@
   "name": "Pois gourmands",
   "rayon": "fruits-legumes",
   "unit": "g"
+ },
+ "Poisson pané (filets)": {
+  "name": "Poisson pané (filets)",
+  "rayon": "epicerie",
+  "unit": "piece"
+ },
+ "Poivre noir en grains": {
+  "name": "Poivre noir en grains",
+  "rayon": "epicerie",
+  "unit": "c. à café"
  },
  "Poivron (assortiment)": {
   "name": "Poivrons (rouges ou tricolores)",
@@ -2128,6 +2238,11 @@
   "name": "Polenta",
   "rayon": "epicerie",
   "unit": "g"
+ },
+ "Pommes (fruit)": {
+  "name": "Pommes (fruit)",
+  "rayon": "fruits-legumes",
+  "unit": "piece"
  },
  "Pommes de terre": {
   "name": "Pommes de terre fraîches",
@@ -2264,6 +2379,11 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Raisins secs": {
+  "name": "Raisins secs",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
  "Ratatouille cuisinée": {
   "name": "Ratatouille cuisinée",
   "rayon": "epicerie",
@@ -2321,6 +2441,11 @@
  },
  "Riz à risotto (Arborio ou Carnaroli)": {
   "name": "Riz à risotto (Arborio ou Carnaroli)",
+  "rayon": "epicerie",
+  "unit": "g"
+ },
+ "Riz à sushi": {
+  "name": "Riz à sushi",
   "rayon": "epicerie",
   "unit": "g"
  },
@@ -2454,6 +2579,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Sauce nuoc-mâm": {
+  "name": "Sauce nuoc-mâm",
+  "rayon": "epicerie",
+  "unit": "c. à café"
+ },
  "Sauce pesto": {
   "name": "Pesto alla genovese (pot)",
   "rayon": "epicerie",
@@ -2489,6 +2619,11 @@
   "rayon": "epicerie",
   "unit": "c. à soupe"
  },
+ "Sauce tartare": {
+  "name": "Sauce tartare",
+  "rayon": "epicerie",
+  "unit": "c. à soupe"
+ },
  "Sauce teriyaki": {
   "name": "Sauce teriyaki",
   "rayon": "epicerie",
@@ -2515,6 +2650,11 @@
   "unit": "piece"
  },
  "Saucisses de Montbéliard": {
+  "name": "Saucisses de Toulouse ou fumées",
+  "rayon": "boucherie",
+  "unit": "piece"
+ },
+ "Saucisses de Toulouse": {
   "name": "Saucisses de Toulouse ou fumées",
   "rayon": "boucherie",
   "unit": "piece"
@@ -2694,6 +2834,11 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Tome fraîche": {
+  "name": "Tome fraîche",
+  "rayon": "cremerie",
+  "unit": "g"
+ },
  "Tomme": {
   "name": "Tomme",
   "rayon": "cremerie",
@@ -2744,6 +2889,11 @@
   "rayon": "epicerie",
   "unit": "g"
  },
+ "Viande à kebab (émincée)": {
+  "name": "Viande à kebab (émincée)",
+  "rayon": "boucherie",
+  "unit": "g"
+ },
  "Viande hachée pur bœuf 5% MG": {
   "name": "Bœuf haché frais (pur bœuf)",
   "rayon": "boucherie",
@@ -2771,6 +2921,11 @@
  },
  "Vinaigre de cidre": {
   "name": "Vinaigre de cidre (ou vin)",
+  "rayon": "epicerie",
+  "unit": "c. à soupe"
+ },
+ "Vinaigre de riz": {
+  "name": "Vinaigre de riz",
   "rayon": "epicerie",
   "unit": "c. à soupe"
  },

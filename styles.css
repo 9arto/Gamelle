@@ -485,8 +485,9 @@ img[loading="lazy"]:not(.img-loaded), #detail-recipe-image:not(.img-loaded) {
   background: linear-gradient(100deg, #e2e8f0 30%, #f1f5f9 50%, #e2e8f0 70%) 0 0 / 200% 100%;
   animation: skeleton 1.4s linear infinite;
 }
-html:where(.dark) img[loading="lazy"]:not(.img-loaded) { background: linear-gradient(100deg, #2c2c2e 30%, #3a3a3c 50%, #2c2c2e 70%) 0 0 / 200% 100%; }
-@media (prefers-reduced-motion: reduce) { img[loading="lazy"]:not(.img-loaded) { animation: none; } }
+#detail-recipe-image:not(.img-loaded) { object-position: -999px 0; } /* cache l'ancienne photo tant que la nouvelle charge */
+html:where(.dark) img[loading="lazy"]:not(.img-loaded), html:where(.dark) #detail-recipe-image:not(.img-loaded) { background: linear-gradient(100deg, #2c2c2e 30%, #3a3a3c 50%, #2c2c2e 70%) 0 0 / 200% 100%; }
+@media (prefers-reduced-motion: reduce) { img[loading="lazy"]:not(.img-loaded), #detail-recipe-image:not(.img-loaded) { animation: none; } }
 
 /* ---- Bandeaux d'état (mise à jour, hors connexion, synchro) ---- */
 .app-banner { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .55rem 1rem; font-size: 13px; font-weight: 600; }
@@ -618,11 +619,24 @@ html:where(.dark) .app-banner.activity { background:#064e3b; color:#a7f3d0; bord
 .timer-alarm-ok:focus, .timer-alarm-plus:focus { outline: none; }
 .timer-alarm-ok:focus-visible, .timer-alarm-plus:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
-/* Fiche recette : en-tête photo sur fond blanc (clair) / noir (sombre), dégradé bas pour le titre (v78) */
-.detail-head { background-color: #fff; }
-html:where(.dark) .detail-head { background-color: #000; }
-.detail-head-shade { background: linear-gradient(to top, rgba(2,6,23,.85), rgba(2,6,23,.25) 45%, transparent 70%); }
-.head-btn { background: rgba(15,23,42,.5); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+/* Fiche recette : en-tête centré (v96), photo entre favori et fermer, titre entier puis une ligne d'infos */
+.detail-head { padding: 16px 16px 2px; text-align: center; }
+#detail-recipe-image { display: block; width: 128px; height: 128px; margin: 0 auto; object-fit: cover; border-radius: 24px; }
+#detail-recipe-title { margin-top: 8px; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0f172a; text-wrap: balance; overflow-wrap: anywhere; }
+html:where(.dark) #detail-recipe-title { color: #f8fafc; }
+.detail-info { margin-top: 4px; font-size: 13px; line-height: 18px; font-weight: 500; color: #64748b; }
+.detail-info > span { display: inline-block; } /* si ça ne tient pas sur une ligne : le type de plat, puis « saison · petit budget » ensemble */
+.detail-info.sur-2-lignes > span { display: block; }
+.detail-info.sur-2-lignes > #detail-recipe-tag::after { content: none; }
+#detail-recipe-tag:not(:empty)::after { content: '\00a0·'; color: #64748b; font-weight: 500; }
+#detail-recipe-budget::before { content: '\00a0·\00a0'; color: #64748b; font-weight: 500; }
+#detail-recipe-tag { color: #047857; font-weight: 600; }
+#detail-recipe-budget { color: #b45309; font-weight: 600; }
+html:where(.dark) .detail-info, html:where(.dark) #detail-recipe-tag::after, html:where(.dark) #detail-recipe-budget::before { color: #a1a1a6; }
+html:where(.dark) #detail-recipe-tag { color: #6ee7b7; }
+html:where(.dark) #detail-recipe-budget { color: #fbbf24; }
+.head-btn { background: #eef2f7; color: #334155; }
+html:where(.dark) .head-btn { background: #2c2c2e; color: #f1f5f9; }
 
 /* Mode cuisine : en-tête avec la photo du plat (fond blanc/noir ; repli sombre sans photo) */
 .cook-head {
@@ -766,8 +780,6 @@ button.underline, .spice-chip, .seg-btn, .btn-change-meal, .btn-lock-meal, .btn-
 /* Icônes seules : rond de 40 px partout (parts du bandeau, parts de la fiche, pack), symbole en 15 px */
 header button:is(.w-7,.w-8), [id$="-modal"] button.w-6.h-6 { width: 40px !important; height: 40px !important; border-radius: 50% !important; }
 main button:is(.w-8,.w-7,.w-10,.w-6), [id$="-modal"] button:is(.w-8,.w-7,.w-10,.w-6), header button:is(.w-7,.w-8) { font-size: 15px !important; }
-/* Fiche recette : favori et fermer séparés de 8 px */
-#btn-detail-fav { right: 64px !important; }
 /* Liens texte : 14 px */
 button.underline { font-size: 14px !important; }
 /* Pastille du compteur d'articles (barre du bas) : 11 px lisibles */
@@ -797,11 +809,9 @@ html:not(.dark) .text-emerald-600 { color: #047857; }
 .app-toast button { position: relative; }
 .app-toast button::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max(100%, 44px); height: 44px; }
 [id$="-modal"] select { min-height: 44px; }
-#detail-recipe-budget { background: #b45309 !important; }
 .cook-tag { text-shadow: 0 1px 3px rgba(0,0,0,.55); }
 .cook-tag { color: #d1fae5; }
-.head-btn, .cook-head > .cook-close { background: rgba(15,23,42,.72); }
-#detail-recipe-tag { background: #047857 !important; }
+.cook-head > .cook-close { background: rgba(15,23,42,.72); }
 #custom-type, #custom-season { height: 44px; min-height: 44px; -webkit-appearance: none; appearance: none; }
 .cook-prev.text-xs { font-size: 13px; }
 

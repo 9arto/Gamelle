@@ -2401,7 +2401,7 @@ function openRecipeDetail(recipeId) {
   const detailImg = document.getElementById('detail-recipe-image');
   detailImg.onerror = () => imgFallback(detailImg);
   const detailSrc = safeImg(recipe.image);
-  if (detailImg.getAttribute('src') !== detailSrc) detailImg.src = detailSrc;
+  if (detailImg.getAttribute('src') !== detailSrc) { detailImg.classList.remove('img-loaded'); detailImg.src = detailSrc; } // v96 : ne jamais montrer la photo du plat précédent pendant le chargement
   document.getElementById('detail-recipe-title').textContent = recipe.title;
   document.getElementById('detail-recipe-tag').textContent = recipe.tag;
   document.getElementById('detail-recipe-time').textContent = `${recipe.timeMinutes} min`;
@@ -2409,7 +2409,7 @@ function openRecipeDetail(recipeId) {
   {
     const seasons = GL.recipeSeasons(recipe);
     document.getElementById('detail-recipe-season').textContent = seasons.length >= 4 ? 'Toute saison'
-      : GL.SEASONS.filter(x => seasons.includes(x.id)).map(x => `${x.emoji} ${x.label}`).join(' · ');
+      : GL.SEASONS.filter(x => seasons.includes(x.id)).map(x => x.label).join(', ');
   }
   renderNotesRow();
   renderNutritionCard(recipe);
@@ -2478,6 +2478,12 @@ function openRecipeDetail(recipeId) {
   }
 
   modal.classList.remove('hidden');
+
+  // Infos sur 2 lignes : pas de « · » qui traîne en fin de première ligne
+  const info = modal.querySelector('.detail-info');
+  info.classList.remove('sur-2-lignes');
+  const fin = info.querySelector('.detail-info-fin');
+  info.classList.toggle('sur-2-lignes', fin.offsetTop > info.firstElementChild.offsetTop + 4);
 }
 
 // ==========================================
