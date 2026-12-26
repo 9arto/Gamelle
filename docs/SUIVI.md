@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v88 (fusionnée le 10/12/2026, PR #25) · **Branche de travail** : à jour avec main · Tests : `npm test` (123, dont 22 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v94 (PR #31) · **Branche de travail** : v95 + v96 prêtes en local, pas encore en ligne · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -26,6 +26,8 @@
 - 17/12/2026 : **v90** — textes importants plus grands : courses (choix A) et rayons, fiche recette, mode cuisine, choix d'un repas, fenêtres de confirmation (planches validées : `../maquettes/courses-taille-*.png`, `tailles-autres-ecrans.png`). En ligne (PR #27). Reste : vérifier sur iPhone.
 - 17/12/2026 : **v91** — barre d'onglets réduite en descendant, icônes seules (`../maquettes/barre-reduite-v91.png`). En ligne (PR #28). Reste : vérifier la fluidité et le flou sur iPhone. Tests e2e coupés de la vraie base Firebase (fausse base par défaut).
 - 18/12/2026 : **v94** — bulle de l'onglet centrée en hauteur dans la barre (défaut de la v93). En ligne (PR #31).
+- 26/12/2026 : **v95** — lot 5 : 21 plats classiques Jow (464 au total). **PAS en ligne**, attend « fusionne ». Sauvegardes : `sauvegardes/*-2026-12-26-avant-v95*`.
+- 26/12/2026 : **v96** (PAS en ligne) — haut de la fiche recette centré : cœur à gauche, photo au milieu, croix à droite, titre entier, ligne d'infos sans pastilles ; l'ancienne photo ne reste plus affichée pendant le chargement. À vérifier sur l'iPhone : haut de fiche en clair et en sombre, glisser vers le bas pour fermer. Prix de référence corrigés (18 articles sans vrai prix, laitue, crème, Saint-Jacques presque gratuites).
 - 18/12/2026 : **v93** — barre façon Instagram (icônes seules, 52 px puis 48 px / 75 % en descendant). En ligne (PR #30).
 - 18/12/2026 : **v92** — barre d'onglets complète plus petite (56 px, option A). En ligne (PR #29).
 

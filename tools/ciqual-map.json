@@ -1295,5 +1295,188 @@
   "code": "4022",
   "ciqual": "Flocons de pomme de terre, nature, déshydratés",
   "note": "sachet ≈ 125 g (poids dans nutrition.js PORTION_G)"
+ },
+ "Os à moelle": {
+  "manuel": [
+   120,
+   1,
+   0,
+   13,
+   0,
+   0,
+   0.1
+  ],
+  "note": "au poids de l'os entier : environ 15 % de moelle"
+ },
+ "Aligot": {
+  "code": "4041",
+  "ciqual": "Aligot (purée de pomme de terre à la tomme fraîche), préemballé"
+ },
+ "Laguiole": {
+  "code": "12722",
+  "ciqual": "Cantal entre-deux",
+  "note": "pas de fiche Laguiole : Cantal, fromage très proche"
+ },
+ "Tome fraîche": {
+  "manuel": [
+   320,
+   20,
+   1,
+   26,
+   0,
+   0.5,
+   0.5
+  ],
+  "note": "caillé pressé non salé, moyenne étiquettes"
+ },
+ "Boudins noirs": {
+  "code": "8704",
+  "ciqual": "Boudin noir, grillé/poêlé"
+ },
+ "Pommes (fruit)": {
+  "code": "13620",
+  "ciqual": "Pomme Golden, chair et peau, crue"
+ },
+ "Bière blonde": {
+  "code": "5001",
+  "ciqual": "Bière \"coeur de marché\" (4-5° alcool)"
+ },
+ "Sauce tartare": {
+  "code": "11051",
+  "ciqual": "Sauce tartare, préemballée"
+ },
+ "Poisson pané (filets)": {
+  "code": "26030",
+  "ciqual": "Poisson pané, frit"
+ },
+ "Cornichons": {
+  "code": "11004",
+  "ciqual": "Cornichon, au vinaigre"
+ },
+ "Filets de truite": {
+  "code": "27009",
+  "ciqual": "Truite arc en ciel, élevage, crue"
+ },
+ "Coques fraîches": {
+  "code": "10034",
+  "ciqual": "Coque, cuite"
+ },
+ "Maquereau fumé (filets)": {
+  "code": "26087",
+  "ciqual": "Maquereau, fumé"
+ },
+ "Bouillon de bœuf (cube)": {
+  "manuel": [
+   230,
+   10,
+   20,
+   12,
+   0,
+   5,
+   50
+  ],
+  "note": "cube de 10 g"
+ },
+ "Anis étoilé": {
+  "manuel": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "infusé puis retiré"
+ },
+ "Cannelle (bâtons)": {
+  "manuel": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "note": "infusée puis retirée"
+ },
+ "Sauce nuoc-mâm": {
+  "code": "11194",
+  "ciqual": "Sauce nuoc mâm ou sauce au poisson, préemballée"
+ },
+ "Piment rouge frais": {
+  "code": "20151",
+  "ciqual": "Piment, cru"
+ },
+ "Gyozas aux crevettes": {
+  "code": "25110",
+  "ciqual": "Ravioli chinois à la vapeur à la crevette, cuit"
+ },
+ "Poêlée de légumes surgelée": {
+  "manuel": [
+   45,
+   2,
+   6,
+   1,
+   3,
+   3,
+   0.1
+  ],
+  "note": "moyenne étiquettes"
+ },
+ "Riz à sushi": {
+  "code": "9100",
+  "ciqual": "Riz blanc, cru"
+ },
+ "Vinaigre de riz": {
+  "code": "11018",
+  "ciqual": "Vinaigre"
+ },
+ "Raisins secs": {
+  "code": "13046",
+  "ciqual": "Raisin sec"
+ },
+ "Cardamome moulue": {
+  "code": "11075",
+  "ciqual": "Cardamome, poudre",
+  "cs": 7
+ },
+ "Viande à kebab (émincée)": {
+  "manuel": [
+   190,
+   18,
+   3,
+   12,
+   0,
+   1,
+   1.5
+  ],
+  "note": "moyenne étiquettes"
+ },
+ "Pecorino": {
+  "code": "12122",
+  "ciqual": "Pecorino (fromage de brebis)"
+ },
+ "Gaspacho": {
+  "code": "25967",
+  "ciqual": "Soupe froide type gaspacho ou gazpacho, préemballée"
+ },
+ "Boulettes de bœuf": {
+  "code": "25163",
+  "ciqual": "Boulettes au boeuf, cuites"
+ },
+ "Carpaccio de bœuf": {
+  "code": "6206",
+  "ciqual": "Boeuf, rumsteck cru"
+ },
+ "Poivre noir en grains": {
+  "code": "11015",
+  "ciqual": "Poivre noir, poudre",
+  "cs": 7
+ },
+ "Amandes effilées": {
+  "code": 15041,
+  "ciqual": "Amande, émondée, sans sel ajouté"
  }
 }

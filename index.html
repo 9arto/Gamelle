@@ -453,24 +453,20 @@
   <div id="recipe-detail-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
     <div class="bg-white w-full max-w-lg h-[92vh] sm:h-auto sm:max-h-[85vh] rounded-t-3xl sm:rounded-3xl flex flex-col shadow-2xl overflow-hidden animate-slide-up">
       
-      <!-- En-tête avec image -->
-      <div class="detail-head relative h-44 w-full flex-shrink-0">
-        <img id="detail-recipe-image" src="" alt="" data-fallback="icon-512.png" class="w-full h-full object-cover">
-        <div class="detail-head-shade absolute inset-0"></div>
-        <button id="btn-detail-fav" aria-label="Mettre en favori" class="head-btn absolute top-4 right-14 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95 transition-transform" title="Favori">
+      <!-- En-tête centré (v96) : favori à gauche, photo au milieu, fermer à droite, puis titre et infos centrés -->
+      <div class="detail-head relative w-full flex-shrink-0">
+        <img id="detail-recipe-image" src="" alt="" data-fallback="icon-512.png">
+        <h2 id="detail-recipe-title">Titre de la recette</h2>
+        <p class="detail-info">
+          <span id="detail-recipe-tag">Tag</span>
+          <span class="detail-info-fin"><span id="detail-recipe-season">Automne</span><span id="detail-recipe-budget" class="hidden">Petit budget</span></span>
+        </p>
+        <button id="btn-detail-fav" aria-label="Mettre en favori" class="head-btn absolute top-4 left-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm active:scale-95 transition-transform" title="Favori">
           <span id="detail-fav-icon" class="flex items-center justify-center"></span>
         </button>
-        <button id="btn-close-detail" class="head-btn absolute top-4 right-4 w-8 h-8 rounded-full text-white flex items-center justify-center font-bold text-sm backdrop-blur-sm active:scale-95">
+        <button id="btn-close-detail" class="head-btn absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm active:scale-95">
           ✕
         </button>
-        <div class="absolute bottom-3 left-4 right-4 text-white">
-          <div class="flex items-center gap-1.5 mb-1 flex-wrap">
-            <span id="detail-recipe-tag" class="text-[10px] font-bold uppercase tracking-wider bg-emerald-600/90 text-white px-2 py-0.5 rounded-full">Tag</span>
-            <span id="detail-recipe-budget" class="text-[10px] font-bold uppercase tracking-wider bg-amber-500/90 text-white px-2 py-0.5 rounded-full hidden">💰 Petit budget</span>
-            <span id="detail-recipe-season" class="text-[10px] font-bold uppercase tracking-wider bg-white/20 backdrop-blur-sm text-white px-2 py-0.5 rounded-full">Automne</span>
-          </div>
-          <h2 id="detail-recipe-title" class="text-base font-bold leading-tight drop-shadow-sm">Titre de la recette</h2>
-        </div>
       </div>
 
       <!-- Corps défilant : Ingrédients par rayon & Étapes -->

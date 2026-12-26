@@ -328,7 +328,9 @@ test('catalogue : plus de produits en double sous deux noms différents', () => 
     'huile|huile olive vierge extra', 'huile|huile sesame', 'sauce soja sale|sauce soja sucre',
     'citron jaune|citron vert', 'citron|citron confit', 'fromage frai tartiner|fromage frai',
     'piment|piment espelette', 'curry|pate poudre curry doux', 'tomate|tomate concassee couli', 'tomate|tomate sechee',
-    'gingembre|gingembre moulu', 'beurre|beurre cacahuete', 'lait|lait coco'
+    'gingembre|gingembre moulu', 'beurre|beurre cacahuete', 'lait|lait coco',
+    // Lot 5 : cube de bœuf (phở), piment frais, pomme (fruit), bâtons à infuser = vrais produits distincts
+    'bouillon|bouillon b uf', 'piment|piment rouge', 'pomme|pomme terre', 'cannelle|cannelle en poudre'
   ]);
   const simp = names.map((n) => [n, simplify(n)]);
   const suspicious = [];

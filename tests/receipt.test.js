@@ -78,6 +78,7 @@ test('prix réels : carnet de prix, prix appris et totaux par rayon', () => {
   assert.equal(R.learnedPrice({ id: 'courgettes', baseUnit: 'piece', quantity: 3 }, book), 6.3, 'pièces');
   assert.equal(R.learnedPrice({ id: 'inconnu', baseUnit: 'g', quantity: 100 }, book), null);
   assert.equal(R.learnedPrice({ id: 'courgettes', baseUnit: 'g', quantity: 100 }, book), null, 'prix à la pièce, quantité en g : on ne devine pas');
+  assert.equal(R.learnedPrice({ id: 'filet de poulet', baseUnit: 'g', quantity: 0, amounts: { piece: 4 } }, book), null, 'compté à la pièce : pas 0 €');
   assert.deepEqual(plain(R.rayonTotals([{ rayon: 'boucherie', price: 12.4 }, { rayon: 'boucherie', price: 3 }, { price: 2 }])), { boucherie: 15.4, autres: 2 });
 });
 

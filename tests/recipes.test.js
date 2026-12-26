@@ -126,7 +126,11 @@ const LOT3_IDS = [
 ];
 // Lot 4 (06/12/2026) : 51 recettes Jow populaires, répartition équilibrée (15 volaille, 15 viande, 15 végé, 6 poisson)
 const LOT4_IDS = ["tagliatelle-cremeuses-au-saumon-citron","saumon-puree-de-brocolis","rice-power-bowl","bouillon-de-ravioles-legumes","comfort-bowl","pizza-parma","tortellini-petits-pois-lardons","smashed-taco-feta-tomates-cerises","poelee-de-pommes-de-terre-courgettes-gesiers","poulet-aux-olives-puree-express-a-la-feta","paupiettes-de-dinde-pommes-de-terre-legumes","rosti-saumon-fume","farfalle-fondue-de-poireaux","gnocchi-au-pesto-rouge-chevre-pignons","pizza-margherita","omelette-jambon-comte","semoule-kefta-sauce-yaourt","quiche-aux-courgettes-saucisse-comte","bouillon-coco-poulet","poulet-pane-au-parmesan","pates-au-poulet-pesto","brandade-de-thon","quiche-au-comte-poireaux","risotto-de-coquillettes-poireaux-fromage-frais","chakchouka-feta-pois-chiches","galette-forestiere","gratin-de-penne-petit-pois-lard","piadina-facon-tarte","escalope-a-la-normande-express","crousti-fajitas","pates-cremeuses-au-poulet-artichauts-epinards","saumon-bbq-haricots-patates-douces-rotis","gnocchi-gratines-au-gorgonzola","galette-champignons-oeuf-miroir","riz-a-la-parisienne","galette-seguin","quiche-bacon-tomate-mozza","nouilles-de-riz-porc-saute","poulet-semoule-ratatouille","poulet-roti-miel-moutarde-pommes-de-terre-hasselback","poulet-croustillant-sauce-au-miel-epicee","tarte-fine-courgettes-thon","omelette-aux-champignons","veloute-de-courgettes-au-kiri","pizza-maison-chevre-miel","risotto-courgette-prosciutto","burger-tomme-tomates-sechees","tortellini-cremeux-a-l-italienne","bowl-poulet-teriyaki-semoule-courgette","pita-poulet-grille-tzatziki-frites","poulet-puree-de-carottes-tzatziki"];
-const NEW_JOW_IDS = [...LOT1_IDS, ...LOT2_IDS, ...LOT3_IDS, ...LOT4_IDS];
+// Lot 5 (26/12/2026) : 21 plats classiques qui manquaient (France, Asie, Italie, street food)
+const LOT5_IDS = ["pot-au-feu-legumes", "aligot-saucisse-de-toulouse", "truffade-aubrac-jambon-cru", "boudin-noir-pommes-puree", "coques-curry-coco-frites", "fish-and-chips-sauce-tartare", "burger-poisson-pane-frites", "brandade-de-cabillaud-gratinee", "truite-amandes-haricots-verts", "maquereau-laque-soja-riz", "pho-au-boeuf-maison", "poulet-katsu-curry-riz", "gyozas-crevettes-riz-saute", "chirashi-saumon-avocat", "biryani-de-crevettes", "kebab-maison-en-wrap", "spaghetti-cacio-e-pepe", "salade-nicoise-aux-penne", "gaspacho-repas-crevettes-avocat", "taboule-maison-boulettes-de-boeuf", "boeuf-facon-loc-lac-riz"];
+const NEW_JOW_IDS = [...LOT1_IDS, ...LOT2_IDS, ...LOT3_IDS, ...LOT4_IDS, ...LOT5_IDS];
+// Vrais longs mijotés, assumés (la cuisson se surveille à peine)
+const LONG_OK = { 'pot-au-feu-legumes': 160 };
 const byId = Object.fromEntries(RECIPES.map((r) => [r.id, r]));
 const imageId = (r) => (String(r.image).split('/').pop() || '').replace(/\.[a-z]+$/i, '');
 
@@ -207,7 +211,7 @@ test('nouvelles recettes : types reconnus par « Générer un menu », durées e
   for (const id of NEW_JOW_IDS) {
     const r = byId[id];
     assert.ok(TYPES_AUTO_MENU.includes(r.type), `${id} : type « ${r.type} » ignoré par le menu automatique`);
-    assert.ok(r.timeMinutes >= 5 && r.timeMinutes <= 75, `${id} : durée ${r.timeMinutes}`);
+    assert.ok(r.timeMinutes >= 5 && r.timeMinutes <= (LONG_OK[id] || 75), `${id} : durée ${r.timeMinutes}`);
     assert.equal(r.image, `img/recettes/${id}.webp`, `${id} : photo`);
     const grams = r.ingredients.filter((i) => i.unit === 'g').reduce((s, i) => s + i.quantity, 0);
     assert.ok(grams <= 4500, `${id} : ${grams} g d'ingrédients, trop pour 4 portions`);
