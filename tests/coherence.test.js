@@ -12,7 +12,7 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
 const n = (s) => String(s).toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const src = fs.readFileSync(path.join(__dirname, 'recipes.test.js'), 'utf8');
 const ids = (name) => new Function('return ' + src.match(new RegExp(`const ${name} = (\\[[\\s\\S]*?\\]);`))[1])();
-const NEW_IDS = [...ids('LOT1_IDS'), ...ids('LOT2_IDS'), ...ids('LOT3_IDS'), ...ids('LOT5_IDS')];
+const NEW_IDS = [...ids('LOT1_IDS'), ...ids('LOT2_IDS'), ...ids('LOT3_IDS'), ...ids('LOT5_IDS'), ...ids('LOT6_IDS')];
 
 const TITLE_RULES = [
   [/poulet|volaille/, /poulet|escalopes? de (poulet|dinde)|cuisses de poulet|pilons|aiguillettes de poulet|cordons bleus|poulet pane/],

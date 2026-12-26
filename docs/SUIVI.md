@@ -1,6 +1,6 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v96 (PR #32) · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v97 · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
 
 ## Fait
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
@@ -28,6 +28,7 @@
 - 18/12/2026 : **v94** — bulle de l'onglet centrée en hauteur dans la barre (défaut de la v93). En ligne (PR #31).
 - 26/12/2026 : **v95** — lot 5 : 21 plats classiques Jow (464 au total). En ligne (PR #32). Sauvegardes : `sauvegardes/*-2026-12-26-avant-v95*`.
 - 26/12/2026 : **v96** (en ligne, PR #32) — haut de la fiche recette centré : cœur à gauche, photo au milieu, croix à droite, titre entier, ligne d'infos sans pastilles ; l'ancienne photo ne reste plus affichée pendant le chargement. À vérifier sur l'iPhone : haut de fiche en clair et en sombre, glisser vers le bas pour fermer. Prix de référence corrigés (18 articles sans vrai prix, laitue, crème, Saint-Jacques presque gratuites).
+- 26/12/2026 : **v97** (en ligne) — lot 6 : 10 classiques absents de Jow (474 au total), recettes rédigées pour l'appli, photos libres détourées. À vérifier sur l'iPhone : rendu des photos ; prix et nutrition estimés ; recettes non cuisinées. Sauvegardes : `sauvegardes/*-2026-12-26-avant-v97*`.
 - 18/12/2026 : **v93** — barre façon Instagram (icônes seules, 52 px puis 48 px / 75 % en descendant). En ligne (PR #30).
 - 18/12/2026 : **v92** — barre d'onglets complète plus petite (56 px, option A). En ligne (PR #29).
 

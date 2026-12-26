@@ -406,6 +406,9 @@
     'Piment (doux)': { u: 0.2 }, 'Sauce barbecue': { u: 0.15 }, 'Harissa (pâte)': { u: 0.3 }, 'Garam masala': { u: 0.3 }, 'Fond de veau': { u: 0.3 }, "Sauce d'huitre": { u: 0.3 },
     'Mayonnaise': { u: 0.12 }, 'Wasabi': { u: 0.6 }, 'Sauce deluxe': { u: 0.2 }, 'Cannelle en poudre': { u: 0.2 }, 'Ketchup': { u: 0.08 }, 'Vodka': { u: 0.5 },
     'Épices à couscous (ras el hanout)': { u: 0.3 },
+    // Lot 6 (hors Jow)
+    'Choucroute cuite (nature)': { kg: 5 }, 'Moules fraîches': { kg: 5.5 }, 'Bière brune': { kg: 4 }, "Pain d'épices": { u: 0.2 },
+    'Gochujang (pâte de piment coréenne)': { u: 0.4 }, 'Céleri branche': { u: 0.25 }, 'Épices cajun': { u: 0.9 }, 'Sauge fraîche': { u: 0.4 },
     // Lot 5
     'Amandes effilées': { kg: 16 },
     'Os à moelle': { kg: 6 },

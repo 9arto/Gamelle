@@ -51497,6 +51497,1379 @@ window.DEFAULT_RECIPES = [
     "styles": [
       "asiatique"
     ]
+  },
+  {
+    "id": "choucroute-garnie",
+    "title": "Choucroute garnie, saucisses & pommes de terre",
+    "description": "Du chou fondant au vin blanc, des saucisses bien dorées et des pommes de terre au beurre persillé. Avec du chou déjà cuit, le grand plat alsacien tient dans la soirée.",
+    "season": "hiver",
+    "timeMinutes": 50,
+    "tag": "Tradition & Terroir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/choucroute-garnie.webp",
+    "ingredients": [
+      {
+        "name": "Choucroute cuite (nature)",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Saucisses fumées",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Lardons fumés pur porc",
+        "quantity": 150,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pommes de terre fraîches",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vin blanc sec de cuisine",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouquet garni",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 30,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Chapelure",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Persil plat frais",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Rincez la choucroute à l'eau froide si elle est très acide, puis pressez-la bien. Émincez l'oignon.",
+        "ingredients": [
+          "1 kg de choucroute cuite",
+          "1 oignon jaune"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une grande cocotte, faites dorer les lardons et l'oignon 5 minutes à feu moyen.",
+        "ingredients": [
+          "150 g de lardons fumés"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Lardons et oignon"
+      },
+      {
+        "instruction": "Ajoutez la choucroute, le vin blanc et le bouquet garni. Poivrez, mélangez, couvrez et laissez mijoter 30 minutes à feu doux. Ajoutez un peu d'eau si le fond accroche.",
+        "ingredients": [
+          "200 ml de vin blanc",
+          "1 bouquet garni"
+        ],
+        "timerMinutes": 30,
+        "timerLabel": "Choucroute au vin blanc"
+      },
+      {
+        "instruction": "Pendant ce temps, épluchez les pommes de terre, coupez-les en gros morceaux et faites-les cuire 20 minutes à l'eau salée.",
+        "ingredients": [
+          "800 g de pommes de terre"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre"
+      },
+      {
+        "instruction": "Piquez les saucisses et faites-les dorer 12 minutes à la poêle, à feu moyen, en les retournant. Elles doivent être bien chaudes à cœur.",
+        "ingredients": [
+          "4 saucisses fumées"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson des saucisses"
+      },
+      {
+        "instruction": "Égouttez les pommes de terre. Dans la casserole vide, faites blondir la chapelure dans le beurre 2 minutes, puis enrobez-en les pommes de terre avec le persil ciselé.",
+        "ingredients": [
+          "30 g de beurre",
+          "2 c. à soupe de chapelure",
+          "0,5 botte de persil"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Chapelure au beurre"
+      },
+      {
+        "instruction": "Retirez le bouquet garni, goûtez avant de saler et servez la choucroute avec les saucisses et les pommes de terre. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "rouleaux-chou-farci-tomate",
+    "title": "Rouleaux de chou farcis au bœuf, sauce tomate",
+    "description": "Des feuilles de chou roulées autour d'une farce au bœuf et au riz, cuites au four dans la sauce tomate. Tout le goût du chou farci, en plus facile à servir.",
+    "season": "hiver",
+    "timeMinutes": 85,
+    "tag": "Tradition & Four",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/rouleaux-chou-farci-tomate.webp",
+    "ingredients": [
+      {
+        "name": "Chou frisé",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bœuf haché frais (pur bœuf)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Riz blanc (basmati ou jasmin)",
+        "quantity": 150,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Tomates concassées",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Concentré de tomate",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Paprika doux (ou fumé)",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Persil plat frais",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Détachez 8 grandes feuilles de chou et plongez-les 5 minutes dans l'eau bouillante salée. Égouttez-les, séchez-les et amincissez la grosse côte au couteau. Hachez finement le reste du chou.",
+        "ingredients": [
+          "800 g de chou frisé"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Feuilles de chou"
+      },
+      {
+        "instruction": "Faites cuire le riz 8 minutes à l'eau bouillante salée : il finira de cuire au four. Égouttez-le.",
+        "ingredients": [
+          "150 g de riz"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Préchauffez le four à 180 °C. Faites revenir l'oignon et l'ail hachés dans l'huile 5 minutes. Réservez-en la moitié pour la farce.",
+        "ingredients": [
+          "1 oignon jaune",
+          "2 gousses d'ail",
+          "2 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Oignon et ail"
+      },
+      {
+        "instruction": "Dans la poêle, ajoutez le chou haché, les tomates concassées, le concentré de tomate et un petit verre d'eau. Salez, poivrez et laissez cuire 8 minutes.",
+        "ingredients": [
+          "600 g de tomates concassées",
+          "2 c. à soupe de concentré de tomate"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Sauce tomate"
+      },
+      {
+        "instruction": "Mélangez le bœuf haché, le riz, l'oignon réservé, le paprika et la moitié du persil. Salez et poivrez.",
+        "ingredients": [
+          "400 g de bœuf haché",
+          "1 c. à café de paprika",
+          "0,5 botte de persil"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Répartissez la farce sur les feuilles, rabattez les côtés et roulez bien serré. Versez la sauce dans un plat et posez les rouleaux dessus, pliure en dessous.",
+        "ingredients": [],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Nappez d'un peu de sauce, couvrez le plat et enfournez 45 minutes. La farce doit être cuite à cœur.",
+        "ingredients": [],
+        "timerMinutes": 45,
+        "timerLabel": "Rouleaux au four"
+      },
+      {
+        "instruction": "Parsemez du reste de persil et servez bien chaud. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "saltimbocca-veau-spaghettis",
+    "title": "Saltimbocca de veau à la sauge & spaghettis",
+    "description": "De fines escalopes de veau, une feuille de sauge et du jambon cru saisi à la poêle, avec un jus court au vin blanc. Un classique romain prêt en moins d'une demi-heure.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Plats du Soir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/saltimbocca-veau-spaghettis.webp",
+    "ingredients": [
+      {
+        "name": "Escalopes de veau",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Jambon cru (prosciutto)",
+        "quantity": 4,
+        "unit": "tranche",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Pâtes (spaghetti)",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauge fraîche",
+        "quantity": 2,
+        "unit": "brin",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vin blanc sec de cuisine",
+        "quantity": 100,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Portez une grande casserole d'eau salée à ébullition. Aplatissez les escalopes entre deux feuilles de papier cuisson et poivrez-les. Ne les salez pas : le jambon s'en charge.",
+        "ingredients": [
+          "4 escalopes de veau"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Posez 1 ou 2 feuilles de sauge et une tranche de jambon cru sur chaque escalope. Fixez le tout avec une pique en bois.",
+        "ingredients": [
+          "2 brins de sauge",
+          "4 tranches de jambon cru"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Faites cuire les spaghettis selon le temps du paquet, environ 10 minutes. Gardez un petit verre d'eau de cuisson.",
+        "ingredients": [
+          "320 g de pâtes (spaghetti)"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Cuisson des spaghettis"
+      },
+      {
+        "instruction": "Pendant ce temps, chauffez l'huile et la moitié du beurre dans une grande poêle. Saisissez les escalopes côté jambon 3 minutes, puis 2 minutes de l'autre côté. Réservez-les au chaud.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive",
+          "40 g de beurre"
+        ],
+        "timerMinutes": 5,
+        "timerLabel": "Cuisson des escalopes"
+      },
+      {
+        "instruction": "Versez le vin blanc dans la poêle chaude, grattez les sucs et laissez réduire 2 minutes. Hors du feu, ajoutez le reste du beurre en fouettant.",
+        "ingredients": [
+          "100 ml de vin blanc"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Jus au vin blanc"
+      },
+      {
+        "instruction": "Mélangez les spaghettis avec un peu de jus et d'eau de cuisson. Retirez les piques, servez les escalopes à côté et nappez-les du reste de jus. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "italien"
+    ]
+  },
+  {
+    "id": "boeuf-stroganoff-champignons",
+    "title": "Bœuf Stroganoff aux champignons & tagliatelles",
+    "description": "Des lamelles de bœuf saisies très vite, des champignons et une sauce à la crème relevée de moutarde et de paprika. Riche, doux et prêt en 35 minutes.",
+    "season": "automne",
+    "timeMinutes": 35,
+    "tag": "Plats du Soir",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/boeuf-stroganoff-champignons.webp",
+    "ingredients": [
+      {
+        "name": "Bavette ou rumsteck de bœuf",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Champignons de Paris frais",
+        "quantity": 250,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Pâtes (tagliatelles)",
+        "quantity": 320,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 200,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Moutarde à l'ancienne ou Dijon",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Paprika doux (ou fumé)",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de bœuf (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 20,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le bœuf en fines lamelles, en travers des fibres. Émincez l'oignon et les champignons. Diluez le cube de bouillon dans 15 cl d'eau chaude.",
+        "ingredients": [
+          "600 g de rumsteck de bœuf",
+          "1 oignon jaune",
+          "250 g de champignons",
+          "1 cube de bouillon de bœuf"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Chauffez l'huile dans une grande poêle à feu vif. Saisissez le bœuf 2 minutes en deux fois, pour qu'il dore sans bouillir. Salez, poivrez et réservez.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Bœuf à feu vif"
+      },
+      {
+        "instruction": "Dans la même poêle, faites fondre le beurre et dorer l'oignon et les champignons 8 minutes.",
+        "ingredients": [
+          "20 g de beurre"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Champignons et oignon"
+      },
+      {
+        "instruction": "Pendant ce temps, faites cuire les tagliatelles à l'eau bouillante salée selon le temps du paquet, environ 8 minutes.",
+        "ingredients": [
+          "320 g de pâtes (tagliatelles)"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des tagliatelles"
+      },
+      {
+        "instruction": "Baissez le feu, ajoutez le paprika et mélangez, puis versez le bouillon et laissez réduire 4 minutes.",
+        "ingredients": [
+          "2 c. à café de paprika"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Bouillon à réduire"
+      },
+      {
+        "instruction": "Incorporez la crème et la moutarde, laissez épaissir 2 minutes sans faire bouillir, puis remettez le bœuf juste pour le réchauffer.",
+        "ingredients": [
+          "200 ml de crème fraîche",
+          "1 c. à soupe de moutarde"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Sauce à la crème"
+      },
+      {
+        "instruction": "Servez aussitôt sur les tagliatelles égouttées. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "quotidien"
+    ]
+  },
+  {
+    "id": "mac-and-cheese-cheddar",
+    "title": "Mac & cheese au cheddar",
+    "description": "Des macaronis enrobés d'une sauce au cheddar lisse et bien dorée, avec une pointe de moutarde. Le plat doudou américain, sans passage au four.",
+    "season": "toute_saison",
+    "timeMinutes": 25,
+    "tag": "Pâtes Gourmandes",
+    "type": "vege",
+    "isBudget": true,
+    "basePortions": 4,
+    "image": "img/recettes/mac-and-cheese-cheddar.webp",
+    "ingredients": [
+      {
+        "name": "Pâtes (macaroni)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Cheddar râpé",
+        "quantity": 250,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Lait demi-écrémé",
+        "quantity": 600,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Farine de blé",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Moutarde",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Noix de muscade râpée",
+        "quantity": 1,
+        "unit": "pincée",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Faites cuire les macaronis à l'eau bouillante salée, 1 minute de moins que le temps du paquet. Gardez un verre d'eau de cuisson, puis égouttez.",
+        "ingredients": [
+          "400 g de pâtes (macaroni)"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des macaronis"
+      },
+      {
+        "instruction": "Pendant ce temps, faites fondre le beurre dans une grande casserole à feu moyen. Ajoutez la farine et remuez 1 minute.",
+        "ingredients": [
+          "40 g de beurre",
+          "40 g de farine"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Beurre et farine"
+      },
+      {
+        "instruction": "Versez le lait petit à petit en fouettant, puis laissez épaissir 6 minutes en remuant. La sauce doit napper la cuillère.",
+        "ingredients": [
+          "600 ml de lait"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Sauce au lait"
+      },
+      {
+        "instruction": "Hors du feu, ajoutez le cheddar en trois fois, la moutarde et la muscade. Fouettez jusqu'à ce que la sauce soit lisse, puis poivrez et goûtez avant de saler.",
+        "ingredients": [
+          "250 g de cheddar râpé",
+          "1 c. à café de moutarde",
+          "1 pincée de muscade"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Ajoutez les macaronis et mélangez. Détendez avec un peu d'eau de cuisson si la sauce est trop épaisse et servez tout de suite. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street",
+      "quotidien"
+    ]
+  },
+  {
+    "id": "bibimbap-boeuf-legumes",
+    "title": "Bibimbap au bœuf, légumes & œuf au plat",
+    "description": "Un grand bol coréen : riz chaud, bœuf au soja, légumes sautés séparément, œuf coulant et sauce pimentée. On mélange tout au moment de manger.",
+    "season": "toute_saison",
+    "timeMinutes": 45,
+    "tag": "Asiatique & Wok",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/bibimbap-boeuf-legumes.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf haché frais (pur bœuf)",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Riz blanc (basmati ou jasmin)",
+        "quantity": 300,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 4,
+        "unit": "œuf",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Pousses d'épinards frais",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Champignons de Paris frais",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Carottes fraîches",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Courgettes fraîches",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Salade (cœur de laitue)",
+        "quantity": 4,
+        "unit": "poignée",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gochujang (pâte de piment coréenne)",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sauce soja salée",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile de sésame",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Sucre (en poudre)",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Graines de sésame",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Rincez le riz et faites-le cuire à couvert 12 minutes, selon les indications du paquet. Laissez-le reposer hors du feu.",
+        "ingredients": [
+          "300 g de riz"
+        ],
+        "timerMinutes": 12,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Taillez les carottes et la courgette en bâtonnets, émincez les champignons et la laitue, hachez l'ail.",
+        "ingredients": [
+          "2 carottes",
+          "1 courgette",
+          "200 g de champignons",
+          "4 poignées de salade (cœur de laitue)",
+          "2 gousses d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Mélangez le gochujang, 1 c. à soupe de sauce soja, la moitié du sucre et 2 c. à soupe d'eau : la sauce est prête.",
+        "ingredients": [
+          "2 c. à soupe de gochujang",
+          "4 c. à soupe de sauce soja",
+          "2 c. à café de sucre"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Chauffez la moitié de l'huile de sésame dans une poêle. Faites sauter les légumes l'un après l'autre, sans les mélanger, 10 minutes en tout : carottes, courgette, champignons, puis épinards. Salez légèrement.",
+        "ingredients": [
+          "2 c. à soupe d'huile de sésame",
+          "200 g de pousses d'épinards"
+        ],
+        "timerMinutes": 10,
+        "timerLabel": "Légumes sautés"
+      },
+      {
+        "instruction": "Dans la même poêle, faites cuire le bœuf et l'ail 6 minutes à feu vif avec le reste d'huile. Ajoutez le reste de sauce soja et de sucre, et laissez caraméliser.",
+        "ingredients": [
+          "400 g de bœuf haché"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Bœuf au soja"
+      },
+      {
+        "instruction": "Faites cuire les œufs au plat 3 minutes, en gardant le jaune coulant.",
+        "ingredients": [
+          "4 œufs"
+        ],
+        "timerMinutes": 3,
+        "timerLabel": "Œufs au plat"
+      },
+      {
+        "instruction": "Répartissez le riz dans les bols, disposez le bœuf, les légumes et la laitue en quartiers, puis l'œuf au centre. Ajoutez la sauce et les graines de sésame, puis mélangez à table. C'est prêt !",
+        "ingredients": [
+          "1 c. à soupe de graines de sésame"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "asiatique"
+    ]
+  },
+  {
+    "id": "carbonade-flamande-puree",
+    "title": "Carbonade flamande & purée maison",
+    "description": "Du bœuf qui fond dans une sauce à la bière brune et au pain d'épices, avec une purée maison pour saucer. Long, mais la cocotte travaille toute seule.",
+    "season": "hiver",
+    "timeMinutes": 155,
+    "tag": "Classique Français & Mijoté",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/carbonade-flamande-puree.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf à mijoter (paleron ou gîte)",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Bière brune",
+        "quantity": 500,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Pain d'épices",
+        "quantity": 3,
+        "unit": "tranche",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Moutarde à l'ancienne ou Dijon",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Carottes fraîches",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Champignons de Paris frais",
+        "quantity": 200,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Sucre (en poudre)",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouquet garni",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Pommes de terre fraîches",
+        "quantity": 1000,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Lait demi-écrémé",
+        "quantity": 150,
+        "unit": "ml",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 80,
+        "unit": "g",
+        "rayon": "cremerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le bœuf en gros cubes et séchez-les. Émincez les oignons, coupez les carottes en rondelles et les champignons en morceaux.",
+        "ingredients": [
+          "800 g de bœuf à mijoter",
+          "3 oignons jaunes",
+          "3 carottes",
+          "200 g de champignons"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une cocotte, faites dorer la viande 8 minutes dans 30 g de beurre, en plusieurs fois, puis réservez-la.",
+        "ingredients": [
+          "80 g de beurre"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Viande à dorer"
+      },
+      {
+        "instruction": "Faites fondre les oignons 8 minutes dans la cocotte. Ajoutez le sucre et laissez-les blondir en remuant.",
+        "ingredients": [
+          "2 c. à café de sucre"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Oignons fondants"
+      },
+      {
+        "instruction": "Remettez la viande avec les carottes, les champignons, la bière et le bouquet garni. Salez, poivrez et complétez d'eau à hauteur. Tartinez le pain d'épices de moutarde et posez-le dessus, moutarde vers le bas.",
+        "ingredients": [
+          "500 ml de bière brune",
+          "3 tranches de pain d'épices",
+          "2 c. à soupe de moutarde",
+          "1 bouquet garni"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Couvrez et laissez mijoter 120 minutes à feu très doux. Remuez de temps en temps : le pain d'épices fond et épaissit la sauce.",
+        "ingredients": [],
+        "timerMinutes": 120,
+        "timerLabel": "Mijotage du bœuf"
+      },
+      {
+        "instruction": "Quand la viande est presque tendre, épluchez les pommes de terre et coupez-les en morceaux. Faites-les cuire 20 minutes à l'eau salée.",
+        "ingredients": [
+          "1 kg de pommes de terre"
+        ],
+        "timerMinutes": 20,
+        "timerLabel": "Pommes de terre"
+      },
+      {
+        "instruction": "Égouttez-les et écrasez-les avec le lait chaud et le reste du beurre. Salez et poivrez.",
+        "ingredients": [
+          "150 ml de lait"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "La viande doit se défaire à la fourchette ; sinon, prolongez un peu. Retirez le bouquet garni et servez avec la purée. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "goulash-hongrois-pommes-de-terre",
+    "title": "Goulash hongrois au bœuf & pommes de terre",
+    "description": "Une soupe-ragoût rouge et parfumée : bœuf fondant, beaucoup de paprika doux, pommes de terre et carottes. Encore meilleur réchauffé le lendemain.",
+    "season": "hiver",
+    "timeMinutes": 145,
+    "tag": "Classique Français & Mijoté",
+    "type": "viande",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/goulash-hongrois-pommes-de-terre.webp",
+    "ingredients": [
+      {
+        "name": "Bœuf à mijoter (paleron ou gîte)",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 3,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Paprika doux (ou fumé)",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Cumin en poudre",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Tomates concassées",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de bœuf (cube)",
+        "quantity": 2,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Pommes de terre fraîches",
+        "quantity": 600,
+        "unit": "g",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Carottes fraîches",
+        "quantity": 3,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le bœuf en cubes de 3 cm et séchez-les. Émincez les oignons et hachez l'ail.",
+        "ingredients": [
+          "800 g de bœuf à mijoter",
+          "3 oignons jaunes",
+          "3 gousses d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Chauffez l'huile dans une cocotte, faites dorer la viande 8 minutes en plusieurs fois, puis réservez-la.",
+        "ingredients": [
+          "2 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 8,
+        "timerLabel": "Viande à dorer"
+      },
+      {
+        "instruction": "Faites fondre les oignons 10 minutes à feu moyen, puis ajoutez l'ail.",
+        "ingredients": [],
+        "timerMinutes": 10,
+        "timerLabel": "Oignons fondants"
+      },
+      {
+        "instruction": "Retirez la cocotte du feu et ajoutez le paprika et le cumin en remuant : sur le feu, le paprika brûle et devient amer.",
+        "ingredients": [
+          "3 c. à soupe de paprika doux",
+          "1 c. à café de cumin"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Remettez la viande, ajoutez les tomates, les cubes de bouillon et 1 litre d'eau. Couvrez et laissez mijoter 80 minutes à feu doux.",
+        "ingredients": [
+          "400 g de tomates concassées",
+          "2 cubes de bouillon de bœuf"
+        ],
+        "timerMinutes": 80,
+        "timerLabel": "Mijotage du bœuf"
+      },
+      {
+        "instruction": "Ajoutez les pommes de terre en morceaux et les carottes en bâtonnets. Poursuivez la cuisson 30 minutes, jusqu'à ce que tout soit tendre.",
+        "ingredients": [
+          "600 g de pommes de terre",
+          "3 carottes"
+        ],
+        "timerMinutes": 30,
+        "timerLabel": "Cuisson des légumes"
+      },
+      {
+        "instruction": "Goûtez, salez et poivrez. Ajoutez un peu d'eau pour une soupe plus légère, ou laissez réduire à découvert pour un ragoût. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "terroir"
+    ]
+  },
+  {
+    "id": "jambalaya-poulet-chorizo",
+    "title": "Jambalaya au poulet & chorizo",
+    "description": "Le riz épicé de Louisiane, cuit dans une seule cocotte avec du poulet, du chorizo, des poivrons et de la tomate. Généreux et sans vaisselle.",
+    "season": "toute_saison",
+    "timeMinutes": 50,
+    "tag": "Plats du Soir",
+    "type": "volaille",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/jambalaya-poulet-chorizo.webp",
+    "ingredients": [
+      {
+        "name": "Filets de poulet frais",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Chorizo",
+        "quantity": 150,
+        "unit": "g",
+        "rayon": "boucherie"
+      },
+      {
+        "name": "Riz blanc (basmati ou jasmin)",
+        "quantity": 300,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Poivrons (rouges ou tricolores)",
+        "quantity": 2,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Céleri branche",
+        "quantity": 2,
+        "unit": "branche",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Oignons jaunes",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Tomates concassées",
+        "quantity": 400,
+        "unit": "g",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de volaille (cube)",
+        "quantity": 1,
+        "unit": "cube",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Épices cajun",
+        "quantity": 2,
+        "unit": "c. à café",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Oignons nouveaux (cébettes)",
+        "quantity": 0.5,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Coupez le poulet en morceaux et enrobez-le de la moitié des épices cajun. Coupez le chorizo en rondelles, les poivrons, le céleri et l'oignon en dés. Hachez l'ail.",
+        "ingredients": [
+          "400 g de filets de poulet",
+          "2 c. à café d'épices cajun",
+          "150 g de chorizo",
+          "2 poivrons",
+          "2 branches de céleri",
+          "1 oignon jaune",
+          "2 gousses d'ail"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une grande cocotte, faites dorer le poulet et le chorizo dans l'huile 6 minutes, puis réservez-les.",
+        "ingredients": [
+          "1 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": 6,
+        "timerLabel": "Poulet et chorizo"
+      },
+      {
+        "instruction": "Dans la même cocotte, faites revenir l'oignon, le céleri et les poivrons 8 minutes. Ajoutez l'ail et le reste des épices.",
+        "ingredients": [],
+        "timerMinutes": 8,
+        "timerLabel": "Légumes à revenir"
+      },
+      {
+        "instruction": "Versez le riz et mélangez 1 minute. Ajoutez les tomates, le cube de bouillon et 50 cl d'eau chaude, puis remettez la viande.",
+        "ingredients": [
+          "300 g de riz",
+          "400 g de tomates concassées",
+          "1 cube de bouillon de volaille"
+        ],
+        "timerMinutes": 1,
+        "timerLabel": "Riz à nacrer"
+      },
+      {
+        "instruction": "Couvrez et laissez cuire 18 minutes à feu doux, sans trop remuer. Ajoutez un peu d'eau si le riz est encore ferme.",
+        "ingredients": [],
+        "timerMinutes": 18,
+        "timerLabel": "Cuisson du riz"
+      },
+      {
+        "instruction": "Laissez reposer 5 minutes hors du feu, à couvert. Vérifiez que le poulet est bien cuit à cœur.",
+        "ingredients": [],
+        "timerMinutes": 5,
+        "timerLabel": "Repos à couvert"
+      },
+      {
+        "instruction": "Égrainez à la fourchette, parsemez de cébettes émincées et servez. C'est prêt !",
+        "ingredients": [
+          "0,5 botte d'oignons nouveaux (cébettes)"
+        ],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "styles": [
+      "street",
+      "quotidien"
+    ]
+  },
+  {
+    "id": "moules-marinieres-pain-grille",
+    "title": "Moules marinières & pain grillé",
+    "description": "Des moules ouvertes en quelques minutes dans le vin blanc, les échalotes et le persil, avec du pain grillé à l'ail pour finir le jus.",
+    "season": "automne",
+    "timeMinutes": 30,
+    "tag": "Classique Bistrot",
+    "type": "poisson",
+    "isBudget": false,
+    "basePortions": 4,
+    "image": "img/recettes/moules-marinieres-pain-grille.webp",
+    "ingredients": [
+      {
+        "name": "Moules fraîches",
+        "quantity": 2,
+        "unit": "kg",
+        "rayon": "poissonnerie"
+      },
+      {
+        "name": "Échalotes",
+        "quantity": 4,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousse",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vin blanc sec de cuisine",
+        "quantity": 250,
+        "unit": "ml",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 40,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Persil plat frais",
+        "quantity": 1,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Pain de campagne (ou galettes)",
+        "quantity": 8,
+        "unit": "tranches",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Huile d'olive vierge extra",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Rincez les moules à l'eau froide, grattez-les et retirez les filaments. Jetez celles qui sont cassées ou qui restent ouvertes quand on les tapote.",
+        "ingredients": [
+          "2 kg de moules"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Émincez les échalotes et ciselez le persil. Dans une très grande cocotte, faites fondre les échalotes dans le beurre 4 minutes, sans les colorer.",
+        "ingredients": [
+          "4 échalotes",
+          "1 botte de persil",
+          "40 g de beurre"
+        ],
+        "timerMinutes": 4,
+        "timerLabel": "Échalotes au beurre"
+      },
+      {
+        "instruction": "Pendant ce temps, faites griller le pain, frottez-le avec l'ail et arrosez-le d'huile d'olive.",
+        "ingredients": [
+          "8 tranches de pain de campagne",
+          "2 gousses d'ail",
+          "2 c. à soupe d'huile d'olive"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Versez le vin blanc, poivrez et portez à vive ébullition 2 minutes. Ne salez pas : les moules le font déjà.",
+        "ingredients": [
+          "250 ml de vin blanc"
+        ],
+        "timerMinutes": 2,
+        "timerLabel": "Vin blanc à bouillir"
+      },
+      {
+        "instruction": "Ajoutez les moules, couvrez et laissez cuire 6 à 8 minutes à feu vif, en secouant la cocotte deux ou trois fois. Arrêtez dès qu'elles sont toutes ouvertes.",
+        "ingredients": [],
+        "timerMinutes": 8,
+        "timerLabel": "Cuisson des moules"
+      },
+      {
+        "instruction": "Jetez les moules restées fermées, ajoutez le persil et servez aussitôt avec le jus et le pain grillé. C'est prêt !",
+        "ingredients": [],
+        "timerMinutes": null
+      }
+    ],
+    "seasons": [
+      "ete",
+      "automne"
+    ],
+    "styles": [
+      "terroir"
+    ]
   }
 ];
 

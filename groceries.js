@@ -63,6 +63,9 @@ function unitToGrams(unit) {
 // Poids moyen d'une unité « comptable » pour chaque ingrédient harmonisé (en g, ou ml pour les liquides)
 // → permet d'additionner « 2 pièces de patate douce » et « 600 g de patate douce ».
 const UNIT_WEIGHTS = {
+  "Pain d'épices": { tranche: 25, piece: 25 },
+  "Céleri branche": { branche: 50, piece: 500 },
+  "Sauge fraîche": { botte: 20, bouquet: 20, brin: 2, branche: 2 },
   "Boudins noirs": { piece: 125 },
   "Pommes (fruit)": { piece: 150 },
   "Poisson pané (filets)": { piece: 100 },
@@ -272,6 +275,15 @@ const SPECIAL_PRODUCTS = [
   [/\bpuree\b.*\bflocons?\b|\bflocons?\s+de\s+pommes?\s+de\s+terre\b/, "Purée de pommes de terre en flocons", "sachet", "epicerie"],
   [/\bthon\b/, "Thon au naturel (boîte)", "g", "epicerie"],
   [/\bepices?\b.*\bcouscous\b|\bras\s+el\s+hanout\b/, "Épices à couscous (ras el hanout)", "c. à café", "epicerie"],
+  // Lot 6 (hors Jow, 26/12/2026) : avant le lot 5, sinon « bière brune » devient blonde
+  [/\bchoucroute\b/, "Choucroute cuite (nature)", "g", "epicerie"],
+  [/^moules\b/, "Moules fraîches", "g", "poissonnerie"],
+  [/\bbieres?\s+brunes?\b/, "Bière brune", "ml", "epicerie"],
+  [/\bpain\s+d'?\s*epices?\b/, "Pain d'épices", "tranche", "epicerie"],
+  [/\bgochujang\b/, "Gochujang (pâte de piment coréenne)", "c. à soupe", "epicerie"],
+  [/\bceleri\s+branche\b/, "Céleri branche", "branche", "fruits-legumes"],
+  [/\bcajun\b/, "Épices cajun", "c. à café", "epicerie"],
+  [/^sauge\b/, "Sauge fraîche", "brin", "fruits-legumes"],
   // Lot 5 (plats classiques, 26/12/2026)
   [/\bamandes?\s*\(?\s*effilees?\b/, "Amandes effilées", "g", "epicerie"],
   [/\bos\s+a\s+moelle\b/, "Os à moelle", "g", "boucherie"],

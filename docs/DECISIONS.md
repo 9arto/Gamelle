@@ -7,9 +7,10 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Aucune clé d'API visible, aucun compte ni installation** pour l'utilisateur : simplicité, gratuité — 25/11/2026.
 - **Classement « gamelle » supprimé** (étiquette et filtre) : jugé inutile — 26/11/2026 au plus tard.
 - **Notifications ntfy et sons/vibrations de l'app supprimés**, remplacés par un bandeau dans l'app (« Chloé a ajouté Lait… ») : ntfy demandait d'installer une appli — 27/11/2026 (v69-v70).
-- **Recettes Jow en priorité ; toutes les photos = Jow** : qualité et homogénéité — 27/11/2026 (v71).
+- **Recettes Jow en priorité ; photos = Jow, sauf le lot 6 (voir plus bas)** : qualité et homogénéité — 27/11/2026 (v71).
 - **Catalogue sans poisson ni fruits de mer pour les lots 2 et 3** : goûts du foyer — 25/11/2026.
 - **Lot 5 (v95) : plats classiques manquants, uniquement chez Jow** (recette et photo) ; un plat absent de Jow n'est pas ajouté, ou remplacé par l'équivalent Jow le plus proche sous son vrai nom. Demandé par Jérémy (« les photos sont cleans »). Poisson accepté dans ce lot (liste validée) ; pot-au-feu accepté malgré 153 min — 26/12/2026.
+- **Lot 6 (v97) : 10 classiques absents de Jow, recettes rédigées pour l'appli et photos libres détourées** (fait évoluer la règle du lot 5, valable pour ce lot-là). Raison : Jérémy veut ces plats, « que ça se fonde au maximum », et a demandé de les faire nous-mêmes avec des photos équivalentes. Vrais temps de cuisson gardés, même au-delà de 60 min. Écartés faute de photo assez proche : cassoulet, coq au vin, navarin, potée, dorade, calamars, yassa, colombo, cannelloni — 26/12/2026.
 - **Mode courses en magasin retiré** — 25/11/2026 (v53).
 - **Fin de minuteur = option A (plein écran orange + sonnerie toutes les 2 s, 3 min max, « C'est noté » / « + 1 min »)**, préférée au bandeau orange : en cuisine on ne regarde pas l'écran — 02/12/2026 (v74).
 
