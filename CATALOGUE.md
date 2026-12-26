@@ -2,36 +2,36 @@
 
 > Fichier **généré** par `npm run docs` (ne pas modifier à la main). Voir `APPLICATION.md` §5 pour ajouter ou corriger une recette.
 
-**464 recettes**, toutes pour 4 portions. Calories et macros : estimation par portion (voir `APPLICATION.md` §3.3 bis).
+**474 recettes**, toutes pour 4 portions. Calories et macros : estimation par portion (voir `APPLICATION.md` §3.3 bis).
 
 ## Répartition
 
 | Type | Recettes |
 |---|---|
-| Végétarien | 139 |
-| Volaille | 136 |
-| Viande | 132 |
-| Poisson | 57 |
+| Végétarien | 140 |
+| Viande | 139 |
+| Volaille | 137 |
+| Poisson | 58 |
 
 | Saison (une recette peut compter dans plusieurs) | Recettes |
 |---|---|
-| ☀️ Été | 243 |
-| 🍁 Automne | 237 |
-| ❄️ Hiver | 226 |
-| 🌸 Printemps | 195 |
+| ☀️ Été | 248 |
+| 🍁 Automne | 247 |
+| ❄️ Hiver | 235 |
+| 🌸 Printemps | 199 |
 
 | Style | Recettes |
 |---|---|
-| Terroir & tradition | 188 |
-| Italien | 135 |
-| Asiatique | 96 |
+| Terroir & tradition | 193 |
+| Italien | 136 |
+| Asiatique | 97 |
 | Orient & Indien | 76 |
-| Street food | 58 |
-| Du quotidien | 40 |
+| Street food | 60 |
+| Du quotidien | 43 |
 | Frais & bowls | 36 |
 | Tex-Mex | 21 |
 
-- « Pas cher » : 340 · moins de 20 min : 211
+- « Pas cher » : 341 · moins de 20 min : 211
 
 ## Toutes les recettes
 
@@ -47,6 +47,7 @@
 | Bagel New-Yorkais aux Œufs Brouillés Moelleux, Bacon Grillé & Cheddar | Viande | 15 | Hiver | Street food, Asiatique | 488 | `bagel-oeufs-brouilles-bacon-grille-cheddar` |
 | Bavette aux échalotes & purée maison | Viande | 24 | Printemps, Été | Terroir & tradition | 677 | `bavette-echalotes-puree-maison` |
 | Bavette de Bœuf Poêlée, Sauce Crémée au Roquefort & Pommes de Terre | Viande | 20 | Automne, Hiver | Terroir & tradition, Asiatique | 615 | `boeuf-sauce-roquefort-frites-four` |
+| Bibimbap au bœuf, légumes & œuf au plat | Viande | 45 | toutes | Asiatique | 710 | `bibimbap-boeuf-legumes` |
 | Biryani de crevettes | Poisson | 30 | toutes | Orient & Indien | 569 | `biryani-de-crevettes` |
 | Blanquette de Poulet Express aux Champignons & Riz Blanc | Volaille | 25 | Automne, Hiver | Terroir & tradition | 590 | `blanquette-poulet-express-champignons-riz` |
 | Blanquette de Veau à l'Ancienne, Sauce Veloutée Crémée & Riz Pilaf | Viande | 45 | Automne, Hiver | Terroir & tradition | 671 | `blanquette-veau-traditionnelle-riz-pilaf` |
@@ -57,6 +58,7 @@
 | Bœuf Bourguignon Traditionnel Mijoté au Vin Rouge & Champignons Dorés | Viande | 50 | Automne, Hiver | Terroir & tradition | 501 | `boeuf-bourguignon-traditionnel-champignons` |
 | Bœuf bourguignon, carottes & lardons | Viande | 45 | Automne, Hiver | Terroir & tradition | 490 | `boeuf-bourguignon-mijjote-carottes-champignons` |
 | Bœuf façon loc lac & riz | Viande | 30 | toutes | Asiatique | 494 | `boeuf-facon-loc-lac-riz` |
+| Bœuf Stroganoff aux champignons & tagliatelles | Viande | 35 | Automne, Hiver | Du quotidien | 739 | `boeuf-stroganoff-champignons` |
 | Bœuf thaï | Viande | 12 | Printemps, Été | Asiatique | 486 | `boeuf-thai-riz-soja-gingembre` |
 | Bouchées de Poulet Croustillant au Parmesan & Brocolis Rôtis | Volaille | 25 | Printemps | Street food, Terroir & tradition | 559 | `poulet-croustillant-parmesan-brocoli` |
 | Bouchées de Poulet Croustillant Laqué au Soja, Sésame & Riz | Volaille | 20 | Printemps | Street food, Asiatique | 494 | `poulet-au-sesame-dore-riz` |
@@ -100,6 +102,7 @@
 | Butternut rôti au chèvre | Végétarien | 75 | Printemps, Automne | Terroir & tradition | 257 | `butternut-roti-chevre-creme-thym` |
 | Cabillaud & purée de carotte | Poisson | 19 | Été | Du quotidien | 203 | `cabillaud-puree-carottes-tomates-cerises` |
 | Camembert rôti & potatoes | Végétarien | 22 | Été | Terroir & tradition | 557 | `camembert-roti-potatoes` |
+| Carbonade flamande & purée maison | Viande | 155 | Automne, Hiver | Terroir & tradition | 852 | `carbonade-flamande-puree` |
 | Carottes rôties au miel & mélange de céréales | Végétarien | 40 | Printemps, Été | Terroir & tradition | 376 | `carottes-rotis-miel-cereales-feta` |
 | Chakchouka feta & pois chiches | Végétarien | 14 | Printemps, Été, Automne | Orient & Indien | 445 | `chakchouka-feta-pois-chiches` |
 | Chakchouka verte aux Épinards, Courgettes & Feta | Végétarien | 20 | Printemps, Été, Automne | Orient & Indien | 425 | `chakchouka-verte-epinards-courgettes-feta` |
@@ -110,6 +113,7 @@
 | Chili Sin Carne Réconfortant aux Haricots Rouges, Maïs & Riz Blanc | Végétarien | 25 | Été, Automne, Hiver | Tex-Mex | 470 | `chili-sin-carne-mexicain` |
 | Chirashi saumon & avocat | Poisson | 35 | toutes | Frais & bowls, Asiatique | 742 | `chirashi-saumon-avocat` |
 | Chou braisé à la saucisse | Viande | 39 | Hiver | Terroir & tradition | 741 | `chou-braise-saucisse-lardons` |
+| Choucroute garnie, saucisses & pommes de terre | Viande | 50 | Automne, Hiver | Terroir & tradition | 756 | `choucroute-garnie` |
 | Classic Cheeseburger | Viande | 48 | Été, Hiver | Street food | 659 | `classic-cheeseburger` |
 | Comfort Bowl | Végétarien | 30 | Automne, Hiver | Frais & bowls | 572 | `comfort-bowl` |
 | Conchiglioni farcis à la ricotta & aux épinards | Végétarien | 25 | Printemps | Italien | 495 | `conchiglioni-farcis-ricotta-epinards` |
@@ -207,6 +211,7 @@
 | Gnocchis Fondants aux Pousses d'Épinards & Crème de Gorgonzola | Végétarien | 10 | Printemps, Automne | Italien | 645 | `gnocchis-epinards-creme-gorgonzola` |
 | Gnocchis Moelleux au Poulet Doré, Pousses d'Épinards & Crème Parmesan | Volaille | 20 | Printemps | Italien | 687 | `gnocchis-poulet-epinards-creme-parmesan` |
 | Golden pot | Végétarien | 21 | Automne, Hiver | Asiatique, Orient & Indien | 234 | `golden-pot-chou-fleur-pois-chiches` |
+| Goulash hongrois au bœuf & pommes de terre | Viande | 145 | Automne, Hiver | Terroir & tradition | 575 | `goulash-hongrois-pommes-de-terre` |
 | Grande Salade Tiède de Poulet Doré, Avocat & Lardons Fumés | Volaille | 15 | Été | Frais & bowls | 517 | `salade-poulet-avocat-lard-dore` |
 | Gratin butternut, bleu & thym | Végétarien | 48 | Automne, Hiver | Terroir & tradition | 357 | `gratin-butternut-bleu-noisettes` |
 | Gratin Crémeux de Chou-Fleur à la Béchamel & Emmental Doré | Végétarien | 35 | Automne, Hiver | Terroir & tradition | 386 | `gratin-chou-fleur-bechamel-emmental` |
@@ -230,6 +235,7 @@
 | Haricots verts à la sauce tomate & viande hachée | Viande | 9 | Printemps, Été | Du quotidien | 393 | `haricots-verts-sauce-tomate-viande-hachee` |
 | Haricots verts gratinés au comté | Végétarien | 23 | Automne, Hiver | Terroir & tradition | 253 | `haricots-verts-gratines-comte` |
 | Huevos rotos | Viande | 30 | Hiver | Du quotidien | 316 | `huevos-rotos-pommes-de-terre-chorizo` |
+| Jambalaya au poulet & chorizo | Volaille | 50 | toutes | Street food, Du quotidien | 595 | `jambalaya-poulet-chorizo` |
 | Kebab maison en wrap | Viande | 15 | toutes | Street food | 435 | `kebab-maison-en-wrap` |
 | Lasagna alla Boscaiola | Viande | 13 | Automne, Hiver | Italien, Asiatique | 935 | `lasagnes-boscaiola-lardons-champignons` |
 | Lasagnes express à la ratatouille | Végétarien | 42 | Été, Hiver | Italien, Asiatique | 570 | `lasagnes-express-ratatouille-mozzarella` |
@@ -241,12 +247,14 @@
 | Légumes du soleil & feta rôtis | Végétarien | 24 | Été | Terroir & tradition | 224 | `legumes-soleil-feta-rotis` |
 | Légumes sautés, gingembre & cajou | Végétarien | 15 | Printemps, Automne | Asiatique | 256 | `legumes-sautes-gingembre-cajou` |
 | Lentilles corail & patates douces au lait de coco | Végétarien | 30 | Automne | Orient & Indien, Terroir & tradition | 555 | `curry-lentilles-patates-douces-coco` |
+| Mac & cheese au cheddar | Végétarien | 25 | toutes | Street food, Du quotidien | 793 | `mac-and-cheese-cheddar` |
 | Magret de canard à l'orange & salade | Volaille | 20 | Printemps, Été | Asiatique, Terroir & tradition | 482 | `magret-canard-orange-glace` |
 | Magret de Canard Rôti au Four & Purée Mousseline Maison au Beurre | Volaille | 25 | Hiver | Terroir & tradition | 728 | `magret-canard-puree-maison` |
 | Maquereau laqué au soja & riz | Poisson | 20 | toutes | Asiatique | 517 | `maquereau-laque-soja-riz` |
 | Mijoté de Poulet Doux au Lait de Coco, Curry & Tomates Cerises | Volaille | 20 | Été, Automne, Hiver | Orient & Indien, Terroir & tradition | 659 | `poulet-coco-curry-tomates-cerises` |
 | Mijoté de Poulet Fondant au Citron Confit, Olives & Semoule Épicée | Volaille | 25 | Printemps, Hiver | Orient & Indien, Terroir & tradition, Asiatique | 685 | `poulet-citron-confit-olives-couscous` |
 | Mijoté de Poulet Sauce Miel-Moutarde, Fleurettes de Brocoli & Pâtes | Volaille | 20 | Printemps | Italien, Terroir & tradition | 784 | `poulet-miel-moutarde-brocolis-pates` |
+| Moules marinières & pain grillé | Poisson | 30 | Été, Automne | Terroir & tradition | 460 | `moules-marinieres-pain-grille` |
 | Moussaka | Viande | 51 | Été | Du quotidien | 580 | `moussaka-aubergines-boeuf` |
 | Nouilles champignons & sésame | Végétarien | 12 | Automne | Asiatique | 362 | `nouilles-riz-champignons-sesame` |
 | Nouilles de riz & porc sauté | Viande | 20 | toutes | Asiatique | 762 | `nouilles-de-riz-porc-saute` |
@@ -414,6 +422,7 @@
 | Rösti & saumon fumé | Poisson | 25 | Automne, Hiver | Du quotidien | 401 | `rosti-saumon-fume` |
 | Rösti de pommes de terre | Végétarien | 26 | Hiver | Du quotidien | 267 | `rosti-pommes-de-terre-salade` |
 | Rougail Saucisse Réunionnais Authentique & Riz Blanc | Viande | 30 | Hiver | Orient & Indien, Terroir & tradition, Asiatique | 677 | `rougail-saucisse-reunionnais` |
+| Rouleaux de chou farcis au bœuf, sauce tomate | Viande | 85 | Automne, Hiver | Terroir & tradition | 562 | `rouleaux-chou-farci-tomate` |
 | Rouleaux de Printemps Fraîcheur aux Crevettes, Vermicelles & Menthe | Poisson | 20 | Printemps, Été | Asiatique, Frais & bowls | 296 | `rouleaux-de-printemps-crevettes-fraiches` |
 | Salade César tiède au Poulet croustillant maison & Croûtons | Volaille | 20 | Été | Frais & bowls | 448 | `poulet-facon-cesar-croustillant` |
 | Salade de pâtes à la grecque | Végétarien | 18 | Été | Italien, Frais & bowls | 416 | `salade-pates-grecque-feta-olives` |
@@ -424,6 +433,7 @@
 | Salade Gourmande de Chèvre Chaud Rôti au Miel, Noix & Pignons | Végétarien | 15 | Printemps, Été | Terroir & tradition, Frais & bowls | 518 | `salade-de-chevre-chaud-et-miel` |
 | Salade niçoise aux penne | Poisson | 25 | Printemps, Été | Italien, Frais & bowls | 484 | `salade-nicoise-aux-penne` |
 | Salade tiède de courgettes poêlées & jambon cru | Viande | 15 | Été | Frais & bowls, Italien | 191 | `salade-courgettes-poelees-jambon-cru` |
+| Saltimbocca de veau à la sauge & spaghettis | Viande | 25 | toutes | Italien | 629 | `saltimbocca-veau-spaghettis` |
 | Saucisse aux oignons | Viande | 27 | Hiver | Terroir & tradition | 890 | `saucisses-oignons-puree-moutarde` |
 | Saucisses de Toulouse grillées & Lentilles vertes mijotées | Viande | 28 | Automne, Hiver | Terroir & tradition | 629 | `saucisses-toulouse-lentilles-vertes-carottes` |
 | Saumon & purée de brocolis | Poisson | 25 | Printemps | Du quotidien | 467 | `saumon-puree-de-brocolis` |

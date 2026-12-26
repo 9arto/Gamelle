@@ -159,6 +159,11 @@
   "rayon": "epicerie",
   "unit": "ml"
  },
+ "Bière brune": {
+  "name": "Bière brune",
+  "rayon": "epicerie",
+  "unit": "ml"
+ },
  "Blancs de poireaux": {
   "name": "Blancs de poireaux",
   "rayon": "fruits-legumes",
@@ -399,6 +404,11 @@
   "rayon": "fruits-legumes",
   "unit": "botte"
  },
+ "Céleri branche": {
+  "name": "Céleri branche",
+  "rayon": "fruits-legumes",
+  "unit": "branche"
+ },
  "Cerneaux de noix": {
   "name": "Cerneaux de noix",
   "rayon": "fruits-legumes",
@@ -498,6 +508,11 @@
   "name": "Chou-fleur frais",
   "rayon": "fruits-legumes",
   "unit": "piece"
+ },
+ "Choucroute cuite (nature)": {
+  "name": "Choucroute cuite (nature)",
+  "rayon": "epicerie",
+  "unit": "g"
  },
  "Choux de Bruxelles": {
   "name": "Choux de Bruxelles",
@@ -864,6 +879,11 @@
   "rayon": "epicerie",
   "unit": "c. à café"
  },
+ "Épices cajun": {
+  "name": "Épices cajun",
+  "rayon": "epicerie",
+  "unit": "c. à café"
+ },
  "Épices mexicaines": {
   "name": "Épices mexicaines",
   "rayon": "epicerie",
@@ -1133,6 +1153,11 @@
   "name": "Gnocchis à poêler",
   "rayon": "epicerie",
   "unit": "g"
+ },
+ "Gochujang (pâte de piment coréenne)": {
+  "name": "Gochujang (pâte de piment coréenne)",
+  "rayon": "epicerie",
+  "unit": "c. à soupe"
  },
  "Gorgonzola AOP": {
   "name": "Gorgonzola AOP",
@@ -1504,6 +1529,11 @@
   "rayon": "boucherie",
   "unit": "g"
  },
+ "Moules fraîches": {
+  "name": "Moules fraîches",
+  "rayon": "poissonnerie",
+  "unit": "g"
+ },
  "Moutarde": {
   "name": "Moutarde à l'ancienne ou Dijon",
   "rayon": "epicerie",
@@ -1776,6 +1806,11 @@
  },
  "Pain au levain ou galettes": {
   "name": "Pain de campagne (ou pain de mie)",
+  "rayon": "epicerie",
+  "unit": "tranche"
+ },
+ "Pain d'épices": {
+  "name": "Pain d'épices",
   "rayon": "epicerie",
   "unit": "tranche"
  },
@@ -2507,7 +2542,7 @@
  "Salade (cœur de laitue)": {
   "name": "Salade verte (mâche ou roquette)",
   "rayon": "fruits-legumes",
-  "unit": "g"
+  "unit": "sachet"
  },
  "Salade (Mélange)": {
   "name": "Salade verte (mâche ou roquette)",
@@ -2673,6 +2708,11 @@
   "name": "Saucisses de Toulouse ou fumées",
   "rayon": "boucherie",
   "unit": "piece"
+ },
+ "Sauge fraîche": {
+  "name": "Sauge fraîche",
+  "rayon": "fruits-legumes",
+  "unit": "brin"
  },
  "Saumon": {
   "name": "Pavés de saumon frais",

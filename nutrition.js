@@ -10,6 +10,15 @@
   // Valeurs moyennes pour 100 g (produit cru / sec tel qu'acheté, sauf conserves). Estimations de type Ciqual arrondies.
   const G = 'gluten', M = 'lait', E = 'oeuf', P = 'poisson', C = 'crustaces', S = 'soja', SE = 'sesame', MO = 'moutarde', N = 'fruits a coque', A = 'arachide', MOL = 'mollusques', CEL = 'celeri', SU = 'sulfites';
   const RULES = [
+    // Lot 6 (hors Jow), en tête pour la même raison : « pain », « piment », « épices » plus bas
+    [/^choucroute cuite/, 19, 0.9, 1.4, 0.1, []],
+    [/^moules fraiches/, 72, 11, 2.7, 1.8, [MOL]],
+    [/^biere brune/, 40, 0.4, 4, 0, [G]],
+    [/^pain d'epices/, 318, 3, 72, 1, [G], 25],
+    [/^gochujang/, 200, 5, 43, 1, [S, G], 18],
+    [/^celeri branche/, 15, 0.6, 2.4, 0, [CEL], 50],
+    [/^epices cajun/, 300, 12, 45, 10, []],
+    [/^sauge fraiche/, 35, 4, 1, 0, [], 2],
     // Lot 5 en tête : « riz », « bouillon », « piment », « cannelle »… plus bas les captureraient
     [/^os a moelle/, 120, 1, 0, 13, []],
     [/^amandes effilees/, 620, 21, 9, 52, [N]],
@@ -196,6 +205,7 @@
     "Beurre (doux ou demi-sel)": ["16400",753,0.6,0.7,83,0,0.7,0,null], // Beurre à 80% MG minimum, doux
     "Beurre de cacahuète (pot)": ["15202",630,22.2,17.3,51.4,5,10.5,1.1,16], // Beurre de cacahuète ou pâte d'arachide
     "Bière blonde": ["5001",39,0.4,3.1,0,0,0.1,0,null], // Bière "coeur de marché" (4-5° alcool)
+    "Bière brune": ["5000",40.5,0.4,4.1,0,0,4.1,0,null], // Bière brune
     "Blancs de poireaux": ["20039",30.4,1.5,4.5,0.3,1.8,3.9,0.1,null], // Poireau, cru
     "Blé (à cuire)": ["9080",355,13.7,67.7,1.8,6.7,0.8,0,null], // Blé dur complet, précuit, à cuire
     "Bœuf à mijoter (paleron ou gîte)": ["6270",144,21.2,0,6.5,0,0,0.1,null], // Boeuf, paleron cru
@@ -220,6 +230,7 @@
     "Cardamome moulue": ["11075",321,10.8,40.5,6.7,28,0,0,7], // Cardamome, poudre
     "Carottes fraîches": ["20009",30.2,0.8,5.2,0,2.9,4.8,0.1,null], // Carotte, crue
     "Carpaccio de bœuf": ["6206",118,23.5,0.4,2.5,0,0,0.1,null], // Boeuf, rumsteck cru
+    "Céleri branche": ["20023",15.4,0.6,2.4,0,2.2,1.3,0.2,null], // Céleri branche, cru
     "Cerneaux de noix": ["15005",700,13.3,6.9,67.3,6.7,3,0,null], // Noix, cerneau, séchée
     "Chair à saucisse": ["30050",323,14.7,0.6,29.1,0,0,1.4,null], // Chair à saucisse crue
     "Champignons de Paris frais": ["20056",21,2.1,1.8,0.4,1,1.6,0.1,null], // Champignon de Paris ou champignon de couche, cru
@@ -229,6 +240,7 @@
     "Chorizo en tranches": ["30317",320,22.6,1.5,23.9,0.3,1.5,4.3,null], // Chorizo supérieur, doux ou fort, type charcuterie en tranches
     "Chou frisé": ["20218",49.5,4.3,4.2,0.9,3.6,2.3,0.1,null], // Chou frisé, cru
     "Chou-fleur frais": ["20016",24.9,1.8,2.1,0.7,2.2,1.7,0,null], // Chou-fleur, cru
+    "Choucroute cuite (nature)": [null,19,0.9,1.4,0.1,2.9,1.8,1.65,null],
     "Choux de Bruxelles": ["20058",43.9,3.4,4.6,0.3,3.8,2.2,0.1,null], // Chou de Bruxelles, cru
     "Ciboulette fraîche": ["11003",30.8,2.5,2.9,0.5,2.5,2.1,0,null], // Ciboule ou ciboulette, fraîche
     "Cidre brut": ["5006",35.9,0,2.6,0,0,2.2,0,null], // Cidre brut
@@ -263,6 +275,7 @@
     "Emmental râpé": ["12118",370,27.6,0.6,28.2,0,0,0.7,null], // Emmental ou emmenthal, râpé
     "Endives": ["20026",16.6,1.2,2.8,0,1.1,2.4,0,null], // Endive, crue
     "Épices à couscous (ras el hanout)": [null,300,10,48,12,20,3,0.5,6],
+    "Épices cajun": [null,300,12,45,10,25,8,3,6],
     "Épices mexicaines": [null,300,12,45,10,25,8,3,6],
     "Épinards surgelés": ["20083",28,3.3,1,0.5,3,0.8,0.1,null], // Epinard, haché ou purée ou en branches, surgelé, cru
     "Escalopes de dinde fraîches": ["36304",108,23.7,0,1.5,0,0,0.3,null], // Dinde, escalope crue
@@ -293,6 +306,7 @@
     "Gingembre frais": ["11074",33.3,1.1,3.4,1.1,2.7,1,0,6], // Gingembre, racine fraîche
     "Gingembre moulu": ["11006",335,9,58.3,4.2,14.1,3.4,0.1,6], // Gingembre, poudre
     "Gnocchis à poêler": ["26264",176,4.7,35,1.4,2.2,3.2,1.2,null], // Gnocchi à la pomme de terre, à cuire
+    "Gochujang (pâte de piment coréenne)": [null,200,5,43,1,3,25,7,18],
     "Gorgonzola AOP": ["12524",320,19.5,0,26.9,0,0,1.9,null], // Gorgonzola
     "Gousses d'ail": ["11000",109,5.3,18.6,0,5.8,1.2,0,null], // Ail, cru
     "Graines de courge": ["15064",593,29.5,5.4,49.1,6,1.4,0,null], // Courge, graine, séchée
@@ -340,6 +354,7 @@
     "Merguez": ["30150",301,13.8,1.1,26.8,0,1.1,2,null], // Merguez crue
     "Miel toutes fleurs": ["31008",331,0.7,82.1,0,0,81.1,0,20], // Miel
     "Morbier": ["12743",356,22.8,0,29.2,0,0,1.4,null], // Morbier
+    "Moules fraîches": ["10014",71.8,11.2,2.7,1.8,0,0,0.8,null], // Moule commune, crue
     "Moutarde à l'ancienne ou Dijon": ["11013",151,6.9,4.3,11.2,0,1.7,6.3,15], // Moutarde
     "Mozzarella (boule ou râpée)": ["19590",228,16.5,0.7,17.7,0,0.7,0.6,null], // Mozzarella au lait de vache
     "Nems (surgelés)": ["25583",237,6.9,22.6,12.7,2.4,1.9,1.1,null], // Nem ou pâté impérial, au porc, préemballé, cuit
@@ -357,6 +372,7 @@
     "Olives (noires ou vertes)": ["13186",182,1.4,0.3,18,6.5,0,2.1,null], // Olive noire (aliment moyen)
     "Oranges": ["13034",42,0.8,8,0,2.7,7.6,0,null], // Orange, chair sans peau, sans pépins, crue
     "Os à moelle": [null,120,1,0,13,0,0,0.1,null],
+    "Pain d'épices": ["23200",318,3.1,71.8,1.1,3.8,40.8,0.6,null], // Pain d'épices, préemballé
     "Pain de campagne (ou pain de mie)": ["7100",250,7.5,50,1.3,4.3,2.5,1.2,null], // Pain de campagne
     "Pains bagels": ["7258",298,9.8,53,4.6,2.7,6.5,1,null], // Pain bagel
     "Pains burger aux graines": ["7259",280,8.2,47.2,4.9,3.5,6.5,1.1,null], // Pain pour burger ou hot dog (bun), préemballé
@@ -429,6 +445,7 @@
     "Sauce teriyaki": ["11301",88.1,5.9,16,0,0.1,14.1,9.6,16], // Sauce teriyaki, préemballée
     "Sauce tikka masala": ["11202",86.7,2.6,14.3,1.7,1.9,12.3,2.4,null], // Sauce indienne type tandoori ou tikka masala, préemballée
     "Saucisses de Toulouse ou fumées": ["30102",336,15.6,0,30.4,0,0,2,null], // Saucisse fumée à cuire
+    "Sauge fraîche": ["11069",34.9,4,1,0,7,0.3,0,null], // Sauge, fraîche
     "Saumon fumé de qualité": ["26037",184,22.2,0.1,10.5,0.3,0.1,2.9,null], // Saumon fumé
     "Sauté d'agneau en morceaux": ["21504",170,18.3,0.5,10.6,0,0,0.2,null], // Agneau, épaule crue
     "Skyr": [null,63,11,4,0.2,0,4,0.1,20],
@@ -480,6 +497,7 @@
   // Ingrédient vendu sous une autre forme que l'article de courses : [article, motif du nom dans la recette, facteur sur les grammes]
   const FORM_FACTOR = [
     ['Nouilles asiatiques (blé ou soba)', /fraiche|udon|precuite/, 0.4], // nouilles fraîches ≈ 2,5 fois moins caloriques que sèches
+    ['Moules fraîches', /moules/, 0.25], // vendues en coquille : environ 25 % de chair
     ['Coques fraîches', /coques/, 0.2] // vendues en coquille : environ 20 % de chair
   ];
   const COUNT_RE = /^(piece|pieces|portion|portions|tranche|tranches|sachet|sachets)$/;
