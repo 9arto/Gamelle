@@ -1478,5 +1478,66 @@
  "Amandes effilées": {
   "code": 15041,
   "ciqual": "Amande, émondée, sans sel ajouté"
+ },
+ "Choucroute cuite (nature)": {
+  "code": null,
+  "manuel": [
+   19,
+   0.9,
+   1.4,
+   0.1,
+   2.9,
+   1.8,
+   1.65
+  ],
+  "note": "Chou fermenté égoutté sans lardons (Ciqual ne donne que des versions cuisinées aux lardons) ; ordre de grandeur USDA, sucres et glucides nets"
+ },
+ "Moules fraîches": {
+  "code": "10014",
+  "ciqual": "Moule commune, crue"
+ },
+ "Bière brune": {
+  "code": "5000",
+  "ciqual": "Bière brune"
+ },
+ "Pain d'épices": {
+  "code": "23200",
+  "ciqual": "Pain d'épices, préemballé"
+ },
+ "Gochujang (pâte de piment coréenne)": {
+  "code": null,
+  "manuel": [
+   200,
+   5,
+   43,
+   1,
+   3,
+   25,
+   7
+  ],
+  "cs": 18,
+  "note": "Pâte de piment fermentée ; ordre de grandeur étiquette, à préciser avec le pot acheté"
+ },
+ "Céleri branche": {
+  "code": "20023",
+  "ciqual": "Céleri branche, cru"
+ },
+ "Épices cajun": {
+  "code": null,
+  "manuel": [
+   300,
+   12,
+   45,
+   10,
+   25,
+   8,
+   3
+  ],
+  "cs": 6,
+  "note": "Paprika, ail, thym, piment ; mêmes valeurs que le mélange fajitas, sel ~ 3 g"
+ },
+ "Sauge fraîche": {
+  "code": "11069",
+  "ciqual": "Sauge, fraîche"
  }
 }
