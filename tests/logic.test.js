@@ -307,6 +307,11 @@ test('prix de référence : tous les articles courants ont un prix réaliste, au
   assert.equal(L.refPrice({ name: 'Pâte ou poudre de curry doux', baseUnit: 'c. à café', quantity: 3 }), 0.25, 'une cuillère à soupe = 3 cuillères à café');
   assert.equal(L.refPrice({ name: 'Filets de poulet frais', baseUnit: 'piece', quantity: 2 }), null, 'unité incompatible : pas de devinette');
   assert.equal(L.refPrice({ name: 'Inconnu', baseUnit: 'g', quantity: 100 }), null);
+  assert.equal(L.refPrice({ name: 'Gyozas aux crevettes', baseUnit: 'piece', quantity: 16 }), 5.12, 'une pièce de 20 g, pas 1 € pièce');
+  assert.equal(L.refPrice({ name: 'Laitue iceberg', baseUnit: 'poignee', quantity: 4 }), 0.4, 'une poignée ≠ une laitue entière');
+  const stj = { name: 'Noix de Saint-Jacques fraîches', rayon: 'poissonnerie', baseUnit: 'g', quantity: 0, amounts: { piece: 16 } };
+  assert.equal(L.estimateItemPrice(stj), 21.6, 'comptées à la pièce alors que la liste est en grammes : pas gratuites');
+  assert.equal(L.estimateItemPrice({ ...stj, quantity: 200, amounts: { g: 200, piece: 4 } }), 16.4, 'les deux unités s\'additionnent');
 });
 
 test('menu selon un budget : remplace les plats chers, reste varié et respecte le plafond quand c\'est possible', () => {

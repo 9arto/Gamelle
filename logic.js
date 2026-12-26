@@ -88,7 +88,7 @@
 
   // ---------------------------------------------------------------- Régimes / pratiques
   const PORK = /porc|lardons?|\blard\b|jambon|chorizo|saucisse|bacon|pancetta|poitrine|prosciutto|coppa|echine|boudin|rillettes/;
-  const LACTOSE = /creme(?! de coco)|\blait\b(?! de coco)|beurre(?! de cacahuete)|fromage|mozzarella|parmesan|feta|chevre|ricotta|yaourt|comte|emmental|reblochon|bechamel|brie\b|burrata|cheddar|gorgonzola|raclette|morbier|mascarpone|kefir|gruyere|beaufort|roquefort|\bbleu\b|boursin|kiri|vache qui rit|fromage blanc|crottin|cabecou/;
+  const LACTOSE = /creme(?! de coco)|\blait\b(?! de coco)|beurre(?! de cacahuete)|fromage|mozzarella|parmesan|feta|chevre|ricotta|yaourt|comte|emmental|reblochon|bechamel|brie\b|burrata|cheddar|gorgonzola|raclette|morbier|mascarpone|kefir|gruyere|beaufort|roquefort|\bbleu\b|boursin|kiri|vache qui rit|fromage blanc|crottin|cabecou|aligot|laguiole|\btomm?e\b|pecorino|tzatziki/;
   const ONE_PAN = /poelee|one pan|one pot|\bwok\b|saute|risotto|curry|chakchouka|shakshuka|dahl|chili|soupe|veloute|riz saute|nouilles saute|plat unique/;
   const ingText = (r) => norm((r.ingredients || []).map((i) => i.name).join(' | '));
   const containsPork = (r) => PORK.test(ingText(r));
@@ -366,26 +366,26 @@
     'Chair à saucisse': { kg: 10 }, 'Lard (tranches)': { u: 0.5 }, 'Jambon cru (prosciutto)': { u: 0.9 },
     // poissonnerie
     'Crevettes cuites décortiquées': { kg: 22 }, 'Pavés de saumon frais': { u: 2.6 }, 'Dos de cabillaud / Poisson blanc frais': { kg: 24, u: 3.2 },
-    'Saumon fumé de qualité': { kg: 45 }, 'Noix de Saint-Jacques fraîches': { kg: 55 },
+    'Saumon fumé de qualité': { kg: 45 }, 'Noix de Saint-Jacques fraîches': { kg: 55, piece: 1.35 },
     // crèmerie
-    'Crème fraîche (épaisse ou liquide)': { kg: 10 }, 'Parmesan AOP râpé': { kg: 26 }, 'Beurre (doux ou demi-sel)': { kg: 11 }, 'Œufs frais': { u: 0.32 },
+    'Crème fraîche (épaisse ou liquide)': { kg: 6 }, 'Parmesan AOP râpé': { kg: 26 }, 'Beurre (doux ou demi-sel)': { kg: 11 }, 'Œufs frais': { u: 0.32 },
     'Lait (demi-écrémé ou entier)': { kg: 1.1 }, 'Feta AOP': { kg: 12.7 }, 'Ricotta fraîche': { kg: 8 }, 'Bûche de chèvre frais': { kg: 16 }, 'Emmental râpé': { kg: 10 },
     'Comté AOP râpé': { kg: 22 }, 'Fromage râpé': { kg: 10 }, 'Mozzarella (boule ou râpée)': { kg: 9, u: 1.0 }, 'Cheddar râpé': { kg: 17.1 }, 'Fromage bleu crémeux': { kg: 16 },
     'Reblochon de Savoie AOP': { kg: 15 }, 'Burrata': { kg: 18, u: 2.5 }, 'Camembert': { u: 2.5 }, 'Petits chèvres Cabécous': { u: 1.2 }, 'Yaourts (nature ou aux fruits)': { u: 0.2 },
-    'Fromage frais à tartiner': { kg: 8 }, 'Pâte à tarte (feuilletée ou brisée)': { u: 1.5 }, 'Tranches de cheddar affiné': { kg: 18 }, 'Laitue iceberg': { u: 1.3 },
+    'Fromage frais à tartiner': { kg: 8 }, 'Pâte à tarte (feuilletée ou brisée)': { u: 1.5 }, 'Tranches de cheddar affiné': { kg: 18 }, 'Laitue iceberg': { u: 1.3, kg: 2.6, poignee: 0.1 },
     // épicerie
     'Riz blanc (basmati ou jasmin)': { kg: 3 }, 'Pâtes de blé (penne, fusilli ou coquillettes)': { kg: 1.8 }, 'Tomates concassées / Coulis': { kg: 2 },
-    'Bouillon (volaille ou légumes)': { kg: 0.8 }, 'Lait de coco': { kg: 4.5 }, 'Farine de blé ou fécule': { kg: 1.3 }, 'Vin blanc sec de cuisine': { kg: 3 }, 'Vin rouge de cuisine': { kg: 3 },
+    'Bouillon (volaille ou légumes)': { kg: 0.8, piece: 0.2 }, 'Lait de coco': { kg: 4.5 }, 'Farine de blé ou fécule': { kg: 1.3 }, 'Vin blanc sec de cuisine': { kg: 3 }, 'Vin rouge de cuisine': { kg: 3 },
     'Gnocchis à poêler': { kg: 6.6 }, 'Quinoa ou semoule complète': { kg: 6 }, 'Tortillas de blé': { u: 0.5 }, 'Lentilles corail': { kg: 4 }, 'Nouilles asiatiques (blé ou soba)': { kg: 6 },
     'Olives (noires ou vertes)': { kg: 10 }, 'Pain de campagne (ou pain de mie)': { u: 0.2 }, 'Riz à risotto (Arborio ou Carnaroli)': { kg: 4 }, 'Haricots rouges (bocal)': { kg: 3.5 },
-    'Plaques de lasagne aux œufs': { kg: 4 }, 'Cacahuètes grillées': { kg: 9 }, 'Noix de cajou non salées': { kg: 20 }, 'Pois chiches (bocal)': { kg: 3.5 }, 'Nouilles de riz': { kg: 6 },
+    'Plaques de lasagne aux œufs': { kg: 4, paquet: 2 }, 'Cacahuètes grillées': { kg: 9 }, 'Noix de cajou non salées': { kg: 20 }, 'Pois chiches (bocal)': { kg: 3.5 }, 'Nouilles de riz': { kg: 6 },
     'Maïs doux en boîte': { kg: 3.5 }, 'Thon au naturel (boîte)': { kg: 18 }, 'Épinards surgelés': { kg: 3.2 }, 'Pains burger briochés': { u: 0.5 }, 'Pics à brochette': { u: 0.05 },
     'Haricots noirs (bocal)': { kg: 3.5 }, 'Vermicelles de riz': { kg: 7 }, 'Kit pour fajitas (galettes & épices)': { u: 0.9 }, 'Mélange céréales': { kg: 4 }, 'Polenta': { kg: 2.5 },
     'Marrons cuits': { kg: 12 }, 'Blé (à cuire)': { kg: 2.5 }, 'Huile': { kg: 3 }, 'Nouilles instantanées': { u: 0.6 }, 'Chapelure fine (ou panko)': { kg: 6 },
     // condiments & épices (prix d'une cuillère à soupe)
     'Pâte ou poudre de curry doux': { u: 0.25 }, 'Sauce soja salée': { u: 0.08 }, 'Sauce soja sucrée': { u: 0.08 }, "Huile d'olive vierge extra": { u: 0.12 }, 'Huile de sésame': { u: 0.3 },
     'Herbes de Provence sèches': { u: 0.12 }, 'Miel toutes fleurs': { u: 0.2 }, 'Moutarde à l\'ancienne ou Dijon': { u: 0.08 }, 'Graines de sésame': { u: 0.15 }, 'Paprika doux (ou fumé)': { u: 0.2 },
-    'Cumin en poudre': { u: 0.2 }, 'Curcuma en poudre': { u: 0.2 }, 'Concentré de tomate': { u: 0.1 }, 'Pesto alla genovese (pot)': { u: 0.4 }, 'Beurre de cacahuète (pot)': { u: 0.15 },
+    'Cumin en poudre': { u: 0.2 }, 'Curcuma en poudre': { u: 0.2 }, 'Concentré de tomate': { u: 0.1 }, 'Pesto alla genovese (pot)': { u: 0.4, pot: 2.5 }, 'Beurre de cacahuète (pot)': { u: 0.15 },
     'Vinaigre de cidre (ou vin)': { u: 0.05 }, "Mélange d'épices (Fajitas / Chili)": { u: 0.3 }, 'Noix de muscade râpée': { u: 0.6 }, "Piment d'Espelette": { u: 1.0 },
     'Gingembre moulu': { u: 0.25 }, 'Graines de courge': { u: 0.3 }, 'Sauce teriyaki': { u: 0.12 }, 'Câpres': { u: 0.2 }, 'Tabasco': { u: 0.3 }, 'Sauce piment (Sriracha)': { u: 0.15 },
     'Épices mexicaines': { u: 0.25 }, 'Vinaigre balsamique': { u: 0.15 },
@@ -399,13 +399,48 @@
     'Haricots verts en conserve': { kg: 3 }, 'Haricots verts surgelés': { kg: 3.5 }, 'Haricots blancs nature (cuits)': { kg: 3.5 }, 'Lentilles cuites (bocal)': { kg: 3.5 }, 'Lentilles vertes françaises': { kg: 3.5 },
     'Boisson coco': { kg: 2.5 }, "Jus d'orange": { kg: 2.5 }, 'Cidre brut': { kg: 2.5 }, 'Roquefort': { kg: 25 }, 'Gorgonzola AOP': { kg: 15 }, 'Brie fondant': { kg: 12 }, 'Morbier': { kg: 14 },
     "Fourme d'Ambert": { kg: 16 }, "Beaufort d'alpage AOP râpé": { kg: 28 }, 'Fromage à raclette': { kg: 15 }, 'Fromage frais': { kg: 8 }, 'Dés de fromage frais': { kg: 14 },
-    'Fromage frais ail & fines herbes': { kg: 14 }, 'Béchamel (brique)': { kg: 4 }, 'Ratatouille cuisinée': { kg: 4 }, 'Tomates séchées': { kg: 18 }, 'Houmous classique': { kg: 8 },
+    'Fromage frais ail & fines herbes': { kg: 14 }, 'Béchamel (brique)': { kg: 4, u: 0.06 }, 'Ratatouille cuisinée': { kg: 4 }, 'Tomates séchées': { kg: 18 }, 'Houmous classique': { kg: 8 },
     'Sauce Arrabbiata': { kg: 4.5 }, 'Sauce tikka masala': { kg: 4.5 }, 'Crozets de Savoie': { kg: 4 }, 'Émincé végétal': { kg: 14 }, 'Graines de tournesol': { kg: 7 }, 'Corn flakes': { kg: 4 },
     'Abricots secs moelleux': { kg: 12 }, 'Chipolatas': { u: 0.9 }, 'Boisson amande': { kg: 2 }, 'Boulettes végétales': { kg: 12 }, 'Potatoes surgelées': { kg: 3 },
     'Sucre (en poudre)': { u: 0.1 }, 'Pignons de pin': { u: 1.2 }, 'Purée de sésame (Tahini)': { u: 0.4 }, 'Sauce César': { u: 0.2 }, 'Jus de citron': { u: 0.1 }, "Confit d'oignons": { u: 0.3 },
     'Piment (doux)': { u: 0.2 }, 'Sauce barbecue': { u: 0.15 }, 'Harissa (pâte)': { u: 0.3 }, 'Garam masala': { u: 0.3 }, 'Fond de veau': { u: 0.3 }, "Sauce d'huitre": { u: 0.3 },
     'Mayonnaise': { u: 0.12 }, 'Wasabi': { u: 0.6 }, 'Sauce deluxe': { u: 0.2 }, 'Cannelle en poudre': { u: 0.2 }, 'Ketchup': { u: 0.08 }, 'Vodka': { u: 0.5 },
-    'Épices à couscous (ras el hanout)': { u: 0.3 }
+    'Épices à couscous (ras el hanout)': { u: 0.3 },
+    // Lot 5
+    'Amandes effilées': { kg: 16 },
+    'Os à moelle': { kg: 6 },
+    'Aligot': { kg: 12 },
+    'Laguiole': { kg: 26 },
+    'Tome fraîche': { kg: 15 },
+    'Boudins noirs': { kg: 12, u: 1.5 },
+    'Pommes (fruit)': { kg: 2.8, u: 0.42 },
+    'Bière blonde': { kg: 3 },
+    'Sauce tartare': { u: 0.2 },
+    'Poisson pané (filets)': { kg: 12, u: 1.2 },
+    'Cornichons': { kg: 9 },
+    'Filets de truite': { kg: 22, u: 2.86 },
+    'Coques fraîches': { kg: 10 },
+    'Maquereau fumé (filets)': { kg: 22, u: 1.76 },
+    'Bouillon de bœuf (cube)': { u: 0.25 },
+    'Anis étoilé': { u: 0.15 },
+    'Cannelle (bâtons)': { u: 0.4 },
+    'Sauce nuoc-mâm': { u: 0.2 },
+    'Piment rouge frais': { u: 0.4 },
+    'Gyozas aux crevettes': { kg: 16, u: 0.32 },
+    'Poêlée de légumes surgelée': { kg: 5 },
+    'Riz à sushi': { kg: 5 },
+    'Vinaigre de riz': { u: 0.15 },
+    'Raisins secs': { kg: 9 },
+    'Cardamome moulue': { u: 0.6 },
+    'Viande à kebab (émincée)': { kg: 15 },
+    'Pecorino': { kg: 26 },
+    'Gaspacho': { kg: 3.5 },
+    'Boulettes de bœuf': { kg: 14 },
+    'Carpaccio de bœuf': { kg: 28 },
+    'Poivre noir en grains': { u: 0.3 },
+    // Articles qui passaient par le repli par rayon (v96)
+    'Kiri': { u: 0.3 }, 'Pains pita (galettes)': { u: 0.5 }, 'Tortellini (fromage)': { kg: 9 }, 'Gésiers de volaille': { kg: 13 }, 'Artichauts marinés': { kg: 14 },
+    'Tomme': { kg: 15 }, 'Skyr': { u: 0.08 }, 'Tzatziki': { kg: 9 }, 'Frites surgelées': { kg: 3 }, 'Purée de carottes surgelée': { kg: 4 }
   };
   const SPOON = { 'c. à soupe': 1, 'c. à café': 1 / 3, pincee: 1 / 12 };
   // Prix de référence d'une ligne de la liste (null si l'article n'est pas dans la table)
@@ -416,13 +451,23 @@
     const q = Number(item.quantity) || 0;
     const r2 = (v) => Math.round(v * 100) / 100;
     if (u === 'g' || u === 'ml') return e.kg ? r2((q / 1000) * e.kg) : null;
+    if (e[u]) return r2(q * e[u]); // prix propre à une unité (ex. une poignée de laitue ≠ une laitue)
     if (!e.u) return null;
     return r2(q * e.u * (SPOON[u] != null ? SPOON[u] : 1));
   }
   // Repli par rayon quand l'article n'est pas dans la table (€/kg et €/pièce)
   const PRICE_KG = { 'fruits-legumes': 3.5, boucherie: 13, poissonnerie: 24, cremerie: 13, epicerie: 4.5 };
   const PRICE_PIECE = { 'fruits-legumes': 0.8, boucherie: 2.5, poissonnerie: 3.5, cremerie: 1.5, epicerie: 1.0 };
+  // Une recette peut compter dans une autre unité que la liste (16 pièces de Saint-Jacques au lieu de grammes) :
+  // ces quantités restent dans `amounts` et doivent être chiffrées aussi, sinon l'article ne coûte rien.
   function estimateItemPrice(item) {
+    const base = item.baseUnit || item.unit;
+    const other = Object.keys(item.amounts || {}).filter((u) => u !== base && item.amounts[u] > 0);
+    if (!other.length) return priceOfAmount(item);
+    const parts = other.map((u) => priceOfAmount({ name: item.name, rayon: item.rayon, baseUnit: u, quantity: item.amounts[u] }));
+    return parts.reduce((s, p) => s + p, Number(item.quantity) > 0 ? priceOfAmount(item) : 0);
+  }
+  function priceOfAmount(item) {
     const ref = refPrice(item);
     if (ref != null) return Math.max(0.05, ref);
     const q = Number(item.quantity) || 0;
