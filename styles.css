@@ -638,21 +638,16 @@ html:where(.dark) #detail-recipe-budget { color: #fbbf24; }
 .head-btn { background: #eef2f7; color: #334155; }
 html:where(.dark) .head-btn { background: #2c2c2e; color: #f1f5f9; }
 
-/* Mode cuisine : en-tête avec la photo du plat (fond blanc/noir ; repli sombre sans photo) */
-.cook-head {
-  min-height: 160px; padding: 16px 18px; display: flex; flex-direction: column; justify-content: flex-end;
-  background-color: #fff; background-position: center; background-size: cover;
-}
-html:where(.dark) .cook-head { background-color: #000; }
-.cook-head.no-photo { background-color: #0f172a; }
-.cook-head::before {
-  content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to top, rgba(2,6,23,.9), rgba(2,6,23,.6) 55%, rgba(2,6,23,.15) 100%);
-}
-.cook-head > * { position: relative; }
-.cook-head > .cook-close { position: absolute; background: rgba(15,23,42,.55); }
-.cook-tag { color: #a7f3d0; }
-.cook-meta { color: #e2e8f0; }
+/* Mode cuisine (v98) : pas de photo, titre, infos et croix */
+.cook-head { padding: 18px 64px 12px 20px; min-height: 68px; text-align: left; }
+#cooking-recipe-title { margin-top: 8px; font-size: 20px; line-height: 1.25; font-weight: 700; color: #0f172a; text-wrap: balance; overflow-wrap: anywhere; }
+.cook-meta { margin-top: 4px; font-size: 13px; line-height: 18px; font-weight: 500; color: #64748b; }
+.cook-meta > span { display: inline-block; }
+.cook-tag { color: #047857; font-weight: 600; }
+.cook-tag:not(:empty)::after { content: '\00a0·'; color: #64748b; font-weight: 500; }
+html:where(.dark) #cooking-recipe-title { color: #f8fafc; }
+html:where(.dark) .cook-meta, html:where(.dark) .cook-tag::after { color: #a1a1a6; }
+html:where(.dark) .cook-tag { color: #6ee7b7; }
 /* Bouton Précédent : « ← Précédent » + « Étape 3/5 » */
 .cook-prev { padding-top: 8px; padding-bottom: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
 .cook-prev-label { line-height: 1.1; }
@@ -809,9 +804,6 @@ html:not(.dark) .text-emerald-600 { color: #047857; }
 .app-toast button { position: relative; }
 .app-toast button::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max(100%, 44px); height: 44px; }
 [id$="-modal"] select { min-height: 44px; }
-.cook-tag { text-shadow: 0 1px 3px rgba(0,0,0,.55); }
-.cook-tag { color: #d1fae5; }
-.cook-head > .cook-close { background: rgba(15,23,42,.72); }
 #custom-type, #custom-season { height: 44px; min-height: 44px; -webkit-appearance: none; appearance: none; }
 .cook-prev.text-xs { font-size: 13px; }
 
