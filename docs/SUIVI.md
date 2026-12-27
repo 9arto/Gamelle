@@ -1,8 +1,9 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v97 · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v98 · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
 
 ## Fait
+- 27/12/2026 : **v98** (en ligne) — mode cuisine sans photo, titre à gauche. À vérifier sur l'iPhone.
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
 - 02/12/2026 : reprise en local sur le Mac (clone, `gh` connecté, Playwright installé).
 - 02/12/2026 : **v74** — fin de minuteur en plein écran orange, sonnerie répétée jusqu'à « C'est noté », « + 1 min », décompte sur l'heure réelle.

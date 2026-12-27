@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## v98 (27/12/2026)
+- **Mode cuisine** : plus de photo du plat en haut (elle restait zoomée). Il reste le titre aligné à gauche, une ligne « type de plat · durée · portions » et la croix ; le texte de l'étape remonte d'environ 70 px. Planche : `docs/planche-v98-cuisine.png`.
+
 ## 26/12/2026 — v97 : 10 classiques absents de Jow
 - **Catalogue** : 474 recettes (464 avant). Recettes rédigées pour l'appli (pour 4 portions), au même format que les autres : choucroute garnie, rouleaux de chou farcis, saltimbocca, bœuf Stroganoff, mac & cheese, bibimbap, carbonade flamande, goulash, jambalaya, moules marinières & pain grillé. Trois plats mijotés gardent leur vrai temps (85, 145 et 155 min).
 - **Photos** : banques d'images libres, détourées sur fond transparent comme les photos Jow. Source de chacune : `img/recettes/SOURCES.tsv`.

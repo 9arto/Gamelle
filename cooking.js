@@ -18,17 +18,9 @@ function startCookingMode(recipeId) {
   state.cookingStepIndex = 0;
 
   document.getElementById('cooking-recipe-title').textContent = recipe.title;
-  // En-tête : photo du plat en fond (repli sombre si pas de photo ou hors connexion)
-  const head = document.getElementById('cooking-head');
-  const hasPhoto = /^(https:|data:image\/)/.test(recipe.image || '') || LOCAL_PHOTO.test(recipe.image || '');
-  if (head) {
-    head.style.backgroundImage = hasPhoto ? `url(${JSON.stringify(recipe.image)})` : '';
-    head.classList.toggle('no-photo', !hasPhoto);
-    if (hasPhoto) { const probe = new Image(); probe.onerror = () => head.classList.add('no-photo'); probe.src = recipe.image; }
-  }
   document.getElementById('cooking-recipe-tag').textContent = recipe.tag;
-  document.getElementById('cooking-recipe-time').textContent = `⏱️ ${recipe.timeMinutes} min`;
-  document.getElementById('cooking-recipe-portions').textContent = `🥘 ${detailPortionsFor(recipe.id)} portions`;
+  document.getElementById('cooking-recipe-time').textContent = `${recipe.timeMinutes} min`;
+  document.getElementById('cooking-recipe-portions').textContent = `${detailPortionsFor(recipe.id)} portions`;
 
   renderCookingStep();
   document.getElementById('cooking-modal').classList.remove('hidden');
