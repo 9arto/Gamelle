@@ -280,6 +280,18 @@ test('navigateur : planning vide accueillant, pastilles, rayon « tout cocher »
     await page.click('.rayon-checkall >> nth=0'); // décoche
     assert.match(await page.innerText('.rayon-head >> nth=0'), /\b0\/\d+/);
 
+    // Rayon réduit : seuls les articles cochés disparaissent
+    const rows = page.locator('#grand-frais-aisles-container .ios-card:has(.rayon-head) >> nth=0').locator('.grocery-row');
+    const total = await rows.count();
+    await rows.nth(0).locator('.grocery-check').click();
+    await page.click('.rayon-head >> nth=0');
+    assert.equal(await rows.count(), total - 1);
+    assert.equal(await rows.locator('.grocery-check:checked').count(), 0);
+    await page.click('.rayon-head >> nth=0');
+    assert.equal(await rows.count(), total);
+    await page.click('.rayon-checkall >> nth=0');
+    await page.click('.rayon-checkall >> nth=0'); // tout décoché pour la suite
+
     // Historique : jamais cuisiné / cuisiné récemment
     const id = await page.evaluate(() => state.plan[0]);
     await page.evaluate((i) => setNote(i, { cooked: Date.now() }), id);
