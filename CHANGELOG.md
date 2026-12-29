@@ -2,6 +2,16 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## v99 (29/12/2026)
+- **Courses : plus d'article oublié parce que déjà coché.** Une coche restait quand le menu changeait : un ingrédient d'un nouveau repas pouvait arriver déjà barré (poivrons du porc caramélisé). Maintenant, si un repas ajouté, changé, remis dans les courses ou des portions en plus demandent davantage d'un article coché, il se décoche. Charger un menu enregistré remet toutes les coches à zéro.
+- **Repas « Gardé » puis changé** : le nouveau plat n'est plus « Gardé », ses ingrédients vont dans les courses.
+- **Recettes** : ingrédients demandés par les étapes mais absents de la liste ajoutés dans 11 plats (blanquette, bourguignon, basquaise, fajitas au bœuf…) ; étapes corrigées dans 9 autres (ex. porc caramélisé : miel, pas sucre roux).
+- **Cases à cocher** : toutes rondes, vertes une fois cochées, en clair et en sombre (avant : la case d'origine du navigateur, dans les Courses et dans « Nouvelle recette »).
+- **« Réduire les animations »** : l'appli ne plante plus au démarrage quand ce réglage est actif (constaté dans le moteur de Safari sur Mac, déjà présent en v98), et plus rien ne bouge.
+- **« Choisir un repas »** s'ouvre tout de suite : les 474 plats ne sont plus dessinés d'un coup.
+- **Barre du bas** : pastille plus fluide. Quelques petits boutons et textes agrandis, flèches des rayons séparées.
+- Outils : `tools/gestes/` (gestes et animations) ; l'audit voit maintenant aussi les écrans qui entrent en fondu.
+
 ## v98 (27/12/2026)
 - **Mode cuisine** : plus de photo du plat en haut (elle restait zoomée). Il reste le titre aligné à gauche, une ligne « type de plat · durée · portions » et la croix ; le texte de l'étape remonte d'environ 70 px. Planche : `docs/planche-v98-cuisine.png`.
 

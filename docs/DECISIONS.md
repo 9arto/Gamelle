@@ -3,6 +3,7 @@
 Chaque ligne : décision — raison — date. On n'y revient pas sans raison nouvelle.
 
 ## Produit
+- **Une coche des courses se retire dès que le menu demande plus de cet article** (v99) : mieux vaut revoir un article déjà pris que l'oublier au magasin — demandé par Jérémy après des poivrons manquants, 29/12/2026.
 - **Pas de planning par jours/semaines fixes** : les courses couvrent parfois plusieurs semaines — 25/11/2026.
 - **Aucune clé d'API visible, aucun compte ni installation** pour l'utilisateur : simplicité, gratuité — 25/11/2026.
 - **Classement « gamelle » supprimé** (étiquette et filtre) : jugé inutile — 26/11/2026 au plus tard.
@@ -50,4 +51,5 @@ Chaque ligne : décision — raison — date. On n'y revient pas sans raison nou
 - **Barre d'onglets façon Instagram (v93, 18/12/2026)** : demandée par Jérémy (« les mêmes proportions » que la barre native d'Instagram, captures à l'appui). Mesures : déployée ≈ 91 % de la largeur × 52 pt, réduite ≈ 75 % × 46-48 pt, icônes seules dans les deux états. Retenu : 52 px puis 48 px (pas 46 : zones à toucher de 44 px). Remplace v92 (noms sous les icônes supprimés).
 - **Barre d'onglets complète en 56 px (v92)** *(remplacée par v93)* : option A de la planche du 18/12/2026 (B à 52 px écartée : noms en 10,5 px, et même hauteur que la barre réduite). Appliquée sur « fusionne » sans choix explicite entre A et B (A était la recommandation).
 - **Haut de la fiche recette centré (v96, 26/12/2026)** : option A de `maquettes/fiche-etiquettes-v96.png`, choisie par Jérémy. Cœur à gauche, photo entière de 128 px au milieu, croix à droite, titre en 20 px jamais coupé, infos en une ligne de texte. Un premier essai compact (petite photo à gauche + pastilles) a été refusé : pastilles mal alignées avec le titre et les boutons. Remplace la photo zoomée de v78 pour la fiche seulement ; le mode cuisine garde la sienne.
+- **Cases à cocher rondes et vertes partout (v99, 29/12/2026)** : même dessin que le reste de l'appli, plus de case du navigateur. Proposé par Claude, fusionné par Jérémy le 29/12/2026.
 - **Pas de photo dans le mode cuisine (v98, 27/12/2026)** : demandé par Jérémy, la photo restait zoomée ; ne pas la remettre en haut (le plat entier au centre n'est pas voulu ici). Remplace la photo zoomée de v78.
