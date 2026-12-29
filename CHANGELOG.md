@@ -2,6 +2,9 @@
 
 Gamelle & Panier — ce qui a changé, du plus récent au plus ancien. Détails de fonctionnement : `APPLICATION.md`.
 
+## v100 (29/12/2026)
+- **Courses : réduire un rayon** (toucher son titre) masque seulement les articles cochés ; ceux à acheter restent visibles. Un second toucher les réaffiche.
+
 ## v99 (29/12/2026)
 - **Courses : plus d'article oublié parce que déjà coché.** Une coche restait quand le menu changeait : un ingrédient d'un nouveau repas pouvait arriver déjà barré (poivrons du porc caramélisé). Maintenant, si un repas ajouté, changé, remis dans les courses ou des portions en plus demandent davantage d'un article coché, il se décoche. Charger un menu enregistré remet toutes les coches à zéro.
 - **Repas « Gardé » puis changé** : le nouveau plat n'est plus « Gardé », ses ingrédients vont dans les courses.
