@@ -2039,7 +2039,7 @@ function renderGroceries() {
     const collapsed = collapsedRayons.has(rayon.id);
     const leftInRayon = itemsInRayon.filter(i => isStapleRayon ? !i.checked : !state.checkedGroceries[i.id]).length;
 
-    // En-tête du rayon (toucher pour replier / déplier)
+    // En-tête du rayon (toucher pour masquer / revoir les articles cochés)
     const rayonDone = leftInRayon === 0;
     const justDone = rayonDone && !celebratedRayons.has(rayon.id);
     if (rayonDone) celebratedRayons.add(rayon.id); else celebratedRayons.delete(rayon.id);
@@ -2056,7 +2056,7 @@ function renderGroceries() {
         </button>
         <button type="button" class="rayon-checkall text-[12px] font-bold text-brand-700 px-3 py-3 whitespace-nowrap" data-rayon="${esc(rayon.id)}">${rayonDone ? 'Décocher' : 'Tout cocher'}</button>
       </div>
-      <div class="divide-y divide-slate-100 items-list-container ${collapsed ? 'hidden' : ''}">
+      <div class="divide-y divide-slate-100 items-list-container">
       </div>
     `;
 
@@ -2072,6 +2072,7 @@ function renderGroceries() {
       const isChecked = isStapleRayon 
         ? item.checked 
         : !!state.checkedGroceries[item.id];
+      if (collapsed && isChecked) return; // rayon réduit : seuls les articles cochés disparaissent
 
       // Quantité harmonisée et formatée
       let qtyStr = '';
