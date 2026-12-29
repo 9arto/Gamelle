@@ -417,7 +417,8 @@ button:focus-visible, [role="button"]:focus-visible, input:focus-visible, select
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  /* v99 : tout couper. L'ancienne durée de .001ms faisait planter le moteur de Safari au démarrage (page fermée). */
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
 /* ===== Anti-scintillement =====
@@ -689,7 +690,7 @@ html.dark #bottom-nav .nav-tab-btn.active, html.dark #bottom-nav .nav-tab-btn.ac
 #bottom-nav #nav-badge-groceries { top: 5px; right: calc(50% - 22px); }
 .nav-lens { position: absolute; top: 0; left: 0; width: 0; height: 56px; border-radius: 28px; background: var(--glass-sel);
   box-shadow: inset 0 0.5px 0 var(--glass-edge); z-index: 0; pointer-events: none; opacity: 0; }
-.nav-lens.ready { opacity: 1; transition: left .45s cubic-bezier(.3, 1.25, .5, 1), width .45s cubic-bezier(.3, 1.25, .5, 1), transform .45s, opacity .2s; }
+.nav-lens.ready { opacity: 1; transition: translate .45s cubic-bezier(.3, 1.25, .5, 1), width .45s cubic-bezier(.3, 1.25, .5, 1), transform .45s, opacity .2s; }
 .nav-lens.moving { transform: scaleY(1.12); }
 @media (prefers-reduced-transparency: reduce) {
   .glass { background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -738,7 +739,7 @@ main button.bg-white.border, [id$="-modal"] button.bg-white.border { background:
 }
 #btn-edit-pack { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 15px; }
 /* Petites icônes touchables (placard d'une ligne de courses, monter/descendre un rayon) : zone de 44 px sans changer la mise en page */
-.aisle-move { min-width: 44px; min-height: 44px; margin: -13px -9px; display: inline-flex; align-items: center; justify-content: center; }
+.aisle-move { min-width: 44px; min-height: 44px; margin: -9px -2px; display: inline-flex; align-items: center; justify-content: center; }
 /* Sauvegarde : secondaires en capsule */
 #btn-export-json, #btn-import-backup { border-radius: 999px; min-height: var(--h); padding: 0 16px; font-size: 14px; }
 
@@ -909,7 +910,7 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
 #bottom-nav.is-compact .nav-tab-btn { gap: 0; }
 #bottom-nav.is-compact .nav-tab-btn > span:not(#nav-badge-groceries) { max-height: 0; opacity: 0; }
 #bottom-nav.is-compact #nav-badge-groceries { top: 1px; }
-.nav-lens.ready { transition: left .45s cubic-bezier(.3, 1.25, .5, 1), height .35s cubic-bezier(.2, .8, .2, 1), transform .45s, opacity .2s; }
+.nav-lens.ready { transition: translate .45s cubic-bezier(.3, 1.25, .5, 1), height .35s cubic-bezier(.2, .8, .2, 1), transform .45s, opacity .2s; }
 @media (prefers-reduced-motion: reduce) {
   #bottom-nav, #bottom-nav .gnav-row, #bottom-nav .nav-tab-btn, #bottom-nav .nav-tab-btn > span, #bottom-nav #nav-badge-groceries, .nav-lens.ready { transition: none !important; }
 }
@@ -928,3 +929,19 @@ html:where(.dark) .fold-sub { color: #aeaeb2; }
 #bottom-nav .nav-tab-btn > span:not(#nav-badge-groceries) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; max-height: none; opacity: 0; }
 #bottom-nav #nav-badge-groceries { top: 3px; right: calc(50% - 21px); }
 #bottom-nav.is-compact #nav-badge-groceries { top: 2px; }
+
+/* ===== v99 : cases à cocher dessinées par l'appli (rondes, vertes cochées, même dessin que Kinetiks), petits boutons remis au thème ===== */
+input[type="checkbox"] { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; margin: 0; padding: 0; flex: none; border: 0; border-radius: 50%; background: transparent;
+  box-shadow: inset 0 0 0 2px #94a3b8; display: inline-grid; place-items: center; cursor: pointer; transition: background-color var(--d1) var(--ease), box-shadow var(--d1) var(--ease); }
+input[type="checkbox"]::after { content: ""; width: 12px; height: 12px; opacity: 0; transform: scale(.6); transition: opacity var(--d1) var(--ease), transform var(--d2) var(--ease); background: #fff;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat; }
+input[type="checkbox"]:checked { background: #059669; box-shadow: none; }
+input[type="checkbox"]:checked::after { opacity: 1; transform: none; }
+html:where(.dark) input[type="checkbox"]:not(:checked) { box-shadow: inset 0 0 0 2px #7c7c80; }
+@media (prefers-reduced-motion: reduce) { input[type="checkbox"], input[type="checkbox"]::after { transition: none; } }
+.seg-btn, .rayon-checkall, #btn-clear-menu { font-size: 13px !important; }
+.leftover-view { min-height: var(--h-chip); padding: 0 14px; border-radius: 999px; font-size: 13px; }
+#btn-share-whatsapp-text { height: var(--h); padding-top: 0 !important; padding-bottom: 0 !important; border-radius: 999px; font-size: 14px; }
+.aisle-move { font-size: 14px; }
+.app-toast button { min-height: var(--h-chip); padding: 0 10px; margin: -6px -8px -6px 0; border-radius: 999px; font-size: 14px; }

@@ -963,3 +963,59 @@ test('navigateur : la barre d\'onglets se réduit en descendant et revient en re
     assert.deepEqual(await page.evaluate(() => [localStorage.getItem('gamelle_tab'), document.getElementById('bottom-nav').classList.contains('is-compact')]), ['tab-courses', false]);
   } finally { await browser.close(); srv.close(); }
 });
+
+test('navigateur : « Réduire les animations » n\'empêche pas l\'appli de démarrer ; « Choisir un repas » s\'ouvre vite et complet (v99)', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', reducedMotion: 'reduce' })).newPage();
+    await page.goto(`http://localhost:${srv.address().port}/index.html`); // avant v99 : « Page crashed » sous WebKit
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    await page.waitForTimeout(800);
+    const n = await page.evaluate(() => { openSelectMealModal(0); openSelectMealModal(0); return document.querySelectorAll('#modal-meal-choices-list .ios-card').length; });
+    assert.equal(n, 12, 'premiers plats tout de suite');
+    await page.waitForFunction(() => document.querySelectorAll('#modal-meal-choices-list .ios-card').length >= state.recipes.length, null, { timeout: 8000 });
+    await page.waitForTimeout(200);
+    const r = await page.evaluate(() => { const c = [...document.querySelectorAll('#modal-meal-choices-list .ios-card')]; const d = c[c.length - 1]; d.click(); return { n: c.length, total: state.recipes.length, plat: state.plan[0], attendu: state.recipes[state.recipes.length - 1].id, ferme: document.getElementById('select-meal-modal').classList.contains('hidden') }; });
+    assert.equal(r.n, r.total, 'chaque plat une seule fois, même rouverte'); assert.equal(r.plat, r.attendu, 'le dernier plat se choisit'); assert.ok(r.ferme);
+  } finally { await browser.close(); srv.close(); }
+});
+
+test('navigateur : un article coché se décoche si le menu en demande plus ; un repas gardé puis changé rejoint les courses (v99)', { skip: !chromium && 'Playwright non installé' }, async () => {
+  const srv = await serve();
+  const browser = await chromium.launch();
+  try {
+    const page = await (await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+    await page.goto(`http://localhost:${srv.address().port}/index.html`);
+    await page.waitForFunction(() => typeof state !== 'undefined' && state.recipes.length > 300);
+    const P = 'poivrons (rouges ou tricolores)', PORC = 'saute-porc-caramel-poivrons', AUTRE = 'wok-dinde-poivrons-cajou';
+    const r = await page.evaluate(async ({ P, PORC, AUTRE }) => {
+      const out = {}, coche = () => !!state.checkedGroceries[P];
+      const depart = (plan, locked = []) => { state.plan = plan; state.lockedSlots = locked; state.portions = 2; state.mealPortions = {}; state.checkedGroceries = { [P]: true }; saveToLocalStorage(); renderAll(); };
+      const choisir = async (slot, id) => {
+        openSelectMealModal(slot);
+        const titre = state.recipes.find(x => x.id === id).title;
+        for (let i = 0; i < 80; i++) {
+          const c = [...document.querySelectorAll('#modal-meal-choices-list .ios-card')].find(x => x.querySelector('h4').textContent === titre);
+          if (c) { c.click(); return; }
+          await new Promise(ok => setTimeout(ok, 100));
+        }
+        throw new Error('plat introuvable');
+      };
+      depart([AUTRE]); addRecipeToPlan(PORC); out.ajout = coche();
+      const ligne = [...document.querySelectorAll('.grocery-row')].find(x => x.dataset.id === P); out.barre = !!ligne.querySelector('.item-checked');
+      depart([AUTRE]); removeMealSlot(0); addRecipeToPlan(PORC); out.retirePuisAjout = coche();
+      depart(['saumon-brocolis-teriyaki']); await choisir(0, PORC); out.change = coche();
+      depart([PORC], [0]); toggleLockSlot(0); out.remis = coche();
+      depart([PORC]); document.getElementById('btn-portion-plus').click(); out.portionsPlus = coche();
+      depart([PORC]); setDetailPortions(PORC, 4); out.fichePlus = coche();
+      depart([PORC]); document.getElementById('btn-portion-minus').click(); out.portionsMoins = coche();
+      depart([PORC]); addRecipeToPlan('saumon-brocolis-teriyaki'); out.sansRapport = coche();
+      depart([PORC, AUTRE]); removeMealSlot(1); out.retrait = coche();
+      depart(['saumon-brocolis-teriyaki'], [0]); await choisir(0, PORC); out.garde = state.lockedSlots.length; out.dansCourses = computeGroceries().some(i => i.id === P);
+      return out;
+    }, { P, PORC, AUTRE });
+    assert.deepEqual(r, { ajout: false, barre: false, retirePuisAjout: false, change: false, remis: false, portionsPlus: false, fichePlus: false,
+      portionsMoins: true, sansRapport: true, retrait: true, garde: 0, dansCourses: true });
+  } finally { await browser.close(); srv.close(); }
+});

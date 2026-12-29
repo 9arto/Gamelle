@@ -1,8 +1,10 @@
 # Suivi — Gamelle & Panier
 
-**Version en ligne (`main`)** : v98 · Tests : `npm test` (127, dont 23 e2e) + `npm run test:webkit`.
+**Version en ligne (`main`)** : v99 · Tests : `npm test` (129, dont 25 e2e) + `npm run test:webkit`.
 
 ## Fait
+- 29/12/2026 : **v99, suite** (en ligne) — poivrons oubliés aux courses : coches périmées et repas « Gardé » puis changé corrigés (`withMenuChange` dans `app.js`), 20 recettes remises d'accord avec leurs étapes. Sauvegardes : `sauvegardes/*-2026-12-29-avant-coches`. Cause exacte chez Jérémy non confirmée (liste sur son iPhone).
+- 29/12/2026 : **v99** (en ligne) — cases à cocher rondes, plantage avec « Réduire les animations » corrigé, « Choisir un repas » immédiat, pastille plus fluide, `tools/gestes/`. Vérifié : tests Chromium et WebKit, audit 4 passes à 0 alerte, gestes à 0 défaut. À vérifier sur l'iPhone. Copie d'avant : `sauvegardes/2026-12-29-avant-controles/`.
 - 27/12/2026 : **v98** (en ligne) — mode cuisine sans photo, titre à gauche. À vérifier sur l'iPhone.
 - 25-27/11/2026 : v37 → v73 (catalogue 392 recettes Jow, courses, placard, ticket de caisse, scanner, nutrition, synchro foyer, accueil 3 étapes…). Détail : `CHANGELOG.md`.
 - 02/12/2026 : reprise en local sur le Mac (clone, `gh` connecté, Playwright installé).

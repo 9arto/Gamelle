@@ -50,12 +50,12 @@
 | Bibimbap au bœuf, légumes & œuf au plat | Viande | 45 | toutes | Asiatique | 710 | `bibimbap-boeuf-legumes` |
 | Biryani de crevettes | Poisson | 30 | toutes | Orient & Indien | 569 | `biryani-de-crevettes` |
 | Blanquette de Poulet Express aux Champignons & Riz Blanc | Volaille | 25 | Automne, Hiver | Terroir & tradition | 590 | `blanquette-poulet-express-champignons-riz` |
-| Blanquette de Veau à l'Ancienne, Sauce Veloutée Crémée & Riz Pilaf | Viande | 45 | Automne, Hiver | Terroir & tradition | 671 | `blanquette-veau-traditionnelle-riz-pilaf` |
+| Blanquette de Veau à l'Ancienne, Sauce Veloutée Crémée & Riz Pilaf | Viande | 45 | Automne, Hiver | Terroir & tradition | 709 | `blanquette-veau-traditionnelle-riz-pilaf` |
 | Blanquette Express de Crevettes Roses aux Champignons & Riz Blanc | Poisson | 20 | toutes | Terroir & tradition, Italien | 600 | `blanquette-express-crevettes-riz` |
 | Bo bun aux nems | Viande | 14 | Printemps, Été | Street food, Asiatique | 496 | `bo-bun-nems-vermicelles` |
 | Bœuf & crème persillée | Viande | 35 | Printemps, Hiver | Terroir & tradition | 448 | `boeuf-creme-persillee-pommes-de-terre` |
-| Bœuf à la mexicaine, haricots rouges & tomates | Viande | 25 | Été | Tex-Mex, Terroir & tradition, Asiatique | 581 | `boeuf-mijjote-mexicaine-riz` |
-| Bœuf Bourguignon Traditionnel Mijoté au Vin Rouge & Champignons Dorés | Viande | 50 | Automne, Hiver | Terroir & tradition | 501 | `boeuf-bourguignon-traditionnel-champignons` |
+| Bœuf à la mexicaine, haricots rouges & tomates | Viande | 25 | Été | Tex-Mex, Terroir & tradition, Asiatique | 586 | `boeuf-mijjote-mexicaine-riz` |
+| Bœuf Bourguignon Traditionnel Mijoté au Vin Rouge & Champignons Dorés | Viande | 50 | Automne, Hiver | Terroir & tradition | 692 | `boeuf-bourguignon-traditionnel-champignons` |
 | Bœuf bourguignon, carottes & lardons | Viande | 45 | Automne, Hiver | Terroir & tradition | 490 | `boeuf-bourguignon-mijjote-carottes-champignons` |
 | Bœuf façon loc lac & riz | Viande | 30 | toutes | Asiatique | 494 | `boeuf-facon-loc-lac-riz` |
 | Bœuf Stroganoff aux champignons & tagliatelles | Viande | 35 | Automne, Hiver | Du quotidien | 739 | `boeuf-stroganoff-champignons` |
@@ -172,13 +172,13 @@
 | Endives au jambon | Viande | 38 | Hiver | Terroir & tradition | 454 | `endives-au-jambon-bechamel` |
 | Escalope à la normande express | Volaille | 25 | Printemps, Automne | Du quotidien | 474 | `escalope-a-la-normande-express` |
 | Escalope de dinde & courgettes au curry | Volaille | 23 | Été, Automne | Orient & Indien | 519 | `dinde-courgettes-curry-coco-riz` |
-| Escalope de dinde à la crème de champignons & purée maison | Volaille | 22 | Été, Automne | Du quotidien | 415 | `dinde-creme-champignons-puree` |
+| Escalope de dinde à la crème de champignons & purée maison | Volaille | 22 | Été, Automne | Du quotidien | 472 | `dinde-creme-champignons-puree` |
 | Escalope Tendre de Veau Saisie & Lasagnes Moelleuses aux Petits Pois | Viande | 25 | Printemps, Hiver | Italien, Terroir & tradition | 841 | `escalope-veau-lasagnes-petits-pois` |
 | Escalopes de Dinde panées dorées & Poêlée d'Haricots verts | Volaille | 20 | Printemps | Du quotidien | 325 | `escalopes-dinde-milanaise-haricots` |
 | Escalopes de Poulet Façon Piccata au Citron Jaune & Câpres | Volaille | 15 | Printemps | Italien, Terroir & tradition | 610 | `poulet-piccata-citron-capres` |
 | Escalopes de Poulet Panées à la Milanaise & Spaghetti Tomate | Volaille | 20 | Été | Italien, Terroir & tradition | 842 | `poulet-pane-a-la-milanaise` |
 | Fajitas Express au Bœuf Haché Épicé, Cheddar Fondu & Salsa Tomate | Viande | 15 | Été | Street food, Tex-Mex | 914 | `fajitas-express-boeuf-hache-cheddar` |
-| Fajitas Tex-Mex au Bœuf Émincé Saisi, Poivrons Tricolores & Guacamole | Viande | 20 | Été | Street food, Tex-Mex | 934 | `fajitas-tex-mex-boeuf-poivrons-guacamole` |
+| Fajitas Tex-Mex au Bœuf Émincé Saisi, Poivrons Tricolores & Guacamole | Viande | 20 | Été | Street food, Tex-Mex | 931 | `fajitas-tex-mex-boeuf-poivrons-guacamole` |
 | Farfalle & fondue de poireaux | Végétarien | 21 | Automne | Italien | 511 | `farfalle-fondue-de-poireaux` |
 | Faux-filet, sauce à l'échalote & légumes rôtis | Viande | 53 | Hiver | Terroir & tradition | 525 | `faux-filet-sauce-echalote-legumes-rotis` |
 | Feta rôtie, gnocchi & tomates cerises | Végétarien | 23 | Été | Italien, Terroir & tradition | 350 | `feta-rotie-gnocchi-tomates-cerises` |
@@ -188,7 +188,7 @@
 | Filets de Canard Glacés à l'Orange & Écrasé de Patate Douce | Volaille | 25 | Automne, Hiver | Terroir & tradition | 599 | `canard-orange-ecrase-patate-douce` |
 | Filets de Lieu Noir poêlés sur Fondue de Poireaux au Citron | Poisson | 20 | Automne, Hiver | Du quotidien | 473 | `lieu-noir-poireaux-fondants-citron` |
 | Filets de Poulet Sautés à la Crème & Purée Mousseline Maison au Beurre | Volaille | 25 | Été, Automne, Hiver | Terroir & tradition | 502 | `puree-maison-poulet-a-la-creme` |
-| Filets de Poulet Sautés aux Pousses d'Épinards à la Crème & Riz | Volaille | 20 | Printemps | Du quotidien | 440 | `poulet-epinards-creme-riz` |
+| Filets de Poulet Sautés aux Pousses d'Épinards à la Crème & Riz | Volaille | 20 | Printemps | Du quotidien | 484 | `poulet-epinards-creme-riz` |
 | Fish & chips, sauce tartare | Poisson | 35 | toutes | Street food | 736 | `fish-and-chips-sauce-tartare` |
 | Flammeküeche Traditionnelle aux Lardons Fumés & Oignons Fondants | Viande | 15 | Automne, Hiver | Terroir & tradition | 783 | `flammekueche-alsacienne-traditionnelle` |
 | Frittata Épaisse aux Courgettes Fondantes, Jambon Blanc & Mozzarella | Viande | 20 | Printemps, Été | Terroir & tradition | 229 | `frittata-courgette-jambon-mozza` |
@@ -237,7 +237,7 @@
 | Huevos rotos | Viande | 30 | Hiver | Du quotidien | 316 | `huevos-rotos-pommes-de-terre-chorizo` |
 | Jambalaya au poulet & chorizo | Volaille | 50 | toutes | Street food, Du quotidien | 595 | `jambalaya-poulet-chorizo` |
 | Kebab maison en wrap | Viande | 15 | toutes | Street food | 435 | `kebab-maison-en-wrap` |
-| Lasagna alla Boscaiola | Viande | 13 | Automne, Hiver | Italien, Asiatique | 935 | `lasagnes-boscaiola-lardons-champignons` |
+| Lasagna alla Boscaiola | Viande | 13 | Automne, Hiver | Italien, Asiatique | 949 | `lasagnes-boscaiola-lardons-champignons` |
 | Lasagnes express à la ratatouille | Végétarien | 42 | Été, Hiver | Italien, Asiatique | 570 | `lasagnes-express-ratatouille-mozzarella` |
 | Lasagnes Fondantes au Poulet Rôti, Courgettes & Reblochon Fondu | Volaille | 35 | Automne, Hiver | Italien, Terroir & tradition | 971 | `lasagnes-poulet-courgettes-reblochon-dore` |
 | Lasagnes Fondantes au Saumon Frais, Épinards & Béchamel Maison | Poisson | 45 | Automne, Hiver | Italien, Asiatique | 735 | `lasagnes-saumon-et-epinards` |
@@ -357,7 +357,7 @@
 | Poulet au cidre & purée de potimarron | Volaille | 22 | Automne | Du quotidien | 304 | `poulet-cidre-puree-potimarron` |
 | Poulet aux olives & purée express à la feta | Volaille | 50 | toutes | Du quotidien | 640 | `poulet-aux-olives-puree-express-a-la-feta` |
 | Poulet Bang Bang Émincé, Sauce Onctueuse au Sésame & Concombre | Volaille | 20 | Printemps, Été | Street food, Asiatique, Frais & bowls | 228 | `poulet-bang-bang-asiatique` |
-| Poulet basquaise, poivrons & tomates | Volaille | 25 | Été, Hiver | Terroir & tradition | 409 | `poulet-basquaise-poivrons-riz` |
+| Poulet basquaise, poivrons & tomates | Volaille | 25 | Été, Hiver | Terroir & tradition | 654 | `poulet-basquaise-poivrons-riz` |
 | Poulet crémeux au Curry doux, Lait de Coco & Poivrons | Volaille | 25 | Été | Orient & Indien | 651 | `poulet-curry-coco-poivrons` |
 | Poulet croustillant & légumes rôtis | Volaille | 64 | Printemps, Hiver | Terroir & tradition | 508 | `poulet-croustillant-parmesan-legumes-rotis` |
 | Poulet croustillant & sauce au miel épicée | Volaille | 45 | Printemps | Asiatique, Orient & Indien | 541 | `poulet-croustillant-sauce-au-miel-epicee` |
@@ -439,10 +439,10 @@
 | Saumon & purée de brocolis | Poisson | 25 | Printemps | Du quotidien | 467 | `saumon-puree-de-brocolis` |
 | Saumon BBQ, haricots & patates douces rôtis | Poisson | 55 | Printemps, Été | Terroir & tradition | 522 | `saumon-bbq-haricots-patates-douces-rotis` |
 | Saumon Frais en Feuilleté Croustillant, Fondue de Poireaux à la Crème & Aneth | Poisson | 40 | Printemps, Automne, Hiver | Du quotidien | 671 | `saumon-feuillete-croustillant-poireaux-aneth` |
-| Sauté de Bœuf aux Oignons Caramélisés au Balsamique & Purée Maison | Viande | 35 | toutes | Terroir & tradition, Asiatique | 472 | `saute-boeuf-oignons-caramelises-puree` |
+| Sauté de Bœuf aux Oignons Caramélisés au Balsamique & Purée Maison | Viande | 35 | toutes | Terroir & tradition, Asiatique | 476 | `saute-boeuf-oignons-caramelises-puree` |
 | Sauté de bœuf aux olives | Viande | 45 | Hiver | Terroir & tradition | 466 | `saute-boeuf-olives-pommes-de-terre` |
 | Sauté de Bœuf caramélisé aux Oignons & Sésame | Viande | 20 | Été | Asiatique | 501 | `boeuf-saute-oignons-poivrons` |
-| Sauté de Dinde Parfumé à la Libanaise, Sauce Yaourt Frais & Riz | Volaille | 20 | Été | Orient & Indien | 432 | `saute-dinde-libanaise-yaourt` |
+| Sauté de Dinde Parfumé à la Libanaise, Sauce Yaourt Frais & Riz | Volaille | 20 | Été | Orient & Indien | 439 | `saute-dinde-libanaise-yaourt` |
 | Sauté de porc à l'ananas | Viande | 33 | toutes | Asiatique, Orient & Indien | 455 | `saute-porc-ananas-curry-riz` |
 | Sauté de Porc caramélisé façon Asiatique & Poivrons | Viande | 20 | Été | Asiatique | 495 | `saute-porc-caramel-poivrons` |
 | Sauté Fondant de Dinde aux Marrons Rôtis & Purée Mousseline Maison | Volaille | 25 | Automne, Hiver | Terroir & tradition | 645 | `dinde-aux-marrons-puree-maison` |

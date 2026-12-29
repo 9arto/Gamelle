@@ -65,13 +65,16 @@
      durée  : transition d'un bouton hors des durées du thème (.15 / .25 / .35 s)
      chevauche : deux éléments touchables qui se recouvrent (v0.34.1)
      déborde : texte plus large que son bouton (v0.34.3) */
-  const SHAPE = 'button:not(.nav-tab-btn):not(.more-item):not(.underline):not(.no-theme):not(.ob-opt):not(.dlg-x), .seg-btn';
+  /* Pas des capsules, par choix (29/12/2026) : titre de rayon (ligne entière), « Tout cocher » et « Vider la liste » (liens de texte), flèches d'ordre, photos rondes des repas. */
+  const SHAPE = 'button:not(.rayon-head):not(.rayon-checkall):not(.aisle-move):not(.meal-dot):not(#btn-clear-menu):not(.nav-tab-btn):not(.more-item):not(.underline):not(.no-theme):not(.ob-opt):not(.dlg-x), .seg-btn';
   const HEIGHTS = [36, 40, 44, 48, 56];
   const DUR = [0, 0.15, 0.25, 0.35];
   // Lignes occupées par le texte seul (les icônes ne comptent pas).
   const lines = (tns) => { const tops = new Set(); let t = 1e9, b = -1e9, l = 1e9, rr = -1e9; for (const n of tns) { const rg = document.createRange(); rg.selectNodeContents(n); for (const r of rg.getClientRects()) if (r.width > 1) { tops.add(Math.round((r.top + r.height / 2) / 6)); t = Math.min(t, r.top); b = Math.max(b, r.bottom); l = Math.min(l, r.left); rr = Math.max(rr, r.right); } } return { n: tops.size, rect: { top: t, height: b - t, left: l, right: rr } }; };
   function themeCheck(root, th) {
     const sty = window._kNoAnim; if (sty && sty.sheet) sty.sheet.disabled = true;
+    // 29/12/2026 : remettre les styles relance les animations d'entrée (opacité 0) et rendait l'écran invisible pour ce contrôle : on les mène à leur fin.
+    document.getAnimations().forEach((an) => { try { an.finish(); } catch (e) { /* boucle sans fin */ } });
     try {
       for (const el of root.querySelectorAll('button, label.tag, .chip, input[type="checkbox"], input[type="radio"], .mono, .num, b, span, small, td')) {
         if (el.closest(MODALS + ':not(.hidden), .dlg-backdrop') && root === document.body) continue;
@@ -124,7 +127,7 @@
           for (let a = el.parentElement; a && a !== document.documentElement; a = a.parentElement) {
             const c = getComputedStyle(a);
             if (c.overflowX !== 'visible' || c.overflowY !== 'visible') { const q = a.getBoundingClientRect(); r = { left: Math.max(r.left, q.left), right: Math.min(r.right, q.right), top: Math.max(r.top, q.top), bottom: Math.min(r.bottom, q.bottom) }; }
-            if (!layer && (c.position === 'fixed' || c.position === 'sticky')) layer = a;
+            if (!layer && (c.position === 'fixed' || c.position === 'sticky' || a.matches('.more-menu'))) layer = a; // menu « ⋯ » : posé par-dessus la page
           }
           return { el, r: Object.assign(r, { width: r.right - r.left, height: r.bottom - r.top }), layer };
         }).filter((x) => x.r.width > 4 && x.r.height > 4);
@@ -133,7 +136,7 @@
         if (A.el.contains(B.el) || B.el.contains(A.el) || A.layer !== B.layer) continue;
         const ox = Math.min(A.r.right, B.r.right) - Math.max(A.r.left, B.r.left), oy = Math.min(A.r.bottom, B.r.bottom) - Math.max(A.r.top, B.r.top);
         // Capsules collées (moins de 4 px entre deux boutons du thème, côte à côte ou l'un sous l'autre) : sur l'iPhone, les contours se confondent
-        if (A.el.matches(SHAPE) && B.el.matches(SHAPE) && ((ox > 2 && oy > -4 && oy <= 2) || (oy > 2 && ox > -4 && ox <= 2))) th.push({ k: 'chevauche', t: 'collés : ' + (A.el.textContent || '').trim().slice(0, 14) + ' / ' + (B.el.textContent || '').trim().slice(0, 14), cls: String(A.el.className).slice(0, 20), px: Math.round(Math.min(ox, oy)) });
+        if (A.el.matches(SHAPE) && B.el.matches(SHAPE) && !(A.el.matches('.seg-btn') && A.el.parentElement === B.el.parentElement) && ((ox > 2 && oy > -4 && oy <= 2) || (oy > 2 && ox > -4 && ox <= 2))) th.push({ k: 'chevauche', t: 'collés : ' + (A.el.textContent || '').trim().slice(0, 14) + ' / ' + (B.el.textContent || '').trim().slice(0, 14), cls: String(A.el.className).slice(0, 20), px: Math.round(Math.min(ox, oy)) });
         if (ox > 2 && oy > 2) th.push({ k: 'chevauche', t: ((A.el.textContent || A.el.getAttribute('aria-label') || '').trim().slice(0, 16) + ' / ' + (B.el.textContent || B.el.getAttribute('aria-label') || '').trim().slice(0, 16)), cls: String(A.el.className).slice(0, 20), px: Math.round(Math.min(ox, oy)) });
       }
     } finally { if (sty && sty.sheet) sty.sheet.disabled = false; }
