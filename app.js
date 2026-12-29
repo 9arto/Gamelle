@@ -114,7 +114,7 @@ function sanitizeStaples(list) {
 function sanitizeChecked(map) {
   const out = {};
   if (map && typeof map === 'object' && !Array.isArray(map)) {
-    Object.keys(map).slice(0, 800).forEach(k => { if (map[k] === true) out[cleanStr(k, 200)] = true; });
+    Object.keys(map).slice(0, 800).forEach(k => { if (typeof map[k] === 'boolean') out[cleanStr(k, 200)] = map[k]; }); // « false » gardé : sinon une ancienne clé recocherait l'article
   }
   return out;
 }
@@ -136,8 +136,10 @@ function detailPortionsFor(recipeId) {
 function setDetailPortions(recipeId, n) {
   n = Math.min(12, Math.max(1, n));
   if (Array.isArray(state.plan) && state.plan.includes(recipeId)) {
-    state.mealPortions = { ...(state.mealPortions || {}) };
-    if (n === state.portions) delete state.mealPortions[recipeId]; else state.mealPortions[recipeId] = n;
+    withMenuChange(() => {
+      state.mealPortions = { ...(state.mealPortions || {}) };
+      if (n === state.portions) delete state.mealPortions[recipeId]; else state.mealPortions[recipeId] = n;
+    });
     saveToLocalStorage();
   } else {
     state.detailPortions = { id: recipeId, n };
@@ -895,11 +897,24 @@ function generateBalancedWeek(forceAll = false, filtersArg) {
   renderAll();
 }
 
+// v99 : une coche veut dire « j'ai pris CETTE quantité ». Dès que le menu en demande plus (repas ajouté, changé, remis
+// dans les courses, plus de portions), l'article se décoche : mieux vaut le revoir une fois de trop que l'oublier au magasin.
+function withMenuChange(change) {
+  const before = {};
+  computeGroceries().forEach(i => { before[i.id] = { ...i.amounts }; });
+  change();
+  computeGroceries().forEach(i => {
+    if (!state.checkedGroceries[i.id]) return;
+    const had = before[i.id];
+    if (!had || Object.entries(i.amounts).some(([u, q]) => q > (had[u] || 0) + 1e-6)) state.checkedGroceries[i.id] = false;
+  });
+}
+
 function toggleLockSlot(slotIndex) {
   if (!Array.isArray(state.lockedSlots)) state.lockedSlots = [];
   const isCurrentlyLocked = state.lockedSlots.includes(slotIndex);
   if (isCurrentlyLocked) {
-    state.lockedSlots = state.lockedSlots.filter(s => s !== slotIndex);
+    withMenuChange(() => { state.lockedSlots = state.lockedSlots.filter(s => s !== slotIndex); });
   } else {
     state.lockedSlots.push(slotIndex);
   }
@@ -1041,6 +1056,7 @@ function renderSavedMenusList() {
       const snapshot = takeSnapshot();
       state.plan = Array.isArray(menu.plan) ? [...menu.plan] : Object.values(menu.plan || {}).filter(Boolean);
       state.lockedSlots = [];
+      state.checkedGroceries = {}; // nouveau menu : rien n'est encore acheté (comme « Générer »)
       state.portions = menu.portions || state.portions;
       state.mealPortions = sanitizeMealPortions(menu.mealPortions);
       if (menu.staples && Array.isArray(menu.staples)) state.staples = [...menu.staples];
@@ -1115,6 +1131,7 @@ function renderAtHomeSection(container, atHome) {
   det.querySelectorAll('.btn-need').forEach(btn => btn.addEventListener('click', (e) => {
     const id = e.currentTarget.dataset.id;
     if (!state.pantryNeeded.includes(id)) state.pantryNeeded.push(id);
+    state.checkedGroceries[id] = false; // « Il m'en faut » : jamais déjà barré
     saveToLocalStorage();
     renderGroceries();
   }));
@@ -1854,7 +1871,7 @@ function renderPlanning() {
 }
 
 function addRecipeToPlan(recipeId) {
-  state.plan.push(recipeId);
+  withMenuChange(() => state.plan.push(recipeId));
   saveToLocalStorage();
   renderPlanning();
   renderGroceries();
@@ -1863,7 +1880,7 @@ function addRecipeToPlan(recipeId) {
 
 function addMealSlot(recipeId = null) {
   if (recipeId) {
-    state.plan.push(recipeId);
+    withMenuChange(() => state.plan.push(recipeId));
     saveToLocalStorage();
     renderPlanning();
     renderGroceries();
@@ -2509,7 +2526,7 @@ function openSelectMealModal(day) {
   });
   list.appendChild(quickAddBtn);
 
-  state.recipes.forEach(recipe => {
+  const ajouter = (recipe) => {
     const item = document.createElement('div');
     item.className = 'ios-card p-2.5 flex items-center justify-between gap-3 cursor-pointer hover:border-brand-500 transition-all';
     item.innerHTML = `
@@ -2524,7 +2541,12 @@ function openSelectMealModal(day) {
     `;
 
     item.addEventListener('click', () => {
-      state.plan[state.selectingDay] = recipe.id;
+      withMenuChange(() => {
+        const slot = state.selectingDay;
+        // Un autre plat à la place d'un repas « Gardé » : ses ingrédients ne sont pas à la maison, il rejoint les courses
+        if (state.plan[slot] !== recipe.id) state.lockedSlots = (state.lockedSlots || []).filter(x => x !== slot);
+        state.plan[slot] = recipe.id;
+      });
       saveToLocalStorage();
       document.getElementById('select-meal-modal').classList.add('hidden');
       renderPlanning();
@@ -2532,7 +2554,17 @@ function openSelectMealModal(day) {
     });
 
     list.appendChild(item);
-  });
+  };
+
+  // v99 : les premiers plats tout de suite, les autres par paquets une fois la fenêtre ouverte (474 d'un coup la figeaient près d'une seconde)
+  const recettes = state.recipes.slice(), tour = (openSelectMealModal.tour = (openSelectMealModal.tour || 0) + 1);
+  recettes.splice(0, 12).forEach(ajouter);
+  const suite = () => {
+    if (tour !== openSelectMealModal.tour) return; // fenêtre rouverte entre-temps
+    recettes.splice(0, 40).forEach(ajouter);
+    if (recettes.length) setTimeout(suite, 30);
+  };
+  setTimeout(suite, 420);
 
   document.getElementById('select-meal-modal').classList.remove('hidden');
 }
@@ -2661,9 +2693,9 @@ function placeNavLens() {
   if (!lens || !btn || !btn.offsetWidth) return;
   // En % (4 onglets de même largeur) : la pastille suit toute seule quand la barre change de taille
   const tabs = [...document.querySelectorAll('#bottom-nav .nav-tab-btn')];
-  const left = (100 / tabs.length) * tabs.indexOf(btn) + '%';
-  const moved = lens.classList.contains('ready') && lens.style.left !== left;
-  lens.style.left = left;
+  const place = tabs.indexOf(btn) * 100 + '%'; // % de sa propre largeur (= un onglet) ; translate : aucun recalcul de la page
+  const moved = lens.classList.contains('ready') && lens.style.translate !== place;
+  lens.style.translate = place;
   lens.style.width = 100 / tabs.length + '%';
   if (moved) { lens.classList.add('moving'); setTimeout(() => lens.classList.remove('moving'), 220); }
   if (!lens.classList.contains('ready')) requestAnimationFrame(() => lens.classList.add('ready'));
@@ -2708,8 +2740,7 @@ function setupEventListeners() {
   // Le nombre de l'en-tête s'applique à TOUS les plats : les réglages par plat sont effacés (v80)
   document.getElementById('btn-portion-minus').addEventListener('click', () => {
     if (state.portions > 1) {
-      state.portions -= 1;
-      state.mealPortions = {};
+      withMenuChange(() => { state.portions -= 1; state.mealPortions = {}; });
       saveToLocalStorage();
       renderAll();
     }
@@ -2717,8 +2748,7 @@ function setupEventListeners() {
 
   document.getElementById('btn-portion-plus').addEventListener('click', () => {
     if (state.portions < 12) {
-      state.portions += 1;
-      state.mealPortions = {};
+      withMenuChange(() => { state.portions += 1; state.mealPortions = {}; });
       saveToLocalStorage();
       renderAll();
     }
@@ -3021,7 +3051,7 @@ function setupEventListeners() {
     // Mettre à jour state.recipes
     const existingIdx = state.recipes.findIndex(r => r.id === targetId);
     if (existingIdx !== -1) {
-      state.recipes[existingIdx] = recipeObj;
+      withMenuChange(() => { state.recipes[existingIdx] = recipeObj; });
     } else {
       state.recipes.push(recipeObj);
     }

@@ -17,5 +17,6 @@ L'utilisateur n'est pas développeur, écrit en français, teste sur son iPhone.
 - `docs/QUESTIONS.md` : questions ouvertes, hypothèses provisoires, limites non vérifiées.
 - `APPLICATION.md` : référence fonctionnelle (écran par écran, règles métier, données, tests, check-lists iPhone).
 - `CHANGELOG.md` : historique des versions. `CATALOGUE.md` : liste générée des recettes (`npm run docs`).
+- `tools/audit/` (interface) et `tools/gestes/` (gestes, animations) : contrôles locaux, voir `docs/REGLES.md`.
 - `docs/DETTE_TECHNIQUE.md`, `docs/ACCESSIBILITE.md` : audits et plans d'action.
 - `docs/*.png` : planches de maquettes validées ou proposées.

@@ -32,7 +32,9 @@ Ordre de chargement (`index.html`) : `theme.js`, `recipes.js`, `receipt.js`, `lo
 - Tests e2e : accueil 3 étapes neutralisé par la clé `gamelle_onboarded` ; objets issus de `vm` → `JSON.parse(JSON.stringify(...))` avant `deepEqual`.
 
 ## Audit d'interface (v87)
-- `node tools/audit/run.js` (4 passes WebKit : clair/sombre × 390/375 px, 30 écrans ; `--shots` garde toutes les captures, `--only=light-390`) puis `node tools/audit/resume.js` (chaque défaut une fois). Sorties dans `tools/audit/out/` (ignoré par git). Fausses alertes connues : textes blancs sur la photo assombrie (fiche, mode cuisine), case native de « Nouvelle recette ».
+- `node tools/audit/run.js` (4 passes WebKit : clair/sombre × 390/375 px, 30 écrans ; `--shots` garde toutes les captures, `--only=light-390`) puis `node tools/audit/resume.js` (chaque défaut une fois). Sorties dans `tools/audit/out/` (ignoré par git). Fausses alertes connues : textes blancs sur la photo assombrie (fiche, mode cuisine).
+- `node tools/gestes/gestes.js` : gestes, animations et verre (réglages : `tools/gestes/config.js` ; `--epreuve` après une modification de l'outil).
+- Animations réduites : tout couper (`none`), jamais une durée de `.001ms` (plantage WebKit, v99).
 - Piège : une règle CSS qui force `display` sur des boutons doit exclure `.hidden` (sinon « Mélanger » ne se masque plus).
 
 ## Lancer en local (Mac de l'utilisateur, macOS 13 Intel)

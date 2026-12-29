@@ -1272,11 +1272,10 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Cuisson des nouilles"
       },
       {
-        "instruction": "Détaillez le poulet en fines lamelles, les carottes en julienne et coupez les fleurettes de brocolis très finement.",
+        "instruction": "Détaillez le poulet en fines lamelles et les carottes en julienne.",
         "ingredients": [
           "Poulet",
-          "Carottes",
-          "Brocolis"
+          "Carottes"
         ],
         "timerMinutes": null
       },
@@ -1289,9 +1288,10 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Sauté du poulet"
       },
       {
-        "instruction": "Faites sauter les carottes et brocolis à feu vif pendant 5 min avec 2 cuillères d'eau pour les attendrir tout en gardant le croquant.",
+        "instruction": "Faites sauter les carottes et les petits pois à feu vif pendant 5 min avec 2 cuillères d'eau pour les attendrir tout en gardant le croquant.",
         "ingredients": [
-          "Légumes"
+          "Carottes",
+          "200g Petits pois"
         ],
         "timerMinutes": 5,
         "timerLabel": "Sauté des carottes"
@@ -1730,11 +1730,11 @@ window.DEFAULT_RECIPES = [
     ],
     "steps": [
       {
-        "instruction": "Taillez les filets de poulet en cubes et les courgettes en demi-rondelles. Équeutez les pois gourmands.",
+        "instruction": "Taillez les filets de poulet en cubes et les courgettes en demi-rondelles. Équeutez les haricots verts.",
         "ingredients": [
           "Poulet",
           "Courgettes",
-          "Pois gourmands"
+          "Haricots verts"
         ],
         "timerMinutes": null
       },
@@ -1756,11 +1756,11 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Dorure du poulet"
       },
       {
-        "instruction": "Versez le lait de coco, ajoutez les courgettes et les pois gourmands. Portez à frémissement et laissez cuire 8 min pour garder les légumes croquants.",
+        "instruction": "Versez le lait de coco, ajoutez les courgettes et les haricots verts. Portez à frémissement et laissez cuire 8 min pour garder les légumes croquants.",
         "ingredients": [
           "400ml Lait de coco",
           "Courgettes",
-          "Pois gourmands"
+          "Haricots verts"
         ],
         "timerMinutes": 8,
         "timerLabel": "Cuisson des courgettes"
@@ -2676,6 +2676,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 1,
         "unit": "c. à soupe",
         "rayon": "epicerie"
+      },
+      {
+        "name": "Herbes de Provence",
+        "quantity": 1,
+        "unit": "c. à café",
+        "rayon": "epicerie"
       }
     ],
     "steps": [
@@ -2795,14 +2801,6 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Cuisson des carottes"
       },
       {
-        "instruction": "Faites cuire le boulghour 8 min à l'eau bouillante salée.",
-        "ingredients": [
-          "240g Boulghour"
-        ],
-        "timerMinutes": 8,
-        "timerLabel": "Cuisson du boulghour"
-      },
-      {
         "instruction": "Faites dorer les falafels 5 min dans une petite poêle avec une goutte d'huile pour qu'ils soient bien croustillants.",
         "ingredients": [
           "16 Falafels"
@@ -2811,7 +2809,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Dorure des falafels"
       },
       {
-        "instruction": "Dressez vos assiettes et boîtes : lit de boulghour et roquette, carottes rôties, 4 falafels par portion et une belle cuillère de houmous.",
+        "instruction": "Dressez vos assiettes et boîtes : lit de semoule (ou quinoa) et roquette, carottes rôties, 4 falafels par portion et une belle cuillère de houmous.",
         "ingredients": [
           "Roquette",
           "200g Houmous"
@@ -4072,9 +4070,10 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Sauté des poivrons"
       },
       {
-        "instruction": "Versez le sucre roux et la sauce soja pour créer un caramel rapide. Remettez la viande et remuez vivement 2 min pour bien la laquer.",
+        "instruction": "Versez le miel et la sauce soja pour créer un caramel rapide. Remettez la viande et remuez vivement 2 min pour bien la laquer.",
         "ingredients": [
-          "Sauce soja & Sucre",
+          "4 c. à soupe Sauce soja",
+          "2 c. à soupe Miel",
           "Viande"
         ],
         "timerMinutes": 2,
@@ -5766,6 +5765,18 @@ window.DEFAULT_RECIPES = [
         "quantity": 1,
         "unit": "botte",
         "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vinaigre balsamique",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Noix de muscade râpée",
+        "quantity": 1,
+        "unit": "pincée",
+        "rayon": "epicerie"
       }
     ],
     "steps": [
@@ -5806,10 +5817,10 @@ window.DEFAULT_RECIPES = [
         ]
       },
       {
-        "instruction": "Dans la même poêle à feu très vif avec un filet d'huile, saisissez les lamelles de bœuf 1 minute 30 de chaque côté pour une cuisson rosée et juteuse. Réincorporez les oignons confits pour les enrober de jus. Servez sans attendre sur la purée fumante parsemée de persil ciselé.",
+        "instruction": "Dans la même poêle à feu très vif avec un filet d'huile, saisissez les lamelles de bœuf 1 minute 30 de chaque côté pour une cuisson rosée et juteuse. Réincorporez les oignons confits pour les enrober de jus. Servez sans attendre sur la purée fumante parsemée de ciboulette ciselée.",
         "ingredients": [
           "Bavette ou rumsteck de bœuf",
-          "Persil frais"
+          "Ciboulette fraîche"
         ],
         "timerMinutes": 3,
         "timerLabel": "Saisie du bœuf"
@@ -5896,6 +5907,36 @@ window.DEFAULT_RECIPES = [
         "name": "Jus de citron",
         "quantity": 1,
         "unit": "c. à soupe",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Blancs de poireaux",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Œufs frais",
+        "quantity": 1,
+        "unit": "œuf",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Persil frais",
+        "quantity": 1,
+        "unit": "botte",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouquet garni",
+        "quantity": 1,
+        "unit": "pièce",
         "rayon": "epicerie"
       }
     ],
@@ -6028,6 +6069,30 @@ window.DEFAULT_RECIPES = [
         "quantity": 2,
         "unit": "c. à soupe",
         "rayon": "epicerie"
+      },
+      {
+        "name": "Gousses d'ail",
+        "quantity": 2,
+        "unit": "gousses",
+        "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Bouquet garni",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Beurre (doux ou demi-sel)",
+        "quantity": 15,
+        "unit": "g",
+        "rayon": "cremerie"
+      },
+      {
+        "name": "Pommes de terre fraîches",
+        "quantity": 800,
+        "unit": "g",
+        "rayon": "fruits-legumes"
       }
     ],
     "steps": [
@@ -6060,7 +6125,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Suée des oignons"
       },
       {
-        "instruction": "Déglacez la cocotte en grattant le fond avec les 250ml de vin rouge de cuisine, puis versez le bouillon de bœuf chaud et la cuillère de concentré de tomate. Ajoutez le thym et le laurier. Portez à frémissement, couvrez hermétiquement et laissez mijoter à feu très doux pendant 30 minutes.",
+        "instruction": "Déglacez la cocotte en grattant le fond avec les 250ml de vin rouge de cuisine, puis versez le bouillon de bœuf chaud et la cuillère de concentré de tomate. Ajoutez le bouquet garni (thym, laurier). Portez à frémissement, couvrez hermétiquement et laissez mijoter à feu très doux pendant 30 minutes.",
         "ingredients": [
           "Vin rouge de cuisine",
           "Bouillon de volaille ou légumes",
@@ -6070,11 +6135,11 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Mijotage du bœuf"
       },
       {
-        "instruction": "Dans une poêle, faites dorer les champignons de Paris coupés en quartiers dans une noisette de beurre pendant 6 minutes. Incorporez les champignons et les lardons dorés dans la cocotte 5 minutes avant la fin de cuisson pour parfaire la liaison. Servez fumant avec des pommes de terre vapeur ou des tagliatelles fraîches.",
+        "instruction": "Dans une poêle, faites dorer les champignons de Paris coupés en quartiers dans une noisette de beurre pendant 6 minutes. Incorporez les champignons et les lardons dorés dans la cocotte 5 minutes avant la fin de cuisson pour parfaire la liaison. Servez fumant avec les pommes de terre cuites à la vapeur (20 min).",
         "ingredients": [
           "Champignons de Paris",
           "Beurre",
-          "Persil frais"
+          "800g Pommes de terre"
         ],
         "timerMinutes": 6,
         "timerLabel": "Dorure des champignons"
@@ -8282,7 +8347,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Sauté du maïs"
       },
       {
-        "instruction": "Écrasez la chair des avocats à la fourchette dans un bol avec une pincée de sel, du poivre et un trait de jus de citron.",
+        "instruction": "Écrasez la chair des avocats à la fourchette dans un bol avec une pincée de sel, du poivre et un trait de jus de citron si vous en avez.",
         "ingredients": [],
         "timerMinutes": null
       },
@@ -14314,6 +14379,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 1,
         "unit": "c. à café",
         "rayon": "epicerie"
+      },
+      {
+        "name": "Citron jaune",
+        "quantity": 1,
+        "unit": "pièce",
+        "rayon": "fruits-legumes"
       }
     ],
     "steps": [
@@ -15974,7 +16045,7 @@ window.DEFAULT_RECIPES = [
         "timerMinutes": null
       },
       {
-        "instruction": "Dressez dans une assiette. Ajoutez le riz, le poulet, les tomates cerises et la roquette. Poivrez et versez un filet d'huile d'olive.",
+        "instruction": "Dressez dans une assiette. Ajoutez le riz, le poulet, les tomates cerises et la salade. Poivrez et versez un filet d'huile d'olive.",
         "ingredients": [
           "Tomates fraîches",
           "Filets de poulet"
@@ -16167,6 +16238,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 300,
         "unit": "g",
         "rayon": "epicerie"
+      },
+      {
+        "name": "Crème fraîche épaisse",
+        "quantity": 4,
+        "unit": "c. à soupe",
+        "rayon": "cremerie"
       }
     ],
     "steps": [
@@ -16190,8 +16267,11 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Dorure du poulet"
       },
       {
-        "instruction": "En parallèle, réchauffez les épinards à la crème selon les instructions du paquet.",
-        "ingredients": [],
+        "instruction": "En parallèle, faites fondre les pousses d'épinards 2 à 3 minutes dans une casserole, puis ajoutez la crème fraîche et mélangez.",
+        "ingredients": [
+          "200 g de jeunes pousses d'épinards",
+          "4 c. à soupe de crème fraîche"
+        ],
         "timerMinutes": null
       },
       {
@@ -17694,6 +17774,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 2,
         "unit": "gousse",
         "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Riz blanc (basmati ou jasmin)",
+        "quantity": 280,
+        "unit": "g",
+        "rayon": "epicerie"
       }
     ],
     "steps": [
@@ -17757,7 +17843,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Mijotage du poulet"
       },
       {
-        "instruction": "Servez le poulet et les légumes accompagnés de riz ou de pâtes. C'est prêt !",
+        "instruction": "Servez le poulet et les légumes avec le riz, cuit à l'eau bouillante salée selon le paquet. C'est prêt !",
         "ingredients": [
           "Poulet (cuisse)"
         ],
@@ -21555,7 +21641,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Curry et oignons"
       },
       {
-        "instruction": "Ajoutez ensuite le concentré de tomates et le lait de coco. Mélangez.",
+        "instruction": "Ajoutez ensuite les tomates concassées et le lait de coco. Mélangez.",
         "ingredients": [
           "Tomates fraîches ou concassées",
           "Lait de coco"
@@ -22247,7 +22333,7 @@ window.DEFAULT_RECIPES = [
         "timerLabel": "Gratin sauce moutarde"
       },
       {
-        "instruction": "Une fois le poulet cuit & doré, sortez le plat du four et servez chaud avec du riz. C'est prêt !",
+        "instruction": "Une fois le poulet cuit & doré, sortez le plat du four et servez chaud avec les haricots blancs. C'est prêt !",
         "ingredients": [
           "Poulet (cuisse)"
         ],
@@ -24342,6 +24428,12 @@ window.DEFAULT_RECIPES = [
         "name": "Galettes de blé tortillas",
         "quantity": 4,
         "unit": "pièce",
+        "rayon": "epicerie"
+      },
+      {
+        "name": "Bouillon de bœuf (cube)",
+        "quantity": 1,
+        "unit": "cube",
         "rayon": "epicerie"
       }
     ],
@@ -28323,8 +28415,8 @@ window.DEFAULT_RECIPES = [
     "basePortions": 4,
     "ingredients": [
       {
-        "name": "Galettes de blé tortillas",
-        "quantity": 8,
+        "name": "Kit fajitas",
+        "quantity": 1,
         "unit": "pièce",
         "rayon": "epicerie"
       },
@@ -28333,6 +28425,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 600,
         "unit": "g",
         "rayon": "boucherie"
+      },
+      {
+        "name": "Poivrons (rouges / tricolores)",
+        "quantity": 2,
+        "unit": "pièces",
+        "rayon": "fruits-legumes"
       },
       {
         "name": "Haricots rouges (cuits)",
@@ -28362,20 +28460,24 @@ window.DEFAULT_RECIPES = [
     "steps": [
       {
         "instruction": "Sortez les fajitas de leur emballage. Vous devez avoir à disposition la sauce salsa, les épices et les fajitas.",
-        "ingredients": [],
-        "timerMinutes": null
-      },
-      {
-        "instruction": "Découpez le bœuf en lamelles.",
         "ingredients": [
-          "Bœuf émincé pour wok"
+          "Kit fajitas"
         ],
         "timerMinutes": null
       },
       {
-        "instruction": "Dans une poêle chaude, ajoutez un filet d'huile d'olive, le bœuf et le mélange d'épices (1/4 de sachet par personne). Faites revenir à feu moyen pendant 5 minutes en remuant régulièrement.",
+        "instruction": "Découpez le bœuf et les poivrons en lamelles.",
         "ingredients": [
-          "Bœuf émincé pour wok"
+          "Bœuf émincé pour wok",
+          "Poivrons"
+        ],
+        "timerMinutes": null
+      },
+      {
+        "instruction": "Dans une poêle chaude, ajoutez un filet d'huile d'olive, le bœuf, les poivrons et le mélange d'épices (1/4 de sachet par personne). Faites revenir à feu moyen pendant 5 minutes en remuant régulièrement.",
+        "ingredients": [
+          "Bœuf émincé pour wok",
+          "Poivrons"
         ],
         "timerMinutes": 5,
         "timerLabel": "Bœuf aux épices"
@@ -28398,7 +28500,7 @@ window.DEFAULT_RECIPES = [
       {
         "instruction": "Garnir les tortillas (2 par personne) : étalez l'avocat, ajoutez le mélange bœuf-maïs-haricot, ajoutez un peu de sauce salsa sur le dessus (optionnel : ajoutez de la coriandre). C’est prêt !",
         "ingredients": [
-          "Galettes de blé tortillas",
+          "Kit fajitas",
           "Bœuf émincé pour wok",
           "Maïs doux en boîte"
         ],
@@ -31161,6 +31263,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 2,
         "unit": "gousse",
         "rayon": "fruits-legumes"
+      },
+      {
+        "name": "Vin blanc",
+        "quantity": 100,
+        "unit": "ml",
+        "rayon": "epicerie"
       }
     ],
     "steps": [
@@ -38998,6 +39106,12 @@ window.DEFAULT_RECIPES = [
         "quantity": 20,
         "unit": "ml",
         "rayon": "cremerie"
+      },
+      {
+        "name": "Beurre doux",
+        "quantity": 30,
+        "unit": "g",
+        "rayon": "cremerie"
       }
     ],
     "steps": [
@@ -43830,7 +43944,7 @@ window.DEFAULT_RECIPES = [
         "timerMinutes": null
       },
       {
-        "instruction": "Badigeonnez de jaunes d'œufs délayés dans un peu de lait. Salez et poivrez.",
+        "instruction": "Badigeonnez de jaunes d'œufs délayés dans un peu de lait ou d'eau. Salez et poivrez.",
         "ingredients": [
           "1 œuf"
         ],

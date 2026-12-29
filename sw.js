@@ -1,8 +1,8 @@
 // Service worker Gamelle & Panier : fonctionne hors-ligne (magasin, sous-sol…)
-const VERSION = 'v98';
+const VERSION = 'v99';
 // Empreinte de recipes.js : le catalogue (1,3 Mo) n'est retéléchargé que s'il change.
 // Valeur imposée par tests/recipes.test.js (sinon le test donne la bonne valeur à recopier).
-const CATALOG_VERSION = 'a543aa1f16';
+const CATALOG_VERSION = '0f04d7cbdf';
 const APP_CACHE = `gamelle-app-${VERSION}`;
 const CATALOG_CACHE = `gamelle-catalog-${CATALOG_VERSION}`;
 const PHOTO_CACHE = 'gamelle-photos-v1'; // photos du catalogue hébergées sur le site (img/recettes/), noms immuables
