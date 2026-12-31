@@ -31,6 +31,10 @@ Ordre de chargement (`index.html`) : `theme.js`, `recipes.js`, `receipt.js`, `lo
   débloqué par un toucher ; rien ne peut sonner app en arrière-plan ou écran verrouillé.
 - Tests e2e : accueil 3 étapes neutralisé par la clé `gamelle_onboarded` ; objets issus de `vm` → `JSON.parse(JSON.stringify(...))` avant `deepEqual`.
 
+## Contrôles : un seul à la fois sur le Mac (29/12/2026)
+- Pendant le travail : `bash ~/.claude/skills/appli-iphone/outils/verifs.sh rapide`. Une fois, avant « fini » : la même commande sans `rapide`, en arrière-plan (suites, e2e, audit, gestes).
+- Outil lancé seul (`npm test`, `npm run test:webkit`, audit, gestes) : par `bash ~/.claude/skills/appli-iphone/outils/seul.sh <commande>`. « NON LANCÉ » (code 3) = Mac occupé, relancer.
+
 ## Audit d'interface (v87)
 - `node tools/audit/run.js` (4 passes WebKit : clair/sombre × 390/375 px, 30 écrans ; `--shots` garde toutes les captures, `--only=light-390`) puis `node tools/audit/resume.js` (chaque défaut une fois). Sorties dans `tools/audit/out/` (ignoré par git). Fausses alertes connues : textes blancs sur la photo assombrie (fiche, mode cuisine).
 - `node tools/gestes/gestes.js` : gestes, animations et verre (réglages : `tools/gestes/config.js` ; `--epreuve` après une modification de l'outil).
